@@ -1,0 +1,114 @@
+{
+  "id": "shot-xsands-s",
+  "scene_id": "street-evening",
+  "duration": 3.0,
+  "character": {
+    "id": "aria",
+    "version": "v1",
+    "kind": "procedural-anime-puppet",
+    "skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "costumes": [
+      "casual",
+      "winter"
+    ],
+    "provenance": {
+      "source": "procedural:tools/anime02/puppet.py",
+      "license": "owned outright - created procedurally, no third-party content",
+      "license_url": "",
+      "authors": "video ANIME-02 (procedural build)",
+      "created": "2026-11-27",
+      "asset_hash": "",
+      "notes": "Identical asset reused in a new environment. Motion-reuse test."
+    }
+  },
+  "motion": {
+    "id": "walk-sands",
+    "version": "v1",
+    "kind": "extracted-mediapipe",
+    "duration": 3.0,
+    "fps": 24.0,
+    "source_skeleton": [],
+    "target_skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "loop": false,
+    "root_motion": "traveling",
+    "provenance": {
+      "source": "pose_track walk-sands-v1 frames 0-72",
+      "license": "derived measurement; subject video CC BY 3.0, attributed (sgu18ify)",
+      "license_url": null,
+      "authors": "video ANIME-03",
+      "created": "",
+      "asset_hash": "",
+      "notes": "animation asset anim_aria_72f.json;sha in run reports"
+    }
+  },
+  "appearance": {
+    "character_ref": "aria@v1",
+    "costume": "casual",
+    "visible_accessories": []
+  },
+  "camera": {
+    "id": "camA-front",
+    "position": [
+      0.0,
+      -6.5,
+      1.6
+    ],
+    "look_at": [
+      0.2,
+      0.0,
+      1.0
+    ],
+    "lens_mm": 50.0,
+    "movement": "static",
+    "movement_params": {}
+  },
+  "lighting": {
+    "preset": "street-dusk",
+    "sun_energy": 1.2,
+    "world_color": [
+      0.3,
+      0.28,
+      0.42
+    ]
+  },
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "frames": 72,
+    "engine": "EEVEE",
+    "samples": 16
+  },
+  "environment_id": "street-dusk@v1",
+  "metadata": {
+    "experiment": "E05-extracted-street",
+    "animation_asset": "anim_aria_72f.json",
+    "purpose": "retargeted extracted walk"
+  }
+}

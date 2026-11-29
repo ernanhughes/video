@@ -63,3 +63,13 @@ output/
 renders/
 *.mp4
 *.webm
+
+# ANIME-02: local-only tooling, renders and third-party raws (never commit)
+.tools/
+assets-thirdparty/
+frames/
+*.blend
+*.blend1
+*.vrm
+*.fbx
+*.bvh

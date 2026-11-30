@@ -1,0 +1,681 @@
+{
+  "id": "shot-b1r1-w1",
+  "scene_id": "cafe-morning",
+  "duration": 3.0,
+  "character": {
+    "id": "aria",
+    "version": "v1",
+    "kind": "procedural-anime-puppet",
+    "skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "costumes": [
+      "casual",
+      "winter"
+    ],
+    "provenance": {
+      "source": "procedural:tools/anime02/puppet.py",
+      "license": "owned outright - created procedurally, no third-party content",
+      "license_url": "",
+      "authors": "video ANIME-02 (procedural build)",
+      "created": "2026-11-27",
+      "asset_hash": "",
+      "notes": "Anime-style puppet built by tools/anime02/puppet.py. VRoid/Alicia path investigated and deferred: VRM import addon + Mixamo Adobe auth add manual/GUI steps incompatible with headless qualification. See 02-asset-manifest.md."
+    }
+  },
+  "motion": {
+    "id": "walk-sands",
+    "version": "v1",
+    "kind": "extracted-mediapipe",
+    "duration": 3.0,
+    "fps": 24.0,
+    "source_skeleton": [],
+    "target_skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "loop": false,
+    "root_motion": "traveling",
+    "provenance": {
+      "source": "ANIME-03",
+      "license": "derived, CC BY 3.0 subject",
+      "license_url": null,
+      "authors": "",
+      "created": "",
+      "asset_hash": "",
+      "notes": ""
+    }
+  },
+  "appearance": {
+    "character_ref": "aria@v1",
+    "costume": "winter",
+    "visible_accessories": [
+      "scarf"
+    ]
+  },
+  "camera": {
+    "id": "camW-wide",
+    "position": [
+      0.0,
+      -5.5,
+      2.2
+    ],
+    "look_at": [
+      0.0,
+      0.0,
+      0.8
+    ],
+    "lens_mm": 35.0,
+    "movement": "static",
+    "movement_params": {},
+    "projection": "perspective",
+    "ortho_scale": 3.0
+  },
+  "lighting": {
+    "preset": "day-soft",
+    "sun_energy": 3.0,
+    "fill_energy": 120.0,
+    "world_color": [
+      0.62,
+      0.68,
+      0.78
+    ]
+  },
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "frames": 72,
+    "engine": "EEVEE",
+    "samples": 32,
+    "passes": [],
+    "flat": false
+  },
+  "environment_id": "cafe@v1",
+  "metadata": {
+    "programme": "ANIME-05",
+    "experiment": "R1-winter"
+  },
+  "world": {
+    "environment": {
+      "id": "cafe",
+      "version": "v1",
+      "units": "meters",
+      "floor_z": 0.0,
+      "bounds": [
+        -3.0,
+        -3.0,
+        3.0,
+        3.0
+      ],
+      "instances": [
+        {
+          "instance_id": "floor-1",
+          "prop_ref": "floor@v1",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "rug-1",
+          "prop_ref": "rug@v1",
+          "position": [
+            -0.45,
+            -1.15,
+            0.002
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "desk-1",
+          "prop_ref": "desk@v1",
+          "position": [
+            -0.66,
+            -0.95,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.8,
+          "flat_color": null
+        },
+        {
+          "instance_id": "chair-1",
+          "prop_ref": "chair@v1",
+          "position": [
+            0.85,
+            -0.9,
+            0.0
+          ],
+          "yaw": 1.2,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "cup-1",
+          "prop_ref": "cup@v1",
+          "position": [
+            -0.12,
+            -0.302,
+            0.691
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "book-1",
+          "prop_ref": "book@v1",
+          "position": [
+            0.24,
+            -0.41,
+            0.691
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "winwall-0",
+          "prop_ref": "wall-window@v1",
+          "position": [
+            -2.5,
+            1.2,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "winwall-1",
+          "prop_ref": "wall-window@v1",
+          "position": [
+            -1.5,
+            1.2,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "winwall-2",
+          "prop_ref": "wall-window@v1",
+          "position": [
+            -0.5,
+            1.2,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "winwall-3",
+          "prop_ref": "wall-window@v1",
+          "position": [
+            0.5,
+            1.2,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "winwall-4",
+          "prop_ref": "wall-window@v1",
+          "position": [
+            1.5,
+            1.2,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-l-0",
+          "prop_ref": "wall@v1",
+          "position": [
+            -2.5,
+            -2.0,
+            0.0
+          ],
+          "yaw": 1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-l-1",
+          "prop_ref": "wall@v1",
+          "position": [
+            -2.5,
+            -1.0,
+            0.0
+          ],
+          "yaw": 1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-l-2",
+          "prop_ref": "wall@v1",
+          "position": [
+            -2.5,
+            0.0,
+            0.0
+          ],
+          "yaw": 1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-l-3",
+          "prop_ref": "wall@v1",
+          "position": [
+            -2.5,
+            1.0,
+            0.0
+          ],
+          "yaw": 1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "door-1",
+          "prop_ref": "wall-door@v1",
+          "position": [
+            2.5,
+            -0.5,
+            0.0
+          ],
+          "yaw": -1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-r-0",
+          "prop_ref": "wall@v1",
+          "position": [
+            2.5,
+            0.0,
+            0.0
+          ],
+          "yaw": -1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-r-1",
+          "prop_ref": "wall@v1",
+          "position": [
+            2.5,
+            1.0,
+            0.0
+          ],
+          "yaw": -1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        },
+        {
+          "instance_id": "wall-r-2",
+          "prop_ref": "wall@v1",
+          "position": [
+            2.5,
+            -1.5,
+            0.0
+          ],
+          "yaw": -1.5708,
+          "scale": 1.6,
+          "flat_color": null
+        }
+      ],
+      "lighting": {
+        "preset": "warm-day",
+        "sun_energy": 3.5,
+        "fill_energy": 150.0,
+        "world_color": [
+          0.7,
+          0.68,
+          0.72
+        ]
+      },
+      "provenance": {
+        "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+        "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "authors": "video ANIME-04",
+        "created": "",
+        "asset_hash": "",
+        "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+      }
+    },
+    "props": [
+      {
+        "id": "desk",
+        "version": "v1",
+        "kind": "table",
+        "source_file": "kenney/desk.glb",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "surface",
+            "kind": "surface",
+            "position": [
+              0.367,
+              0.196,
+              0.384
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.7,
+              0.35
+            ]
+          },
+          {
+            "id": "spot-cup",
+            "kind": "placement",
+            "position": [
+              0.35,
+              0.333,
+              0.384
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "id": "spot-book",
+            "kind": "placement",
+            "position": [
+              0.6,
+              0.25,
+              0.384
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "id": "spot-b",
+            "kind": "placement",
+            "position": [
+              0.5,
+              0.1,
+              0.384
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "chair",
+        "version": "v1",
+        "kind": "chair",
+        "source_file": "kenney/chairModernCushion.glb",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "sit",
+            "kind": "sit",
+            "position": [
+              0.1,
+              0.1,
+              0.47
+            ],
+            "yaw": 1.57,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "cup",
+        "version": "v1",
+        "kind": "cup",
+        "source_file": null,
+        "fixture": "fixture:cup",
+        "anchors": [
+          {
+            "id": "grasp",
+            "kind": "grasp",
+            "position": [
+              0.0,
+              0.0,
+              0.095
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "procedural fixture (owned)",
+          "license": "owned outright",
+          "license_url": null,
+          "authors": "",
+          "created": "",
+          "asset_hash": "",
+          "notes": "procedural fallback fixture (labeled); no CC0 cup located"
+        }
+      },
+      {
+        "id": "book",
+        "version": "v1",
+        "kind": "book",
+        "source_file": "kenney/books.glb",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "grasp",
+            "kind": "grasp",
+            "position": [
+              0.075,
+              0.047,
+              0.104
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "wall",
+        "version": "v1",
+        "kind": "wall",
+        "source_file": "kenney/wall.glb",
+        "fixture": null,
+        "anchors": [],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "wall-window",
+        "version": "v1",
+        "kind": "wall",
+        "source_file": "kenney/wallWindow.glb",
+        "fixture": null,
+        "anchors": [],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "wall-door",
+        "version": "v1",
+        "kind": "wall",
+        "source_file": "kenney/wallDoorway.glb",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "hinge",
+            "kind": "hinge",
+            "position": [
+              0.05,
+              0.0,
+              0.0
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "floor",
+        "version": "v1",
+        "kind": "floor",
+        "source_file": null,
+        "fixture": "fixture:floor",
+        "anchors": [],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      },
+      {
+        "id": "rug",
+        "version": "v1",
+        "kind": "rug",
+        "source_file": "kenney/rugSquare.glb",
+        "fixture": null,
+        "anchors": [],
+        "provenance": {
+          "source": "Kenney Furniture Kit (CC0) via GitHub mirror + procedural fixtures",
+          "license": "CC0-1.0 for Kenney assets; fixtures owned outright",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "authors": "video ANIME-04",
+          "created": "",
+          "asset_hash": "",
+          "notes": "Kenney direct download requires session cookies; fetched from github.com/Arcane-WD/MajorProject (CC0, textures verified by byte-size match with GitHub listing). No redistribution."
+        }
+      }
+    ],
+    "state": {
+      "objects": {
+        "cup-1": {
+          "holder": null,
+          "surface": "desk-1",
+          "position": [
+            -0.12,
+            -0.302,
+            0.691
+          ],
+          "env_ref": "cafe@v1"
+        },
+        "book-1": {
+          "holder": null,
+          "surface": "desk-1",
+          "position": [
+            0.24,
+            -0.41,
+            0.691
+          ],
+          "env_ref": "cafe@v1"
+        }
+      }
+    },
+    "attachments": [],
+    "reach": null
+  }
+}

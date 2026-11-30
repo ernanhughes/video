@@ -31,6 +31,13 @@ def frame_count(path: Path) -> int:
 
 
 def sample_frames(path: Path, n: int = 8):
+    if path.is_dir():
+        files = sorted(path.glob("frame_*.png"))
+        if not files:
+            return []
+        idx = [round(i * (len(files) - 1) / max(n - 1, 1)) for i in range(n)]
+        return [cv2.resize(cv2.imread(str(files[i])), (416, 240))
+                for i in idx]
     total = frame_count(path)
     if not total:
         return []
@@ -58,6 +65,11 @@ def main() -> int:
     cand = sample_frames(Path(args.candidate))
     ref = sample_frames(Path(args.reference))
     n = min(len(cand), len(ref))
+    if n == 0:
+        Path(args.out).write_text(json.dumps({"frames_compared": 0,
+            "error": "no frames sampled"}))
+        print("EVAL_DONE empty")
+        return 0
     cand, ref = cand[:n], ref[:n]
     id_d = [cv2.compareHist(hist(c), hist(r), cv2.HISTCMP_BHATTACHARYYA)
             for c, r in zip(cand, ref)]
@@ -69,7 +81,7 @@ def main() -> int:
     hsvs = np.array([np.mean(cv2.cvtColor(f, cv2.COLOR_BGR2HSV).reshape(-1, 3),
                              axis=0) for f in cand])
     rec = {"frames_compared": n,
-           "identity_proxy_bhattacharyya": round(float(np.mean(id_d)), 4),
+           "identity_proxy_bhattacharyya": round(float(np.mean(id_d)), 4) if id_d else None,
            "flicker_mean_absdiff": round(float(np.mean(fl)), 5) if fl else 0.0,
            "sharpness_laplacian_var": round(float(np.mean(sh)), 1),
            "color_drift_hsv_std": [round(float(v), 2) for v in hsvs.std(axis=0)]}

@@ -1,0 +1,132 @@
+{
+  "id": "shot-b1r6-neutral",
+  "scene_id": "neutral-walk",
+  "duration": 3.0,
+  "character": {
+    "id": "aria",
+    "version": "v1",
+    "kind": "procedural-anime-puppet",
+    "skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "costumes": [
+      "casual",
+      "winter"
+    ],
+    "provenance": {
+      "source": "procedural:tools/anime02/puppet.py",
+      "license": "owned outright - created procedurally, no third-party content",
+      "license_url": "",
+      "authors": "video ANIME-02 (procedural build)",
+      "created": "2026-11-27",
+      "asset_hash": "",
+      "notes": "Anime-style puppet built by tools/anime02/puppet.py. VRoid/Alicia path investigated and deferred: VRM import addon + Mixamo Adobe auth add manual/GUI steps incompatible with headless qualification. See 02-asset-manifest.md."
+    }
+  },
+  "motion": {
+    "id": "walk-relaxed",
+    "version": "v1",
+    "kind": "procedural-walk",
+    "duration": 2.0,
+    "fps": 24.0,
+    "source_skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "target_skeleton": [
+      "root",
+      "hips",
+      "spine",
+      "head",
+      "upper_arm.L",
+      "upper_arm.R",
+      "forearm.L",
+      "forearm.R",
+      "thigh.L",
+      "thigh.R",
+      "shin.L",
+      "shin.R"
+    ],
+    "loop": false,
+    "root_motion": "traveling",
+    "provenance": {
+      "source": "procedural:tools/anime02/puppet.py:apply_walk",
+      "license": "owned outright - created procedurally, no third-party content",
+      "license_url": null,
+      "authors": "video ANIME-02 (procedural build)",
+      "created": "2026-11-27",
+      "asset_hash": "",
+      "notes": "Two gait cycles over 48 frames, traveling root. Mixamo path investigated and deferred: requires Adobe ID manual download; motion files must not be redistributed. See 02-asset-manifest.md."
+    }
+  },
+  "appearance": {
+    "character_ref": "aria@v1",
+    "costume": "casual",
+    "visible_accessories": []
+  },
+  "camera": {
+    "id": "camA-front",
+    "position": [
+      0.0,
+      -6.5,
+      1.6
+    ],
+    "look_at": [
+      0.2,
+      0.0,
+      1.0
+    ],
+    "lens_mm": 50.0,
+    "movement": "static",
+    "movement_params": {},
+    "projection": "perspective",
+    "ortho_scale": 3.0
+  },
+  "lighting": {
+    "preset": "day-soft",
+    "sun_energy": 3.0,
+    "fill_energy": 120.0,
+    "world_color": [
+      0.62,
+      0.68,
+      0.78
+    ]
+  },
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "frames": 72,
+    "engine": "EEVEE",
+    "samples": 16,
+    "passes": [],
+    "flat": false
+  },
+  "environment_id": "ground-plane-neutral@v1",
+  "metadata": {
+    "programme": "ANIME-05",
+    "experiment": "R6-new-env"
+  },
+  "world": null
+}

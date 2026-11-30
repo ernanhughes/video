@@ -273,6 +273,7 @@ class EnvInstance(BaseModel):
     position: list[float] = Field(min_length=3, max_length=3)  # world, meters
     yaw: float = 0.0
     scale: float = Field(default=1.0, gt=0)
+    flat_color: list[float] | None = None  # optional material override (R7 rug test)
 
 
 class Environment(BaseModel):

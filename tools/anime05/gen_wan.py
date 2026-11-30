@@ -44,10 +44,16 @@ def main() -> int:
     t0 = time.time()
     model_id = resolve_model()
     vae = AutoencoderKLWan.from_pretrained(model_id, subfolder="vae",
-                                           torch_dtype=torch.float32)
+                                           torch_dtype=torch.float16)
     pipe = WanPipeline.from_pretrained(model_id, vae=vae,
-                                       torch_dtype=torch.bfloat16)
-    pipe.enable_model_cpu_offload()
+                                       torch_dtype=torch.float16)
+    # Throughput recipe (ANIME-05): fp16 throughout for sm_75 tensor cores;
+    # T5 back to fp32 on CPU (fp16 CPU GEMM is unvectorized and ~10x slower);
+    # transformer + VAE resident on GPU (no per-step offload churn).
+    pipe.text_encoder.to("cpu")
+    pipe.text_encoder.to(torch.float32)
+    pipe.transformer.to("cuda")
+    pipe.vae.to("cuda")
     load_s = time.time() - t0
     vram = torch.cuda.memory_allocated() / 1e9
 

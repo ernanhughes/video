@@ -493,6 +493,13 @@ def build_world(manifest, mats, assets_root):
                 obj.parent = empty
             bpy.ops.object.select_all(action="DESELECT")
             registry[iid] = {"empty": empty, "meshes": imported, "prop": prop}
+        if inst.get("flat_color"):
+            fc = inst["flat_color"]
+            fmat = make_material(f"Flat_{iid}", (fc[0], fc[1], fc[2]),
+                                 roughness=0.9)
+            for mesh_obj in registry[iid]["meshes"]:
+                for slot in mesh_obj.material_slots:
+                    slot.material = fmat
         bpy.context.view_layer.update()
         # Anchor markers (inspectable in the .blend).
         prop = registry[iid]["prop"]

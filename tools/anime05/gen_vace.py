@@ -21,10 +21,18 @@ from diffusers.utils import export_to_video
 from PIL import Image
 
 MODEL_ID = "Wan-AI/Wan2.1-VACE-1.3B-diffusers"
+LOCAL_DIR = "C:/Projects/video/.tools/anime05/models/Wan2.1-VACE-1.3B-diffusers"
+
+
+def resolve_model():
+    if Path(LOCAL_DIR, "transformer").exists():
+        return LOCAL_DIR
+    return MODEL_ID
 
 
 def load_frames(d: Path, n: int, size: tuple[int, int], gray=False):
-    files = sorted(d.glob("frame_*.png")) + sorted(d.glob("matte_*.png"))
+    files = (sorted(d.glob("frame_*.png")) + sorted(d.glob("f_*.png")) +
+             sorted(d.glob("matte_*.png")))
     assert len(files) >= n, f"only {len(files)} frames in {d}"
     out = []
     for f in files[:n]:
@@ -60,13 +68,19 @@ def main() -> int:
         masks = [Image.new("L", size, 255)] * args.frames
 
     t0 = time.time()
-    vae = AutoencoderKLWan.from_pretrained(MODEL_ID, subfolder="vae",
-                                           torch_dtype=torch.float32)
-    pipe = WanVACEPipeline.from_pretrained(MODEL_ID, vae=vae,
-                                           torch_dtype=torch.bfloat16)
+    model_id = resolve_model()
+    vae = AutoencoderKLWan.from_pretrained(model_id, subfolder="vae",
+                                           torch_dtype=torch.float16)
+    pipe = WanVACEPipeline.from_pretrained(model_id, vae=vae,
+                                           torch_dtype=torch.float16)
+    pipe.text_encoder.to("cpu")
+    # T5-XXL in fp16 on CPU is pathologically slow (no vectorized fp16 CPU
+    # kernels); fp32 on CPU encodes in ~1 min. VRAM unaffected (stays on CPU).
+    pipe.text_encoder.to(torch.float32)
+    pipe.transformer.to("cuda")
+    pipe.vae.to("cuda")
     pipe.scheduler = UniPCMultistepScheduler.from_config(
         pipe.scheduler.config, flow_shift=3.0)
-    pipe.enable_model_cpu_offload()
     load_s = time.time() - t0
     gen_s = time.time()
     frames = pipe(video=video, mask=masks, prompt=args.prompt,
@@ -79,7 +93,7 @@ def main() -> int:
     gen_s = time.time() - gen_s
     peak = torch.cuda.max_memory_allocated() / 1e9
     export_to_video(frames, str(out.with_suffix(".mp4")), fps=16)
-    rec = {"model": MODEL_ID, "prompt": args.prompt, "seed": args.seed,
+    rec = {"model": model_id, "prompt": args.prompt, "seed": args.seed,
            "frames": args.frames, "steps": args.steps,
            "size": [args.width, args.height],
            "mask": args.mask_dir or "all-white",

@@ -260,3 +260,25 @@ def test_anime05_contract_additions():
     assert c.projection == "orthographic"
     assert CameraConfig(id="y", position=[0, 0, 0],
                         look_at=[0, 0, 0]).projection == "perspective"
+
+
+def test_revision_manifests_validate():
+    mani = REPO / "tools" / "anime05" / "manifests"
+    expect = {
+        "shot_b1r1_w1.json": 72, "shot_b1r1_w2.json": 96,
+        "shot_b1r1_w3.json": 72, "shot_b1r2_w1.json": 72,
+        "shot_b1r2_w2.json": 96, "shot_b1r2_w3.json": 72,
+        "shot_b1r3_w1.json": 90, "shot_b1r3_w2.json": 120,
+        "shot_b1r3_w3.json": 90, "shot_b1r4_book.json": 96,
+        "shot_b1r6_neutral.json": 72, "shot_b1r7_bluerug.json": 72,
+    }
+    for name, frames in expect.items():
+        p = mani / name
+        if not p.exists():
+            pytest.skip(f"{name} not generated")
+        m = load_manifest(p)
+        assert m.output.frames == frames, name
+    r7 = load_manifest(mani / "shot_b1r7_bluerug.json")
+    rugs = [i for i in r7.world.environment.instances
+            if i.instance_id == "rug-1"]
+    assert rugs and rugs[0].flat_color == [0.2, 0.3, 0.9]

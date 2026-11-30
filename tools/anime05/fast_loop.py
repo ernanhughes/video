@@ -16,7 +16,8 @@ from pathlib import Path
 import torch
 from diffusers import (AutoencoderKL, StableDiffusionImg2ImgPipeline,
                        StableDiffusionPipeline, UNet2DConditionModel)
-from transformers import CLIPTextModel, CLIPTokenizer
+from diffusers.schedulers import PNDMScheduler
+from transformers import (CLIPImageProcessor, CLIPTextModel, CLIPTokenizer)
 
 MODEL = "C:/Projects/video/.tools/anime05/models/sd15"
 
@@ -29,7 +30,10 @@ def build(txt2img_only=False):
         MODEL, subfolder="unet", torch_dtype=torch.float16)
     vae = AutoencoderKL.from_pretrained(MODEL, subfolder="vae",
                                         torch_dtype=torch.float16)
+    sched = PNDMScheduler.from_pretrained(MODEL, subfolder="scheduler")
+    feat = CLIPImageProcessor.from_pretrained(MODEL, subfolder="feature_extractor")
     common = dict(tokenizer=tok, text_encoder=te, unet=unet, vae=vae,
+                  scheduler=sched, feature_extractor=feat,
                   safety_checker=None, requires_safety_checker=False)
     t2i = StableDiffusionPipeline(**common)
     t2i.enable_model_cpu_offload()

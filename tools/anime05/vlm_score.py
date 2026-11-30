@@ -34,9 +34,15 @@ DIMENSIONS AND ANCHORS:
 - production_economics: score 3 (unknown cost) unless told otherwise.
 - reproducibility: score 3 (unknown provenance) unless told otherwise.
 
+Revise the weights below ONLY from what you OBSERVE in the frames. Do not
+assume any beat happened just because the context mentions it — verify each
+one visually. If a required element is missing, small, or unrecognizable,
+score accordingly low.
+
 Candidate context: {context}
 
-Reply with EXACTLY 8 lines, each `dimension: score` (integer 0-5), then a line `notes: <one sentence>`."""
+Reply with EXACTLY 8 lines, each `dimension: NAME score: N` (integer 0-5),
+then a line `notes: <one sentence>`."""
 
 
 def main() -> int:
@@ -53,6 +59,7 @@ def main() -> int:
 
     results = {}
     for img_path, context in zip(args.images, args.contexts):
+        import re
         messages = [{"role": "user", "content": [
             {"type": "image", "image": f"file://{Path(img_path).resolve()}"},
             {"type": "text", "text": PROMPT.format(context=context)}]}]
@@ -81,17 +88,23 @@ def main() -> int:
         scores = {}
         notes = ""
         for line in text_out.strip().splitlines():
-            if ":" not in line:
-                continue
-            k, v = line.split(":", 1)
-            k, v = k.strip(), v.strip()
-            if k in DIMENSIONS:
+            m = re.match(r"\s*dimension\s*:\s*(\w+)\s+score\s*:\s*(\d+)",
+                         line)
+            if m and m.group(1) in DIMENSIONS:
                 try:
-                    scores[k] = max(0, min(5, int(v.split()[0])))
+                    scores[m.group(1)] = max(0, min(5, int(m.group(2))))
                 except ValueError:
                     pass
-            elif k == "notes":
-                notes = v
+                continue
+            m2 = re.match(r"\s*(\w+)\s*:\s*(\d+)\s*$", line)
+            if m2 and m2.group(1) in DIMENSIONS:
+                try:
+                    scores[m2.group(1)] = max(0, min(5, int(m2.group(2))))
+                except ValueError:
+                    pass
+            mn = re.match(r"\s*notes\s*:\s*(.*)", line)
+            if mn:
+                notes = mn.group(1).strip()
         results[Path(img_path).name] = {"scores": scores, "notes": notes,
                                        "raw": text_out}
         print(Path(img_path).name, scores)

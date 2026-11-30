@@ -1,0 +1,184 @@
+{
+  "shot_b1m_w1_contact.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 4,
+      "instruction_adherence": 4,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The animation appears to be a simple low-poly 3D model, with consistent character design across frames. The character's movements are natural and fluid, suggesting a reference-quality performance. However, the scene lacks specific details that would indicate adherence to the intended context of an anime girl walking through a cafe.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 4\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The animation appears to be a simple low-poly 3D model, with consistent character design across frames. The character's movements are natural and fluid, suggesting a reference-quality performance. However, the scene lacks specific details that would indicate adherence to the intended context of an anime girl walking through a cafe."
+  },
+  "shot_b1m_w2_contact.png": {
+    "scores": {
+      "artistic_quality": 3,
+      "character_identity": 4,
+      "motion_quality": 4,
+      "instruction_adherence": 4,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The characters maintain a consistent appearance across frames, indicating stable face/costume across frames.",
+    "raw": "dimension: artistic_quality score: 3\ndimension: character_identity score: 4\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 4\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The characters maintain a consistent appearance across frames, indicating stable face/costume across frames."
+  },
+  "shot_b1m_w3_contact.png": {
+    "scores": {
+      "artistic_quality": 3,
+      "character_identity": 3,
+      "motion_quality": 3,
+      "instruction_adherence": 3,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The frames depict a consistent scene with no significant changes in lighting or background, indicating a high level of control over the production process.",
+    "raw": "dimension: artistic_quality score: 3\ndimension: character_identity score: 3\ndimension: motion_quality score: 3\ndimension: instruction_adherence score: 3\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The frames depict a consistent scene with no significant changes in lighting or background, indicating a high level of control over the production process."
+  },
+  "a-s1_sheet.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 4,
+      "instruction_adherence": 3,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The frames show a consistent character identity and motion quality, but there is some variation in the background and object continuity. The character's face and costume appear to be stable across frames, indicating good revision controllability.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 3\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The frames show a consistent character identity and motion quality, but there is some variation in the background and object continuity. The character's face and costume appear to be stable across frames, indicating good revision controllability."
+  },
+  "a-s2_sheet.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 4,
+      "instruction_adherence": 3,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The frames show a consistent character identity and motion quality, but there is some variation in the artistic style and object continuity.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 3\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The frames show a consistent character identity and motion quality, but there is some variation in the artistic style and object continuity."
+  },
+  "a-s3_sheet.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 3,
+      "instruction_adherence": 0,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The frames show a person walking across a field, but the details are blurry and the identity is not clear. The motion appears to be plausible, but there is no clear indication of the required beats or actions. The objects and characters are not clearly identifiable or consistent across the frames.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 3\ndimension: instruction_adherence score: 0\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The frames show a person walking across a field, but the details are blurry and the identity is not clear. The motion appears to be plausible, but there is no clear indication of the required beats or actions. The objects and characters are not clearly identifiable or consistent across the frames."
+  },
+  "c-s1_sheet.png": {
+    "scores": {
+      "artistic_quality": 3,
+      "character_identity": 4,
+      "motion_quality": 4,
+      "instruction_adherence": 4,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The animation has a consistent style and smooth transitions between frames, but there is some variation in character positioning and facial expressions that could be improved for better character identity.",
+    "raw": "dimension: artistic_quality score: 3\ndimension: character_identity score: 4\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 4\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The animation has a consistent style and smooth transitions between frames, but there is some variation in character positioning and facial expressions that could be improved for better character identity."
+  },
+  "c-s2_sheet.png": {
+    "scores": {
+      "artistic_quality": 3,
+      "character_identity": 4,
+      "motion_quality": 4,
+      "instruction_adherence": 5,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The character's identity remains consistent across frames, and the interaction appears to be well-defined.",
+    "raw": "dimension: artistic_quality score: 3\ndimension: character_identity score: 4\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 5\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\nnotes: The character's identity remains consistent across frames, and the interaction appears to be well-defined."
+  },
+  "c-s3_sheet.png": {
+    "scores": {
+      "artistic_quality": 3,
+      "character_identity": 4,
+      "motion_quality": 3,
+      "instruction_adherence": 4,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The frames depict a consistent scene with characters and objects, but there is some variation in the character's appearance and the background elements.",
+    "raw": "dimension: artistic_quality score: 3\ndimension: character_identity score: 4\ndimension: motion_quality score: 3\ndimension: instruction_adherence score: 4\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\nnotes: The frames depict a consistent scene with characters and objects, but there is some variation in the character's appearance and the background elements."
+  },
+  "c2-s1_sheet.png": {
+    "scores": {
+      "artistic_quality": 3,
+      "character_identity": 4,
+      "motion_quality": 4,
+      "instruction_adherence": 5,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The character's identity remains consistent across frames, and the action appears to be well-planned and executed.",
+    "raw": "dimension: artistic_quality score: 3\ndimension: character_identity score: 4\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 5\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The character's identity remains consistent across frames, and the action appears to be well-planned and executed."
+  },
+  "c2-s2_sheet.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 3,
+      "instruction_adherence": 3,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The characters maintain a consistent appearance across frames, indicating stable face and costume. However, the overall aesthetic is simple and low-poly, suggesting a prototype level of artistry.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 3\ndimension: instruction_adherence score: 3\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The characters maintain a consistent appearance across frames, indicating stable face and costume. However, the overall aesthetic is simple and low-poly, suggesting a prototype level of artistry."
+  },
+  "c2-s3_sheet.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 3,
+      "instruction_adherence": 4,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The frames exhibit a consistent style with stable characters and objects, but there is some variation in character positioning and hand movements that suggests slight drift over time.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 3\ndimension: instruction_adherence score: 4\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\n\nnotes: The frames exhibit a consistent style with stable characters and objects, but there is some variation in character positioning and hand movements that suggests slight drift over time."
+  },
+  "shot-d1-flat_contact.png": {
+    "scores": {
+      "artistic_quality": 2,
+      "character_identity": 3,
+      "motion_quality": 4,
+      "instruction_adherence": 4,
+      "object_continuity": 3,
+      "revision_controllability": 2,
+      "production_economics": 3,
+      "reproducibility": 3
+    },
+    "notes": "The animation appears to be a simple, low-poly 3D style with consistent character design across frames.",
+    "raw": "dimension: artistic_quality score: 2\ndimension: character_identity score: 3\ndimension: motion_quality score: 4\ndimension: instruction_adherence score: 4\ndimension: object_continuity score: 3\ndimension: revision_controllability score: 2\ndimension: production_economics score: 3\ndimension: reproducibility score: 3\nnotes: The animation appears to be a simple, low-poly 3D style with consistent character design across frames."
+  }
+}

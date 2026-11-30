@@ -33,10 +33,12 @@ S3 needs {hand, cup, books, close-up, placement}.
 | ---- | --- | ----- | ------ | ----- | ------- | ---- | ---- | ----- | ----- |
 | C1-S1 | 3 | 3 | 3 | 3/5 | 2 | 2 | 2 | 3 | layout/costume/framing preserved; palette shifted; cup/books smudged; faces soft |
 | C1-S2 | 3 | 3 | 3 | 2/6 | 1 | 2 | 2 | 3 | arm choreography transfers; cup never lifts — interaction semantics dropped |
-| C1-S3, C2 batch | … | — | — | — | — | — | — | — | pending |
+| C1-S3 | 2 | 2 | 2 | 3/4 | 2 | 2 | 2 | 3 | closeup staging survives; heavy yellow grade; hand blobby but present |
+| C2-S1 | 4 | 4 | 3 | 4/5 | 3 | 2 | 2 | 3 | masked restyle: bg pixel-stable (2.79), character upgraded, cup still static |
+| C2-S2 | 2 | 2 | 3 | 2/6 | 1 | 2 | 1 | 3 | bg stable (2.99); gray-torso collapse on reach pose — shot-dependent quality |
+| C2-S3 | 3 | 3 | 2 | 3/4 | 2 | 2 | 2 | 3 | closeup preserved; teal top intact; hand present; sharpest C frame |
 
 ## Arm D (billboard)
 
 art 1 · ident 4 · motion 2 · instr 2/5 (walk only) · objcont 1 · ctrl 4 · econ 5 (15 s) · repro 4.
 
-## Arm C: pending (fills on completion; same table format).

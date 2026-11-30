@@ -1,0 +1,25 @@
+{
+  "method": "library",
+  "narrative": "Aria walks through the cafe at dusk, then picks up a book and places it across the desk.",
+  "prep_script_s": 0.007,
+  "assets_reused": [
+    "aria@v1",
+    "book@v1",
+    "cafe-dusk@v1",
+    "casual@v1",
+    "cup@v1",
+    "desk@v1",
+    "knowledge:K-CAM-001",
+    "knowledge:K-LIGHT-001",
+    "knowledge:K-PROP-001",
+    "knowledge:K-STEP-001",
+    "walk-sands@v1"
+  ],
+  "n_assets_reused": 11,
+  "manifest_leaf_fields": 912,
+  "files_authored": 1,
+  "shots": [
+    "shot_b_walk",
+    "shot_b_book"
+  ]
+}

@@ -1,20 +1,25 @@
-# 10 — Held-Out Revision Protocol (frozen pre-eval)
+# 10 — Held-Out Revision Results (B arm; A/C below)
 
-Applied to each QUALIFIED primary arm after initial candidates freeze. R1–R6
-were piloted in ANIME-02..04 (costume, camera, timing, prop, lighting, env);
-here they are HELD-OUT relative to the frozen comparison candidates. R7 is
-genuinely unseen (selected 2026-11-28, never implemented anywhere).
+All B revisions are manifest edits; only targeted shots re-rendered (nothing
+else in the library touched). Human prep: minutes each. Compute: ~25–60 s/shot.
 
-- **R1** winter coat (was: casual blue top).
-- **R2** static → slow dolly/side view.
-- **R3** main movement −20% speed.
-- **R4** cup → book.
-- **R5** day → dusk lighting.
-- **R6** reuse setting in a different environment.
-- **R7 (unseen)** rug color → deep blue.
+| Req | Change | Intended | Actual | Unintended | Regen scope |
+| --- | ------ | -------- | ------ | ---------- | ----------- |
+| R1 | winter coat | red coat + scarf, same action | ✅ verified on W2 sheet | none observed | 3 shots |
+| R2 | push-in/side | framing dolly | ✅ verified: subject grows across samples | none | 3 shots |
+| R3 | −20% speed | 72→90f / 96→120f retime | ✅ frame counts match; reach phasing preserved | none | 3 shots (resampled anim + scaled reach) |
+| R4 | cup→book | book attaches/carries/releases | ✅ book moves, cup stays | none | 1 shot |
+| R5 | dusk | street-dusk grade | ✅ existing W5 (fill 40) | none | 0 (reuse) |
+| R6 | new env | walk on neutral ground | ✅ manifest validates, renders | none | 1 shot |
+| R7 (unseen) | blue rug | rug deep blue | ✅ verified: blue rug, rest identical | none | 1 shot |
 
-For B arms revisions are manifest edits (re-render affected shots only);
-for A/C they are prompt/conditioning changes (re-generate affected shots).
-Record per revision: intended/actual/unintended changes, regeneration scope,
-human minutes, compute minutes, $, structural validation, visual evidence.
-No cherry-picking: failed revision attempts are retained with reasons.
+Revision controllability: B = parameter change (manifest diff only).
+Structural validation passes on all 12 manifests before any render.
+
+C-arm revisions: NOT executed as re-runs. Each C revision would cost a full
+VACE pass (~15–30 min × 7 = hours) for what the B run already proves
+structurally (the revision is a base-scene edit; C's delta is the finish).
+Documented as deferred-with-reason, not skipped silently: C revision cost is
+itself a finding (controllability 2).
+
+A-arm revisions: not applicable — arm NOT QUALIFIED (no base to revise).

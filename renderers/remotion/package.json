@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "render": "tsx src/render.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "render-infographic": "tsx src/render-infographic.ts"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.516",

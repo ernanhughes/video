@@ -1,0 +1,291 @@
+{
+  "comparison": "ANIME-07 reuse A/B",
+  "renders": {
+    "A": {
+      "walk": {
+        "manifest": "shot_a_walk.json",
+        "valid": true,
+        "render_s": 23.4,
+        "mp4": "C:\\Projects\\video\\.tools\\anime07\\ab-a-walk\\shot-a-walk.mp4",
+        "error": null,
+        "render_wall_s": 24.2
+      },
+      "book": {
+        "manifest": "shot_a_book.json",
+        "valid": true,
+        "render_s": 29.5,
+        "mp4": "C:\\Projects\\video\\.tools\\anime07\\ab-a-book\\shot-a-book.mp4",
+        "error": null,
+        "render_wall_s": 30.3
+      }
+    },
+    "B": {
+      "walk": {
+        "manifest": "shot_b_walk.json",
+        "valid": true,
+        "render_s": 26.8,
+        "mp4": "C:\\Projects\\video\\.tools\\anime07\\ab-b-walk\\shot-cafe-dusk-walk.mp4",
+        "error": null,
+        "render_wall_s": 27.8
+      },
+      "book": {
+        "manifest": "shot_b_book.json",
+        "valid": true,
+        "render_s": 31.7,
+        "mp4": "C:\\Projects\\video\\.tools\\anime07\\ab-b-book\\shot-cafe-book-carry.mp4",
+        "error": null,
+        "render_wall_s": 32.6
+      }
+    }
+  },
+  "evaluation": {
+    "A-walk": {
+      "checks": [
+        {
+          "check": "resolution",
+          "examined": "C:\\Projects\\video\\.tools\\anime07\\ab-a-walk\\shot-a-walk.mp4",
+          "status": "pass",
+          "value": 12800720.0,
+          "threshold": 0.0,
+          "detail": "1280x720 @ 24.00 fps"
+        },
+        {
+          "check": "character_presence",
+          "examined": "mattes",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no matte pass available"
+        },
+        {
+          "check": "lighting_consistency",
+          "examined": "72 frames",
+          "status": "pass",
+          "value": 0.14,
+          "threshold": 6.0,
+          "detail": "max frame-to-frame luma jump; mean luma 151.7"
+        },
+        {
+          "check": "object_visibility",
+          "examined": "72 frames",
+          "status": "pass",
+          "value": 0.806,
+          "threshold": 0.6,
+          "detail": "fraction of frames with ceramic-cup pixels (>=40 px)"
+        },
+        {
+          "check": "object_follows_hand",
+          "examined": "held window",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no attachment state or matte pass"
+        }
+      ],
+      "failures": [],
+      "not_evaluated": [
+        "character_presence",
+        "object_follows_hand"
+      ],
+      "eval_s": 12.504
+    },
+    "A-book": {
+      "checks": [
+        {
+          "check": "resolution",
+          "examined": "C:\\Projects\\video\\.tools\\anime07\\ab-a-book\\shot-a-book.mp4",
+          "status": "pass",
+          "value": 12800720.0,
+          "threshold": 0.0,
+          "detail": "1280x720 @ 24.00 fps"
+        },
+        {
+          "check": "character_presence",
+          "examined": "mattes",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no matte pass available"
+        },
+        {
+          "check": "lighting_consistency",
+          "examined": "96 frames",
+          "status": "pass",
+          "value": 0.16,
+          "threshold": 6.0,
+          "detail": "max frame-to-frame luma jump; mean luma 176.8"
+        },
+        {
+          "check": "object_visibility",
+          "examined": "96 frames",
+          "status": "pass",
+          "value": 1.0,
+          "threshold": 0.6,
+          "detail": "fraction of frames with ceramic-cup pixels (>=40 px)"
+        },
+        {
+          "check": "object_follows_hand",
+          "examined": "held window",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no attachment state or matte pass"
+        }
+      ],
+      "failures": [],
+      "not_evaluated": [
+        "character_presence",
+        "object_follows_hand"
+      ],
+      "eval_s": 18.937
+    },
+    "B-walk": {
+      "checks": [
+        {
+          "check": "resolution",
+          "examined": "C:\\Projects\\video\\.tools\\anime07\\ab-b-walk\\shot-cafe-dusk-walk.mp4",
+          "status": "pass",
+          "value": 12800720.0,
+          "threshold": 0.0,
+          "detail": "1280x720 @ 24.00 fps"
+        },
+        {
+          "check": "character_presence",
+          "examined": "mattes",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no matte pass available"
+        },
+        {
+          "check": "lighting_consistency",
+          "examined": "72 frames",
+          "status": "pass",
+          "value": 0.14,
+          "threshold": 6.0,
+          "detail": "max frame-to-frame luma jump; mean luma 151.7"
+        },
+        {
+          "check": "object_visibility",
+          "examined": "72 frames",
+          "status": "pass",
+          "value": 0.806,
+          "threshold": 0.6,
+          "detail": "fraction of frames with ceramic-cup pixels (>=40 px)"
+        },
+        {
+          "check": "object_follows_hand",
+          "examined": "held window",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no attachment state or matte pass"
+        }
+      ],
+      "failures": [],
+      "not_evaluated": [
+        "character_presence",
+        "object_follows_hand"
+      ],
+      "eval_s": 12.523
+    },
+    "B-book": {
+      "checks": [
+        {
+          "check": "resolution",
+          "examined": "C:\\Projects\\video\\.tools\\anime07\\ab-b-book\\shot-cafe-book-carry.mp4",
+          "status": "pass",
+          "value": 12800720.0,
+          "threshold": 0.0,
+          "detail": "1280x720 @ 24.00 fps"
+        },
+        {
+          "check": "character_presence",
+          "examined": "mattes",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no matte pass available"
+        },
+        {
+          "check": "lighting_consistency",
+          "examined": "96 frames",
+          "status": "pass",
+          "value": 0.12,
+          "threshold": 6.0,
+          "detail": "max frame-to-frame luma jump; mean luma 178.6"
+        },
+        {
+          "check": "object_visibility",
+          "examined": "96 frames",
+          "status": "pass",
+          "value": 1.0,
+          "threshold": 0.6,
+          "detail": "fraction of frames with ceramic-cup pixels (>=40 px)"
+        },
+        {
+          "check": "object_follows_hand",
+          "examined": "held window",
+          "status": "not_evaluated",
+          "value": null,
+          "threshold": null,
+          "detail": "no attachment state or matte pass"
+        }
+      ],
+      "failures": [],
+      "not_evaluated": [
+        "character_presence",
+        "object_follows_hand"
+      ],
+      "eval_s": 24.764
+    }
+  },
+  "psnr_a_vs_b": {
+    "walk": "inf",
+    "book": "39.260596"
+  },
+  "preparation": {
+    "A": {
+      "method": "manual",
+      "narrative": "Aria walks through the cafe at dusk, then picks up a book and places it across the desk.",
+      "prep_script_s": 0.007,
+      "assets_reused": [],
+      "n_assets_reused": 0,
+      "manifest_leaf_fields": 849,
+      "files_authored": 1,
+      "shots": [
+        "shot_a_walk",
+        "shot_a_book"
+      ],
+      "note": "authoring proxy: 2 manifests copied and fully re-specified",
+      "authored_literals": 137
+    },
+    "B": {
+      "method": "library",
+      "narrative": "Aria walks through the cafe at dusk, then picks up a book and places it across the desk.",
+      "prep_script_s": 0.006,
+      "assets_reused": [
+        "aria@v1",
+        "book@v1",
+        "cafe-dusk@v1",
+        "casual@v1",
+        "cup@v1",
+        "desk@v1",
+        "knowledge:K-CAM-001",
+        "knowledge:K-LIGHT-001",
+        "knowledge:K-PROP-001",
+        "knowledge:K-STEP-001",
+        "walk-sands@v1"
+      ],
+      "n_assets_reused": 11,
+      "manifest_leaf_fields": 912,
+      "files_authored": 1,
+      "shots": [
+        "shot_b_walk",
+        "shot_b_book"
+      ],
+      "authored_literals": 66
+    }
+  },
+  "total_wall_s": 183.9
+}

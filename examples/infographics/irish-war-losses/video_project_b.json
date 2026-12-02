@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.3",
+  "title": "Infographic (b): Irish war losses",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0
+  },
+  "scenes": [
+    {
+      "id": "infographic",
+      "duration": 30.0,
+      "layers": [
+        {
+          "id": "viz-b",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 30.0,
+          "source": "irish-war-losses-b.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "type": "infographic-viz",
+        "config": "config-b-published.json",
+        "representation_scale": 10,
+        "renderer": "remotion/Infographic",
+        "note": "edit the config and re-render via render-infographic"
+      }
+    }
+  ],
+  "metadata": {
+    "programme": "VIDEO-INFOGRAPHIC-01"
+  }
+}

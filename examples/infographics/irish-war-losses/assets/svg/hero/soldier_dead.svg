@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Fallen soldier, hero</title>
+<desc>Original vector artwork for VIDEO-SVG-01. Fallen, motionless, side view.</desc>
+<ellipse cx="128" cy="234" rx="66" ry="7" fill="#000000" opacity="0.35"/>
+<g id="upper_leg_far"><path d="M120.0,206.0 L84.0,210.0 L52.0,218.0" fill="none" stroke="#5B6063" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_far"><path d="M150.0,204.0 L130.0,210.0 L112.0,214.0" fill="none" stroke="#5B6063" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="equipment"><rect x="128" y="184" width="34" height="26" rx="8" fill="#858B8E" stroke="#333638" stroke-width="2.5" transform="rotate(8 145 197)"/></g>
+<g id="torso"><path d="M112,196 Q142,192 172,200 L174,220 Q144,226 110,220 Z" fill="#858B8E" stroke="#333638" stroke-width="2.5" stroke-linejoin="round"/><rect x="138" y="194" width="7" height="26" rx="2" fill="#5B6063" transform="rotate(4 141 207)"/><path d="M118,202 L166,206" stroke="#B9BDBF" stroke-width="3.5" opacity="0.5" stroke-linecap="round"/></g>
+<g id="upper_leg_near"><path d="M118.0,210.0 L82.0,214.0 L50.0,220.0" fill="none" stroke="#858B8E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_near"><path d="M168.0,206.0 L142.0,212.0 L122.0,215.0" fill="none" stroke="#858B8E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="hands"><circle cx="122" cy="215" r="5.5" fill="#858B8E" stroke="#333638" stroke-width="2"/></g>
+<g id="boot_rear"><path d="M42,210 L58,208 L62,222 L48,224 Z" fill="#3A3C3E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="boot_front"><path d="M40,214 L56,212 L60,226 L46,228 Z" fill="#3A3C3E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="neck"><path d="M170,200 L182,200 L188,214 L176,216 Z" fill="#858B8E" stroke="#333638" stroke-width="2"/></g>
+<g id="head"><circle cx="196.0" cy="208.0" r="16" fill="#858B8E" stroke="#333638" stroke-width="2.5"/><circle cx="202.0" cy="210.0" r="7.2" fill="#B9BDBF" opacity="0.35"/></g>
+<g id="helmet"><path d="M167.0,198.0 A27,15 0 0 1 221.0,198.0 Z" fill="#858B8E" stroke="#333638" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="194.0" cy="198.0" rx="27" ry="6.5" fill="#858B8E" stroke="#333638" stroke-width="2.5"/><ellipse cx="190.0" cy="197.0" rx="12.2" ry="3.2" fill="#B9BDBF" opacity="0.55"/></g>
+</svg>

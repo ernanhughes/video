@@ -1,7 +1,7 @@
 {
   "method": "library",
   "narrative": "Aria walks through the cafe at dusk, then picks up a book and places it across the desk.",
-  "prep_script_s": 0.007,
+  "prep_script_s": 0.006,
   "assets_reused": [
     "aria@v1",
     "book@v1",

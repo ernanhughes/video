@@ -1,0 +1,1425 @@
+{
+  "id": "video-svg-01",
+  "version": "1.0.0",
+  "license": "Original vector artwork, CC0 (public domain).",
+  "source": "Programmatically authored (tools/svg01/*.py), no third-party assets.",
+  "coordinate_system": {
+    "viewBox": "0 0 256 256",
+    "ground_anchor": [
+      128,
+      232
+    ]
+  },
+  "palette": {
+    "alive": {
+      "primary": "#78965B",
+      "highlight": "#A6BB87",
+      "shade": "#4E6339",
+      "boot": "#3F3A2F",
+      "strap": "#4E6339",
+      "outline": "#33411F"
+    },
+    "dead": {
+      "primary": "#858B8E",
+      "highlight": "#B9BDBF",
+      "shade": "#5B6063",
+      "boot": "#3A3C3E",
+      "strap": "#5B6063",
+      "outline": "#333638"
+    },
+    "injured": {
+      "primary": "#B45450",
+      "highlight": "#D48178",
+      "shade": "#7C3A37",
+      "boot": "#3E2F2E",
+      "strap": "#7C3A37",
+      "outline": "#4A2220"
+    }
+  },
+  "recommended_tier": "A-historical/hero+medium+field",
+  "assets": [
+    {
+      "id": "soldier_alive_hero",
+      "file": "assets/svg/hero/soldier_alive.svg",
+      "state": "alive",
+      "tier": "hero",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        100,
+        400
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "f8b5c9b824f6d63c",
+      "bytes": 2973
+    },
+    {
+      "id": "soldier_dead_hero",
+      "file": "assets/svg/hero/soldier_dead.svg",
+      "state": "dead",
+      "tier": "hero",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        100,
+        400
+      ],
+      "palette": {
+        "primary": "#858B8E",
+        "highlight": "#B9BDBF",
+        "shade": "#5B6063",
+        "boot": "#3A3C3E",
+        "strap": "#5B6063",
+        "outline": "#333638"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "1ce17d2066aa1bbb",
+      "bytes": 2498
+    },
+    {
+      "id": "soldier_injured_hero",
+      "file": "assets/svg/hero/soldier_injured.svg",
+      "state": "injured",
+      "tier": "hero",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        100,
+        400
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "2cfe1a77bf4176f3",
+      "bytes": 2344
+    },
+    {
+      "id": "soldier_alive_medium",
+      "file": "assets/svg/medium/soldier_alive.svg",
+      "state": "alive",
+      "tier": "medium",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        20,
+        100
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": null,
+      "sha256": "59c28eb2e3d5b64b",
+      "bytes": 2001
+    },
+    {
+      "id": "soldier_dead_medium",
+      "file": "assets/svg/medium/soldier_dead.svg",
+      "state": "dead",
+      "tier": "medium",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        20,
+        100
+      ],
+      "palette": {
+        "primary": "#858B8E",
+        "highlight": "#B9BDBF",
+        "shade": "#5B6063",
+        "boot": "#3A3C3E",
+        "strap": "#5B6063",
+        "outline": "#333638"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": null,
+      "sha256": "83645fc7b9b875cd",
+      "bytes": 1353
+    },
+    {
+      "id": "soldier_injured_medium",
+      "file": "assets/svg/medium/soldier_injured.svg",
+      "state": "injured",
+      "tier": "medium",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        20,
+        100
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": null,
+      "sha256": "1394f70771b44545",
+      "bytes": 1683
+    },
+    {
+      "id": "soldier_alive_field",
+      "file": "assets/svg/field/soldier_alive.svg",
+      "state": "alive",
+      "tier": "field",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        4,
+        20
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": null,
+      "sha256": "9c3ba1b32d2998d0",
+      "bytes": 395
+    },
+    {
+      "id": "soldier_dead_field",
+      "file": "assets/svg/field/soldier_dead.svg",
+      "state": "dead",
+      "tier": "field",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        4,
+        20
+      ],
+      "palette": {
+        "primary": "#858B8E",
+        "highlight": "#B9BDBF",
+        "shade": "#5B6063",
+        "boot": "#3A3C3E",
+        "strap": "#5B6063",
+        "outline": "#333638"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": null,
+      "sha256": "9e6c51a956ccda03",
+      "bytes": 396
+    },
+    {
+      "id": "soldier_injured_field",
+      "file": "assets/svg/field/soldier_injured.svg",
+      "state": "injured",
+      "tier": "field",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        4,
+        20
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": null,
+      "sha256": "baaf4b433e777ab9",
+      "bytes": 414
+    },
+    {
+      "id": "soldier_walk_01",
+      "file": "assets/svg/animation/walk/soldier_walk_01.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "6183d6792f147175",
+      "bytes": 2968
+    },
+    {
+      "id": "soldier_walk_02",
+      "file": "assets/svg/animation/walk/soldier_walk_02.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "bdf595ea311e8873",
+      "bytes": 3266
+    },
+    {
+      "id": "soldier_walk_03",
+      "file": "assets/svg/animation/walk/soldier_walk_03.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "bc9bc2389b243187",
+      "bytes": 2962
+    },
+    {
+      "id": "soldier_walk_04",
+      "file": "assets/svg/animation/walk/soldier_walk_04.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "744a9dc637019338",
+      "bytes": 3266
+    },
+    {
+      "id": "soldier_walk_05",
+      "file": "assets/svg/animation/walk/soldier_walk_05.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "4925ff74678231c0",
+      "bytes": 2968
+    },
+    {
+      "id": "soldier_walk_06",
+      "file": "assets/svg/animation/walk/soldier_walk_06.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "36cda08074d0c9f1",
+      "bytes": 3275
+    },
+    {
+      "id": "soldier_walk_07",
+      "file": "assets/svg/animation/walk/soldier_walk_07.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "ca111cb1c3dbf9d1",
+      "bytes": 2971
+    },
+    {
+      "id": "soldier_walk_08",
+      "file": "assets/svg/animation/walk/soldier_walk_08.svg",
+      "state": "alive",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "walk",
+      "sha256": "55645e02d72e1a70",
+      "bytes": 3275
+    },
+    {
+      "id": "soldier_injured_01",
+      "file": "assets/svg/animation/injured/soldier_injured_01.svg",
+      "state": "injured",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "breath",
+      "sha256": "62280b023e1c995f",
+      "bytes": 2341
+    },
+    {
+      "id": "soldier_injured_02",
+      "file": "assets/svg/animation/injured/soldier_injured_02.svg",
+      "state": "injured",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "breath",
+      "sha256": "c416d67904ee99e7",
+      "bytes": 2341
+    },
+    {
+      "id": "soldier_injured_03",
+      "file": "assets/svg/animation/injured/soldier_injured_03.svg",
+      "state": "injured",
+      "tier": "animation",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {},
+      "animation_group": "breath",
+      "sha256": "307c8d38d5c31516",
+      "bytes": 2341
+    },
+    {
+      "id": "a-historical_alive",
+      "file": "assets/svg/alternatives/A-historical/soldier_alive.svg",
+      "state": "alive",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "f8b5c9b824f6d63c",
+      "bytes": 2973
+    },
+    {
+      "id": "a-historical_dead",
+      "file": "assets/svg/alternatives/A-historical/soldier_dead.svg",
+      "state": "dead",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#858B8E",
+        "highlight": "#B9BDBF",
+        "shade": "#5B6063",
+        "boot": "#3A3C3E",
+        "strap": "#5B6063",
+        "outline": "#333638"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "1ce17d2066aa1bbb",
+      "bytes": 2498
+    },
+    {
+      "id": "a-historical_injured",
+      "file": "assets/svg/alternatives/A-historical/soldier_injured.svg",
+      "state": "injured",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "2cfe1a77bf4176f3",
+      "bytes": 2344
+    },
+    {
+      "id": "b-editorial_alive",
+      "file": "assets/svg/alternatives/B-editorial/soldier_alive.svg",
+      "state": "alive",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "6c635a8dc0c7099c",
+      "bytes": 693
+    },
+    {
+      "id": "b-editorial_dead",
+      "file": "assets/svg/alternatives/B-editorial/soldier_dead.svg",
+      "state": "dead",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#858B8E",
+        "highlight": "#B9BDBF",
+        "shade": "#5B6063",
+        "boot": "#3A3C3E",
+        "strap": "#5B6063",
+        "outline": "#333638"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "1c590df818590447",
+      "bytes": 466
+    },
+    {
+      "id": "b-editorial_injured",
+      "file": "assets/svg/alternatives/B-editorial/soldier_injured.svg",
+      "state": "injured",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "0b417aa945c2e950",
+      "bytes": 452
+    },
+    {
+      "id": "c-articulated_alive",
+      "file": "assets/svg/alternatives/C-articulated/soldier_alive.svg",
+      "state": "alive",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#78965B",
+        "highlight": "#A6BB87",
+        "shade": "#4E6339",
+        "boot": "#3F3A2F",
+        "strap": "#4E6339",
+        "outline": "#33411F"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "88c35907fdf39c70",
+      "bytes": 1031
+    },
+    {
+      "id": "c-articulated_dead",
+      "file": "assets/svg/alternatives/C-articulated/soldier_dead.svg",
+      "state": "dead",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#858B8E",
+        "highlight": "#B9BDBF",
+        "shade": "#5B6063",
+        "boot": "#3A3C3E",
+        "strap": "#5B6063",
+        "outline": "#333638"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "e834899f6c9bd928",
+      "bytes": 724
+    },
+    {
+      "id": "c-articulated_injured",
+      "file": "assets/svg/alternatives/C-articulated/soldier_injured.svg",
+      "state": "injured",
+      "tier": "alternative",
+      "viewBox": "0 0 256 256",
+      "bbox": "full-figure; ground anchor (128,232)",
+      "ground_anchor": [
+        128,
+        232
+      ],
+      "display_px": [
+        0,
+        0
+      ],
+      "palette": {
+        "primary": "#B45450",
+        "highlight": "#D48178",
+        "shade": "#7C3A37",
+        "boot": "#3E2F2E",
+        "strap": "#7C3A37",
+        "outline": "#4A2220"
+      },
+      "groups": [
+        "head",
+        "helmet",
+        "torso",
+        "arm_near",
+        "arm_far",
+        "upper_leg_near",
+        "upper_leg_far",
+        "boots",
+        "equipment"
+      ],
+      "pivots": {
+        "shoulder": [
+          142,
+          102
+        ],
+        "hip": [
+          132,
+          158
+        ],
+        "neck": [
+          147,
+          90
+        ],
+        "elbow_near": [
+          158,
+          128
+        ],
+        "knee_front": [
+          154,
+          186
+        ]
+      },
+      "animation_group": null,
+      "sha256": "6c84c6a19a168107",
+      "bytes": 666
+    }
+  ]
+}

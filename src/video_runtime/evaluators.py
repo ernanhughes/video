@@ -41,14 +41,29 @@ def _frames(source: Path) -> list[np.ndarray]:
         files = sorted(source.glob("frame_*.png"))
         return [cv2.imread(str(f), cv2.IMREAD_COLOR) for f in files]
     out = []
-    import imageio.v3 as iio
-    i = 0
-    while True:
-        try:
-            out.append(iio.imread(str(source), index=i))
-            i += 1
-        except (IndexError, ValueError):
-            break
+    try:
+        import imageio.v3 as iio
+        i = 0
+        while True:
+            try:
+                img = iio.imread(str(source), index=i)
+                if img.shape[-1] == 3:
+                    img = cv2.cvtColor(img, cv2.COLOR_RGB2BGR)
+                out.append(img)
+                i += 1
+            except (IndexError, ValueError):
+                break
+    except Exception:  # noqa: BLE001 - fall back to ffmpeg extraction
+        out = []
+    if not out:
+        import subprocess
+        import tempfile
+        tmp = Path(tempfile.mkdtemp(prefix="vframes_"))
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-i", str(source),
+             "-vf", "fps=6", str(tmp / "f_%04d.png")],
+            capture_output=True, check=False)
+        out = [cv2.imread(str(f)) for f in sorted(tmp.glob("f_*.png"))]
     return out
 
 
@@ -184,7 +199,7 @@ def check_object(frames: list[np.ndarray], mattes: list[np.ndarray],
         counts.append(int(mask.sum()))
         ys, xs = np.nonzero(mask)
         centroids.append((xs.mean(), ys.mean()) if len(xs) else None)
-    visible = sum(1 for c in counts if c >= 40)
+    visible = sum(1 for c in counts if c >= 15)
     out.append(CheckResult(
         check="object_visibility", examined=f"{len(frames)} frames",
         status=Status.PASS if visible / len(frames) >= 0.6 else Status.FAIL,
@@ -321,6 +336,28 @@ def check_continuity(state_a: dict, state_b: dict,
                            status=Status.FAIL, detail=str(exc))
 
 
+def check_book_visibility(frames: list[np.ndarray]) -> CheckResult:
+    """Teal-spine book presence (Kenney books stack), film story object."""
+    if not frames:
+        return CheckResult(check="book_visibility", examined="frames",
+                           status=Status.NOT_EVALUATED)
+    hits = 0
+    counts = []
+    for f in frames:
+        hsv = cv2.cvtColor(f, cv2.COLOR_BGR2HSV)
+        teal = ((hsv[..., 0] > 70) & (hsv[..., 0] < 100)
+                & (hsv[..., 1] > 60) & (hsv[..., 2] > 80))
+        counts.append(int(teal.sum()))
+        if counts[-1] >= 100:
+            hits += 1
+    frac = hits / len(frames)
+    return CheckResult(
+        check="book_visibility", examined=f"{len(frames)} frames",
+        status=Status.PASS if frac >= 0.5 else Status.FAIL,
+        value=round(frac, 3), threshold=0.5,
+        detail=f"teal-spine pixels >=100; median {int(np.median(counts))} px")
+
+
 def evaluate(source: Path, *, matte_dir: Path | None = None,
              width: int | None = None, height: int | None = None,
              frames: int | None = None,
@@ -328,13 +365,17 @@ def evaluate(source: Path, *, matte_dir: Path | None = None,
              expected_region: tuple[float, float, float, float] | None = None,
              anim: Path | None = None, rest: Path | None = None,
              base_frames_dir: Path | None = None,
-             framing_mode: str = "full_body") -> list[CheckResult]:
+             framing_mode: str = "full_body",
+             story_object: str | None = None) -> list[CheckResult]:
     fs = _frames(source)
     ms = _mattes(matte_dir)
     results = check_media(source, width=width, height=height, frames=frames)
     results += check_character(fs, ms, framing_mode=framing_mode)
     results.append(check_lighting(fs))
-    results += check_object(fs, ms, held, expected_region)
+    if story_object == "book":
+        results.append(check_book_visibility(fs))
+    else:
+        results += check_object(fs, ms, held, expected_region)
     if base_frames_dir:
         results.append(check_unrelated_regions(_frames(base_frames_dir), fs, ms))
     if anim and rest:

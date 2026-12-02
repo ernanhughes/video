@@ -85,11 +85,12 @@ class KnowledgeEntry(BaseModel):
 class Recipe(BaseModel):
     id: str = Field(min_length=1)
     version: str = Field(default="v1", min_length=1)
-    kind: str  # walk | interaction | closeup
+    kind: str  # walk | interaction | closeup | detail
     matches: list[str] = Field(min_length=1)  # planner keywords
     template: dict[str, Any]
     requires: list[str] = Field(default_factory=list)  # slot names
     knowledge: list[str] = Field(default_factory=list)  # knowledge ids
+    uses_character: bool = True
     provenance: dict[str, Any] = Field(default_factory=dict)
 
 
@@ -192,6 +193,8 @@ def materialize(cat: Catalogue, recipe_id: str, *,
     world_ref = tpl.pop("world_ref", None)
     attachments = tpl.pop("attachments", None)
     reach = tpl.pop("reach", None)
+    if isinstance(world_ref, str):
+        world_ref = world_ref.format(**slots)
     if world_ref:
         env_id = world_ref.split("@")[0]
         werld = cat.get(AssetKind.ENVIRONMENT, env_id)
@@ -229,12 +232,17 @@ def materialize(cat: Catalogue, recipe_id: str, *,
         return node
 
     tpl = fill(tpl)
-    tpl["character"] = dict(character.inline["character"])
-    tpl["motion"] = dict(motion.inline["motion"])
-    tpl.setdefault("appearance", {})
-    tpl["appearance"] = {"character_ref": tpl["character"]["id"] + "@"
-                         + tpl["character"]["version"],
-                         "costume": costume, "visible_accessories": []}
+    if recipe.uses_character:
+        tpl["character"] = dict(character.inline["character"])
+        tpl["motion"] = dict(motion.inline["motion"])
+        tpl.setdefault("appearance", {})
+        tpl["appearance"] = {"character_ref": tpl["character"]["id"] + "@"
+                             + tpl["character"]["version"],
+                             "costume": costume, "visible_accessories": []}
+    else:
+        tpl.pop("character", None)
+        tpl.pop("motion", None)
+        tpl.pop("appearance", None)
     tpl.setdefault("output", {"engine": "EEVEE", "fps": 24, "frames": 48,
                               "height": 360, "width": 640, "samples": 16})
     tpl.setdefault("lighting", {"preset": "day-soft", "sun_energy": 3.0,

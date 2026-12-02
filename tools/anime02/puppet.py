@@ -422,9 +422,27 @@ def build_fixture_cup(mats):
     return [body, handle]
 
 
+def build_fixture_cup_blue(mats):
+    cup_mat = make_material("CupCeramicBlue", (0.25, 0.45, 0.95),
+                            roughness=0.25)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.09,
+                                       location=(0, 0, 0.045))
+    body = bpy.context.view_layer.objects.active
+    body.name = "CupBodyBlue"
+    paint(body, cup_mat)
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.028, minor_radius=0.008,
+                                    location=(0.038, 0, 0.05))
+    handle = bpy.context.view_layer.objects.active
+    handle.name = "CupHandleBlue"
+    paint(handle, cup_mat)
+    bpy.context.view_layer.update()
+    return [body, handle]
+
+
 FIXTURES = {
     "fixture:floor": build_fixture_floor,
     "fixture:cup": build_fixture_cup,
+    "fixture:cup_blue": build_fixture_cup_blue,
 }
 
 
@@ -773,20 +791,22 @@ def main(argv):
         "pupil": make_material("Pupil", (0.10, 0.25, 0.55), roughness=0.2),
     }
 
-    arm = build_puppet(manifest, mats)
-    # Pinned rest pose: the single source of bone bind data for retargeting.
-    # matrix_local rows carry the TRUE rest orientation (twist included);
-    # head->tail vectors alone cannot recover twist.
-    rest = {}
-    for b in arm.data.bones:
-        ml = b.matrix_local
-        rest[b.name] = {"head": list(b.head_local), "tail": list(b.tail_local),
-                        "rest_rot": [ml[0][0], ml[0][1], ml[0][2],
-                                     ml[1][0], ml[1][1], ml[1][2],
-                                     ml[2][0], ml[2][1], ml[2][2]]}
-    with open(os.path.join(frames_dir, "rest_pose.json"), "w",
-              encoding="utf-8") as fh:
-        json.dump(rest, fh, indent=2)
+    arm = None
+    if manifest.get("character") is not None:
+        arm = build_puppet(manifest, mats)
+        # Pinned rest pose: the single source of bone bind data for retargeting.
+        # matrix_local rows carry the TRUE rest orientation (twist included);
+        # head->tail vectors alone cannot recover twist.
+        rest = {}
+        for b in arm.data.bones:
+            ml = b.matrix_local
+            rest[b.name] = {"head": list(b.head_local), "tail": list(b.tail_local),
+                            "rest_rot": [ml[0][0], ml[0][1], ml[0][2],
+                                         ml[1][0], ml[1][1], ml[1][2],
+                                         ml[2][0], ml[2][1], ml[2][2]]}
+        with open(os.path.join(frames_dir, "rest_pose.json"), "w",
+                  encoding="utf-8") as fh:
+            json.dump(rest, fh, indent=2)
     registry = {}
     if manifest.get("world"):
         registry = build_world(manifest, mats, args.assets_root)
@@ -799,7 +819,9 @@ def main(argv):
         apply_flat_shading()
     has_interaction = bool(manifest.get("world")) and bool(
         manifest["world"].get("reach") or manifest["world"].get("attachments"))
-    if has_interaction:
+    if arm is None:
+        pass  # environment/detail shot: no character, no motion
+    elif has_interaction:
         apply_interaction(arm, manifest, registry, anim)
     elif anim:
         apply_animation_asset(arm, anim)
@@ -820,7 +842,7 @@ def main(argv):
         "height": int(manifest["output"]["height"]),
         "fps": float(manifest["output"].get("fps", 24.0)),
         "engine": manifest["output"].get("engine", "EEVEE"),
-        "costume": manifest["appearance"]["costume"],
+        "costume": (manifest.get("appearance") or {}).get("costume", "none"),
         "camera": manifest["camera"]["id"],
     }
     with open(os.path.join(frames_dir, "render_report.json"), "w",

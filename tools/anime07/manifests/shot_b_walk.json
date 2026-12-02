@@ -129,7 +129,7 @@
   },
   "world": {
     "environment": {
-      "id": "cafe",
+      "id": "cafe-dusk",
       "version": "v1",
       "units": "meters",
       "floor_z": 0.0,
@@ -370,13 +370,13 @@
         }
       ],
       "lighting": {
-        "preset": "warm-day",
-        "sun_energy": 3.5,
-        "fill_energy": 150.0,
+        "preset": "street-dusk",
+        "sun_energy": 1.6,
+        "fill_energy": 60.0,
         "world_color": [
-          0.7,
-          0.68,
-          0.72
+          0.34,
+          0.31,
+          0.44
         ]
       },
       "provenance": {

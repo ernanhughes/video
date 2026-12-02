@@ -1,0 +1,8 @@
+{
+  "issue": "closing shot reset the book to its Act I position (continuity)",
+  "affected_shot": "shot_f08_close",
+  "evidence": "tools/anime08/continuity.py issue: book at [0.24,-0.41] expected [0.55,-0.35]",
+  "proposed": "use the placed-book environment version for the closing shot; no camera or motion changes",
+  "attempt": 1,
+  "outcome": "manifest updated; only this shot re-rendered"
+}

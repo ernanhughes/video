@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Injured soldier, mid</title>
+<desc>Original vector artwork VIDEO-SVG-01, mid tier.</desc>
+<ellipse cx="128" cy="234" rx="56" ry="7" fill="#000000" opacity="0.3"/>
+<g id="leg_far"><path d="M112.0,214.0 L78.0,220.0 L48.0,222.0" fill="none" stroke="#7C3A37" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="torso"><path d="M102,202 L152,186 L162,200 L120,222 Z" fill="#B45450" stroke="#4A2220" stroke-width="3" stroke-linejoin="round"/></g>
+<g id="leg_near"><path d="M112.0,214.0 L134.0,198.0 L106.0,226.0" fill="none" stroke="#B45450" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_support"><path d="M150.0,194.0 L146.0,212.0 L144.0,226.0" fill="none" stroke="#B45450" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="boot_rear"><path d="M42,214 L58,212 L60,226 L46,228 Z" fill="#3E2F2E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="boot_front"><path d="M100,220 L114,218 L116,230 L104,232 Z" fill="#3E2F2E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="head"><circle cx="168" cy="170" r="15" fill="#B45450" stroke="#4A2220" stroke-width="2.5"/><circle cx="174" cy="172" r="6.8" fill="#D48178" opacity="0.35"/></g>
+<g id="helmet"><path d="M142,160 A24,15 0 0 1 190,160 Z" fill="#B45450" stroke="#4A2220" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="166" cy="160" rx="24" ry="6.0" fill="#B45450" stroke="#4A2220" stroke-width="2.5"/><ellipse cx="162" cy="159" rx="10.8" ry="3.0" fill="#D48178" opacity="0.55"/></g>
+</svg>

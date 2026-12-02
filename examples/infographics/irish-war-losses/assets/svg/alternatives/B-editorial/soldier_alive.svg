@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Alt-B alive</title>
+<desc>Design alternative B: modern editorial pictogram.</desc>
+<circle cx="150" cy="64" r="18" fill="#7FA663" stroke="#33411F" stroke-width="4"/><path d="M132,40 A18,14 0 0 1 168,40 Z" fill="#7FA663" stroke="#33411F" stroke-width="4"/><path d="M128,92 L164,92 L172,168 L120,168 Z" fill="#7FA663" stroke="#33411F" stroke-width="4" stroke-linejoin="round"/><path d="M132,168 L118,224 M160,168 L174,224" stroke="#7FA663" stroke-width="20" stroke-linecap="round"/><path d="M128,104 L108,148 M164,104 L184,148" stroke="#7FA663" stroke-width="13" stroke-linecap="round"/>
+</svg>

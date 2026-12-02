@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Injured soldier, hero</title>
+<desc>Original vector artwork for VIDEO-SVG-01. Injured, propped, side view.</desc>
+<ellipse cx="128" cy="234" rx="58" ry="7" fill="#000000" opacity="0.35"/>
+<g id="upper_leg_far"><path d="M112.0,214.0 L76.0,220.0 L48.0,222.0" fill="none" stroke="#7C3A37" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_support"><path d="M150.0,194.0 L147.0,214.0 L144.0,226.0" fill="none" stroke="#7C3A37" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="torso"><path d="M102,202 Q128,194 152,186.0 L162,200.0 L120,222 Z" fill="#B45450" stroke="#4A2220" stroke-width="2.5" stroke-linejoin="round"/><path d="M110,204 L150,192.0" stroke="#D48178" stroke-width="3.5" opacity="0.5" stroke-linecap="round"/></g>
+<g id="upper_leg_near"><path d="M112.0,214.0 L134.0,198.0 L106.0,226.0" fill="none" stroke="#B45450" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_near"><path d="M150.0,194.0 L140.0,204.0 L132.0,200.0" fill="none" stroke="#B45450" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="hands"><circle cx="132" cy="200.0" r="5.5" fill="#B45450" stroke="#4A2220" stroke-width="2"/><circle cx="144" cy="226" r="5.5" fill="#7C3A37" stroke="#4A2220" stroke-width="2"/></g>
+<g id="boot_rear"><path d="M42,214 L56,212 L60,226 L46,228 Z" fill="#3E2F2E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="boot_front"><path d="M100,220 L114,218 L118,232 L104,234 Z" fill="#3E2F2E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="neck"><path d="M150,186.0 L160,190.0 L164,178.0 L156,174.0 Z" fill="#B45450" stroke="#4A2220" stroke-width="2"/></g>
+<g id="head"><circle cx="168.0" cy="170.0" r="16" fill="#B45450" stroke="#4A2220" stroke-width="2.5"/><circle cx="174.0" cy="172.0" r="7.2" fill="#D48178" opacity="0.35"/></g>
+<g id="helmet"><path d="M139.0,160.0 A27,15 0 0 1 193.0,160.0 Z" fill="#B45450" stroke="#4A2220" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="166.0" cy="160.0" rx="27" ry="6.5" fill="#B45450" stroke="#4A2220" stroke-width="2.5"/><ellipse cx="162.0" cy="159.0" rx="12.2" ry="3.2" fill="#D48178" opacity="0.55"/></g>
+</svg>

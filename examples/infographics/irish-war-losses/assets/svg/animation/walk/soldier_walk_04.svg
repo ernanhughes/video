@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Walk frame 4/8</title>
+<desc>Original vector artwork for VIDEO-SVG-01. Side view facing right.</desc>
+<ellipse cx="130" cy="234" rx="54" ry="7" fill="#000000" opacity="0.35"/>
+<g id="upper_leg_far"><path d="M132.0,159.4 L98.7,187.4 L82.4,221.4" fill="none" stroke="#4E6339" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_far"><path d="M138.0,105.4 L117.5,127.4 L119.9,149.4" fill="none" stroke="#4E6339" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="equipment"><rect x="98" y="98" width="32" height="42" rx="9" fill="#78965B" stroke="#33411F" stroke-width="2.5"/><rect x="98" y="111" width="32" height="6" fill="#4E6339" opacity="0.85"/><rect x="98" y="124" width="32" height="6" fill="#4E6339" opacity="0.85"/></g>
+<g id="torso"><path d="M128.0,101.41421356237309 L156.0,99.41421356237309 L148.0,153.4142135623731 L150.0,173.4142135623731 L116.0,173.4142135623731 L128.0,137.4142135623731 Z" fill="#78965B" stroke="#33411F" stroke-width="2.5" stroke-linejoin="round"/><rect x="117.0" y="143.4142135623731" width="32" height="8" rx="2" fill="#4E6339"/><path d="M138.0,109.41421356237309 L130.0,153.4142135623731" stroke="#A6BB87" stroke-width="3.5" opacity="0.5" stroke-linecap="round"/></g>
+<g id="neck"><path d="M139.0,103.41421356237309 L155.0,103.41421356237309 L150.0,79.41421356237309 L140.0,75.41421356237309 Z" fill="#78965B" stroke="#33411F" stroke-width="2"/></g>
+<g id="upper_leg_near"><path d="M135.0,159.4 L165.3,187.4 L181.0,221.4" fill="none" stroke="#78965B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_near"><path d="M147.0,105.4 L166.5,129.4 L164.1,151.4" fill="none" stroke="#78965B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="hands"><circle cx="164.14213562373095" cy="151.4142135623731" r="5.5" fill="#78965B" stroke="#33411F" stroke-width="2"/><circle cx="119.85786437626905" cy="149.4142135623731" r="5.5" fill="#4E6339" stroke="#33411F" stroke-width="2"/></g>
+<g id="boot_front"><path d="M171,208 L189,208 L196,220 L196,225 L171,225 Z" fill="#3F3A2F" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="boot_rear"><path d="M72,208 L90,208 L97,220 L97,225 L72,225 Z" fill="#3F3A2F" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="head"><circle cx="154.0" cy="67.41421356237309" r="16" fill="#78965B" stroke="#33411F" stroke-width="2.5"/><circle cx="160.0" cy="69.41421356237309" r="7.2" fill="#A6BB87" opacity="0.35"/></g>
+<g id="helmet"><path d="M130.0,57.41421356237309 A24,16 0 0 1 178.0,57.41421356237309 Z" fill="#78965B" stroke="#33411F" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="154.0" cy="57.41421356237309" rx="24" ry="6.0" fill="#78965B" stroke="#33411F" stroke-width="2.5"/><ellipse cx="150.0" cy="56.41421356237309" rx="10.8" ry="3.0" fill="#A6BB87" opacity="0.55"/></g>
+<g id="detail" opacity="0.85"><path d="M174,195 L188,195" stroke="#4E6339" stroke-width="2.5"/><path d="M75,195 L89,195" stroke="#4E6339" stroke-width="2.5"/><circle cx="163.0" cy="68.41421356237309" r="1.8" fill="#33411F" opacity="0.7"/></g>
+</svg>

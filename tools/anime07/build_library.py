@@ -82,6 +82,15 @@ book_world = json.loads(json.dumps(cafe_world))
 book_world["state"]["objects"]["book-1"]["position"] = [0.24, -0.41, 0.691]
 book_world["state"]["objects"]["book-1"]["surface"] = "desk-1"
 
+placed_world = json.loads(json.dumps(dusk_world))
+placed_world["environment"]["id"] = "cafe-placed-dusk"
+placed_world["state"]["objects"]["book-1"]["position"] = [0.55, -0.35, 0.691]
+placed_world["state"]["objects"]["book-1"]["surface"] = "desk-1"
+placed_world["environment"]["instances"] = [
+    {**i, "position": [0.55, -0.35, 0.691]}
+    if i["instance_id"] == "book-1" else i
+    for i in placed_world["environment"]["instances"]]
+
 cam_knowledge = {"position": [0.1, -4.9, 1.75], "look_at": [0, -0.35, 0.92],
                  "lens_mm": 50.0}
 
@@ -115,6 +124,15 @@ entries = [
                        "world": dusk_world},
                tags=["interior", "dusk", "desk", "window"],
                provenance={"source": "ANIME-04/07", "license": "CC0 Kenney + owned fixtures"}),
+    AssetEntry(id="cafe-placed-dusk", version="v1", kind=AssetKind.ENVIRONMENT,
+               inline={"environment": placed_world["environment"],
+                       "world": placed_world},
+               tags=["interior", "dusk", "desk", "window", "book-placed"],
+               provenance={"source": "ANIME-08", "license": "CC0 Kenney + owned fixtures"}),
+    AssetEntry(id="cup", version="v2", kind=AssetKind.PROP,
+               inline={"fixture": "fixture:cup_blue"},
+               tags=["ceramic", "grasp", "blue"],
+               provenance={"source": "owned fixture variant", "license": "owned"}),
     AssetEntry(id="cup", version="v1", kind=AssetKind.PROP,
                inline={"fixture": "fixture:cup", "tags": ["ceramic", "grasp"]},
                tags=["ceramic", "grasp"],
@@ -170,7 +188,7 @@ recipes = [
                             "world_color": [0.62, 0.68, 0.78]},
                "output": {"engine": "EEVEE", "fps": 24, "frames": 72,
                           "width": 1280, "height": 720, "samples": 16},
-               "world_ref": "cafe@v1",
+               "world_ref": "{environment}@v1",
                "metadata": {"recipe": "walk-establish"},
            },
            provenance={"source": "ANIME-07", "license": "owned"}),
@@ -189,7 +207,7 @@ recipes = [
                             "fill_energy": 150.0, "world_color": [0.70, 0.68, 0.72]},
                "output": {"engine": "EEVEE", "fps": 24, "frames": 96,
                           "width": 1280, "height": 720, "samples": 16},
-               "world_ref": "cafe@v1",
+               "world_ref": "{environment}@v1",
                "metadata": {"recipe": "interaction-book"},
                "attachments": [{"prop_instance": "book-1", "bone": "forearm.R",
                                 "attach_frame": 40, "release_frame": 75,
@@ -201,6 +219,61 @@ recipes = [
                          "label": "STAGED-PROCEDURAL-REACH"},
            },
            provenance={"source": "ANIME-07", "license": "owned"}),
+]
+
+# ANIME-08 film recipes -------------------------------------------------------
+recipes += [
+    Recipe(id="book-detail", kind="detail",
+           matches=["detail", "book close", "forgotten book"],
+           requires=["environment"], uses_character=False,
+           knowledge=["K-LIGHT-001"],
+           template={
+               "id": "shot-{scene}", "scene_id": "{scene}", "duration": 3.0,
+               "camera": {"id": "camK-detail", "position": [0.45, -2.35, 1.05],
+                          "look_at": [0.35, -0.38, 0.70], "lens_mm": 60.0,
+                          "movement": "static", "movement_params": {}},
+               "output": {"engine": "EEVEE", "fps": 24, "frames": 72,
+                          "width": 1280, "height": 720, "samples": 20},
+               "world_ref": "{environment}@v1",
+               "metadata": {"recipe": "book-detail"}},
+           provenance={"source": "ANIME-08", "license": "owned"}),
+    Recipe(id="room-settle", kind="detail",
+           matches=["settle", "closing", "evening", "window"],
+           requires=["environment"], uses_character=False,
+           knowledge=["K-LIGHT-001"],
+           template={
+               "id": "shot-{scene}", "scene_id": "{scene}", "duration": 4.0,
+               "camera": {"id": "camK-settle", "position": [1.9, -2.7, 1.55],
+                          "look_at": [0.25, -0.25, 0.85], "lens_mm": 40.0,
+                          "movement": "static", "movement_params": {}},
+               "output": {"engine": "EEVEE", "fps": 24, "frames": 96,
+                          "width": 1280, "height": 720, "samples": 20},
+               "world_ref": "{environment}@v1",
+               "metadata": {"recipe": "room-settle"}},
+           provenance={"source": "ANIME-08", "license": "owned"}),
+    Recipe(id="interaction-window", kind="interaction",
+           matches=["place", "window", "carry"],
+           requires=["motion", "environment"],
+           knowledge=["K-STEP-001", "K-PROP-001", "K-CAM-001"],
+           template={
+               "id": "shot-{scene}", "scene_id": "{scene}", "duration": 5.0,
+               "camera": {"id": "camK-place", "position": [0.1, -4.2, 1.7],
+                          "look_at": [0.15, -0.4, 0.85], "lens_mm": 48.0,
+                          "movement": "static", "movement_params": {}},
+               "output": {"engine": "EEVEE", "fps": 24, "frames": 120,
+                          "width": 1280, "height": 720, "samples": 16},
+               "world_ref": "{environment}@v1",
+               "metadata": {"recipe": "interaction-window"},
+               "attachments": [{"prop_instance": "book-1",
+                                "bone": "forearm.R", "attach_frame": 40,
+                                "release_frame": 95,
+                                "release_position": [0.55, -0.35, 0.691]}],
+               "reach": {"arm": "R", "target": [0.24, -0.41, 0.795],
+                         "start_frame": 16, "hold_frame": 40,
+                         "return_frame": 110,
+                         "root_override": [0.3, 0.0, 0.0],
+                         "label": "STAGED-PROCEDURAL-REACH"}},
+           provenance={"source": "ANIME-08", "license": "owned"}),
 ]
 
 cat = Catalogue(root="../../..", entries=entries, recipes=recipes, knowledge=knowledge)

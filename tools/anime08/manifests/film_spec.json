@@ -1,0 +1,80 @@
+{
+  "title": "The Forgotten Book",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "shots": [
+    {
+      "id": "shot_f02_establish",
+      "recipe": "walk-establish",
+      "scene": "arrival",
+      "duration_s": 4.0,
+      "frames": 96,
+      "environment": "cafe-dusk",
+      "purpose": "Act I: Aria crosses the evening cafe",
+      "character": true
+    },
+    {
+      "id": "shot_f03_book",
+      "recipe": "book-detail",
+      "scene": "book-detail",
+      "duration_s": 3.0,
+      "frames": 72,
+      "environment": "cafe-dusk",
+      "purpose": "Act I: the forgotten book on the desk",
+      "character": false
+    },
+    {
+      "id": "shot_f04_approach",
+      "recipe": "walk-establish",
+      "scene": "approach",
+      "duration_s": 3.0,
+      "frames": 72,
+      "environment": "cafe-dusk",
+      "purpose": "Act II: Aria approaches the table",
+      "character": true
+    },
+    {
+      "id": "shot_f05_pickup",
+      "recipe": "interaction-window",
+      "scene": "pickup",
+      "duration_s": 5.0,
+      "frames": 120,
+      "environment": "cafe-dusk",
+      "purpose": "Act II: she lifts the book and places it by the window",
+      "character": true
+    },
+    {
+      "id": "shot_f06_placed",
+      "recipe": "book-detail",
+      "scene": "book-placed",
+      "duration_s": 3.0,
+      "frames": 72,
+      "environment": "cafe-placed-dusk",
+      "purpose": "Act III: the book beside the window light",
+      "character": false
+    },
+    {
+      "id": "shot_f07_settle",
+      "recipe": "room-settle",
+      "scene": "settle",
+      "duration_s": 4.0,
+      "frames": 96,
+      "environment": "cafe-placed-dusk",
+      "purpose": "Act III: evening settles over the room",
+      "character": false
+    },
+    {
+      "id": "shot_f08_close",
+      "recipe": "walk-establish",
+      "scene": "closing-walk",
+      "duration_s": 4.0,
+      "frames": 96,
+      "environment": "cafe-dusk",
+      "purpose": "Act III: Aria leaves; the room holds",
+      "character": true
+    }
+  ]
+}

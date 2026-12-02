@@ -1,0 +1,23 @@
+{
+  "id": "irish-war-losses-a-published",
+  "title": "Ireland's First World War losses",
+  "subtitle": "each symbol represents 10 people",
+  "caption": "40,000 dead \u00b7 20,000 seriously injured or traumatised",
+  "dead": 40000,
+  "injured": 20000,
+  "representation_scale": 10,
+  "duration_s": 30,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "hold_s": 4,
+  "colors": {
+    "background": "#14161a",
+    "alive": "#6fbf80",
+    "dead": "#b3b8bf",
+    "injured": "#c0655b",
+    "text": "#e8e6e1",
+    "muted": "#9aa0a8"
+  },
+  "seed": 7
+}

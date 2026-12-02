@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Fallen soldier, mid</title>
+<desc>Original vector artwork VIDEO-SVG-01, mid tier.</desc>
+<ellipse cx="128" cy="234" rx="62" ry="7" fill="#000000" opacity="0.3"/>
+<g id="legs"><path d="M118.0,208.0 L82.0,212.0 L50.0,220.0" fill="none" stroke="#858B8E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="torso"><path d="M110,194 L172,198 L174,222 L110,222 Z" fill="#858B8E" stroke="#333638" stroke-width="3" stroke-linejoin="round"/></g>
+<g id="arm"><path d="M164.0,206.0 L140.0,212.0 L122.0,215.0" fill="none" stroke="#858B8E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="boots"><path d="M38,210 L58,208 L62,226 L44,228 Z" fill="#3A3C3E" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="head"><circle cx="196" cy="208" r="15" fill="#858B8E" stroke="#333638" stroke-width="2.5"/><circle cx="202" cy="210" r="6.8" fill="#B9BDBF" opacity="0.35"/></g>
+<g id="helmet"><path d="M170,198 A24,15 0 0 1 218,198 Z" fill="#858B8E" stroke="#333638" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="194" cy="198" rx="24" ry="6.0" fill="#858B8E" stroke="#333638" stroke-width="2.5"/><ellipse cx="190" cy="197" rx="10.8" ry="3.0" fill="#B9BDBF" opacity="0.55"/></g>
+</svg>

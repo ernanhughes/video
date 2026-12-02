@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Living soldier, mid</title>
+<desc>Original vector artwork VIDEO-SVG-01, mid tier.</desc>
+<ellipse cx="128" cy="234" rx="52" ry="7" fill="#000000" opacity="0.3"/>
+<g id="leg_far"><path d="M132.0,160.0 L112.0,186.0 L100.0,220.0" fill="none" stroke="#4E6339" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_far"><path d="M142.0,102.0 L132.0,128.0 L140.0,148.0" fill="none" stroke="#4E6339" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="equipment"><rect x="96" y="98" width="32" height="42" rx="9" fill="#78965B" stroke="#33411F" stroke-width="3"/></g>
+<g id="torso"><path d="M127.0,102.0 L157.0,102.0 L149.0,172.0 L115.0,172.0 Z" fill="#78965B" stroke="#33411F" stroke-width="3" stroke-linejoin="round"/></g>
+<g id="leg_near"><path d="M135.0,160.0 L152.0,186.0 L162.0,220.0" fill="none" stroke="#78965B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="arm_near"><path d="M147.0,106.0 L156.0,128.0 L148.0,148.0" fill="none" stroke="#78965B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="boot_front"><path d="M152,207 L178,207 L183,220 L183,224 L152,224 Z" fill="#3F3A2F" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="boot_rear"><path d="M90,207 L116,207 L121,220 L121,224 L90,224 Z" fill="#3F3A2F" stroke="#22241F" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="head"><circle cx="154" cy="66" r="16" fill="#78965B" stroke="#33411F" stroke-width="2.5"/><circle cx="160" cy="68" r="7.2" fill="#A6BB87" opacity="0.35"/></g>
+<g id="helmet"><path d="M130,56 A24,16 0 0 1 178,56 Z" fill="#78965B" stroke="#33411F" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="154" cy="56" rx="24" ry="6.0" fill="#78965B" stroke="#33411F" stroke-width="2.5"/><ellipse cx="150" cy="55" rx="10.8" ry="3.0" fill="#A6BB87" opacity="0.55"/></g>
+</svg>

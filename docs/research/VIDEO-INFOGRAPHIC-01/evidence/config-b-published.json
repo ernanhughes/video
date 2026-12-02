@@ -1,0 +1,23 @@
+{
+  "id": "irish-war-losses-b-published",
+  "title": "Illustrative scenario \u2014 80,000 casualties",
+  "subtitle": "each symbol represents 10 people",
+  "caption": "60,000 dead \u00b7 20,000 injured",
+  "dead": 60000,
+  "injured": 20000,
+  "representation_scale": 10,
+  "duration_s": 30,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "hold_s": 4,
+  "colors": {
+    "background": "#14161a",
+    "alive": "#6fbf80",
+    "dead": "#b3b8bf",
+    "injured": "#c0655b",
+    "text": "#e8e6e1",
+    "muted": "#9aa0a8"
+  },
+  "seed": 11
+}

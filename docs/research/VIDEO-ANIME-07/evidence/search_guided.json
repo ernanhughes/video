@@ -1,0 +1,699 @@
+{
+  "budget": 12,
+  "random": {
+    "name": "random",
+    "n": 12,
+    "mean_score": 0.219,
+    "top_score": 1.0,
+    "suitable_frac(>=0.8)": 0.583,
+    "unsuitable_frac(<0.4)": 0.417,
+    "best": {
+      "candidate": 0,
+      "camera": {
+        "id": "cand0",
+        "lens_mm": 41.8,
+        "movement": "static",
+        "movement_params": {},
+        "position": [
+          -0.18,
+          -4.98,
+          1.98
+        ],
+        "look_at": [
+          0.0,
+          -0.35,
+          0.97
+        ]
+      },
+      "score": 1.0,
+      "detail": {
+        "margin": 0.1627,
+        "coverage": 0.067,
+        "misses": 0,
+        "anchors_ok": 2
+      }
+    },
+    "candidates": [
+      {
+        "candidate": 0,
+        "camera": {
+          "id": "cand0",
+          "lens_mm": 41.8,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.18,
+            -4.98,
+            1.98
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.97
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.1627,
+          "coverage": 0.067,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 1,
+        "camera": {
+          "id": "cand1",
+          "lens_mm": 58.9,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.03,
+            -5.52,
+            1.35
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.98
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0948,
+          "coverage": 0.1147,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 2,
+        "camera": {
+          "id": "cand2",
+          "lens_mm": 48.4,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.0,
+            -4.27,
+            1.54
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.84
+          ]
+        },
+        "score": 0.2422,
+        "detail": {
+          "margin": -0.0309,
+          "coverage": 0.1278,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 3,
+        "camera": {
+          "id": "cand3",
+          "lens_mm": 53.7,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.44,
+            -4.82,
+            2.05
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.97
+          ]
+        },
+        "score": 0.9203,
+        "detail": {
+          "margin": 0.0504,
+          "coverage": 0.1149,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 4,
+        "camera": {
+          "id": "cand4",
+          "lens_mm": 36.3,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.42,
+            -4.07,
+            1.46
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.93
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.1283,
+          "coverage": 0.0783,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 5,
+        "camera": {
+          "id": "cand5",
+          "lens_mm": 53.9,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.01,
+            -4.73,
+            1.68
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            1.0
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0645,
+          "coverage": 0.1272,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 6,
+        "camera": {
+          "id": "cand6",
+          "lens_mm": 40.8,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.17,
+            -4.69,
+            1.52
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.78
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0682,
+          "coverage": 0.0756,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 7,
+        "camera": {
+          "id": "cand7",
+          "lens_mm": 59.9,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.31,
+            -4.04,
+            1.61
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.78
+          ]
+        },
+        "score": -1.8628,
+        "detail": {
+          "margin": -0.2475,
+          "coverage": 0.2163,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 8,
+        "camera": {
+          "id": "cand8",
+          "lens_mm": 60.4,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.13,
+            -4.19,
+            1.97
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.9
+          ]
+        },
+        "score": -0.9761,
+        "detail": {
+          "margin": -0.1411,
+          "coverage": 0.1941,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 9,
+        "camera": {
+          "id": "cand9",
+          "lens_mm": 50.2,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.33,
+            -5.23,
+            1.41
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.91
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0975,
+          "coverage": 0.092,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 10,
+        "camera": {
+          "id": "cand10",
+          "lens_mm": 46.6,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.16,
+            -4.39,
+            1.77
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.79
+          ]
+        },
+        "score": 0.2568,
+        "detail": {
+          "margin": -0.0292,
+          "coverage": 0.1097,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 11,
+        "camera": {
+          "id": "cand11",
+          "lens_mm": 64.4,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.08,
+            -3.93,
+            1.92
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.87
+          ]
+        },
+        "score": -1.9507,
+        "detail": {
+          "margin": -0.2581,
+          "coverage": 0.2517,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      }
+    ]
+  },
+  "knowledge": {
+    "name": "knowledge",
+    "n": 12,
+    "mean_score": 0.902,
+    "top_score": 1.0,
+    "suitable_frac(>=0.8)": 0.75,
+    "unsuitable_frac(<0.4)": 0.0,
+    "best": {
+      "candidate": 0,
+      "camera": {
+        "id": "k0",
+        "lens_mm": 47.3,
+        "movement": "static",
+        "movement_params": {},
+        "position": [
+          -0.06,
+          -5.01,
+          1.92
+        ],
+        "look_at": [
+          0.0,
+          -0.35,
+          0.96
+        ]
+      },
+      "score": 1.0,
+      "detail": {
+        "margin": 0.1162,
+        "coverage": 0.0855,
+        "misses": 0,
+        "anchors_ok": 2
+      }
+    },
+    "candidates": [
+      {
+        "candidate": 0,
+        "camera": {
+          "id": "k0",
+          "lens_mm": 47.3,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.06,
+            -5.01,
+            1.92
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.96
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.1162,
+          "coverage": 0.0855,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 1,
+        "camera": {
+          "id": "k1",
+          "lens_mm": 53.0,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.01,
+            -5.14,
+            1.65
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.96
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0872,
+          "coverage": 0.105,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 2,
+        "camera": {
+          "id": "k2",
+          "lens_mm": 49.5,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.0,
+            -4.85,
+            1.73
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.91
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0605,
+          "coverage": 0.1019,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 3,
+        "camera": {
+          "id": "k3",
+          "lens_mm": 51.2,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.15,
+            -4.98,
+            1.95
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.96
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0812,
+          "coverage": 0.1008,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 4,
+        "camera": {
+          "id": "k4",
+          "lens_mm": 45.4,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.14,
+            -4.81,
+            1.7
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.94
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.1092,
+          "coverage": 0.0873,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 5,
+        "camera": {
+          "id": "k5",
+          "lens_mm": 51.3,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.0,
+            -4.96,
+            1.79
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.97
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.087,
+          "coverage": 0.104,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 6,
+        "camera": {
+          "id": "k6",
+          "lens_mm": 46.9,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.06,
+            -4.95,
+            1.72
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.88
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0778,
+          "coverage": 0.0881,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 7,
+        "camera": {
+          "id": "k7",
+          "lens_mm": 53.3,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.1,
+            -4.8,
+            1.76
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.88
+          ]
+        },
+        "score": 0.5273,
+        "detail": {
+          "margin": 0.0033,
+          "coverage": 0.1204,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 8,
+        "camera": {
+          "id": "k8",
+          "lens_mm": 53.5,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.04,
+            -4.83,
+            1.91
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.93
+          ]
+        },
+        "score": 0.7584,
+        "detail": {
+          "margin": 0.031,
+          "coverage": 0.1175,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 9,
+        "camera": {
+          "id": "k9",
+          "lens_mm": 50.1,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.11,
+            -5.07,
+            1.68
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.93
+          ]
+        },
+        "score": 1.0,
+        "detail": {
+          "margin": 0.0877,
+          "coverage": 0.0961,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 10,
+        "camera": {
+          "id": "k10",
+          "lens_mm": 48.9,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            -0.05,
+            -4.88,
+            1.83
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.89
+          ]
+        },
+        "score": 0.9695,
+        "detail": {
+          "margin": 0.0563,
+          "coverage": 0.0974,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      },
+      {
+        "candidate": 11,
+        "camera": {
+          "id": "k11",
+          "lens_mm": 54.8,
+          "movement": "static",
+          "movement_params": {},
+          "position": [
+            0.03,
+            -4.78,
+            1.89
+          ],
+          "look_at": [
+            0.0,
+            -0.35,
+            0.92
+          ]
+        },
+        "score": 0.5711,
+        "detail": {
+          "margin": 0.0085,
+          "coverage": 0.1262,
+          "misses": 0,
+          "anchors_ok": 2
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.3",
+  "title": "Infographic v3 (a): Irish war losses, 1:1",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0
+  },
+  "scenes": [
+    {
+      "id": "infographic",
+      "duration": 38.0,
+      "layers": [
+        {
+          "id": "viz-a-v3",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 38.0,
+          "source": "irish-war-losses-a-v3-1080p.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "type": "infographic-viz",
+        "config": "config-a-v3.json",
+        "representation_scale": 1,
+        "renderer": "remotion/Infographic",
+        "sprite_set": "final",
+        "note": "edit the config and re-render via render-infographic"
+      }
+    }
+  ],
+  "metadata": {
+    "programme": "VIDEO-INFOGRAPHIC-03",
+    "caption_note": "A: article figures. B: illustrative scenario, not the toll."
+  }
+}

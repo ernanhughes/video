@@ -1,0 +1,302 @@
+{
+  "schema_version": "0.3",
+  "title": "The Forgotten Book",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0
+  },
+  "scenes": [
+    {
+      "id": "title-open",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "title-main",
+          "kind": "text",
+          "start": 0.0,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "The Forgotten Book",
+          "properties": {
+            "x": "center",
+            "y": 450,
+            "align": "center",
+            "font_size": 76,
+            "color": "white"
+          },
+          "animations": []
+        },
+        {
+          "id": "title-sub",
+          "kind": "text",
+          "start": 0.8,
+          "duration": 2.0,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "a short film by the programmable studio",
+          "properties": {
+            "x": "center",
+            "y": 545,
+            "align": "center",
+            "font_size": 26,
+            "color": "0xc9d4e5"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "background": "0x0b1020",
+        "purpose": "opening title"
+      }
+    },
+    {
+      "id": "shot_f02_establish",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "shot_f02_establish-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "media/shot_f02_establish.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f02_establish",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "shot_f03_book",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "shot_f03_book-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "media/shot_f03_book.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f03_book",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "shot_f04_approach",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "shot_f04_approach-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "media/shot_f04_approach.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f04_approach",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "shot_f05_pickup",
+      "duration": 5.0,
+      "layers": [
+        {
+          "id": "shot_f05_pickup-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "media/shot_f05_pickup.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f05_pickup",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "shot_f06_placed",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "shot_f06_placed-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "media/shot_f06_placed.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f06_placed",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "shot_f07_settle",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "shot_f07_settle-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "media/shot_f07_settle.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f07_settle",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "shot_f08_close",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "shot_f08_close-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "media/shot_f08_close.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "cinematic_shot_id": "shot_f08_close",
+        "purpose": "film shot"
+      }
+    },
+    {
+      "id": "title-end",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "end-text",
+          "kind": "text",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "some stories wait to be found",
+          "properties": {
+            "x": "center",
+            "y": 480,
+            "align": "center",
+            "font_size": 40,
+            "color": "0xd8dfeb"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "background": "0x0b1020",
+        "purpose": "closing title"
+      }
+    }
+  ],
+  "metadata": {
+    "film": "ANIME-08",
+    "pipeline": "screenplay -> library -> shots -> ffmpeg",
+    "revised_shots": [
+      "shot_f08_close"
+    ]
+  }
+}

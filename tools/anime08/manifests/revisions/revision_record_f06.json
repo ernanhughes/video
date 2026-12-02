@@ -1,0 +1,8 @@
+{
+  "issue": "placed book is cropped at the right frame edge; the Act III beat is visually unclear",
+  "affected_shot": "shot_f06_placed",
+  "evidence": "frame f06 frame_0036: books clipped by frame edge",
+  "proposed": "recenter camera on the placed book and pull back 0.2 m",
+  "attempt": 2,
+  "outcome": "manifest updated; only this shot re-rendered"
+}

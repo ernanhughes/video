@@ -1,0 +1,71 @@
+# VIDEO-HARNESS — Model registry contract (VH-01 work package D)
+
+Implementation: `src/video_harness/{capabilities,registry,discovery}.py`,
+CLI: `video models …`, `video capabilities list`. Tests:
+`tests/test_model_registry.py` (21 tests).
+
+## Registry entry
+
+File: `config/models.json`, schema `"0.1"`. Stable serialization: entries
+sorted by id, indent 2, trailing newline. Fields:
+
+| Field | Meaning |
+|---|---|
+| `id` / `name` / `family` | Stable identifier, display name, model family |
+| `adapter` | Adapter identifier, or `null` = declared capabilities only. A non-null adapter here is a claim an executable adapter exists — enforced below |
+| `checkpoint` | `{repo, revision, files[]}` — checkpoint identity; any field may be `null`/empty (= unknown) |
+| `installation` | Local path, or `null` (= unknown) |
+| `execution` | `{mode, device, exclusive_gpu, python}` — all nullable |
+| `capabilities` | Non-empty list from the vocabulary (§ Capability vocabulary) |
+| `inputs` / `outputs` | Declared I/O (free-form strings) |
+| `supported_dimensions` | e.g. `[[512, 512]]`, or `null` (= unknown) |
+| `resources` | `{vram_gb, ram_gb, measured, notes}` — numbers only when measured; otherwise `null` + `measured: false` + a note. Fabricated estimates are a contract violation |
+| `license` | `{name, url, notes}` — nullable; verify before redistribution |
+| `availability` | `unknown \| missing \| installed \| available` |
+| `qualification` | `unqualified \| owner_demonstrated \| adapter_integrated \| independently_qualified \| production_approved` |
+| `evidence_refs` | Filesystem facts, command outputs, report paths |
+| `notes` | Free text |
+
+## Status semantics (read carefully — availability ≠ qualification)
+
+- `installed`: the bits exist at `installation`. Says nothing about readiness.
+- `available`: a filesystem readiness check passed on this machine.
+- `owner_demonstrated`: a human ran it successfully outside the harness
+  (does NOT substitute for harness qualification).
+- `adapter_integrated` and above **require a non-null `adapter`**.
+  Registration must never imply an executable adapter exists.
+- Any qualification above `unqualified` **requires ≥ 1 evidence ref**.
+- Unknown information is explicit `null`/`unknown`, never guessed.
+
+## Capability vocabulary
+
+24 dotted strings across `image.*` (7), `vision.*` (5), `video.*` (4),
+`audio.*` (4), `reasoning.*` (4). Full list with descriptions:
+`video capabilities list`. Unknown strings are rejected at the registry
+boundary with the known vocabulary in the error.
+
+## CLI contract
+
+- `video models list [--registry PATH] [--json]` — table or JSON.
+- `video models discover [--jeveration-root …] [--hub-root …] [--json] [--apply]`
+  — read-only scan of explicit roots; persists only with `--apply`. `--apply`
+  adds missing ids and refreshes availability/installation/checkpoint/evidence
+  of existing ids but **never downgrades qualification**.
+- `video models inspect ID [--registry] [--json]`.
+- `video models check ID [--registry] [--hub-root] [--json]` — filesystem
+  readiness only (installation dir, interface scripts, interpreter path,
+  checkpoint files via cache search). Never loads weights, never inference.
+  Exit 0 READY / 2 NOT READY (with reasons) / 1 registry or usage error.
+- `video capabilities list [--json]`.
+
+No command performs downloads, paid inference, or model loading. Discovery
+never scans beyond its explicit roots.
+
+## Relation to generation contracts
+
+Execution reuses `video_runtime.providers`: when adapters arrive (VH-02),
+they submit `GenerationRequest` and return `GenerationResult` through the
+existing `GuardedProvider` gate (`VIDEO_ALLOW_GENERATIVE_INFERENCE=1`
+required). No change to `providers.py` was needed for VH-01; if an adapter
+needs request/result fields that do not exist, the extension must be
+documented and backward-compatible.

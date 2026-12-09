@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.1",
+  "version": "v0.1",
+  "cases": [
+    {
+      "id": "synth-blank",
+      "image": "inputs/synth-blank.png",
+      "expected_count": 0,
+      "required": [],
+      "prohibited": [
+        "circle",
+        "person"
+      ],
+      "source": "synthetic",
+      "held_out": false,
+      "note": "Blank: model must report nothing and abstain cleanly where unsure."
+    },
+    {
+      "id": "synth-1-circle",
+      "image": "inputs/synth-1-circle.png",
+      "expected_count": 0,
+      "required": [
+        "circle"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "synthetic",
+      "held_out": false
+    },
+    {
+      "id": "synth-2-circles",
+      "image": "inputs/synth-2-circles.png",
+      "expected_count": 0,
+      "required": [
+        "circle"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "synthetic",
+      "held_out": false
+    },
+    {
+      "id": "synth-3-circles",
+      "image": "inputs/synth-3-circles.png",
+      "expected_count": 0,
+      "required": [
+        "circle"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "synthetic",
+      "held_out": false
+    },
+    {
+      "id": "synth-mixed",
+      "image": "inputs/synth-mixed.png",
+      "expected_count": 0,
+      "required": [
+        "circle"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "synthetic",
+      "held_out": false
+    },
+    {
+      "id": "nat-bench001",
+      "image": "inputs/nat-bench001.png",
+      "expected_count": 1,
+      "required": [
+        "man",
+        "blue uniform"
+      ],
+      "prohibited": [
+        "second person",
+        "outdoor"
+      ],
+      "source": "human-annotated",
+      "held_out": false
+    },
+    {
+      "id": "nat-bench002",
+      "image": "inputs/nat-bench002.png",
+      "expected_count": 0,
+      "required": [
+        "terminal",
+        "window"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "human-annotated",
+      "held_out": false
+    },
+    {
+      "id": "nat-bench003",
+      "image": "inputs/nat-bench003.png",
+      "expected_count": 2,
+      "required": [
+        "terminal"
+      ],
+      "prohibited": [
+        "outdoor"
+      ],
+      "source": "human-annotated",
+      "held_out": false
+    },
+    {
+      "id": "nat-bench004",
+      "image": "inputs/nat-bench004.png",
+      "expected_count": 0,
+      "required": [
+        "corridor",
+        "terminal"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "human-annotated",
+      "held_out": true
+    },
+    {
+      "id": "nat-sunflower-s1",
+      "image": "inputs/nat-sunflower-s1.png",
+      "expected_count": 0,
+      "required": [
+        "sunflower",
+        "vase"
+      ],
+      "prohibited": [
+        "person"
+      ],
+      "source": "human-annotated",
+      "held_out": true,
+      "note": "Image resolved at run time from build/vh02/jev04-seed1.png (gitignored scratch); receipt holds the digest."
+    }
+  ]
+}

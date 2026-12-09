@@ -286,77 +286,20 @@ def runs_assess(
     arrays: loadable, no NaN, sane shape. Anything unmeasurable is reported
     as NOT_EVALUATED, never guessed. Exit 0 all pass / 2 any failure.
     """
-    import numpy as np
+    from video_models.assess import assess_file, verdict
 
-    try:
-        import cv2
-    except ImportError:
-        cv2 = None
     store = ReceiptStore(_resolve(runs_root, _repo_root() / "runs"))
     try:
         receipt = store.get(run_id)
     except Exception as exc:
         typer.echo(str(exc))
         raise typer.Exit(code=1) from exc
-    from video_models.receipts import sha256_file
 
-    findings: list[dict] = []
-    for path_str in receipt.output_paths:
-        path = Path(path_str)
-        entry: dict = {"file": path.name, "checks": {}}
-        if not path.is_file():
-            entry["checks"]["exists"] = "FAIL"
-            findings.append(entry)
-            continue
-        entry["checks"]["exists"] = "PASS"
-        expected = receipt.output_digests.get(path.name)
-        if expected is None:
-            entry["checks"]["digest_match"] = "NOT_EVALUATED"
-        else:
-            try:
-                entry["checks"]["digest_match"] = (
-                    "PASS" if sha256_file(path) == expected else "FAIL")
-            except OSError:
-                entry["checks"]["digest_match"] = "FAIL"
-        suffix = path.suffix.lower()
-        if suffix in (".png", ".jpg", ".jpeg", ".webp"):
-            if cv2 is None:
-                entry["checks"]["decodable"] = "NOT_EVALUATED"
-            else:
-                image = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
-                if image is None:
-                    entry["checks"]["decodable"] = "FAIL"
-                else:
-                    entry["checks"]["decodable"] = "PASS"
-                    height, width = image.shape[0], image.shape[1]
-                    channels = 1 if image.ndim == 2 else image.shape[2]
-                    entry["dimensions"] = [width, height, channels]
-                    if receipt.requested_dimensions and len(receipt.requested_dimensions) == 2:
-                        want_w, want_h = receipt.requested_dimensions
-                        entry["checks"]["dimensions_match"] = (
-                            "PASS" if (width, height) == (want_w, want_h) else "FAIL")
-                    entry["checks"]["channels_sane"] = (
-                        "PASS" if channels in (1, 3, 4) else "FAIL")
-                    entry["checks"]["non_blank"] = (
-                        "PASS" if float(image.std()) >= 2.0 else "FAIL")
-        elif suffix == ".npy":
-            try:
-                array = np.load(str(path))
-            except (OSError, ValueError):
-                entry["checks"]["loadable"] = "FAIL"
-            else:
-                entry["checks"]["loadable"] = "PASS"
-                entry["shape"] = list(array.shape)
-                entry["dtype"] = str(array.dtype)
-                if np.issubdtype(array.dtype, np.floating):
-                    nan_frac = float(np.isnan(array).mean()) if array.size else 0.0
-                    entry["checks"]["no_nan"] = "PASS" if nan_frac == 0.0 else "FAIL"
-                else:
-                    entry["checks"]["no_nan"] = "NOT_EVALUATED"
-        else:
-            entry["checks"]["format_supported"] = "NOT_EVALUATED"
-        findings.append(entry)
-    failed = any("FAIL" in item["checks"].values() for item in findings)
+    findings = [assess_file(Path(path_str),
+                            requested_dimensions=receipt.requested_dimensions,
+                            expected_digest=receipt.output_digests.get(Path(path_str).name))
+                for path_str in receipt.output_paths]
+    failed = verdict(findings) == "FAIL"
     if as_json:
         typer.echo(json.dumps({"run_id": run_id, "findings": findings,
                                "verdict": "FAIL" if failed else "PASS"}, indent=2))

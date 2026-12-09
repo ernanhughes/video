@@ -1,0 +1,383 @@
+{
+  "id": "arena-bench001-v1",
+  "spec": {
+    "prompt": "A male science-fiction research engineer in his thirties, short dark hair, wearing a dark blue research uniform with a small silver emblem, neutral expression, simple laboratory background",
+    "required": [
+      "single adult male",
+      "short dark hair",
+      "dark blue uniform",
+      "laboratory background"
+    ],
+    "prohibited": [
+      "second person",
+      "outdoor scene",
+      "cartoon proportions"
+    ],
+    "expected_count": null,
+    "corpus": "v0.1",
+    "case": "BENCH-001"
+  },
+  "candidates": [
+    {
+      "id": "c00",
+      "generator": "jeveration-local",
+      "request_fingerprint": "27c89a74f68a9b14",
+      "seed": 21,
+      "prompt": "A male science-fiction research engineer in his thirties, short dark hair, wearing a dark blue research uniform with a small silver emblem, neutral expression, simple laboratory background",
+      "artifact_path": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+      "artifact_digest": "cb3ddbbeca2ea91c5840bf4016d45d7c87062f4aa0beaadca38a61fda0630833",
+      "technical_valid": true,
+      "technical_notes": "exists=PASS; digest_match=NOT_EVALUATED; decodable=PASS; dimensions_match=PASS; channels_sane=PASS; non_blank=PASS",
+      "created_run": "R-20261209T233243-b9c41f"
+    },
+    {
+      "id": "c01",
+      "generator": "jeveration-local",
+      "request_fingerprint": "31d05dc7019389f4",
+      "seed": 22,
+      "prompt": "A male science-fiction research engineer in his thirties, short dark hair, wearing a dark blue research uniform with a small silver emblem, neutral expression, simple laboratory background",
+      "artifact_path": "C:\\Projects\\video\\runs\\R-20261209T233433-de8cdd\\outputs\\00000.png",
+      "artifact_digest": "9b6920d1bf3bc89f3099ac2e0c94ce9a7a87d4da0ba0043b4bbe8a510c27fb32",
+      "technical_valid": true,
+      "technical_notes": "exists=PASS; digest_match=NOT_EVALUATED; decodable=PASS; dimensions_match=PASS; channels_sane=PASS; non_blank=PASS",
+      "created_run": "R-20261209T233433-de8cdd"
+    },
+    {
+      "id": "c02",
+      "generator": "jeveration-local",
+      "request_fingerprint": "851d7e04f3cfabba",
+      "seed": 23,
+      "prompt": "A male science-fiction research engineer in his thirties, short dark hair, wearing a dark blue research uniform with a small silver emblem, neutral expression, simple laboratory background",
+      "artifact_path": "C:\\Projects\\video\\runs\\R-20261209T233621-da3b47\\outputs\\00000.png",
+      "artifact_digest": "477d38eb23d7bfac148887de7fb9a7ec4a2d5679a09d41dca0e0394d68c8eb00",
+      "technical_valid": true,
+      "technical_notes": "exists=PASS; digest_match=NOT_EVALUATED; decodable=PASS; dimensions_match=PASS; channels_sane=PASS; non_blank=PASS",
+      "created_run": "R-20261209T233621-da3b47"
+    },
+    {
+      "id": "c03",
+      "generator": "jeveration-local",
+      "request_fingerprint": "ff660af3063acf48",
+      "seed": 24,
+      "prompt": "A male science-fiction research engineer in his thirties, short dark hair, wearing a dark blue research uniform with a small silver emblem, neutral expression, simple laboratory background",
+      "artifact_path": "C:\\Projects\\video\\runs\\R-20261209T233810-ad5cad\\outputs\\00000.png",
+      "artifact_digest": "226c570d33647afa4447320a7a2afb4c03c53a4ae41d8d950962cab4e7a70cd4",
+      "technical_valid": true,
+      "technical_notes": "exists=PASS; digest_match=NOT_EVALUATED; decodable=PASS; dimensions_match=PASS; channels_sane=PASS; non_blank=PASS",
+      "created_run": "R-20261209T233810-ad5cad"
+    }
+  ],
+  "assessments": {
+    "c00": {
+      "candidate_id": "c00",
+      "evaluator": "qwen-vl-local",
+      "observation": {
+        "image": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+        "subjects": [
+          "man"
+        ],
+        "character_count": 1,
+        "objects": [
+          "shirt",
+          "logo"
+        ],
+        "positions": {
+          "man": "center"
+        },
+        "setting": "indoor",
+        "properties": {
+          "shirt": "dark blue",
+          "logo": "white shield with blue details"
+        },
+        "uncertainties": [],
+        "raw": "```json\n{\n  \"subjects\": [\"man\"],\n  \"character_count\": 1,\n  \"objects\": [\"shirt\", \"logo\"],\n  \"positions\": {\n    \"man\": \"center\"\n  },\n  \"setting\": \"indoor\",\n  \"properties\": {\n    \"shirt\": \"dark blue\",\n    \"logo\": \"white shield with blue details\"\n  },\n  \"uncertainties\": []\n}\n```"
+      },
+      "verdicts": [
+        {
+          "requirement": "single adult male",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "short dark hair",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "dark blue uniform",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "laboratory background",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "second person",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "outdoor scene",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "cartoon proportions",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        }
+      ],
+      "pass_rate": 0.42857142857142855,
+      "evaluation_run": "obs-1c04ba"
+    },
+    "c01": {
+      "candidate_id": "c01",
+      "evaluator": "qwen-vl-local",
+      "observation": {
+        "image": "C:\\Projects\\video\\runs\\R-20261209T233433-de8cdd\\outputs\\00000.png",
+        "subjects": [
+          "man"
+        ],
+        "character_count": 1,
+        "objects": [
+          "shirt",
+          "logo"
+        ],
+        "positions": {
+          "man": "center"
+        },
+        "setting": "indoor",
+        "properties": {
+          "shirt": "dark blue",
+          "logo": "red and white"
+        },
+        "uncertainties": [],
+        "raw": "```json\n{\n  \"subjects\": [\"man\"],\n  \"character_count\": 1,\n  \"objects\": [\"shirt\", \"logo\"],\n  \"positions\": {\n    \"man\": \"center\"\n  },\n  \"setting\": \"indoor\",\n  \"properties\": {\n    \"shirt\": \"dark blue\",\n    \"logo\": \"red and white\"\n  },\n  \"uncertainties\": []\n}\n```"
+      },
+      "verdicts": [
+        {
+          "requirement": "single adult male",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "short dark hair",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "dark blue uniform",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "laboratory background",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "second person",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "outdoor scene",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "cartoon proportions",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        }
+      ],
+      "pass_rate": 0.42857142857142855,
+      "evaluation_run": "obs-632619"
+    },
+    "c02": {
+      "candidate_id": "c02",
+      "evaluator": "qwen-vl-local",
+      "observation": {
+        "image": "C:\\Projects\\video\\runs\\R-20261209T233621-da3b47\\outputs\\00000.png",
+        "subjects": [
+          "man"
+        ],
+        "character_count": 1,
+        "objects": [
+          "shirt"
+        ],
+        "positions": {
+          "man": "center"
+        },
+        "setting": "indoor",
+        "properties": {
+          "shirt": "dark blue"
+        },
+        "uncertainties": [],
+        "raw": "```json\n{\n  \"subjects\": [\"man\"],\n  \"character_count\": 1,\n  \"objects\": [\"shirt\"],\n  \"positions\": {\n    \"man\": \"center\"\n  },\n  \"setting\": \"indoor\",\n  \"properties\": {\n    \"shirt\": \"dark blue\"\n  },\n  \"uncertainties\": []\n}\n```"
+      },
+      "verdicts": [
+        {
+          "requirement": "single adult male",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "short dark hair",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "dark blue uniform",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "laboratory background",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "second person",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "outdoor scene",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "cartoon proportions",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        }
+      ],
+      "pass_rate": 0.42857142857142855,
+      "evaluation_run": "obs-e957aa"
+    },
+    "c03": {
+      "candidate_id": "c03",
+      "evaluator": "qwen-vl-local",
+      "observation": {
+        "image": "C:\\Projects\\video\\runs\\R-20261209T233810-ad5cad\\outputs\\00000.png",
+        "subjects": [
+          "man"
+        ],
+        "character_count": 1,
+        "objects": [
+          "shirt",
+          "logo"
+        ],
+        "positions": {
+          "man": "center"
+        },
+        "setting": "indoor",
+        "properties": {
+          "shirt": "dark blue",
+          "logo": "white and blue emblem on chest"
+        },
+        "uncertainties": [],
+        "raw": "```json\n{\n  \"subjects\": [\"man\"],\n  \"character_count\": 1,\n  \"objects\": [\"shirt\", \"logo\"],\n  \"positions\": {\n    \"man\": \"center\"\n  },\n  \"setting\": \"indoor\",\n  \"properties\": {\n    \"shirt\": \"dark blue\",\n    \"logo\": \"white and blue emblem on chest\"\n  },\n  \"uncertainties\": []\n}\n```"
+      },
+      "verdicts": [
+        {
+          "requirement": "single adult male",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "short dark hair",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "dark blue uniform",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "laboratory background",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "second person",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "outdoor scene",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        },
+        {
+          "requirement": "cartoon proportions",
+          "kind": "prohibited",
+          "verdict": "PASS",
+          "detail": "not observed"
+        }
+      ],
+      "pass_rate": 0.42857142857142855,
+      "evaluation_run": "obs-1a0ce6"
+    }
+  },
+  "ranking": [
+    {
+      "candidate_id": "c00",
+      "score": 0.42857142857142855,
+      "basis": "pass_rate=0.43 (technically valid)"
+    },
+    {
+      "candidate_id": "c01",
+      "score": 0.42857142857142855,
+      "basis": "pass_rate=0.43 (technically valid)"
+    },
+    {
+      "candidate_id": "c02",
+      "score": 0.42857142857142855,
+      "basis": "pass_rate=0.43 (technically valid)"
+    },
+    {
+      "candidate_id": "c03",
+      "score": 0.42857142857142855,
+      "basis": "pass_rate=0.43 (technically valid)"
+    }
+  ],
+  "human_decision": {
+    "accepted_id": "c00",
+    "rationale": "Human review: small silver emblem and neutral expression match BENCH-001 best (c03 close second; c02 oversized emblem; c01 red emblem). Machine advisory tied 0.43 with no defect signal — selection by finer visual judgment the observer vocabulary cannot express.",
+    "decided_by": "owner",
+    "decided_at": "2026-12-09T23:42:05+00:00"
+  },
+  "created_at": "2026-12-09T23:32:42+00:00"
+}

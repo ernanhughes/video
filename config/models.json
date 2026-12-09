@@ -144,10 +144,10 @@
         ]
       ],
       "resources": {
-        "vram_gb": 11.9,
+        "vram_gb": null,
         "ram_gb": null,
-        "measured": true,
-        "notes": "Peak total-GPU 11.9 GB from ~1 GB baseline during cold loads on RTX 2060 12 GB (totals include all system users; per-PID accounting unavailable on WDDM, so this is an upper bound, not process-isolated use). Walls: t2i 60-116 s, style 127 s, hed 151 s, depth 110 s, dense-3task 675 s. Detail: docs/harness/VH-02-RESOURCE-PROFILE.md."
+        "measured": false,
+        "notes": "No genuine VRAM/time measurement yet; do not infer from model size."
       },
       "license": {
         "name": "Apache License",
@@ -178,7 +178,95 @@
         "runs/R-20261209T224352-6787ce/receipt.json",
         "tests/test_adapter_governance.py"
       ],
-      "notes": "Owner smoke-tested image generation outside the harness. Dense tasks target indoor scenes (NYUv2-style, 13 classes). I2I tasks verified in source: hed, depth, colorize, anime, ghibli, watercolor. Dense tasks verified in source: seg, depth, normal.\nAdapter exercised end-to-end (t2i + i2i + dense paths); governance tested with fixtures."
+      "notes": "Owner smoke-tested image generation outside the harness. Dense tasks target indoor scenes (NYUv2-style, 13 classes). I2I tasks verified in source: hed, depth, colorize, anime, ghibli, watercolor. Dense tasks verified in source: seg, depth, normal."
+    },
+    {
+      "schema_version": "0.2",
+      "id": "qwen-vl-local",
+      "name": "Qwen2.5-VL-3B (local research copy)",
+      "family": "qwen2_5_vl",
+      "adapter": "qwen_vl",
+      "adapter_version": "0.1",
+      "checkpoint": {
+        "repo": "local:.tools/anime05/models/Qwen2.5-VL-3B-Instruct",
+        "revision": null,
+        "files": [
+          "model-00001-of-00002.safetensors",
+          "model-00002-of-00002.safetensors"
+        ],
+        "digests": {
+          "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+          "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+        },
+        "verified_at": "2026-12-09T23:25:33+00:00"
+      },
+      "installation": "C:\\Projects\\video\\.tools\\anime05\\models\\Qwen2.5-VL-3B-Instruct",
+      "execution": {
+        "mode": "isolated_process",
+        "device": "cuda",
+        "exclusive_gpu": null,
+        "python": null
+      },
+      "dependency_versions": {},
+      "capabilities": [
+        "vision.semantic_evaluation"
+      ],
+      "capability_notes": {},
+      "capability_qualification": {
+        "vision.semantic_evaluation": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "1832f36783dea417f4f480b2167e7138",
+          "evidence_refs": [
+            "runs/R-20261209T232546-dad08f/receipt.json",
+            "runs/R-20261209T232611-e628cc/receipt.json",
+            "runs/R-20261209T232633-09590c/receipt.json",
+            "runs/R-20261209T232700-c87a6b/receipt.json"
+          ]
+        }
+      },
+      "inputs": [
+        "image",
+        "neutral observation prompt"
+      ],
+      "outputs": [
+        "typed JSON observation"
+      ],
+      "supported_dimensions": null,
+      "resources": {
+        "vram_gb": 9.0,
+        "ram_gb": null,
+        "measured": true,
+        "notes": "Peak total-GPU ~8.8-9.1 GB from ~1 GB baseline during one-shot observations on RTX 2060 12 GB (totals include all system users; per-PID accounting unavailable on WDDM). Walls: 22-36 s per observation (first 109 s incl. contention). Detail: docs/harness/VH-03-RESOURCE-MEASUREMENTS.md."
+      },
+      "license": {
+        "name": null,
+        "url": null,
+        "notes": "Verify upstream license before any redistribution."
+      },
+      "availability": "installed",
+      "qualification": "adapter_integrated",
+      "qualified_identity": {
+        "adapter": "qwen_vl",
+        "adapter_version": "0.1",
+        "checkpoint_digests": {
+          "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+          "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+        },
+        "checkpoint_repo": "local:.tools/anime05/models/Qwen2.5-VL-3B-Instruct",
+        "checkpoint_revision": null,
+        "dependency_versions": {},
+        "execution_device": "cuda",
+        "execution_mode": "isolated_process",
+        "execution_python": null
+      },
+      "qualification_stale": false,
+      "qualification_stale_reason": "",
+      "evidence_refs": [
+        "runs/R-20261209T232546-dad08f/receipt.json",
+        "runs/R-20261209T232611-e628cc/receipt.json",
+        "tests/test_vision_adapter.py"
+      ],
+      "notes": "Research copy from the ANIME-05 bench (tools/anime05/vlm_score.py). Blind observation + deterministic alignment; never shown benchmark targets.\nAdapter exercised end-to-end: 8 eval + 4 arena blind observations with receipts."
     }
   ]
 }

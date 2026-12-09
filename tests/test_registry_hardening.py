@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 from video_cli.models import models_app
-from video_harness.discovery import discover_jeveration
+from video_harness.discovery import discover_jeveration, discover_qwen_vl
 from video_harness.registry import (
     CapabilityQualification,
     CheckpointRef,
@@ -282,3 +282,20 @@ def test_qualify_per_capability(tmp_path: Path) -> None:
         "--evidence", "smoke test"])
     assert result.exit_code == 1
     assert "not a declared capability" in result.output
+
+
+def test_discover_qwen_vl_absent_and_present(tmp_path: Path) -> None:
+    assert discover_qwen_vl(tmp_path / "repo") is None
+    repo = tmp_path / "repo"
+    install = repo / ".tools" / "anime05" / "models" / "Qwen2.5-VL-3B-Instruct"
+    install.mkdir(parents=True)
+    (install / "config.json").write_text("{}", encoding="utf-8")
+    (install / "model-00001-of-00002.safetensors").write_bytes(b"w" * 64)
+    entry = discover_qwen_vl(repo)
+    assert entry is not None
+    assert entry.id == "qwen-vl-local"
+    assert entry.adapter is None  # declaration only
+    assert entry.qualification == QualificationStatus.UNQUALIFIED
+    assert [str(cap) for cap in entry.capabilities] == ["vision.semantic_evaluation"]
+    assert entry.checkpoint.files == ["model-00001-of-00002.safetensors"]
+    assert "research-local" in entry.evidence_refs[0]

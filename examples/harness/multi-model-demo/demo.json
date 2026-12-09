@@ -1,0 +1,85 @@
+{
+  "schema_version": "0.3",
+  "title": "VH-03 multi-model demo — machine-assessed, human-accepted portrait",
+  "canvas": {"width": 1280, "height": 720, "fps": 30.0},
+  "scenes": [
+    {
+      "id": "lab",
+      "duration": 5.0,
+      "layers": [
+        {
+          "id": "lab-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/lab.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.0, "to_value": 1.06,
+             "start": 0.0, "duration": 5.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "lab-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 4.0,
+          "text": "FOUR CANDIDATES GENERATED",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 52, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "fade", "duration": 0.5},
+      "metadata": {"purpose": "Establish context (BENCH-002 asset)."}
+    },
+    {
+      "id": "accepted",
+      "duration": 5.0,
+      "layers": [
+        {
+          "id": "accepted-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/accepted-c00.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.06, "to_value": 1.0,
+             "start": 0.0, "duration": 5.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "accepted-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 4.0,
+          "text": "MACHINE ASSESSED - HUMAN ACCEPTED",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 52, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "cut", "duration": 0.0},
+      "metadata": {
+        "purpose": "Accepted candidate c00 (arena-bench001-v1).",
+        "candidate_set": "arena-bench001-v1",
+        "accepted": "c00",
+        "advisory": "four-way tie at 0.43; no defect signal",
+        "decision": "human owner: small silver emblem best matches BENCH-001"
+      }
+    }
+  ],
+  "metadata": {
+    "intent": "VH-03 WP-L: first intelligent two-model production",
+    "generator": "jeveration-local (4 candidates, seeds 21-24)",
+    "evaluator": "qwen-vl-local (blind observation + deterministic alignment)",
+    "comparison_sheet": "assets/comparison-sheet.png"
+  }
+}

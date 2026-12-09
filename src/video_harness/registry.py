@@ -26,7 +26,7 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 from .capabilities import KnownCapability, vocabulary
 
 
-REGISTRY_SCHEMA_VERSION = "0.1"
+REGISTRY_SCHEMA_VERSION = "0.2"
 
 
 class RegistryError(RuntimeError):
@@ -52,6 +52,74 @@ class CheckpointRef(BaseModel):
     repo: str | None = None
     revision: str | None = None
     files: list[str] = Field(default_factory=list)
+    digests: dict[str, str] = Field(default_factory=dict)
+    verified_at: str | None = None
+
+
+class CapabilityQualification(BaseModel):
+    """Per-capability qualification. The global `qualification` on an entry
+    is the highest status achieved; this map records what was actually
+    demonstrated, capability by capability, and against which identity."""
+
+    status: QualificationStatus = QualificationStatus.UNQUALIFIED
+    identity_fingerprint: str | None = None
+    evidence_refs: list[str] = Field(default_factory=list)
+
+
+def compute_identity_fingerprint(
+    *,
+    checkpoint_repo: str | None,
+    checkpoint_revision: str | None,
+    checkpoint_digests: dict[str, str],
+    adapter: str | None,
+    adapter_version: str | None,
+    execution_mode: str | None,
+    execution_device: str | None,
+    execution_python: str | None,
+    dependency_versions: dict[str, str],
+) -> str:
+    """Stable identity fingerprint. Unknown components are explicit nulls —
+    a fingerprint with nulls is weaker, never silently stronger."""
+    import hashlib
+    import json
+
+    canonical = {
+        "adapter": adapter,
+        "adapter_version": adapter_version,
+        "checkpoint_digests": dict(sorted(checkpoint_digests.items())),
+        "checkpoint_repo": checkpoint_repo,
+        "checkpoint_revision": checkpoint_revision,
+        "dependency_versions": dict(sorted(dependency_versions.items())),
+        "execution_device": execution_device,
+        "execution_mode": execution_mode,
+        "execution_python": execution_python,
+    }
+    return hashlib.sha256(
+        json.dumps(canonical, sort_keys=True).encode("utf-8")
+    ).hexdigest()[:32]
+
+
+def entry_identity_fingerprint(entry: "ModelEntry") -> str:
+    return compute_identity_fingerprint(
+        checkpoint_repo=entry.checkpoint.repo,
+        checkpoint_revision=entry.checkpoint.revision,
+        checkpoint_digests=entry.checkpoint.digests,
+        adapter=entry.adapter,
+        adapter_version=entry.adapter_version,
+        execution_mode=entry.execution.mode,
+        execution_device=entry.execution.device,
+        execution_python=entry.execution.python,
+        dependency_versions=entry.dependency_versions,
+    )
+
+
+def identity_diff(old: dict, new: dict) -> list[str]:
+    """Name the top-level identity components that changed."""
+    changed = []
+    for key in sorted(set(old) | set(new)):
+        if old.get(key) != new.get(key):
+            changed.append(str(key))
+    return changed
 
 
 class LicenseInfo(BaseModel):
@@ -83,10 +151,14 @@ class ModelEntry(BaseModel):
     name: str = Field(min_length=1)
     family: str = Field(min_length=1)
     adapter: str | None = None
+    adapter_version: str | None = None
     checkpoint: CheckpointRef = Field(default_factory=CheckpointRef)
     installation: str | None = None
     execution: ExecutionEnvironment = Field(default_factory=ExecutionEnvironment)
+    dependency_versions: dict[str, str] = Field(default_factory=dict)
     capabilities: list[KnownCapability] = Field(min_length=1)
+    capability_notes: dict[str, str] = Field(default_factory=dict)
+    capability_qualification: dict[str, CapabilityQualification] = Field(default_factory=dict)
     inputs: list[str] = Field(default_factory=list)
     outputs: list[str] = Field(default_factory=list)
     supported_dimensions: list[list[int]] | None = None
@@ -94,6 +166,9 @@ class ModelEntry(BaseModel):
     license: LicenseInfo = Field(default_factory=LicenseInfo)
     availability: AvailabilityStatus = AvailabilityStatus.UNKNOWN
     qualification: QualificationStatus = QualificationStatus.UNQUALIFIED
+    qualified_identity: dict | None = None
+    qualification_stale: bool = False
+    qualification_stale_reason: str = ""
     evidence_refs: list[str] = Field(default_factory=list)
     notes: str = ""
 
@@ -127,7 +202,63 @@ class ModelEntry(BaseModel):
                 f"qualification {self.qualification.value!r} requires at "
                 "least one evidence reference"
             )
+        capability_values = {str(item.value) for item in self.capabilities}
+        for key in (*self.capability_notes, *self.capability_qualification):
+            if key not in capability_values:
+                raise ValueError(
+                    f"capability map key {key!r} is not a declared capability "
+                    f"of model {self.id!r}"
+                )
         return self
+
+    @field_validator("adapter")
+    @classmethod
+    def _adapter_must_be_importable_name(cls, value: str | None) -> str | None:
+        if value is None:
+            return None
+        import re
+
+        if not re.fullmatch(r"[a-zA-Z_][a-zA-Z0-9_]*", value):
+            raise ValueError(
+                f"adapter {value!r} must be a valid module name "
+                "(it is imported as video_models.<adapter>)"
+            )
+        return value
+
+    def current_identity(self) -> dict:
+        """Snapshot of the identity components qualification binds to."""
+        return {
+            "adapter": self.adapter,
+            "adapter_version": self.adapter_version,
+            "checkpoint_digests": dict(sorted(self.checkpoint.digests.items())),
+            "checkpoint_repo": self.checkpoint.repo,
+            "checkpoint_revision": self.checkpoint.revision,
+            "dependency_versions": dict(sorted(self.dependency_versions.items())),
+            "execution_device": self.execution.device,
+            "execution_mode": self.execution.mode,
+            "execution_python": self.execution.python,
+        }
+
+    def mark_stale_if_identity_changed(self) -> bool:
+        """Mark qualification stale when identity moved. Returns True if
+        the entry transitioned to stale on this call. Never downgrades the
+        recorded status — stale is a flag, not a demotion."""
+        if self.qualification == QualificationStatus.UNQUALIFIED:
+            self.qualification_stale = False
+            self.qualification_stale_reason = ""
+            return False
+        if not self.qualified_identity:
+            return False  # bound before identity tracking; leave to qualify
+        changed = identity_diff(self.qualified_identity, self.current_identity())
+        if changed:
+            self.qualification_stale = True
+            self.qualification_stale_reason = (
+                f"identity components changed since qualification: {changed}"
+            )
+            return True
+        self.qualification_stale = False
+        self.qualification_stale_reason = ""
+        return False
 
 
 class ModelRegistry(BaseModel):
@@ -154,19 +285,48 @@ class ModelRegistry(BaseModel):
 
         Refreshing updates availability, installation, checkpoint and
         evidence, but never downgrades an existing qualification: a human
-        (or a qualification run) owns that ladder.
+        (or a qualification run) owns that ladder. If identity-relevant
+        fields moved under a qualification, the entry is marked stale
+        instead of silently carrying the old verdict forward.
         """
         for index, existing in enumerate(self.models):
             if existing.id == entry.id:
+                update: dict = {}
+                # Operator-owned fields survive a discovery refresh: a draft
+                # that does not declare them must not wipe them.
+                if entry.adapter is None and existing.adapter is not None:
+                    update["adapter"] = existing.adapter
+                if entry.adapter_version is None and existing.adapter_version is not None:
+                    update["adapter_version"] = existing.adapter_version
+                if not entry.dependency_versions and existing.dependency_versions:
+                    update["dependency_versions"] = existing.dependency_versions
+                # Checkpoint identity evidence (digests, verified_at, revision)
+                # is recorded by `models verify`, never by discovery: a draft
+                # that lacks it must not wipe it.
+                merged_checkpoint = entry.checkpoint.model_copy(update={
+                    "digests": (entry.checkpoint.digests
+                                or existing.checkpoint.digests),
+                    "verified_at": (entry.checkpoint.verified_at
+                                     or existing.checkpoint.verified_at),
+                    "revision": (entry.checkpoint.revision
+                                 or existing.checkpoint.revision),
+                })
+                if merged_checkpoint != entry.checkpoint:
+                    update["checkpoint"] = merged_checkpoint
                 if existing.qualification != QualificationStatus.UNQUALIFIED:
-                    entry = entry.model_copy(
-                        update={
-                            "qualification": existing.qualification,
-                            "adapter": existing.adapter or entry.adapter,
-                        }
-                    )
+                    update.update({
+                        "qualification": existing.qualification,
+                        "qualified_identity": existing.qualified_identity,
+                        "evidence_refs": existing.evidence_refs or entry.evidence_refs,
+                        "capability_qualification": existing.capability_qualification
+                        or entry.capability_qualification,
+                    })
+                if update:
+                    entry = entry.model_copy(update=update)
+                entry.mark_stale_if_identity_changed()
                 self.models[index] = entry
                 return
+        entry.mark_stale_if_identity_changed()
         self.models.append(entry)
 
 
@@ -181,16 +341,28 @@ def load_registry(path: Path) -> ModelRegistry:
             "`video models discover --apply` to create it"
         )
     try:
-        return ModelRegistry.model_validate_json(path.read_text(encoding="utf-8"))
+        reg = ModelRegistry.model_validate_json(path.read_text(encoding="utf-8"))
     except RegistryError:
         raise
     except Exception as exc:
         raise RegistryError(f"invalid registry {path}: {exc}") from exc
+    if reg.schema_version not in ("0.1", REGISTRY_SCHEMA_VERSION):
+        raise RegistryError(
+            f"registry {path} schema {reg.schema_version!r} is not supported "
+            f"by this harness (supports 0.1, {REGISTRY_SCHEMA_VERSION})"
+        )
+    if reg.schema_version != REGISTRY_SCHEMA_VERSION:
+        reg = reg.model_copy(update={"schema_version": REGISTRY_SCHEMA_VERSION})
+    return reg
 
 
 def save_registry(registry: ModelRegistry, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    normalized = [
+        model.model_copy(update={"schema_version": REGISTRY_SCHEMA_VERSION})
+        for model in sorted(registry.models, key=lambda item: item.id)
+    ]
     ordered = registry.model_copy(
-        update={"models": sorted(registry.models, key=lambda item: item.id)}
+        update={"schema_version": REGISTRY_SCHEMA_VERSION, "models": normalized}
     )
     path.write_text(ordered.model_dump_json(indent=2) + "\n", encoding="utf-8")

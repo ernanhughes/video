@@ -22,7 +22,7 @@ dev = [
 video = "video_cli.main:app"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/video_runtime", "src/video_cli", "src/video_harness"]
+packages = ["src/video_runtime", "src/video_cli", "src/video_harness", "src/video_models"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

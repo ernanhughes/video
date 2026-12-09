@@ -14,7 +14,7 @@ unless stated otherwise.
 | Deterministic validation | `validation.py` — 12 check codes | `tests/test_validation.py` | **Preserve** |
 | FFmpeg rendering | `ffmpeg_renderer.py` + portable variant | `tests/test_ffmpeg_renderer.py`, `test_ffmpeg_integration.py`, `test_showcase.py`; VH-00 render verified by probe (see `VH-00-BASELINE.md`) | **Preserve** |
 | Remotion rendering | `remotion_renderer.py` + `renderers/remotion/` (pinned 4.0.516) | `tests/test_showcase.py` (remotion path); `R1C_RENDERER_DECISION.md` | **Preserve** |
-| Generation contracts | `providers.py` — replay/simulated/guarded, inference gated on `VIDEO_ALLOW_GENERATIVE_INFERENCE=1` | `tests/test_providers.py` | Extend substantially (adapters live in `video_models`, never here) |
+| Generation contracts | `providers.py` — replay/simulated/guarded, inference gated on `VIDEO_ALLOW_GENERATIVE=1` | `tests/test_providers.py` | Extend substantially (adapters live in `video_models`, never here) |
 | Evaluation | `evaluators.py` — PASS/FAIL/NOT_EVALUATED, no guessing | `tests/test_anime06.py` | Extend substantially |
 | Cinematic representation | `cinematic.py` — `ShotManifest`, pose/anim, worlds/props/state | `tests/test_anime02/03/04.py` | Extend |
 | Asset library | `library.py` — catalogue, recipes, knowledge, `materialize()` | `tests/test_anime07.py`, `tools/anime07/library/catalogue.json` | Extend; promote into planning |

@@ -1,0 +1,114 @@
+{
+  "schema_version": "0.3",
+  "title": "VH-02 harness demo — first Jeveration-generated video",
+  "canvas": {"width": 1280, "height": 720, "fps": 30.0},
+  "scenes": [
+    {
+      "id": "lab",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "lab-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/lab.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.0, "to_value": 1.08,
+             "start": 0.0, "duration": 4.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "lab-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "THE FACILITY",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 56, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "fade", "duration": 0.5},
+      "metadata": {"purpose": "Establish the research facility (BENCH-002 asset)."}
+    },
+    {
+      "id": "engineer",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "engineer-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/engineer.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.0, "to_value": 1.06,
+             "start": 0.0, "duration": 4.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "engineer-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "THE ENGINEER",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 56, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "fade", "duration": 0.5},
+      "metadata": {"purpose": "Introduce the engineer (BENCH-001 asset)."}
+    },
+    {
+      "id": "team",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "team-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/team.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.08, "to_value": 1.0,
+             "start": 0.0, "duration": 4.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "team-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "THE TEAM",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 56, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "cut", "duration": 0.0},
+      "metadata": {"purpose": "Two engineers at the terminal (BENCH-003 asset)."}
+    }
+  ],
+  "metadata": {
+    "intent": "VH-02 JEV-11: first video generated through the harness",
+    "assets": {
+      "lab": "benchmarks/visual/v0.1/outputs/jeveration-local/BENCH-002.png (run R-20261209T222930-a830bc)",
+      "engineer": "benchmarks/visual/v0.1/outputs/jeveration-local/BENCH-001.png (run R-20261209T222824-5669c6)",
+      "team": "benchmarks/visual/v0.1/outputs/jeveration-local/BENCH-003.png (run R-20261209T223100-46b5ea)"
+    }
+  }
+}

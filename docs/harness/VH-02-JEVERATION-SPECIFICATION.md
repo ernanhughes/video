@@ -73,7 +73,7 @@ merging into the video venv.
   configuration, seed, wall time, peak VRAM (measured), errors — the
   receipt concept (`receipts.py` is VH-02+ scope, but the data list is fixed).
 - `GuardedProvider` semantics apply: real inference requires explicit
-  authorization (`VIDEO_ALLOW_GENERATIVE_INFERENCE=1`); without it the
+  authorization (`VIDEO_ALLOW_GENERATIVE=1`); without it the
   adapter refuses exactly like the gate does today. **Do not bypass.**
 - `recorded=True` / `simulated=True` provenance flags keep their meaning;
   genuine Jeveration outputs carry neither.

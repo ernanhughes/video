@@ -1,12 +1,13 @@
 {
-  "schema_version": "0.1",
+  "schema_version": "0.2",
   "models": [
     {
-      "schema_version": "0.1",
+      "schema_version": "0.2",
       "id": "jeveration-local",
       "name": "Jeveration (local install)",
       "family": "jeveration",
-      "adapter": null,
+      "adapter": "jeveration",
+      "adapter_version": "0.1",
       "checkpoint": {
         "repo": "linlinlinlinsdada/Jeveration",
         "revision": "48c66dceebe76fbfa588072547d5360f8029ee29",
@@ -14,7 +15,13 @@
           "jeveration.pt",
           "decoder512.pt",
           "source_decoder512.pt"
-        ]
+        ],
+        "digests": {
+          "jeveration.pt": "93ed4b40ac245922bb59159e8643f5444f8b028473e671227ded848eba27b694",
+          "decoder512.pt": "362f6d6f27febacf55cfa28d4d09e0d0fe481117c2f120dc274ddc0a6f3d11d4",
+          "source_decoder512.pt": "881c0919dfbb2a454d601ef7b2b253b13e97a50d0aa1e6209aa34d76bd76ffb3"
+        },
+        "verified_at": "2026-12-09T22:26:13+00:00"
       },
       "installation": "C:\\tools\\Jeveration",
       "execution": {
@@ -23,6 +30,7 @@
         "exclusive_gpu": null,
         "python": "C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe"
       },
+      "dependency_versions": {},
       "capabilities": [
         "image.text_to_image",
         "image.edge_to_image",
@@ -33,6 +41,90 @@
         "vision.depth",
         "vision.surface_normals"
       ],
+      "capability_notes": {
+        "vision.segmentation": "Dense models trained for indoor scenes (NYUv2-style, 13 classes); non-indoor use is unqualified.",
+        "vision.depth": "Dense models trained for indoor scenes (NYUv2-style); non-indoor use is unqualified.",
+        "vision.surface_normals": "Dense models trained for indoor scenes (NYUv2-style); non-indoor use is unqualified."
+      },
+      "capability_qualification": {
+        "image.text_to_image": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        },
+        "image.edge_to_image": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        },
+        "image.depth_to_image": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        },
+        "image.style_transfer": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        },
+        "vision.segmentation": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        },
+        "vision.depth": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        },
+        "vision.surface_normals": {
+          "status": "owner_demonstrated",
+          "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
+          "evidence_refs": [
+            "runs/R-20261209T222055-1e1570/receipt.json",
+            "runs/R-20261209T223719-123095/receipt.json",
+            "runs/R-20261209T223928-ade17b/receipt.json",
+            "runs/R-20261209T224200-b4231e/receipt.json",
+            "runs/R-20261209T224352-6787ce/receipt.json"
+          ]
+        }
+      },
       "inputs": [
         "text prompt",
         "edge map + caption",
@@ -52,10 +144,10 @@
         ]
       ],
       "resources": {
-        "vram_gb": null,
+        "vram_gb": 11.9,
         "ram_gb": null,
-        "measured": false,
-        "notes": "No genuine VRAM/time measurement yet; do not infer from model size."
+        "measured": true,
+        "notes": "Peak total-GPU 11.9 GB from ~1 GB baseline during cold loads on RTX 2060 12 GB (totals include all system users; per-PID accounting unavailable on WDDM, so this is an upper bound, not process-isolated use). Walls: t2i 60-116 s, style 127 s, hed 151 s, depth 110 s, dense-3task 675 s. Detail: docs/harness/VH-02-RESOURCE-PROFILE.md."
       },
       "license": {
         "name": "Apache License",
@@ -63,14 +155,30 @@
         "notes": "Verify before any redistribution."
       },
       "availability": "installed",
-      "qualification": "unqualified",
+      "qualification": "adapter_integrated",
+      "qualified_identity": {
+        "adapter": "jeveration",
+        "adapter_version": "0.1",
+        "checkpoint_digests": {
+          "decoder512.pt": "362f6d6f27febacf55cfa28d4d09e0d0fe481117c2f120dc274ddc0a6f3d11d4",
+          "jeveration.pt": "93ed4b40ac245922bb59159e8643f5444f8b028473e671227ded848eba27b694",
+          "source_decoder512.pt": "881c0919dfbb2a454d601ef7b2b253b13e97a50d0aa1e6209aa34d76bd76ffb3"
+        },
+        "checkpoint_repo": "linlinlinlinsdada/Jeveration",
+        "checkpoint_revision": "48c66dceebe76fbfa588072547d5360f8029ee29",
+        "dependency_versions": {},
+        "execution_device": "cuda",
+        "execution_mode": "isolated_process",
+        "execution_python": "C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe"
+      },
+      "qualification_stale": false,
+      "qualification_stale_reason": "",
       "evidence_refs": [
-        "installation dir: C:\\tools\\Jeveration",
-        "shipped scripts present: ['app.py', 'dense_predict.py', 'generate.py', 'image_to_image.py']",
-        "private venv interpreter: C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe (present)",
-        "LICENSE file present"
+        "runs/R-20261209T222055-1e1570/receipt.json",
+        "runs/R-20261209T224352-6787ce/receipt.json",
+        "tests/test_adapter_governance.py"
       ],
-      "notes": "Owner smoke-tested image generation outside the harness. Dense tasks target indoor scenes (NYUv2-style, 13 classes). I2I tasks verified in source: hed, depth, colorize, anime, ghibli, watercolor. Dense tasks verified in source: seg, depth, normal."
+      "notes": "Owner smoke-tested image generation outside the harness. Dense tasks target indoor scenes (NYUv2-style, 13 classes). I2I tasks verified in source: hed, depth, colorize, anime, ghibli, watercolor. Dense tasks verified in source: seg, depth, normal.\nAdapter exercised end-to-end (t2i + i2i + dense paths); governance tested with fixtures."
     }
   ]
 }

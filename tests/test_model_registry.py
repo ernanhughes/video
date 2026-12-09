@@ -94,9 +94,11 @@ def test_qualified_status_requires_adapter_and_evidence() -> None:
         _entry(qualification="adapter_integrated",
                evidence_refs=["bench run 1"])
     with pytest.raises(Exception, match="requires at least one evidence"):
-        _entry(qualification="owner_demonstrated", adapter="fixture-adapter")
+        _entry(qualification="owner_demonstrated", adapter="fixture_adapter")
+    with pytest.raises(Exception, match="valid module name"):
+        _entry(adapter="not-a-module")
     ok_entry = _entry(qualification="owner_demonstrated",
-                      adapter="fixture-adapter",
+                      adapter="fixture_adapter",
                       evidence_refs=["owner smoke test 2026-12-09"])
     assert ok_entry.qualification == QualificationStatus.OWNER_DEMONSTRATED
 
@@ -115,7 +117,7 @@ def test_registry_get_unknown_names_registered() -> None:
 
 def test_upsert_never_downgrades_qualification(tmp_path: Path) -> None:
     registry = ModelRegistry(models=[
-        _entry(qualification="owner_demonstrated", adapter="fixture-adapter",
+        _entry(qualification="owner_demonstrated", adapter="fixture_adapter",
                evidence_refs=["smoke test"])
     ])
     draft = _entry(availability="installed")  # fresh discovery draft
@@ -138,7 +140,7 @@ def test_persistence_round_trip_and_stable_serialization(tmp_path: Path) -> None
     assert path.read_bytes() == first  # stable: identical bytes on rewrite
     reloaded = load_registry(path)
     assert [model.id for model in reloaded.models] == ["a-model", "b-model"]
-    assert reloaded.schema_version == "0.1"
+    assert reloaded.schema_version == "0.2"
 
 
 def test_load_missing_registry_points_to_discover(tmp_path: Path) -> None:
@@ -192,6 +194,7 @@ def _seed_registry(tmp_path: Path) -> Path:
     path = tmp_path / "models.json"
     install = tmp_path / "install"
     install.mkdir()
+    (install / "weights.bin").write_text("fixture", encoding="utf-8")
     save_registry(ModelRegistry(models=[ModelEntry(
         id="ready-model",
         name="Ready Model",
@@ -199,22 +202,57 @@ def _seed_registry(tmp_path: Path) -> Path:
         installation=str(install),
         execution=ExecutionEnvironment(python=str(install / "python.exe")),
         capabilities=[KnownCapability.IMAGE_TEXT_TO_IMAGE],
-        checkpoint=CheckpointRef(files=[]),
+        checkpoint=CheckpointRef(files=["weights.bin"]),
         availability=AvailabilityStatus.INSTALLED,
     )]), path)
     return path
 
 
-def test_cli_check_ready_and_json(tmp_path: Path) -> None:
+def _install_fake_adapter(monkeypatch: pytest.MonkeyPatch, name: str = "fake_adapter") -> None:
+    import sys
+    import types
+
+    module = types.ModuleType(f"video_models.{name}")
+    module.ADAPTER_VERSION = "0.test"
+    monkeypatch.setitem(sys.modules, f"video_models.{name}", module)
+
+
+def test_cli_check_ready_requires_all_dimensions(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     path = _seed_registry(tmp_path)
     (tmp_path / "install" / "python.exe").write_text("fixture", encoding="utf-8")
+    _install_fake_adapter(monkeypatch)
     result = runner.invoke(models_app, ["check", "ready-model", "--registry", str(path)])
-    assert result.exit_code == 0, result.output
-    assert "READY" in result.output
+    assert result.exit_code == 2, result.output  # no adapter declared -> not inference-ready
+    assert "NOT READY FOR INFERENCE" in result.output
+    assert "adapter" in result.output
     result = runner.invoke(
         models_app, ["check", "ready-model", "--registry", str(path), "--json"])
+    assert result.exit_code == 2, result.output
+    payload = json.loads(result.output)
+    assert payload["inference_ready"] is False
+    assert set(payload["dimensions"]) == {
+        "installation", "checkpoint", "adapter", "inference",
+        "authorization", "qualification", "production",
+    }
+
+
+def test_cli_check_exit_zero_needs_executable_adapter(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    path = tmp_path / "models.json"
+    install = tmp_path / "install"
+    install.mkdir()
+    (install / "weights.bin").write_text("fixture", encoding="utf-8")
+    save_registry(ModelRegistry(models=[_entry(
+        installation=str(install),
+        adapter="fake_adapter",
+        adapter_version="0.test",
+        checkpoint=CheckpointRef(files=["weights.bin"]),
+    )]), path)
+    _install_fake_adapter(monkeypatch)
+    result = runner.invoke(models_app, ["check", "fixture-model", "--registry", str(path)])
     assert result.exit_code == 0, result.output
-    assert json.loads(result.output) == {"id": "ready-model", "ready": True, "reasons": []}
+    assert "READY FOR INFERENCE" in result.output
 
 
 def test_cli_check_missing_installation_is_not_ready(tmp_path: Path) -> None:
@@ -223,7 +261,7 @@ def test_cli_check_missing_installation_is_not_ready(tmp_path: Path) -> None:
         installation=str(tmp_path / "gone"))]), path)
     result = runner.invoke(models_app, ["check", "fixture-model", "--registry", str(path)])
     assert result.exit_code == 2
-    assert "NOT READY" in result.output
+    assert "NOT READY FOR INFERENCE" in result.output
     assert "installation not found" in result.output
 
 
@@ -240,7 +278,7 @@ def test_cli_check_missing_checkpoint_and_interpreter(tmp_path: Path) -> None:
         "check", "fixture-model", "--registry", str(path),
         "--hub-root", str(tmp_path / "empty-hub")])
     assert result.exit_code == 2
-    assert "missing checkpoint files" in result.output
+    assert "missing: ['no-such-checkpoint-12345.pt']" in result.output
     assert "missing interpreter dependency" in result.output
 
 
@@ -257,7 +295,7 @@ def test_cli_list_and_capabilities_json(tmp_path: Path) -> None:
     result = runner.invoke(models_app, ["list", "--registry", str(path), "--json"])
     assert result.exit_code == 0, result.output
     payload = json.loads(result.output)
-    assert payload["schema_version"] == "0.1"
+    assert payload["schema_version"] == "0.2"
     assert [m["id"] for m in payload["models"]] == ["ready-model"]
     result = runner.invoke(capabilities_app, ["--json"])
     assert result.exit_code == 0, result.output

@@ -66,11 +66,21 @@ def _read_text(path: Path) -> str | None:
         return None
 
 
-def discover_jeveration(installation: Path = DEFAULT_JEVERATION_ROOT) -> ModelEntry | None:
+def _hub_revisions(hub_root: Path, repo_dir: str) -> list[str]:
+    snapshots = hub_root / repo_dir / "snapshots"
+    if not snapshots.is_dir():
+        return []
+    return sorted(entry.name for entry in snapshots.iterdir() if entry.is_dir())
+
+
+def discover_jeveration(
+    installation: Path = DEFAULT_JEVERATION_ROOT,
+    hub_root: Path = DEFAULT_HF_HUB_ROOT,
+) -> ModelEntry | None:
     """Describe the Jeveration install if present, else None.
 
     Pure path inspection: which shipped scripts exist, whether the private
-    venv interpreter exists, which checkpoint files the install documents.
+    venv interpreter exists, which checkpoint revision the Hub cache holds.
     """
     if not installation.is_dir():
         return None
@@ -99,6 +109,12 @@ def discover_jeveration(installation: Path = DEFAULT_JEVERATION_ROOT) -> ModelEn
         first_line = license_text.strip().splitlines()[0] if license_text.strip() else ""
         license_name = first_line[:120] or "LICENSE present (unparsed)"
         evidence.append("LICENSE file present")
+    revisions = _hub_revisions(hub_root, "models--linlinlinlinsdada--Jeveration")
+    revision = revisions[-1] if revisions else None
+    if revision:
+        evidence.append(f"hub revision: {revision}")
+    else:
+        evidence.append("hub revision: unknown (no cached snapshots)")
     availability = (
         AvailabilityStatus.INSTALLED
         if {"generate.py", "image_to_image.py", "dense_predict.py"}.issubset(set(present))
@@ -111,7 +127,7 @@ def discover_jeveration(installation: Path = DEFAULT_JEVERATION_ROOT) -> ModelEn
         adapter=None,
         checkpoint=CheckpointRef(
             repo="linlinlinlinsdada/Jeveration",
-            revision="48c66dceebe76fbfa588072547d5360f8029ee29",
+            revision=revision,
             files=["jeveration.pt", "decoder512.pt", "source_decoder512.pt"],
         ),
         installation=str(installation),
@@ -130,6 +146,14 @@ def discover_jeveration(installation: Path = DEFAULT_JEVERATION_ROOT) -> ModelEn
             KnownCapability.VISION_DEPTH,
             KnownCapability.VISION_SURFACE_NORMALS,
         ],
+        capability_notes={
+            "vision.segmentation": "Dense models trained for indoor scenes "
+            "(NYUv2-style, 13 classes); non-indoor use is unqualified.",
+            "vision.depth": "Dense models trained for indoor scenes "
+            "(NYUv2-style); non-indoor use is unqualified.",
+            "vision.surface_normals": "Dense models trained for indoor scenes "
+            "(NYUv2-style); non-indoor use is unqualified.",
+        },
         inputs=["text prompt", "edge map + caption", "depth map + caption",
                 "grayscale image", "photo + style task", "photo (dense)"],
         outputs=["512x512 image", "seg/depth/normal maps"],
@@ -189,7 +213,7 @@ def discover_all(
     hub_root: Path = DEFAULT_HF_HUB_ROOT,
 ) -> DiscoveryReport:
     report = DiscoveryReport()
-    jeveration = discover_jeveration(jeveration_root)
+    jeveration = discover_jeveration(jeveration_root, hub_root)
     if jeveration is not None:
         report.entries.append(jeveration)
     else:

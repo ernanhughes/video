@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1",
+  "version": "v0.1",
+  "cases": [
+    {
+      "id": "BENCH-001",
+      "name": "Character portrait",
+      "prompt": "A male science-fiction research engineer in his thirties, short dark hair, wearing a dark blue research uniform with a small silver emblem, neutral expression, simple laboratory background",
+      "required": ["single adult male", "short dark hair", "dark blue uniform", "laboratory background"],
+      "prohibited": ["second person", "outdoor scene", "cartoon proportions"],
+      "composition": "head-and-shoulders portrait, subject centred",
+      "evaluation_rubric": "human review: identity coherence, clothing match, background simplicity"
+    },
+    {
+      "id": "BENCH-002",
+      "name": "Environment",
+      "prompt": "A futuristic artificial intelligence research laboratory containing computer terminals, a large observation window, metallic walls and restrained blue-white lighting",
+      "required": ["computer terminals", "large observation window", "metallic walls", "blue-white lighting"],
+      "prohibited": ["people", "outdoor daylight", "cluttered mess"],
+      "composition": "wide interior establishing view",
+      "evaluation_rubric": "human review: atmosphere, geometry plausibility, lighting mood"
+    },
+    {
+      "id": "BENCH-003",
+      "name": "Multiple-character interaction",
+      "prompt": "Two research engineers in a laboratory, one seated at a computer terminal and one standing beside the terminal, clearly distinct positions and appearances",
+      "required": ["two distinct people", "one seated at a terminal", "one standing beside", "laboratory setting"],
+      "prohibited": ["merged bodies", "identical faces", "missing terminal"],
+      "composition": "medium-wide shot, both figures fully visible",
+      "evaluation_rubric": "human review: figure separation, pose plausibility, spatial relationship"
+    },
+    {
+      "id": "BENCH-004",
+      "name": "Structural scene",
+      "prompt": "A research laboratory corridor containing two doorways and a computer terminal, straight perspective view down the corridor",
+      "required": ["corridor", "two doorways", "computer terminal", "linear perspective"],
+      "prohibited": ["curved impossible geometry", "people"],
+      "composition": "one-point perspective down the corridor",
+      "evaluation_rubric": "human review: perspective coherence, object placement, suitability for edge/depth conditioning"
+    }
+  ]
+}

@@ -345,7 +345,7 @@ dollars}, error?}`. Three providers exist: **`ReplayProvider`** (serves
 recorded fixtures from `<root>/<request_id>.json`, stamps `recorded=True`),
 **`SimulatedProvider`** (labeled synthetic stand-in, `simulated=True`, never
 real media), **`GuardedProvider`** (wraps any real provider: refuses unless
-`allow_inference=True` **and** env `VIDEO_ALLOW_GENERATIVE_INFERENCE=1`, and
+`allow_inference=True` **and** env `VIDEO_ALLOW_GENERATIVE=1`, and
 enforces the wall-clock budget). `tools/anime05/gen_wan.py` etc. are
 *reference CLI scripts only* — no runtime adapter shells out to them.
 

@@ -64,6 +64,13 @@ renders/
 *.mp4
 *.webm
 
+# VH-02 harness execution evidence: per-run dirs (logs, PNG outputs) are
+# machine-local and gitignored; the receipts index is committed.
+runs/*
+!runs/receipts.jsonl
+benchmarks/**/outputs/
+examples/harness/**/assets/*.png
+
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/
 assets-thirdparty/

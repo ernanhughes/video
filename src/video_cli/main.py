@@ -4,6 +4,7 @@ from pathlib import Path
 
 import typer
 
+from video_cli.generate import generate_app, runs_app
 from video_cli.models import capabilities_app, models_app
 from video_runtime.models import VideoProject
 from video_runtime.planning import (
@@ -26,6 +27,8 @@ from video_runtime.validation import validate_project
 app = typer.Typer(no_args_is_help=True, help="Programmable AI-native video tooling")
 app.add_typer(models_app, name="models")
 app.add_typer(capabilities_app, name="capabilities")
+app.add_typer(generate_app, name="generate")
+app.add_typer(runs_app, name="runs")
 
 
 @app.command("new")

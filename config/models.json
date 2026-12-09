@@ -52,53 +52,40 @@
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
             "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
-            "runs/R-20261209T224352-6787ce/receipt.json"
+            "runs/R-20261209T222619-1d6c8f/receipt.json",
+            "runs/R-20261209T222824-5669c6/receipt.json",
+            "runs/R-20261209T222930-a830bc/receipt.json",
+            "runs/R-20261209T223100-46b5ea/receipt.json",
+            "runs/R-20261209T223201-76949d/receipt.json",
+            "runs/R-20261209T223349-bd112f/receipt.json",
+            "runs/R-20261209T223509-220aa9/receipt.json"
           ]
         },
         "image.edge_to_image": {
           "status": "owner_demonstrated",
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
-            "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
-            "runs/R-20261209T224352-6787ce/receipt.json"
+            "runs/R-20261209T223928-ade17b/receipt.json"
           ]
         },
         "image.depth_to_image": {
           "status": "owner_demonstrated",
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
-            "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
-            "runs/R-20261209T224352-6787ce/receipt.json"
+            "runs/R-20261209T224200-b4231e/receipt.json"
           ]
         },
         "image.style_transfer": {
           "status": "owner_demonstrated",
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
-            "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
-            "runs/R-20261209T224352-6787ce/receipt.json"
+            "runs/R-20261209T223719-123095/receipt.json"
           ]
         },
         "vision.segmentation": {
           "status": "owner_demonstrated",
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
-            "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
             "runs/R-20261209T224352-6787ce/receipt.json"
           ]
         },
@@ -106,10 +93,6 @@
           "status": "owner_demonstrated",
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
-            "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
             "runs/R-20261209T224352-6787ce/receipt.json"
           ]
         },
@@ -117,10 +100,6 @@
           "status": "owner_demonstrated",
           "identity_fingerprint": "42c5be73c5bb69724cdb3bf4833998ea",
           "evidence_refs": [
-            "runs/R-20261209T222055-1e1570/receipt.json",
-            "runs/R-20261209T223719-123095/receipt.json",
-            "runs/R-20261209T223928-ade17b/receipt.json",
-            "runs/R-20261209T224200-b4231e/receipt.json",
             "runs/R-20261209T224352-6787ce/receipt.json"
           ]
         }

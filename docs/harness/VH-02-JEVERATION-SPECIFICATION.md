@@ -1,7 +1,6 @@
 # VH-02 — Jeveration integration specification
 
-Status: **specification only**. No adapter code written, no inference
-executed. All interface facts below were read from the installed source
+Status: **historical specification — superseded by `VH-02-RESULTS.md` (ACCEPTED, merge `b01155d`).** Adapter implemented in `src/video_models/`; inference executed with receipts (see RESULTS). This document is preserved as spec history. All interface facts below were read from the installed source
 (`C:/tools/Jeveration`), not from documentation memory.
 
 ## Verified interface surface

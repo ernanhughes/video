@@ -73,13 +73,13 @@ holds machine-local paths by design (per-machine registry).
 
 ## Known limitations / follow-ups for VH-02
 
-1. Checkpoint presence in `check` searches the installation + hub cache by
+1. ~~Checkpoint presence in `check` searches the installation + hub cache by
    filename (`rglob`) — adequate for VH-01, but a manifest of expected
-   blob hashes would be stronger.
-2. `resources` for `jeveration-local` are unmeasured (`measured: false`);
-   genuine VRAM/time measurement is VH-02 work (spec forbids estimating).
-3. `discover --apply` merge rule keeps existing qualification — intended,
+   blob hashes would be stronger.~~ **Resolved in VH-02** via `models verify` with cached digests (`verified_at`, `qualified_identity`).
+2. ~~`resources` for `jeveration-local` are unmeasured (`measured: false`);
+   genuine VRAM/time measurement is VH-02 work (spec forbids estimating).~~ **Resolved in VH-02** — see `VH-02-RESOURCE-PROFILE.md`, `resources.measured=true`, `vram_gb=11.9` (WDDM upper-bound caveat).
+3. ~~`discover --apply` merge rule keeps existing qualification — intended,
    but there is no `video models qualify` command yet; qualification changes
-   are manual JSON edits. Proposed for VH-02 or VH-12.
+   are manual JSON edits. Proposed for VH-02 or VH-12.~~ **Resolved in VH-02** via `models qualify` (identity-bound, stale flag).
 4. Jeveration dense tasks target indoor scenes (NYUv2-style); recorded in
-   the entry notes, not enforced anywhere — adapter design must respect it.
+   the entry notes, not enforced anywhere — adapter design must respect it. **Still open** (notes only, no gate).

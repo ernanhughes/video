@@ -28,7 +28,7 @@ VH-00 and implemented (in part) in VH-01.
 |---|---|---|
 | `video_runtime` | Canonical IR, planning, revision, validation, rendering, generation contracts, evaluators, cinematic sidecar, library | Existing; untouched except CLI wiring for the new groups |
 | `video_harness` | Capability vocabulary, model registry, read-only discovery | **New.** `capabilities.py`, `registry.py`, `discovery.py` only |
-| `video_models` | Isolated external model adapters | Not started; specified for VH-02 (`VH-02-JEVERATION-SPECIFICATION.md`) |
+| `video_models` | Isolated external model adapters | Implemented in VH-02 (`execution.py`, `receipts.py`, `jeveration.py` v0.1); VH-03 additions pending |
 | `video_production` | Film, scene and shot production; `FilmProduction` bundle | Not started (VH-08–VH-11) |
 | `video_intelligence` | Assessment, diagnosis, candidates, selection, correction, preferences | Promoted concepts only; runtime code not started (VH-12–VH-13) |
 | `video_learning` | Corpus, distillation, benchmarks, consolidation | Research track only (VH-14–VH-15) |

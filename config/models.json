@@ -1,0 +1,76 @@
+{
+  "schema_version": "0.1",
+  "models": [
+    {
+      "schema_version": "0.1",
+      "id": "jeveration-local",
+      "name": "Jeveration (local install)",
+      "family": "jeveration",
+      "adapter": null,
+      "checkpoint": {
+        "repo": "linlinlinlinsdada/Jeveration",
+        "revision": "48c66dceebe76fbfa588072547d5360f8029ee29",
+        "files": [
+          "jeveration.pt",
+          "decoder512.pt",
+          "source_decoder512.pt"
+        ]
+      },
+      "installation": "C:\\tools\\Jeveration",
+      "execution": {
+        "mode": "isolated_process",
+        "device": "cuda",
+        "exclusive_gpu": null,
+        "python": "C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe"
+      },
+      "capabilities": [
+        "image.text_to_image",
+        "image.edge_to_image",
+        "image.depth_to_image",
+        "image.colorize",
+        "image.style_transfer",
+        "vision.segmentation",
+        "vision.depth",
+        "vision.surface_normals"
+      ],
+      "inputs": [
+        "text prompt",
+        "edge map + caption",
+        "depth map + caption",
+        "grayscale image",
+        "photo + style task",
+        "photo (dense)"
+      ],
+      "outputs": [
+        "512x512 image",
+        "seg/depth/normal maps"
+      ],
+      "supported_dimensions": [
+        [
+          512,
+          512
+        ]
+      ],
+      "resources": {
+        "vram_gb": null,
+        "ram_gb": null,
+        "measured": false,
+        "notes": "No genuine VRAM/time measurement yet; do not infer from model size."
+      },
+      "license": {
+        "name": "Apache License",
+        "url": null,
+        "notes": "Verify before any redistribution."
+      },
+      "availability": "installed",
+      "qualification": "unqualified",
+      "evidence_refs": [
+        "installation dir: C:\\tools\\Jeveration",
+        "shipped scripts present: ['app.py', 'dense_predict.py', 'generate.py', 'image_to_image.py']",
+        "private venv interpreter: C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe (present)",
+        "LICENSE file present"
+      ],
+      "notes": "Owner smoke-tested image generation outside the harness. Dense tasks target indoor scenes (NYUv2-style, 13 classes). I2I tasks verified in source: hed, depth, colorize, anime, ghibli, watercolor. Dense tasks verified in source: seg, depth, normal."
+    }
+  ]
+}

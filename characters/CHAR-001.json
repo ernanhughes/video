@@ -1,0 +1,50 @@
+{
+  "id": "CHAR-001",
+  "version": "1.0",
+  "narrative": {
+    "source": "BENCH-001",
+    "description": "Male science-fiction research engineer in his thirties, short dark hair, dark blue research uniform with small silver emblem, neutral expression",
+    "role": ""
+  },
+  "appearances": [
+    {
+      "version": "1.0",
+      "constraints": {
+        "required_0": "single adult male",
+        "required_1": "short dark hair",
+        "required_2": "dark blue uniform",
+        "required_3": "laboratory background"
+      },
+      "references": [
+        {
+          "role": "primary-portrait",
+          "path": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+          "digest": "cb3ddbbeca2ea91c5840bf4016d45d7c87062f4aa0beaadca38a61fda0630833",
+          "run_id": "R-20261209T233243-b9c41f",
+          "model_id": "jeveration-local",
+          "seed": 21
+        }
+      ],
+      "costume": {},
+      "geometry_ref": null,
+      "rig_ref": null,
+      "motion_refs": [],
+      "voice_ref": null,
+      "expression_refs": []
+    }
+  ],
+  "provenance": {
+    "arena_set": "arena-bench001-v1",
+    "candidate": "c00",
+    "accepted_by": "owner",
+    "accepted_at": "2026-12-09T23:42:05+00:00",
+    "rationale": "Human review: small silver emblem and neutral expression match BENCH-001 best (c03 close second; c02 oversized emblem; c01 red emblem). Machine advisory tied 0.43 with no defect signal — selection by finer visual judgment the observer vocabulary cannot express.",
+    "generation": "{'run_id': 'R-20261209T233243-b9c41f', 'model_id': 'jeveration-local', 'seed': 21, 'checkpoint': 'linlinlinlinsdada/Jeveration@48c66dceebe76fbfa588072547d5360f8029ee29'}"
+  },
+  "qualification": {
+    "status": "unqualified",
+    "evidence_refs": [],
+    "note": "Human-accepted depiction; not identity-qualified."
+  },
+  "created_at": "2026-12-09T23:53:51+00:00"
+}

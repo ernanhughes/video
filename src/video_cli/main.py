@@ -5,6 +5,8 @@ from pathlib import Path
 import typer
 
 from video_cli.candidates import candidates_app
+from video_cli.characters import characters_app
+from video_cli.continuity import continuity_app
 from video_cli.evaluate import evaluate_app
 from video_cli.generate import generate_app, runs_app
 from video_cli.models import capabilities_app, models_app
@@ -33,6 +35,8 @@ app.add_typer(generate_app, name="generate")
 app.add_typer(runs_app, name="runs")
 app.add_typer(evaluate_app, name="evaluate")
 app.add_typer(candidates_app, name="candidates")
+app.add_typer(characters_app, name="characters")
+app.add_typer(continuity_app, name="continuity")
 
 
 @app.command("new")

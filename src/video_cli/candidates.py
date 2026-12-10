@@ -168,6 +168,8 @@ def candidates_observe(
     model: Annotated[str, typer.Option("--model")] = "qwen-vl-local",
     authorize: Annotated[bool, typer.Option("--authorize")] = False,
     max_wall_s: Annotated[float, typer.Option("--max-wall-s")] = 1800.0,
+    with_identity: Annotated[bool, typer.Option("--with-identity", help="Attach CLIP + face-geometry specialist evidence.")] = False,
+    character: Annotated[str | None, typer.Option("--character")] = None,
     registry: Annotated[str | None, typer.Option("--registry")] = None,
     runs_root: Annotated[str | None, typer.Option("--runs-root")] = None,
     arena_root: Annotated[str | None, typer.Option("--arena-root")] = None,
@@ -187,6 +189,8 @@ def candidates_observe(
     pending = [c for c in candidate_set.candidates if c.id not in candidate_set.assessments]
     if not pending:
         typer.echo(f"set {target}: all {len(candidate_set.candidates)} candidates already assessed")
+        if with_identity:
+            _attach_identity_evidence(candidate_set, store, character, runs_root)
         return
     for candidate in pending:
         result = adapter.observe(candidate.artifact_path, allow_inference=True,
@@ -208,6 +212,79 @@ def candidates_observe(
         store.save(candidate_set)
         typer.echo(f"{candidate.id}: observed, pass_rate={alignment.pass_rate}")
     typer.echo(f"set {target}: {len(pending)} candidates assessed")
+    if with_identity:
+        _attach_identity_evidence(candidate_set, store, character, runs_root)
+
+
+def _attach_identity_evidence(candidate_set, store, character: str | None,
+                               runs_root: str | None) -> None:
+    """Run CLIP batch + Haar counts over assessed candidates vs a character
+    reference and store per-candidate identity dicts. Advisory measurements,
+    never verdicts by themselves (see video_harness.identity rules)."""
+    import json
+    import subprocess
+    import sys
+
+    from video_harness.characters import CharacterStore
+
+    if not character:
+        typer.echo("error: --with-identity needs --character CHAR-ID")
+        raise typer.Exit(code=1)
+    try:
+        record = CharacterStore(_repo_root() / "characters").load(character)
+    except Exception as exc:
+        typer.echo(str(exc))
+        raise typer.Exit(code=1) from exc
+    refs = record.appearances[0].references if record.appearances else []
+    if not refs:
+        typer.echo(f"error: {character} has no reference assets")
+        raise typer.Exit(code=1)
+    reference = refs[0].path
+    artifacts = [c.artifact_path for c in candidate_set.candidates
+                 if c.id in candidate_set.assessments]
+    if not artifacts:
+        typer.echo("no assessed candidates to measure")
+        return
+    out_dir = _repo_root() / "build" / "vh04" / "ident-cli"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    clip_out = out_dir / f"{candidate_set.id}-clip.json"
+    snap = ("C:/huggingface_models/hub/models--timm--vit_large_patch14_clip_336.openai"
+            "/snapshots/81e38efc4637de5023b10e75a7f9bd1c6fa6b010/open_clip_model.safetensors")
+    completed = subprocess.run(
+        [r"C:\tools\Jeveration\.venv\Scripts\python.exe",
+         str(_repo_root() / "tools" / "vh03" / "clip_similarity.py"),
+         "--model", snap, "--reference", reference,
+         "--candidates", *artifacts, "--out", str(clip_out)],
+        capture_output=True, text=True, check=False)
+    if completed.returncode != 0:
+        typer.echo(f"error: CLIP batch failed: {(completed.stderr or '')[-500:]}")
+        raise typer.Exit(code=2)
+    cosines = {entry["candidate"]: entry["cosine"]
+               for entry in json.loads(clip_out.read_text(encoding="utf-8"))["similarities"]}
+    haar_out = out_dir / f"{candidate_set.id}-haar.json"
+    completed = subprocess.run(
+        [sys.executable, str(_repo_root() / "tools" / "vh03" / "mp_signals.py"),
+         "--images", *artifacts, "--out", str(haar_out)],
+        capture_output=True, text=True, check=False)
+    counts = {}
+    if completed.returncode == 0:
+        try:
+            counts = {entry["image"]: entry.get("face_count")
+                      for entry in json.loads(haar_out.read_text(encoding="utf-8"))["images"]}
+        except (OSError, ValueError, KeyError):
+            counts = {}
+    for candidate in candidate_set.candidates:
+        assessment = candidate_set.assessments.get(candidate.id)
+        if assessment is None:
+            continue
+        assessment.identity = {
+            "reference": reference,
+            "clip_cosine": cosines.get(candidate.artifact_path),
+            "haar_face_count": counts.get(candidate.artifact_path),
+            "method": "open_clip ViT-L/14-336 cosine + opencv-haar+nms count",
+        }
+    store.save(candidate_set)
+    typer.echo(f"identity evidence attached for {len(cosines)} candidates")
 
 
 @candidates_app.command("compare")
@@ -232,8 +309,13 @@ def candidates_compare(
         return
     typer.echo(f"advisory ranking for {target}:")
     for position, entry in enumerate(ranking, start=1):
+        assessment = candidate_set.assessments.get(entry.candidate_id)
+        ident = ""
+        if assessment is not None and assessment.identity:
+            ident = (f" clip={assessment.identity.get('clip_cosine')} "
+                     f"faces={assessment.identity.get('haar_face_count')}")
         typer.echo(f"  {position}. {entry.candidate_id} "
-                   f"(score={entry.score}: {entry.basis})")
+                   f"(score={entry.score}: {entry.basis}){ident}")
 
 
 @candidates_app.command("estimate")

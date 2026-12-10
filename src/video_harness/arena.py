@@ -43,6 +43,7 @@ class AssessmentRecord(BaseModel):
     verdicts: list[dict] = Field(default_factory=list)
     pass_rate: float | None = None
     evaluation_run: str = ""
+    identity: dict = Field(default_factory=dict)
 
 
 class RankingEntry(BaseModel):

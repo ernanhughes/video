@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.3",
+  "title": "VH-04 character continuity — CHAR-001 across three shots",
+  "canvas": {"width": 1280, "height": 720, "fps": 30.0},
+  "scenes": [
+    {
+      "id": "portrait",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "portrait-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/c00-portrait.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.0, "to_value": 1.06,
+             "start": 0.0, "duration": 4.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "portrait-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "CHAR-001 — REFERENCE PORTRAIT",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 50, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "fade", "duration": 0.5},
+      "metadata": {
+        "purpose": "Reference depiction (accepted candidate c00).",
+        "character_refs": ["CHAR-001@1.0:primary-portrait"]
+      }
+    },
+    {
+      "id": "terminal",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "terminal-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/r3-terminal.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.06, "to_value": 1.0,
+             "start": 0.0, "duration": 4.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "terminal-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "SAME ENGINEER — AT THE TERMINAL",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 50, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "fade", "duration": 0.5},
+      "metadata": {
+        "purpose": "Same intended character, seated interaction (regen R3).",
+        "character_refs": ["CHAR-001@1.0"]
+      }
+    },
+    {
+      "id": "corridor",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "corridor-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/r4-corridor.png",
+          "fit": "cover",
+          "properties": {},
+          "animations": [
+            {"property": "scale", "from_value": 1.0, "to_value": 1.06,
+             "start": 0.0, "duration": 4.0, "easing": "linear"}
+          ]
+        },
+        {
+          "id": "corridor-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "SAME ENGINEER — CORRIDOR",
+          "properties": {"x": 640, "y": 620, "align": "center", "font_size": 50, "color": "white"},
+          "animations": [
+            {"property": "y", "from_value": 700.0, "to_value": 620.0,
+             "start": 0.0, "duration": 0.8, "easing": "linear"}
+          ]
+        }
+      ],
+      "transition_out": {"kind": "cut", "duration": 0.0},
+      "metadata": {
+        "purpose": "Same intended character, corridor framing (regen R4).",
+        "character_refs": ["CHAR-001@1.0"]
+      }
+    }
+  ],
+  "metadata": {
+    "intent": "VH-04 WP-K: one intended character across three shots",
+    "character": "CHAR-001 v1.0",
+    "identity_note": "Reference continuity is asserted by shared ID; visual identity measured separately (see VH-04-IDENTITY-QUALIFICATION.md). Emblem drift visible across regens."
+  }
+}

@@ -51,15 +51,26 @@ class ObservationResult(BaseModel):
 
 class RequirementVerdict(BaseModel):
     requirement: str
-    kind: str  # "required" | "prohibited"
+    kind: str  # "required" | "prohibited" | "count"
     verdict: str  # PASS | FAIL | UNCERTAIN
     detail: str = ""
+    predicate: str = ""          # typed predicate name, e.g. "subject_present"
+    operator: str = ""           # contains | equals | absent | count_equals
+    expected: str | int | float | None = None  # expected value
+    observed: str | int | float | None = None  # observed value, when determinable
+    evidence_source: str = "vision_observation"
+    certainty: str = "confirmed"  # confirmed | uncertain | contradicted
 
 
 class AlignmentResult(BaseModel):
     observation_id: str = ""
     verdicts: list[RequirementVerdict] = Field(default_factory=list)
-    pass_rate: float | None = None
+    pass_rate: float | None = None      # decided PASS / decided (UNCERTAIN excluded)
+    coverage: float = 0.0               # decided / total requirements
+    satisfaction: float = 0.0           # PASS / total requirements
+    contradictions: int = 0             # FAIL count
+    unknowns: int = 0                   # UNCERTAIN count
+    recommendable: bool = False         # full coverage, no contradictions
 
 
 def _norm(text: str) -> str:
@@ -236,62 +247,153 @@ class QwenVLAdapter:
         return cropped
 
     @staticmethod
+    def _is_abstained(observation: Observation) -> bool:
+        """The observation declined to describe the scene on a dimension."""
+        if observation.uncertainties:
+            return True
+        return (not observation.subjects and not observation.objects
+                and not observation.setting and not observation.properties
+                and observation.character_count is None)
+
+    @staticmethod
+    def _match(haystacks: list[str], needle: str) -> bool:
+        return any(needle in hay for hay in haystacks)
+
+    _SCENE_TERMS = frozenset(
+        {"outdoor", "indoor", "scene", "background", "setting",
+         "laboratory", "interior", "exterior"})
+
+    @staticmethod
+    def _scene_absence_confirmed(item: str, observation: Observation) -> bool:
+        """Confirmed absence for a prohibited item: it concerns the scene and
+        the observation actually describes the setting, so we know the scene
+        is something else."""
+        terms = set(_norm(item).split())
+        if not (terms & QwenVLAdapter._SCENE_TERMS):
+            return False
+        return bool(observation.setting)
+
+    @staticmethod
+    def _verdict(requirement: str, kind: str, verdict: str, detail: str,
+                 *, predicate: str = "", operator: str = "",
+                 expected=None, observed=None,
+                 certainty: str = "confirmed") -> RequirementVerdict:
+        return RequirementVerdict(
+            requirement=requirement, kind=kind, verdict=verdict, detail=detail,
+            predicate=predicate, operator=operator, expected=expected,
+            observed=observed, evidence_source="vision_observation",
+            certainty=certainty)
+
+    @staticmethod
     def align(observation: Observation, *, required: list[str],
               prohibited: list[str], expected_count: int | None = None,
               observation_id: str = "") -> AlignmentResult:
         """Deterministic comparison of a blind observation against a spec.
 
-        Matching is normalized substring over the observed vocabulary. A
-        requirement the observation explicitly abstained on is UNCERTAIN,
-        never failed by default and never passed by generosity.
+        Each requirement/prohibited item is evaluated as a typed visual
+        predicate against the observation vocabulary. The evaluator
+        distinguishes confirmed presence (PASS), confirmed absence /
+        contradiction (FAIL), and insufficient evidence (UNCERTAIN).
+
+        Key rules:
+        - A required item not found -> FAIL only when the observation
+          actually looked and came up empty; if the observation abstained,
+          the result is UNCERTAIN, never FAIL.
+        - A prohibited item not found -> PASS only when the observation
+          positively covers that dimension; if the observation abstained,
+          the result is UNCERTAIN, never PASS by generosity.
+        - UNCERTAIN requirements are excluded from the pass-rate denominator
+          and reported separately as unknowns.
+
+        A candidate is recommendable only when every requirement is decided
+        (full coverage) and there are no contradictions — a high score on a
+        small evaluated subset is not enough.
         """
         haystacks = [_norm(" ".join(observation.subjects)),
                      _norm(" ".join(observation.objects)),
                      _norm(observation.setting or ""),
                      _norm(" ".join(f"{k} {v}" for k, v in observation.properties.items())),
                      _norm(" ".join(f"{k} {v}" for k, v in observation.positions.items()))]
-        abstained = not observation.subjects and not observation.objects
+        abstained = QwenVLAdapter._is_abstained(observation)
         verdicts: list[RequirementVerdict] = []
+
         for item in required:
             needle = _norm(item)
-            if any(needle in hay for hay in haystacks):
-                verdicts.append(RequirementVerdict(
-                    requirement=item, kind="required", verdict="PASS",
-                    detail="phrase present in observation"))
-            elif abstained or observation.character_count is None and "person" in needle:
-                verdicts.append(RequirementVerdict(
-                    requirement=item, kind="required", verdict="UNCERTAIN",
-                    detail="observation abstained on this dimension"))
+            if QwenVLAdapter._match(haystacks, needle):
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "required", "PASS", "phrase present in observation",
+                    predicate="subject_present", operator="contains",
+                    expected=item, observed=item, certainty="confirmed"))
+            elif abstained:
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "required", "UNCERTAIN",
+                    "observation abstained on this dimension",
+                    predicate="subject_present", operator="contains",
+                    expected=item, observed=None, certainty="uncertain"))
             else:
-                verdicts.append(RequirementVerdict(
-                    requirement=item, kind="required", verdict="FAIL",
-                    detail="not observed"))
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "required", "FAIL", "not observed",
+                    predicate="subject_present", operator="contains",
+                    expected=item, observed=None, certainty="contradicted"))
+
         for item in prohibited:
             needle = _norm(item)
-            if any(needle in hay for hay in haystacks):
-                verdicts.append(RequirementVerdict(
-                    requirement=item, kind="prohibited", verdict="FAIL",
-                    detail="prohibited element observed"))
+            if QwenVLAdapter._match(haystacks, needle):
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "prohibited", "FAIL", "prohibited element observed",
+                    predicate="element_absent", operator="absent",
+                    expected=item, observed=item, certainty="contradicted"))
+            elif abstained:
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "prohibited", "UNCERTAIN",
+                    "insufficient evidence to confirm absence",
+                    predicate="element_absent", operator="absent",
+                    expected=item, observed=None, certainty="uncertain"))
+            elif QwenVLAdapter._scene_absence_confirmed(item, observation):
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "prohibited", "PASS", "prohibited element not observed",
+                    predicate="element_absent", operator="absent",
+                    expected=item, observed="absent", certainty="confirmed"))
             else:
-                verdicts.append(RequirementVerdict(
-                    requirement=item, kind="prohibited", verdict="PASS",
-                    detail="not observed"))
+                verdicts.append(QwenVLAdapter._verdict(
+                    item, "prohibited", "UNCERTAIN",
+                    "absence not confirmed for this dimension",
+                    predicate="element_absent", operator="absent",
+                    expected=item, observed=None, certainty="uncertain"))
+
         if expected_count is not None:
             if observation.character_count is None:
-                verdicts.append(RequirementVerdict(
-                    requirement=f"count=={expected_count}", kind="required",
-                    verdict="UNCERTAIN", detail="model abstained on count"))
+                verdicts.append(QwenVLAdapter._verdict(
+                    f"count=={expected_count}", "count", "UNCERTAIN",
+                    "model abstained on count",
+                    predicate="character_count", operator="count_equals",
+                    expected=expected_count, observed=None, certainty="uncertain"))
             elif observation.character_count == expected_count:
-                verdicts.append(RequirementVerdict(
-                    requirement=f"count=={expected_count}", kind="required",
-                    verdict="PASS", detail="count matches"))
+                verdicts.append(QwenVLAdapter._verdict(
+                    f"count=={expected_count}", "count", "PASS", "count matches",
+                    predicate="character_count", operator="count_equals",
+                    expected=expected_count,
+                    observed=observation.character_count, certainty="confirmed"))
             else:
-                verdicts.append(RequirementVerdict(
-                    requirement=f"count=={expected_count}", kind="required",
-                    verdict="FAIL",
-                    detail=f"observed {observation.character_count}"))
+                verdicts.append(QwenVLAdapter._verdict(
+                    f"count=={expected_count}", "count", "FAIL",
+                    f"observed {observation.character_count}",
+                    predicate="character_count", operator="count_equals",
+                    expected=expected_count,
+                    observed=observation.character_count, certainty="contradicted"))
+
         decided = [v for v in verdicts if v.verdict in ("PASS", "FAIL")]
-        rate = (sum(1 for v in decided if v.verdict == "PASS") / len(decided)
-                if decided else None)
-        return AlignmentResult(observation_id=observation_id,
-                               verdicts=verdicts, pass_rate=rate)
+        passes = [v for v in decided if v.verdict == "PASS"]
+        total = len(verdicts)
+        pass_rate = (len(passes) / len(decided) if decided else None)
+        coverage = (len(decided) / total if total else 0.0)
+        satisfaction = (len(passes) / total if total else 0.0)
+        contradictions = sum(1 for v in verdicts if v.verdict == "FAIL")
+        unknowns = sum(1 for v in verdicts if v.verdict == "UNCERTAIN")
+        recommendable = (coverage == 1.0 and contradictions == 0 and total > 0)
+
+        return AlignmentResult(observation_id=observation_id, verdicts=verdicts,
+                               pass_rate=pass_rate, coverage=coverage,
+                               satisfaction=satisfaction,
+                               contradictions=contradictions, unknowns=unknowns,
+                               recommendable=recommendable)

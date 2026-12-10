@@ -77,3 +77,70 @@ def test_propose_needs_authorization(tmp_path: Path) -> None:
                                             "--arena-root", str(tmp_path)])
     assert result.exit_code == 2
     assert "--authorize" in result.output
+
+
+# --- VH-08R closure #5: reuse is bound to execution configuration ---
+
+def _reuse_fixture(tmp_path: Path):
+    from video_cli.candidates import _candidate_reusable
+    from video_models.receipts import sha256_file
+    from video_runtime.providers import GenerationRequest, ResourceBudget
+
+    artifact = tmp_path / "artifact.png"
+    artifact.write_bytes(b"\x89PNG fixture bytes")
+    request = GenerationRequest(
+        id="cand-abc", kind="image", prompt="a portrait",
+        seed=7, conditioning={"jeveration_task": "text_to_image"},
+        budget=ResourceBudget(max_wall_s=60))
+    record = CandidateRecord(
+        id="c00", generator="jeveration-local",
+        request_fingerprint=request.fingerprint, seed=7,
+        prompt=request.prompt, artifact_path=str(artifact),
+        artifact_digest=sha256_file(artifact), technical_valid=True)
+    return _candidate_reusable, request, record, artifact
+
+
+def test_reuse_true_when_full_configuration_matches(tmp_path: Path) -> None:
+    reusable, request, record, _ = _reuse_fixture(tmp_path)
+    assert reusable(record, "jeveration-local", request, {}) is True
+
+
+def test_reuse_false_when_model_differs(tmp_path: Path) -> None:
+    reusable, request, record, _ = _reuse_fixture(tmp_path)
+    assert reusable(record, "some-other-model", request, {}) is False
+
+
+def test_reuse_false_when_request_fingerprint_differs(tmp_path: Path) -> None:
+    from video_runtime.providers import GenerationRequest, ResourceBudget
+
+    reusable, _request, record, _ = _reuse_fixture(tmp_path)
+    different = GenerationRequest(
+        id="cand-abc", kind="image", prompt="a different portrait",
+        seed=7, conditioning={"jeveration_task": "text_to_image"},
+        budget=ResourceBudget(max_wall_s=60))
+    assert different.fingerprint != record.request_fingerprint
+    assert reusable(record, "jeveration-local", different, {}) is False
+
+
+def test_reuse_false_when_seed_or_conditioning_differs(tmp_path: Path) -> None:
+    from video_runtime.providers import GenerationRequest, ResourceBudget
+
+    reusable, _request, record, _ = _reuse_fixture(tmp_path)
+    other_seed = GenerationRequest(
+        id="cand-abc", kind="image", prompt="a portrait", seed=8,
+        conditioning={"jeveration_task": "text_to_image"},
+        budget=ResourceBudget(max_wall_s=60))
+    assert reusable(record, "jeveration-local", other_seed, {}) is False
+    other_cond = GenerationRequest(
+        id="cand-abc", kind="image", prompt="a portrait", seed=7,
+        conditioning={"jeveration_task": "hed"},
+        budget=ResourceBudget(max_wall_s=60))
+    assert reusable(record, "jeveration-local", other_cond, {}) is False
+
+
+def test_reuse_false_when_artifact_missing_or_altered(tmp_path: Path) -> None:
+    reusable, request, record, artifact = _reuse_fixture(tmp_path)
+    artifact.write_bytes(b"tampered bytes")
+    assert reusable(record, "jeveration-local", request, {}) is False
+    artifact.unlink()
+    assert reusable(record, "jeveration-local", request, {}) is False

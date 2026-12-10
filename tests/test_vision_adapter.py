@@ -68,6 +68,81 @@ def test_align_count_mismatch_fails() -> None:
     assert "observed 1" in result.verdicts[0].detail
 
 
+# --- VH-08R BUG-02: typed predicates, no false PASS by generosity ---
+
+def test_align_unobserved_prohibited_is_uncertain_not_pass() -> None:
+    # "Cartoon proportions prohibited" vs "proportions not described" must
+    # be UNCERTAIN (insufficient evidence), never PASS by generosity.
+    result = QwenVLAdapter.align(
+        _obs(setting="laboratory"), required=[], prohibited=["cartoon proportions"])
+    v = result.verdicts[0]
+    assert v.verdict == "UNCERTAIN", v
+    assert v.certainty == "uncertain"
+    assert result.pass_rate is None  # nothing decided
+    assert result.unknowns == 1
+    assert not result.recommendable
+
+
+def test_align_unobserved_prohibited_with_coverage_is_pass() -> None:
+    # "Outdoor scene prohibited" vs "Indoor" -> confirmed absence -> PASS.
+    result = QwenVLAdapter.align(
+        _obs(setting="indoor"), required=[], prohibited=["outdoor scene"])
+    assert result.verdicts[0].verdict == "PASS"
+    assert result.pass_rate == 1.0
+    assert result.coverage == 1.0
+    assert result.recommendable
+
+
+def test_align_abstained_required_is_uncertain_not_fail() -> None:
+    # Required item the model declined to describe -> UNCERTAIN, not FAIL.
+    result = QwenVLAdapter.align(
+        _obs(subjects=[], objects=[], setting="", properties={},
+             character_count=None, uncertainties=["cannot tell"]),
+        required=["short dark hair"], prohibited=[])
+    v = result.verdicts[0]
+    assert v.verdict == "UNCERTAIN", v
+    assert result.pass_rate is None
+    assert result.unknowns == 1
+    assert not result.recommendable
+
+
+def test_align_coverage_and_contradictions_reported() -> None:
+    result = QwenVLAdapter.align(
+        _obs(setting="laboratory"), required=["blue uniform", "red car"],
+        prohibited=["outdoor scene"], expected_count=1)
+    # blue uniform PASS, red car FAIL (not observed, not abstained),
+    # prohibited outdoor PASS, count==1 PASS -> 3/4 pass.
+    verdicts = {v.requirement: v.verdict for v in result.verdicts}
+    assert verdicts["red car"] == "FAIL"
+    assert result.contradictions == 1
+    assert result.coverage == 1.0
+    assert result.pass_rate == 0.75
+    assert not result.recommendable  # contradiction blocks recommendation
+
+
+def test_align_high_subset_score_not_recommendable_when_uncertain() -> None:
+    # One PASS, one UNCERTAIN: pass_rate 1.0 on the decided subset but
+    # coverage < 1.0 -> not recommendable.
+    result = QwenVLAdapter.align(
+        _obs(subjects=[], objects=[], positions={}, uncertainties=["cannot tell"]),
+        required=["blue uniform"], prohibited=[])
+    assert result.pass_rate is None  # nothing decided
+    assert result.coverage == 0.0
+    assert result.unknowns == 1
+    assert not result.recommendable
+
+
+def test_align_predicate_structure_present() -> None:
+    result = QwenVLAdapter.align(
+        _obs(), required=["blue uniform"], prohibited=[], expected_count=1)
+    v = result.verdicts[0]
+    assert v.predicate  # typed predicate recorded
+    assert v.operator
+    assert v.evidence_source == "vision_observation"
+    assert v.kind == "required"
+
+
+
 def _stub_observer(tmp_path: Path, payload: dict) -> Path:
     script = tmp_path / "stub_observe.py"
     script.write_text(

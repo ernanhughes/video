@@ -18,6 +18,7 @@ Guarantees:
 
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import subprocess
@@ -29,6 +30,11 @@ from pathlib import Path
 
 DEFAULT_COOLDOWN_S = 60.0
 GPU_SAMPLE_INTERVAL_S = 1.0
+
+#: Name of the atomic completion marker written last by publish_outputs.
+#: Consumers must treat an output set as incomplete unless this marker
+#: exists (see publication_complete).
+PUBLISH_COMPLETE_MARKER = ".publish.complete"
 
 
 class ExecutionError(RuntimeError):
@@ -326,23 +332,93 @@ def run_isolated(
 
 
 def publish_outputs(staging: Path, outputs_dir: Path, expected: list[str]) -> list[Path]:
-    """Atomically move expected files from staging into outputs_dir.
+    """Publish expected files from staging into outputs_dir, all-or-nothing.
 
-    Every expected file must exist and be non-empty, or nothing is
-    published and ExecutionError is raised. Returned paths are contained
-    in outputs_dir by construction.
+    Every expected file must exist and be non-empty, and every destination
+    must be contained in outputs_dir, before anything is moved. Files are
+    then moved into place; if any move fails, already-moved files are rolled
+    back to staging and ExecutionError is raised. Finally an atomic
+    completion marker (`.publish.complete`) is written — consumers must
+    treat an output set as incomplete unless this marker exists (see
+    `publication_complete`).
     """
     outputs_dir.mkdir(parents=True, exist_ok=True)
+    staging = Path(staging)
+
+    # Phase 1: validate everything before publishing anything. No state
+    # changes happen here, so a validation failure leaves outputs_dir
+    # untouched.
+    sources: list[Path] = []
+    destinations: list[Path] = []
     for name in expected:
-        candidate = staging / name
-        if not candidate.is_file() or candidate.stat().st_size == 0:
+        source = staging / name
+        if not source.is_file() or source.stat().st_size == 0:
             raise ExecutionError(
                 f"expected output missing or empty, refusing to publish: {name}")
-    published = []
-    for name in expected:
         destination = (outputs_dir / name).resolve()
         if outputs_dir.resolve() not in destination.parents:
             raise ExecutionError(f"output escapes run directory: {name}")
-        os.replace(staging / name, destination)
-        published.append(destination)
+        sources.append(source)
+        destinations.append(destination)
+
+    # Phase 2: move files into place, tracking for rollback on failure.
+    published: list[Path] = []
+    try:
+        for source, destination in zip(sources, destinations):
+            os.replace(source, destination)
+            published.append(destination)
+    except OSError as exc:
+        # Roll back anything already moved so a partial publication never
+        # masquerades as a complete one.
+        for destination in published:
+            try:
+                name = destination.name
+                back = staging / name
+                if destination.exists() and not back.exists():
+                    os.replace(destination, back)
+            except OSError:
+                pass
+        raise ExecutionError(
+            f"output publication failed and was rolled back: {exc}") from exc
+
+    # Phase 3: atomic completion marker written last. A consumer that sees
+    # this marker knows every expected file was published.
+    manifest = outputs_dir / PUBLISH_COMPLETE_MARKER
+    payload = {"files": [str(p) for p in published], "count": len(published)}
+    tmp_manifest = outputs_dir / f".publish.complete.{os.getpid()}.tmp"
+    try:
+        tmp_manifest.write_text(
+            json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp_manifest, manifest)
+    except OSError as exc:
+        # Marker write failed: roll back the moved files too.
+        for destination in published:
+            try:
+                name = destination.name
+                back = staging / name
+                if destination.exists() and not back.exists():
+                    os.replace(destination, back)
+            except OSError:
+                pass
+        raise ExecutionError(
+            f"publish completion marker failed and was rolled back: {exc}") from exc
     return published
+
+
+def publication_complete(outputs_dir: Path) -> bool:
+    """True only if a previous publish_outputs run completed all-or-nothing.
+
+    Consumers should only recognize an output set when this returns True.
+    """
+    return (Path(outputs_dir) / PUBLISH_COMPLETE_MARKER).is_file()
+
+
+def publication_manifest(outputs_dir: Path) -> dict | None:
+    """Return the publish manifest if the publication completed, else None."""
+    path = Path(outputs_dir) / PUBLISH_COMPLETE_MARKER
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None

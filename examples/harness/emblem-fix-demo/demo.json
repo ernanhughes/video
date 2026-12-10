@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.3",
+  "title": "VH-05 emblem-fix \u2014 deterministic correction, same timing",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "fixed-portrait",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "fixed-portrait-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/R1-fixed.png",
+          "fit": "contain",
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.06,
+              "start": 0.0,
+              "duration": 4.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "fixed-portrait-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "CORRECTED \u2014 EXACT EMBLEM",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 50,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "y",
+              "from_value": 700.0,
+              "to_value": 620.0,
+              "start": 0.0,
+              "duration": 0.8,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "fade",
+        "duration": 0.5
+      },
+      "metadata": {
+        "purpose": "R1 with deterministic emblem (auto placement, front view).",
+        "emblem_operation": "alpha_composite_feathered_edge",
+        "emblem_record": "build/vh04/corrected/R1.json"
+      }
+    },
+    {
+      "id": "fixed-terminal",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "fixed-terminal-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/R3-fixed.png",
+          "fit": "contain",
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.06,
+              "to_value": 1.0,
+              "start": 0.0,
+              "duration": 4.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "fixed-terminal-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "CORRECTED \u2014 HUMAN PLACEMENT",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 50,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "y",
+              "from_value": 700.0,
+              "to_value": 620.0,
+              "start": 0.0,
+              "duration": 0.8,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "fade",
+        "duration": 0.5
+      },
+      "metadata": {
+        "purpose": "R3 with deterministic emblem (human-specified chest placement).",
+        "emblem_operation": "alpha_composite_feathered_edge",
+        "emblem_record": "build/vh04/corrected/R3-v2.json"
+      }
+    },
+    {
+      "id": "fixed-corridor",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "fixed-corridor-image",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/R4-fixed.png",
+          "fit": "contain",
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.06,
+              "start": 0.0,
+              "duration": 4.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "fixed-corridor-title",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "text": "CORRECTED \u2014 PASTED EDGES VISIBLE",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 50,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "y",
+              "from_value": 700.0,
+              "to_value": 620.0,
+              "start": 0.0,
+              "duration": 0.8,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "purpose": "R4 with deterministic emblem (position OK, integration defect disclosed).",
+        "emblem_operation": "alpha_composite_feathered_edge"
+      }
+    }
+  ],
+  "metadata": {
+    "intent": "VH-05 WP-12: corrected video using the most promising qualified technique, defects disclosed",
+    "character": "CHAR-001 v1.0",
+    "comparison": "build/vh04/vh05-comparison.png"
+  }
+}

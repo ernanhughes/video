@@ -29,6 +29,10 @@ def main() -> int:
     ap.add_argument("--scale", type=float, default=1.0)
     ap.add_argument("--out", required=True)
     ap.add_argument("--record", required=True)
+    ap.add_argument("--blend", default="feather", choices=["feather", "seamless"],
+                    help="feather: alpha blend; seamless: gradient-domain clone")
+    ap.add_argument("--match-lighting", action="store_true",
+                    help="match emblem mean/std to the destination patch first")
     args = ap.parse_args()
 
     base = cv2.imread(args.base, cv2.IMREAD_COLOR)
@@ -47,9 +51,27 @@ def main() -> int:
     if x0 < 0 or y0 < 0 or x0 + tw > iw or y0 + th > ih:
         raise SystemExit(f"placement {(fx, fy)}@{args.scale} overflows {iw}x{ih}")
     alpha = (ov[:, :, 3:4].astype(float) / 255.0)
+    emblem_rgb = ov[:, :, :3].astype(float)
     region = base[y0:y0 + th, x0:x0 + tw].astype(float)
-    base[y0:y0 + th, x0:x0 + tw] = (alpha * ov[:, :, :3].astype(float)
-                                    + (1 - alpha) * region).astype(np.uint8)
+    operation = "alpha_composite_feathered_edge"
+    if args.match_lighting:
+        for channel in range(3):
+            src, dst = emblem_rgb[:, :, channel], region[:, :, channel]
+            if src.std() > 1e-6:
+                emblem_rgb[:, :, channel] = (
+                    (src - src.mean()) / src.std() * dst.std() + dst.mean())
+        emblem_rgb = np.clip(emblem_rgb, 0, 255)
+        operation += "+lighting_match"
+    if args.blend == "seamless":
+        mask = (alpha[:, :, 0] * 255).astype(np.uint8)
+        center = (x0 + tw // 2, y0 + th // 2)
+        base = cv2.seamlessClone(emblem_rgb.astype(np.uint8), base,
+                                 mask, center, cv2.NORMAL_CLONE)
+        operation = "seamlessClone(NORMAL_CLONE)" + (
+            "+lighting_match" if args.match_lighting else "")
+    else:
+        base[y0:y0 + th, x0:x0 + tw] = (
+            alpha * emblem_rgb + (1 - alpha) * region).astype(np.uint8)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(out), base)
@@ -57,7 +79,8 @@ def main() -> int:
         "base": args.base, "emblem": args.emblem,
         "placement_fractional_center": [fx, fy],
         "placement_px_top_left": [x0, y0], "size_px": [tw, th],
-        "scale": args.scale, "operation": "alpha_composite_feathered_edge",
+        "scale": args.scale, "operation": operation,
+        "blend": args.blend, "match_lighting": bool(args.match_lighting),
         "output": str(out),
     }
     Path(args.record).write_text(json.dumps(record, indent=2), encoding="utf-8")

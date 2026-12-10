@@ -6,6 +6,7 @@ import typer
 
 from video_cli.candidates import candidates_app
 from video_cli.characters import characters_app
+from video_cli.components import components_app
 from video_cli.continuity import continuity_app
 from video_cli.evaluate import evaluate_app
 from video_cli.generate import generate_app, runs_app
@@ -36,6 +37,7 @@ app.add_typer(runs_app, name="runs")
 app.add_typer(evaluate_app, name="evaluate")
 app.add_typer(candidates_app, name="candidates")
 app.add_typer(characters_app, name="characters")
+app.add_typer(components_app, name="components")
 app.add_typer(continuity_app, name="continuity")
 
 

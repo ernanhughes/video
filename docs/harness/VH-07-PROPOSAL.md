@@ -1,4 +1,8 @@
-# VH-06 — Proposal: pose-aware continuity and minimal laboratory
+# VH-07 — Proposal: pose-aware continuity and minimal laboratory
+
+(Re-sequenced: written as VH-06 proposal before the owner brief; the
+deterministic-synthesis programme it anticipated became VH-06 as executed.
+Content below now targets VH-07. See VH-06-RESULTS.md for what shipped.)
 
 ## Placement is now the bottleneck
 

@@ -57,6 +57,18 @@ def test_accept_requires_decider_rationale_and_membership(tmp_path: Path) -> Non
     assert "WARNING" not in decision.rationale
 
 
+def test_identity_evidence_rides_along_without_verdicts(tmp_path: Path) -> None:
+    from video_harness.arena import AssessmentRecord
+
+    _, candidate_set = _set(tmp_path)
+    candidate_set.assessments["c1"] = AssessmentRecord(
+        candidate_id="c1", evaluator="qwen", pass_rate=0.5,
+        identity={"clip_cosine": 0.72, "haar_face_count": 1})
+    ranking = rank_advisory(candidate_set)
+    assert ranking[0].candidate_id == "c1"
+    assert candidate_set.assessments["c1"].identity["clip_cosine"] == 0.72
+
+
 def test_accept_unassessed_flags_warning(tmp_path: Path) -> None:
     _, candidate_set = _set(tmp_path)
     decision = accept(candidate_set, "c3", by="owner", rationale="looks fine")

@@ -147,3 +147,18 @@ def test_observe_malformed_output(tmp_path: Path, monkeypatch: pytest.MonkeyPatc
     result = adapter.observe(str(image), allow_inference=True)
     assert result.status == GenerationStatus.FAILED
     assert "unparseable" in (result.error or "")
+
+
+def test_crop_region_validates_bounds(tmp_path: Path) -> None:
+    from PIL import Image as _Image
+
+    from video_models.qwen_vl import AdapterError, QwenVLAdapter
+
+    image = tmp_path / "img.png"
+    _Image.new("RGB", (256, 256), (10, 20, 30)).save(image)
+    with pytest.raises(AdapterError, match="must be fractional"):
+        QwenVLAdapter._crop_region(image, (0.5, 0.5, 0.4, 0.9), tmp_path)
+    with pytest.raises(AdapterError, match="too small"):
+        QwenVLAdapter._crop_region(image, (0.0, 0.0, 0.001, 0.001), tmp_path)
+    cropped = QwenVLAdapter._crop_region(image, (0.25, 0.25, 0.75, 0.75), tmp_path)
+    assert _Image.open(cropped).size == (128, 128)

@@ -137,7 +137,13 @@
         }
       ],
       "pass_rate": 0.42857142857142855,
-      "evaluation_run": "obs-1c04ba"
+      "evaluation_run": "obs-1c04ba",
+      "identity": {
+        "reference": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+        "clip_cosine": 1.0,
+        "haar_face_count": 1,
+        "method": "open_clip ViT-L/14-336 cosine + opencv-haar+nms count"
+      }
     },
     "c01": {
       "candidate_id": "c01",
@@ -208,7 +214,13 @@
         }
       ],
       "pass_rate": 0.42857142857142855,
-      "evaluation_run": "obs-632619"
+      "evaluation_run": "obs-632619",
+      "identity": {
+        "reference": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+        "clip_cosine": 0.9163,
+        "haar_face_count": 1,
+        "method": "open_clip ViT-L/14-336 cosine + opencv-haar+nms count"
+      }
     },
     "c02": {
       "candidate_id": "c02",
@@ -277,7 +289,13 @@
         }
       ],
       "pass_rate": 0.42857142857142855,
-      "evaluation_run": "obs-e957aa"
+      "evaluation_run": "obs-e957aa",
+      "identity": {
+        "reference": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+        "clip_cosine": 0.9356,
+        "haar_face_count": 1,
+        "method": "open_clip ViT-L/14-336 cosine + opencv-haar+nms count"
+      }
     },
     "c03": {
       "candidate_id": "c03",
@@ -348,7 +366,13 @@
         }
       ],
       "pass_rate": 0.42857142857142855,
-      "evaluation_run": "obs-1a0ce6"
+      "evaluation_run": "obs-1a0ce6",
+      "identity": {
+        "reference": "C:\\Projects\\video\\runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+        "clip_cosine": 0.9233,
+        "haar_face_count": 1,
+        "method": "open_clip ViT-L/14-336 cosine + opencv-haar+nms count"
+      }
     }
   },
   "ranking": [

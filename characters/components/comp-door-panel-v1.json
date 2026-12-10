@@ -1,0 +1,30 @@
+{
+  "id": "comp-door-panel-v1",
+  "version": "1.0",
+  "category": "surface",
+  "character_ref": null,
+  "source": {
+    "path": "characters\\comp-door-panel.png",
+    "digest": "3624a42d9561fa637cbdc32031ec0102da90566f9c77c7164a84c3dee3a58b02",
+    "kind": "photographic-crop"
+  },
+  "coordinate_system": "fractional",
+  "anchors": [
+    {
+      "id": "handle",
+      "fx": 0.25,
+      "fy": 0.55,
+      "meaning": "door-handle"
+    }
+  ],
+  "placement_constraints": {},
+  "visibility_constraints": {},
+  "occlusion_policy": "skip_if_covered",
+  "appearance_requirements": {},
+  "evaluation_requirements": {},
+  "provenance": {
+    "registered_by": "operator",
+    "basis": "canonical source asset, digest-bound"
+  },
+  "created_at": "2026-12-10T00:42:25+00:00"
+}

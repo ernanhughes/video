@@ -28,6 +28,8 @@ def _repo_root() -> Path:
 def evaluate_image(
     model: Annotated[str, typer.Option("--model")] = "qwen-vl-local",
     image: Annotated[str, typer.Option("--image")] = "",
+    region: Annotated[str | None, typer.Option(
+        "--region", help="Fractional x0,y0,x1,y1 crop to observe.")] = None,
     require: Annotated[list[str] | None, typer.Option("--require", help="Required element (repeatable).")] = None,
     prohibit: Annotated[list[str] | None, typer.Option("--prohibit", help="Prohibited element (repeatable).")] = None,
     expected_count: Annotated[int | None, typer.Option("--expected-count")] = None,
@@ -51,6 +53,15 @@ def evaluate_image(
     if not image_path.is_file():
         typer.echo(f"error: image not found: {image}")
         raise typer.Exit(code=1)
+
+    box = None
+    if region:
+        try:
+            x0, y0, x1, y1 = (float(v) for v in region.split(","))
+            box = (x0, y0, x1, y1)
+        except ValueError:
+            typer.echo("error: --region must be x0,y0,x1,y1 fractions")
+            raise typer.Exit(code=1)
 
     from video_harness.registry import RegistryError, default_registry_path, load_registry
     from video_models.receipts import ReceiptStore
@@ -79,7 +90,7 @@ def evaluate_image(
         checkpoint_digests=dict(entry.checkpoint.digests))
     result = adapter.observe(str(image_path), allow_inference=True,
                              request_id=f"eval-{uuid.uuid4().hex[:8]}",
-                             timeout_s=max_wall_s)
+                             timeout_s=max_wall_s, region=box)
     if result.status.value != "succeeded" or result.observation is None:
         typer.echo(f"status: {result.status.value}")
         if result.error:

@@ -1,0 +1,15 @@
+{
+  "source_image": "runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+  "source_bbox": [
+    285,
+    395,
+    340,
+    460
+  ],
+  "size": [
+    55,
+    65
+  ],
+  "representation": "full-bleed rectangular photographic crop with feathered edge (not vector; corners include uniform)",
+  "opaque_fraction": 0.87
+}

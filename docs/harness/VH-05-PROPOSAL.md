@@ -1,4 +1,11 @@
-# VH-05 — Proposal: programmed geometry (next)
+# VH-05 — Proposal (superseded plan, kept for the record)
+
+> Superseded: VH-05 was executed as deterministic emblem preservation
+> (see `VH-05-RESULTS.md`) per the owner brief, not as programmed
+> geometry. The geometry content below now belongs to VH-06; see
+> `VH-06-PROPOSAL.md`. Original text preserved unchanged below.
+
+# VH-05 — Proposal: programmed geometry (VH-06 candidate) (next)
 
 VH-04 showed independent generation preserves coarse identity but drifts
 fine detail, and no current signal measures the drift well. The next step

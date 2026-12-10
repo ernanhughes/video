@@ -28,6 +28,14 @@ def compile_film(
     height: Annotated[int, typer.Option("--height")] = 720,
     fps: Annotated[float, typer.Option("--fps")] = 30.0,
     max_shot_s: Annotated[float, typer.Option("--max-shot-s")] = 12.0,
+    timing_policy: Annotated[str, typer.Option(
+        "--timing-policy", help="compact | natural | dramatic | fixed")] = "natural",
+    target_duration_s: Annotated[float | None, typer.Option(
+        "--target-duration-s", help="Fixed target runtime (seconds).")] = None,
+    dialogue_turns_per_shot: Annotated[int, typer.Option(
+        "--dialogue-turns-per-shot")] = 1,
+    no_staging: Annotated[bool, typer.Option(
+        "--no-staging", help="Disable visible 2D character/prop staging.")] = False,
     as_json: Annotated[bool, typer.Option("--json")] = False,
 ) -> None:
     """Compile NarrativeExport -> VideoProject (+ optional render)."""
@@ -48,8 +56,14 @@ def compile_film(
         typer.echo(f"error: {exc}")
         raise typer.Exit(code=1) from exc
 
-    options = CompileOptions(width=width, height=height, fps=fps,
-                             max_shot_s=max_shot_s)
+    if timing_policy not in ("compact", "natural", "dramatic", "fixed"):
+        typer.echo(f"error: unknown timing policy {timing_policy!r}")
+        raise typer.Exit(code=1)
+    options = CompileOptions(
+        width=width, height=height, fps=fps, max_shot_s=max_shot_s,
+        timing_policy=timing_policy, target_duration_s=target_duration_s,
+        dialogue_turns_per_shot=dialogue_turns_per_shot,
+        staging=not no_staging)
     if speech == "sapi":
         provider = SapiSpeech(output_dir / ".compiler")
     elif speech == "fixture":
@@ -74,6 +88,7 @@ def compile_film(
             "project": production.project_path,
             "manifest": production.manifest_path,
             "total_duration_s": production.total_duration_s,
+            "timing": result.manifest.get("timing", {}),
             "shots": [shot.model_dump() for shot in production.shots],
             "rendered": str(Path(render).resolve()) if render else None,
         }, indent=2))

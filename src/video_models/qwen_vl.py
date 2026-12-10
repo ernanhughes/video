@@ -104,7 +104,8 @@ class QwenVLAdapter:
                 "adapter_version": ADAPTER_VERSION}
 
     def observe(self, image: str, *, allow_inference: bool = False,
-                request_id: str = "", timeout_s: float = 1800.0) -> ObservationResult:
+                request_id: str = "", timeout_s: float = 1800.0,
+                region: tuple[float, float, float, float] | None = None) -> ObservationResult:
         run_id = ExecutionReceipt.new_id()
         run_dir = self.receipts.run_dir(run_id)
         request_id = request_id or f"obs-{run_id[-6:]}"
@@ -114,7 +115,8 @@ class QwenVLAdapter:
             "checkpoint_repo": self.checkpoint_repo,
             "checkpoint_revision": self.checkpoint_revision,
             "checkpoint_digests": dict(self.checkpoint_digests),
-            "capability": "vision.semantic_evaluation(observe)",
+            "capability": ("vision.semantic_evaluation(region)" if region
+                           else "vision.semantic_evaluation(observe)"),
             "prompt": "blind-v1 (fixed neutral prompt; no scene context)",
             "execution_environment": {"mode": "isolated_process",
                                       "python": str(self.python),
@@ -131,6 +133,14 @@ class QwenVLAdapter:
         if not image_path.is_file():
             return self._finish(base, run_dir, started, GenerationStatus.FAILED,
                                 f"input image not found: {image}", None, None)
+        if region is not None:
+            try:
+                image_path = self._crop_region(image_path, region, run_dir)
+            except AdapterError as exc:
+                return self._finish(base, run_dir, started, GenerationStatus.FAILED,
+                                    str(exc), None, None)
+            base["prompt"] = (f"blind-v1 on crop {region} (no scene context; "
+                               f"cropped from {image})")
         staging = run_dir / "staging"
         staging.mkdir(parents=True, exist_ok=True)
         argv = [str(self.python), str(self.script),
@@ -176,7 +186,9 @@ class QwenVLAdapter:
             authorized_by=f"{GATE_ENV_VAR}=1 + allow_inference=True",
             exit_status="succeeded", exit_code=outcome.exit_code,
             output_paths=[str(published[0])], output_digests=digests,
-            input_digests={Path(image).name: sha256_file(Path(image))},
+            input_digests={**{Path(image).name: sha256_file(Path(image))},
+                           **({image_path.name: sha256_file(image_path)}
+                              if str(image_path) != image else {})},
             cleanup_verified=outcome.cleanup_verified, cleanup_note=outcome.cleanup_note)
         self.receipts.save(receipt)
         return ObservationResult(request_id=request_id,
@@ -202,6 +214,26 @@ class QwenVLAdapter:
             cleanup_note=outcome.cleanup_note if outcome else "")
         self.receipts.save(receipt)
         return ObservationResult(request_id=base["request_id"], status=status, error=error)
+
+    @staticmethod
+    def _crop_region(image_path: Path, region: tuple[float, float, float, float],
+                     run_dir: Path) -> Path:
+        from PIL import Image
+
+        x0, y0, x1, y1 = region
+        if not (0.0 <= x0 < x1 <= 1.0 and 0.0 <= y0 < y1 <= 1.0):
+            raise AdapterError(f"region must be fractional x0,y0,x1,y1 in [0,1]: {region}")
+        try:
+            image = Image.open(image_path).convert("RGB")
+        except (OSError, ValueError) as exc:
+            raise AdapterError(f"cannot decode {image_path}: {exc}") from exc
+        width, height = image.size
+        box = (int(x0 * width), int(y0 * height), int(x1 * width), int(y1 * height))
+        if box[2] - box[0] < 8 or box[3] - box[1] < 8:
+            raise AdapterError(f"region too small: {region}")
+        cropped = run_dir / "region.png"
+        image.crop(box).save(cropped)
+        return cropped
 
     @staticmethod
     def align(observation: Observation, *, required: list[str],

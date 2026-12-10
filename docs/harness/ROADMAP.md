@@ -14,8 +14,9 @@ do not start on an unaccepted foundation.
 | VH-04 | Persistent characters and identity | **Done 2026-12-09** — see `docs/harness/VH-04-RESULTS.md` |
 | VH-04L | Minimal video laboratory (read-only HTML inspection) | Proposed |
 | VH-05 | Deterministic feature preservation (emblem) | **Done 2026-12-09** — see `docs/harness/VH-05-RESULTS.md` |
-| VH-06 | Pose-aware continuity + geometry-aware compositing | Proposed — see `docs/harness/VH-06-PROPOSAL.md` |
-| VH-07 | Temporal identity stability | Proposed |
+| VH-06 | Hybrid visual synthesis: reusable components + deterministic correction | **Done 2026-12-09** — see `docs/harness/VH-06-RESULTS.md` |
+| VH-06L | Visual Laboratory (interactive inspection) | Proposed, separate-agent task — see `docs/harness/VH-06L-LABORATORY.md` (static report starter done) |
+| VH-07 | Pose-aware continuity + temporal stability | Proposed — see `docs/harness/VH-07-PROPOSAL.md` |
 | VH-08 | Audio production: voices, dialogue, sound, sync | Not started (ANIME-08 staging exists in tools) |
 | VH-09 | Book-to-film compiler | Not started |
 | VH-10 | Production studio: inspect/edit/regenerate/assemble shots | Not started |

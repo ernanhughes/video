@@ -96,3 +96,48 @@ def test_measure_not_found_below_threshold(tmp_path: Path) -> None:
     assert completed.returncode == 0, completed.stderr
     report = json.loads(out.read_text(encoding="utf-8"))
     assert report["images"][str(base)]["visibility"] == "NOT-FOUND"
+
+
+def _run_composite(tmp_path: Path, *extra: str) -> Path:
+    base = tmp_path / "base.png"
+    emblem = tmp_path / "emblem.png"
+    _flat_base(base)
+    _flat_emblem(emblem)
+    out = tmp_path / f"out-{len(list(tmp_path.glob('o*.png')))}.png"
+    completed = subprocess.run(
+        [sys.executable, str(TOOLS / "emblem_composite.py"),
+         "--base", str(base), "--emblem", str(emblem),
+         "--at", "0.5,0.5", "--scale", "1.0", *extra,
+         "--out", str(out), "--record", str(tmp_path / "r.json")],
+        capture_output=True, text=True, check=False)
+    assert completed.returncode == 0, completed.stderr
+    return out
+
+
+def test_composite_seamless_deterministic(tmp_path: Path) -> None:
+    first = cv2.imread(str(_run_composite(tmp_path, "--blend", "seamless")))
+    second = cv2.imread(str(_run_composite(tmp_path, "--blend", "seamless")))
+    assert (first == second).all()
+
+
+def test_composite_lighting_match_deterministic(tmp_path: Path) -> None:
+    first = cv2.imread(str(_run_composite(tmp_path, "--match-lighting")))
+    second = cv2.imread(str(_run_composite(tmp_path, "--match-lighting")))
+    assert (first == second).all()
+
+
+def test_removal_preserves_unrelated_and_is_deterministic(tmp_path: Path) -> None:
+    base = tmp_path / "base.png"
+    _flat_base(base)
+    out1, out2 = tmp_path / "r1.png", tmp_path / "r2.png"
+    for out in (out1, out2):
+        completed = subprocess.run(
+            [sys.executable, str(REPO / "tools" / "vh06" / "remove.py"),
+             "--image", str(base), "--mask-bbox", "50,50,100,100",
+             "--method", "telea",
+             "--out", str(out), "--record", str(tmp_path / "rec.json")],
+            capture_output=True, text=True, check=False)
+        assert completed.returncode == 0, completed.stderr
+    assert out1.read_bytes() == out2.read_bytes()
+    record = json.loads((tmp_path / "rec.json").read_text(encoding="utf-8"))
+    assert record["unrelated_region_preserved"] is True

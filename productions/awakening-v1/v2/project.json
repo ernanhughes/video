@@ -1,0 +1,582 @@
+{
+  "schema_version": "0.3",
+  "title": "The Awakening (V2 animated)",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s1-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s1.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s1-cursor",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/cursor.png",
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 14,
+            "height": 22,
+            "x": 1000,
+            "y": 380
+          },
+          "animations": [
+            {
+              "property": "opacity",
+              "from_value": 0.0,
+              "to_value": 1.0,
+              "start": 0.5,
+              "duration": 0.4,
+              "easing": "linear"
+            },
+            {
+              "property": "opacity",
+              "from_value": 1.0,
+              "to_value": 0.0,
+              "start": 2.5,
+              "duration": 0.4,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s1-cap",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "source": null,
+          "volume": 1.0,
+          "text": "Late shift. The lab hums.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s1-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Establish laboratory and seated Maya; terminal idle."
+      }
+    },
+    {
+      "id": "s2",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s2-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/s2-clean.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s2-theo",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/theo.png",
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 120,
+            "height": 220,
+            "y": 335
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 90.0,
+              "to_value": 160.0,
+              "start": 0.0,
+              "duration": 2.5,
+              "easing": "linear"
+            },
+            {
+              "property": "opacity",
+              "from_value": 0.0,
+              "to_value": 1.0,
+              "start": 0.0,
+              "duration": 0.5,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s2-cap",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.0,
+          "source": null,
+          "volume": 1.0,
+          "text": "Footsteps. The east door.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/s2-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Theo enters through the east doorway carrying a tablet."
+      }
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s3-walk",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/walk-s3.mp4",
+          "loop": true,
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s3-cap",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "source": null,
+          "volume": 1.0,
+          "text": "Across the floor, steady pace.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": []
+        },
+        {
+          "id": "s3-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s3-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Theo walks from the doorway to the terminal."
+      }
+    },
+    {
+      "id": "s4",
+      "duration": 8.0,
+      "layers": [
+        {
+          "id": "s4-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "assets/s4.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s4-line-0",
+          "kind": "text",
+          "start": 0.4,
+          "duration": 2.494,
+          "source": null,
+          "volume": 1.0,
+          "text": "Maya: The terminal started updating itself.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 900.0,
+              "to_value": 640.0,
+              "start": 0.0,
+              "duration": 0.5,
+              "easing": "ease_out"
+            }
+          ]
+        },
+        {
+          "id": "s4-line-1",
+          "kind": "text",
+          "start": 2.894,
+          "duration": 2.944,
+          "source": null,
+          "volume": 1.0,
+          "text": "Theo: Nothing is scheduled. Show me.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 900.0,
+              "to_value": 640.0,
+              "start": 0.0,
+              "duration": 0.5,
+              "easing": "ease_out"
+            }
+          ]
+        },
+        {
+          "id": "s4-line-2",
+          "kind": "text",
+          "start": 5.838,
+          "duration": 1.684,
+          "source": null,
+          "volume": 1.0,
+          "text": "Maya: There is no log.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 900.0,
+              "to_value": 640.0,
+              "start": 0.0,
+              "duration": 0.5,
+              "easing": "ease_out"
+            }
+          ]
+        },
+        {
+          "id": "s4-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "assets/s4-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Exchange about the unscheduled activity."
+      }
+    },
+    {
+      "id": "s5",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s5-idle",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s5-idle.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s5-pattern",
+          "kind": "image",
+          "start": 1.5,
+          "duration": 2.5,
+          "source": "assets/s5.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "opacity",
+              "from_value": 0.0,
+              "to_value": 1.0,
+              "start": 0.0,
+              "duration": 1.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s5-cap",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.0,
+          "source": null,
+          "volume": 1.0,
+          "text": "The terminal changes its own display.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": []
+        },
+        {
+          "id": "s5-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s5-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Terminal display changes pattern twice."
+      }
+    },
+    {
+      "id": "s6",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s6-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s6.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.05,
+              "to_value": 1.0,
+              "start": 0.0,
+              "duration": 4.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s6-line-0",
+          "kind": "text",
+          "start": 0.4,
+          "duration": 2.021,
+          "source": null,
+          "volume": 1.0,
+          "text": "Theo: Step back from the desk.",
+          "properties": {
+            "x": 640,
+            "y": 620,
+            "align": "center",
+            "font_size": 52,
+            "color": "white"
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 900.0,
+              "to_value": 640.0,
+              "start": 0.0,
+              "duration": 0.5,
+              "easing": "ease_out"
+            }
+          ]
+        },
+        {
+          "id": "s6-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s6-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Both engineers react and step back from the desk."
+      }
+    },
+    {
+      "id": "s7",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s7-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/s7.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.15,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s7-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/s7-mix.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Camera approaches the terminal; pattern holds."
+      }
+    }
+  ],
+  "metadata": {
+    "benchmark": "awakening-v0.1",
+    "version": "v0.2-animated",
+    "shots": [
+      {
+        "shot": "s1",
+        "layers": 4,
+        "audio_events": 0
+      },
+      {
+        "shot": "s2",
+        "layers": 4,
+        "audio_events": 0
+      },
+      {
+        "shot": "s3",
+        "layers": 3,
+        "audio_events": 0
+      },
+      {
+        "shot": "s4",
+        "layers": 5,
+        "audio_events": 3
+      },
+      {
+        "shot": "s5",
+        "layers": 4,
+        "audio_events": 0
+      },
+      {
+        "shot": "s6",
+        "layers": 3,
+        "audio_events": 1
+      },
+      {
+        "shot": "s7",
+        "layers": 2,
+        "audio_events": 0
+      }
+    ]
+  }
+}

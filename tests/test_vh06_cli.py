@@ -101,8 +101,9 @@ def test_continuity_flags_unregistered_assets(tmp_path: Path) -> None:
     result = runner.invoke(continuity_app, [
         "--project", str(tmp_path / "proj.json"),
         "--character", "CHAR-001", "--store", str(store)])
-    assert result.exit_code == 0, result.output
-    assert "unregistered-asset" in result.output
+    # An unregistered asset is a real continuity problem -> FAIL, exit 2.
+    assert result.exit_code == 2, result.output
+    assert "unregistered" in result.output
 
 
 def test_evaluate_rejects_bad_region(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

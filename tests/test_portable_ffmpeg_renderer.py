@@ -102,6 +102,6 @@ def test_opacity_animation_uses_geq_per_frame_time() -> None:
     rendered = renderer._prepare_visual_media(layer, 0, "media", 0.0, project)
 
     assert "geq=" in rendered
-    assert "a='255*(" in rendered
+    assert "alphamerge" in rendered
     assert "T" in rendered
     assert "colorchannelmixer" not in rendered

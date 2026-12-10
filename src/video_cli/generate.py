@@ -299,12 +299,13 @@ def runs_assess(
                             requested_dimensions=receipt.requested_dimensions,
                             expected_digest=receipt.output_digests.get(Path(path_str).name))
                 for path_str in receipt.output_paths]
-    failed = verdict(findings) == "FAIL"
+    verdict_result = verdict(findings)
+    failed = verdict_result in ("FAIL", "INCOMPLETE")
     if as_json:
         typer.echo(json.dumps({"run_id": run_id, "findings": findings,
-                               "verdict": "FAIL" if failed else "PASS"}, indent=2))
+                               "verdict": verdict_result}, indent=2))
     else:
-        typer.echo(f"assessment for {run_id}: {'FAIL' if failed else 'PASS'}")
+        typer.echo(f"assessment for {run_id}: {verdict_result}")
         for item in findings:
             typer.echo(f"  {item['file']}: " + ", ".join(
                 f"{name}={state}" for name, state in item["checks"].items()))

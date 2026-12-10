@@ -5,6 +5,18 @@ performs a readiness handshake, and exchanges correlated requests over
 stdin/stdout. The worker holds model residency; this client owns timeouts,
 health checks, and termination. No inference happens here — this is
 process supervision with a typed protocol.
+
+Concurrency and failure handling:
+
+- Requests are serialized by an explicit lock: only one request is ever in
+  flight, so one caller can never consume or discard another caller's
+  response.
+- Each request carries a unique id and responses are routed by id.
+- Worker termination is detected immediately (on every poll), not only
+  after the configured timeout, so a failed model fails a job instead of
+  hanging the application.
+- Timeouts use a monotonic clock.
+- Stale responses are cleared between worker sessions.
 """
 
 from __future__ import annotations
@@ -55,6 +67,9 @@ class PersistentWorker:
         self._responses: queue.Queue[dict] = queue.Queue()
         self._reader: threading.Thread | None = None
         self._stderr_lines: list[str] = []
+        # Serialize requests: only one request in flight at a time, so a
+        # caller can never consume another caller's response.
+        self._lock = threading.Lock()
 
     def start(self) -> WorkerHandshake:
         if self.proc is not None:
@@ -78,9 +93,11 @@ class PersistentWorker:
                 text=True, bufsize=1, **popen_kwargs)
         self._reader = threading.Thread(target=self._read_loop, daemon=True)
         self._reader.start()
-        deadline = time.time() + self.startup_timeout_s
+        # Clear any stale responses left over from a previous session.
+        self._clear_responses()
+        deadline = time.monotonic() + self.startup_timeout_s
         skipped = 0
-        while time.time() < deadline:
+        while time.monotonic() < deadline:
             if self.proc.poll() is not None:
                 raise WorkerError(
                     f"worker exited during startup (code {self.proc.returncode}); "
@@ -112,6 +129,14 @@ class PersistentWorker:
         self.terminate()
         raise WorkerError("worker readiness handshake timed out")
 
+    def _clear_responses(self) -> None:
+        """Drop stale responses left over from a previous session."""
+        while True:
+            try:
+                self._responses.get_nowait()
+            except queue.Empty:
+                return
+
     def _read_loop(self) -> None:
         assert self.proc is not None and self.proc.stdout is not None
         try:
@@ -127,39 +152,69 @@ class PersistentWorker:
         except (OSError, ValueError):
             pass
 
+    def _worker_diagnostic(self) -> str:
+        parts = []
+        if self.proc is not None:
+            parts.append(f"launcher pid {self.proc.pid}")
+            if self.proc.poll() is not None:
+                parts.append(f"exit code {self.proc.returncode}")
+        if self.handshake is not None:
+            parts.append(f"worker pid {self.handshake.worker_pid}")
+        if self._stderr_lines:
+            parts.append(f"stderr: {' | '.join(self._stderr_lines[-5:])}")
+        return "; ".join(parts)
+
     def request(self, message: dict, timeout_s: float) -> dict:
-        if self.proc is None or self.handshake is None:
-            raise WorkerError("worker not started")
-        if self.proc.poll() is not None:
-            raise WorkerError(f"worker is dead (code {self.proc.returncode})")
-        if "id" not in message:
-            raise WorkerError("request needs an id for correlation")
-        assert self.proc.stdin is not None
-        try:
-            self.proc.stdin.write(json.dumps(message) + "\n")
-            self.proc.stdin.flush()
-        except (OSError, ValueError) as exc:
-            raise WorkerError(f"worker stdin write failed: {exc}") from exc
-        deadline = time.time() + timeout_s
-        while time.time() < deadline:
+        with self._lock:  # serialize: one request in flight at a time
+            if self.proc is None or self.handshake is None:
+                raise WorkerError("worker not started")
+            if self.proc.poll() is not None:
+                raise WorkerError(
+                    f"worker is dead (code {self.proc.returncode}); "
+                    f"{self._worker_diagnostic()}")
+            if "id" not in message:
+                raise WorkerError("request needs an id for correlation")
+            assert self.proc.stdin is not None
             try:
-                response = self._responses.get(timeout=1.0)
-            except queue.Empty:
-                continue
-            if response.get("id") == message["id"]:
-                return response
-        self.terminate()
-        raise WorkerError(f"worker request {message['id']} timed out after {timeout_s:g}s; worker terminated")
+                self.proc.stdin.write(json.dumps(message) + "\n")
+                self.proc.stdin.flush()
+            except (OSError, ValueError) as exc:
+                raise WorkerError(f"worker stdin write failed: {exc}") from exc
+            deadline = time.monotonic() + timeout_s
+            while True:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    self.terminate()
+                    raise WorkerError(
+                        f"worker request {message['id']} timed out after "
+                        f"{timeout_s:g}s; {self._worker_diagnostic()}")
+                if self.proc.poll() is not None:
+                    raise WorkerError(
+                        f"worker died during request {message['id']} "
+                        f"(code {self.proc.returncode}); "
+                        f"{self._worker_diagnostic()}")
+                try:
+                    response = self._responses.get(timeout=min(1.0, remaining))
+                except queue.Empty:
+                    continue
+                if response.get("id") == message["id"]:
+                    return response
+                # Response for a different request (should not happen with
+                # serialization, but never silently drop it): put it back.
+                # Since we serialize, this path is defensive only.
+                self._responses.put(response)
 
     def ping(self, timeout_s: float = 30.0) -> dict:
-        return self.request({"id": f"ping-{int(time.time())}", "op": "ping"}, timeout_s)
+        return self.request({"id": f"ping-{time.monotonic()}", "op": "ping"},
+                            timeout_s)
 
     def shutdown(self, timeout_s: float = 120.0) -> bool:
         if self.proc is None:
             return True
         try:
             response = self.request(
-                {"id": f"shutdown-{int(time.time())}", "op": "shutdown"}, timeout_s)
+                {"id": f"shutdown-{time.monotonic()}", "op": "shutdown"},
+                timeout_s)
             return bool(response.get("bye"))
         except WorkerError:
             return False
@@ -185,3 +240,4 @@ class PersistentWorker:
                 pass
         self.proc = None
         self.handshake = None
+        self._clear_responses()

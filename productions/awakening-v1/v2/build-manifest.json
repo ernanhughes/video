@@ -1,0 +1,61 @@
+{
+  "spec": "spec-v0.2.json",
+  "assets": {
+    "s1.png": "136c83aab96584dc360c91c4bfe6c49f2248b9ef39fa2c0c2f4809a9324c6f26",
+    "s2.png": "8602744fd48b160bb89b7daf0efae437f1c4cf3bef4ba468098bfa3fe869f42d",
+    "s3.png": "45d148ff54368ec16d46bae29b5796c738bb0700a001993de7b7d4d0b954d9d1",
+    "s4.png": "3556b6468797b302047244628495f0de196bf7691dcaeb62d578ddf43b358d93",
+    "s5.png": "7cbd7857dc102b2beb6626764af5164e88552aacdea5a182d6baadc3a68c1b72",
+    "s6.png": "d28279ebb37f3d62be1592306e27c6d9992a79b30a932ee5e526e73e720b01ba",
+    "s7.png": "26b8eb78299d520ab340506c3f3fc0e0a851d7e9a57573817aa4df357b56297f",
+    "theo.png": "1288347086d817b0fc4799671cba1d8e5ff71d1688bdc2b0e617036ab36345fe",
+    "s5-idle.png": "6140b44177b06b6d9e5691eb61d1a310a1a1785461b42b6f5f4943aaad889a0d",
+    "walk-s3.mp4": "0f4cbea3b8100b0e2274f98b9d89117b0f7bd1d432b7e91093756d6434063d96",
+    "s2-clean.png": "d642daa28781c983f13f9d73771cec5a0b335d91f2dd48a6b1993beca07ec768",
+    "cursor.png": "2e748005d7d16911d3814b3d3af478900b0d2a95acedc1f141ac760fdc54d34c",
+    "s1-mix.wav": "a357af77549703291391246f8303429b3e7878f589849d7da94b9bc88493229f",
+    "s2-mix.wav": "adb1d3039748e64d67a44032d8f4182f00cc88ac5f1652c8c9e65560f830171b",
+    "s3-mix.wav": "a357af77549703291391246f8303429b3e7878f589849d7da94b9bc88493229f",
+    "s4-mix.wav": "10bddd34b2c9b2206b55a76374c116afd45f63ec27babd02af34c8c0af631ede",
+    "s5-mix.wav": "a357af77549703291391246f8303429b3e7878f589849d7da94b9bc88493229f",
+    "s6-mix.wav": "cc8a736e6f13ab426381fdeab06f1f3c2bf1a5e30b4732c48568fb85d815745b",
+    "s7-mix.wav": "adb1d3039748e64d67a44032d8f4182f00cc88ac5f1652c8c9e65560f830171b"
+  },
+  "shots": [
+    {
+      "shot": "s1",
+      "layers": 4,
+      "audio_events": 0
+    },
+    {
+      "shot": "s2",
+      "layers": 4,
+      "audio_events": 0
+    },
+    {
+      "shot": "s3",
+      "layers": 3,
+      "audio_events": 0
+    },
+    {
+      "shot": "s4",
+      "layers": 5,
+      "audio_events": 3
+    },
+    {
+      "shot": "s5",
+      "layers": 4,
+      "audio_events": 0
+    },
+    {
+      "shot": "s6",
+      "layers": 3,
+      "audio_events": 1
+    },
+    {
+      "shot": "s7",
+      "layers": 2,
+      "audio_events": 0
+    }
+  ]
+}

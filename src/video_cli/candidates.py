@@ -16,6 +16,7 @@ from typing import Annotated
 import typer
 
 from video_harness.arena import (
+    ArenaError,
     ArenaStore,
     AssessmentRecord,
     CandidateRecord,
@@ -67,6 +68,36 @@ def _case_spec(case: str | None, prompt: str | None, required: list[str] | None,
             "expected_count": item.get("expected_count", expected_count),
             "corpus": corpus.get("version"), "case": case}
 
+
+def _candidate_reusable(
+    existing: CandidateRecord | None,
+    model: str,
+    request,
+    spec: dict,
+) -> bool:
+    """True when a previously generated candidate can be safely reused.
+
+    Reuse is bound to the full execution configuration — generator (model)
+    identity and request fingerprint (prompt, seed, conditioning) — plus the
+    artifact still existing with its recorded digest. A matching output
+    digest alone is insufficient: the same bytes could have been produced by
+    a different model, prompt, seed or conditioning.
+    """
+    if existing is None:
+        return False
+    if existing.generator != model:
+        return False
+    if existing.request_fingerprint != request.fingerprint:
+        return False
+    if not existing.artifact_path or not existing.artifact_digest:
+        return False
+    artifact = Path(existing.artifact_path)
+    if not artifact.is_file():
+        return False
+    try:
+        return sha256_file(artifact) == existing.artifact_digest
+    except OSError:
+        return False
 
 def _build_jeveration(model: str, registry: str | None, hub_root: str,
                       runs_root: str | None):
@@ -130,27 +161,52 @@ def candidates_propose(
         typer.echo("error: --prompt or --case is required")
         raise typer.Exit(code=1)
     store = ArenaStore(_arena_root(arena_root))
-    candidate_set = store.create(target, spec)
+    try:
+        candidate_set = store.load(target)
+        typer.echo(f"resuming candidate set {target} "
+                   f"({len(candidate_set.candidates)} candidates recorded)")
+    except ArenaError:
+        candidate_set = store.create(target, spec)
     adapter, _entry = _build_jeveration(model, registry, hub_root, runs_root)
     from video_runtime.providers import GenerationRequest, GenerationStatus, GuardedProvider, ResourceBudget
 
     for index in range(count):
         seed = seed_base + index
+        cand_id = f"c{index:02d}"
+        existing = next((c for c in candidate_set.candidates if c.id == cand_id), None)
+        # Resume: reuse a previously generated artifact only when it was
+        # produced for the same execution configuration — same generator
+        # (model), same request fingerprint (prompt, seed, conditioning) —
+        # and the artifact still exists with its recorded digest. Binding to
+        # fingerprint/model/conditioning (not merely the output digest)
+        # prevents silently reusing an artifact from a different spec.
         request = GenerationRequest(
             id=f"cand-{uuid.uuid4().hex[:8]}", kind="image", prompt=spec["prompt"],
             seed=seed, conditioning={"jeveration_task": "text_to_image",
                                       "candidate_set": target},
             budget=ResourceBudget(max_wall_s=max_wall_s))
+        if _candidate_reusable(existing, model, request, candidate_set.spec):
+            typer.echo(f"{cand_id}: already present (seed {seed}), skipping")
+            continue
         result = GuardedProvider(adapter).submit(request, allow_inference=True)
         if result.status != GenerationStatus.SUCCEEDED or not result.outputs:
-            typer.echo(f"candidate {index}: {result.status.value} ({result.error})")
-            raise typer.Exit(code=2)
+            typer.echo(f"{cand_id}: generation {result.status.value} ({result.error}); "
+                       "will be retried on next resume")
+            candidate_set.candidates.append(CandidateRecord(
+                id=cand_id, generator=model,
+                request_fingerprint=request.fingerprint,
+                seed=seed, prompt=spec["prompt"], artifact_path="",
+                artifact_digest="", technical_valid=None,
+                technical_notes=f"{result.status.value}: {result.error or ''}",
+                created_run=str(result.provenance.params.get("run_id", ""))))
+            store.save(candidate_set)
+            continue
         artifact = Path(result.outputs[0])
         findings = assess_file(artifact, requested_dimensions=[512, 512],
                                expected_digest=None)
         ok = verdict([findings]) == "PASS"
         candidate_set.candidates.append(CandidateRecord(
-            id=f"c{index:02d}", generator=model,
+            id=cand_id, generator=model,
             request_fingerprint=request.fingerprint, seed=seed,
             prompt=spec["prompt"], artifact_path=str(artifact),
             artifact_digest=sha256_file(artifact),
@@ -158,7 +214,7 @@ def candidates_propose(
             technical_notes="; ".join(f"{k}={v}" for k, v in findings["checks"].items()),
             created_run=str(result.provenance.params.get("run_id", ""))))
         store.save(candidate_set)
-        typer.echo(f"candidate c{index:02d}: ok (seed {seed})")
+        typer.echo(f"{cand_id}: ok (seed {seed})")
     typer.echo(f"set {target}: {len(candidate_set.candidates)} candidates proposed")
 
 
@@ -186,7 +242,27 @@ def candidates_observe(
         typer.echo(str(exc))
         raise typer.Exit(code=1) from exc
     adapter = _build_vision(model, registry, runs_root)
-    pending = [c for c in candidate_set.candidates if c.id not in candidate_set.assessments]
+    pending: list[CandidateRecord] = []
+    for candidate in candidate_set.candidates:
+        assessment = candidate_set.assessments.get(candidate.id)
+        if assessment is None:
+            pending.append(candidate)
+            continue
+        # Invalidate a stale assessment: if the artifact's current digest no
+        # longer matches the recorded digest, the assessment belongs to
+        # different contents and must not be reused.
+        current_digest: str | None = None
+        if candidate.artifact_path and Path(candidate.artifact_path).is_file():
+            try:
+                current_digest = sha256_file(Path(candidate.artifact_path))
+            except OSError:
+                current_digest = None
+        if current_digest is not None and current_digest == candidate.artifact_digest:
+            continue  # assessment still valid for the current artifact
+        typer.echo(f"{candidate.id}: artifact digest changed, invalidating "
+                   f"stale assessment")
+        del candidate_set.assessments[candidate.id]
+        pending.append(candidate)
     if not pending:
         typer.echo(f"set {target}: all {len(candidate_set.candidates)} candidates already assessed")
         if with_identity:

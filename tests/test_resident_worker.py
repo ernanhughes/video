@@ -88,3 +88,46 @@ def test_startup_timeout(tmp_path: Path) -> None:
     with pytest.raises(WorkerError, match="handshake timed out"):
         worker.start()
     assert not worker.alive
+
+
+def test_responses_routed_by_id_not_consumed_by_other_caller(tmp_path: Path) -> None:
+    # Serialization guarantees each caller receives its own response id,
+    # never another caller's response.
+    worker = _start(tmp_path)
+    r1 = worker.request({"id": "req-a", "op": "ping"}, timeout_s=10)
+    r2 = worker.request({"id": "req-b", "op": "ping"}, timeout_s=10)
+    assert r1["id"] == "req-a"
+    assert r2["id"] == "req-b"
+    assert worker.shutdown()
+
+
+def request_fails_promptly_when_worker_dies(tmp_path: Path) -> None:
+    # A worker that dies after accepting a request must fail the job
+    # immediately, not wait for the full timeout.
+    killer = tmp_path / "killer.py"
+    killer.write_text(
+        "import json, os, sys, time\n"
+        "print(json.dumps({\"ready\": True, \"pid\": os.getpid()}), flush=True)\n"
+        "for line in sys.stdin:\n"
+        "    msg = json.loads(line)\n"
+        "    if msg.get('op') == 'die':\n"
+        "        sys.exit(1)\n"
+        "    print(json.dumps({\"id\": msg.get('id'), \"status\": \"ok\"}), flush=True)\n",
+        encoding="utf-8")
+    worker = PersistentWorker(
+        python=Path(PYTHON), script=killer, script_args=[],
+        run_dir=tmp_path / "run", startup_timeout_s=30)
+    worker.start()
+    worker.request({"id": "req-1", "op": "ping"}, timeout_s=10)
+    # Now ask the worker to kill itself; the next request must fail fast.
+    try:
+        worker.proc.stdin.write(json.dumps({"id": "die", "op": "die"}) + "\n")
+        worker.proc.stdin.flush()
+        worker.proc.wait(timeout=10)
+    finally:
+        pass
+    with pytest.raises(WorkerError, match="dead"):
+        worker.request({"id": "req-2", "op": "ping"}, timeout_s=60)
+    assert not worker.alive
+
+

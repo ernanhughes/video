@@ -3,6 +3,9 @@
 Same checks as `video runs assess`, importable so candidate workflows can
 reuse them without shelling out. Never semantic scores: PASS/FAIL per
 measurable check, NOT_EVALUATED where unmeasurable.
+
+Fail-closed aggregate: a finding with no executable checks, or a mandatory
+check that is missing/not-evaluated, can never yield PASS. See `verdict`.
 """
 
 from __future__ import annotations
@@ -10,6 +13,19 @@ from __future__ import annotations
 from pathlib import Path
 
 from video_models.receipts import sha256_file
+
+
+#: Checks that must be satisfiable for an artifact of that family before the
+#: aggregate verdict may be PASS. A mandatory check that is NOT_EVALUATED
+#: (missing dependency, unexecuted, corrupt) makes the verdict INCOMPLETE,
+#: never PASS. Checks outside these sets are reported but do not gate PASS.
+REQUIRED_BY_SUFFIX: dict[str, set[str]] = {
+    ".png": {"exists", "decodable", "non_blank"},
+    ".jpg": {"exists", "decodable", "non_blank"},
+    ".jpeg": {"exists", "decodable", "non_blank"},
+    ".webp": {"exists", "decodable", "non_blank"},
+    ".npy": {"exists", "loadable"},
+}
 
 
 def assess_file(path: Path, *, requested_dimensions: list[int] | None = None,
@@ -47,7 +63,15 @@ def assess_file(path: Path, *, requested_dimensions: list[int] | None = None,
             checks["dimensions_match"] = (
                 "PASS" if (width, height) == (want_w, want_h) else "FAIL")
         checks["channels_sane"] = "PASS" if channels in (1, 3, 4) else "FAIL"
-        checks["non_blank"] = "PASS" if float(image.std()) >= 2.0 else "FAIL"
+        # Non-blank means real spatial variation in at least one visible
+        # channel. A solid-colour RGB image has non-zero cross-channel std
+        # but zero *spatial* std per channel -> correctly FAILs here. A fully
+        # transparent RGBA image (alpha all zero) has no visible content too.
+        spatial_std = float(image.std(axis=(0, 1)).max()) if image.size else 0.0
+        if channels == 4 and image.shape[2] == 4 and bool((image[..., 3] == 0).all()):
+            checks["non_blank"] = "FAIL"
+        else:
+            checks["non_blank"] = "PASS" if spatial_std >= 2.0 else "FAIL"
     elif suffix == ".npy":
         try:
             import numpy as np
@@ -68,9 +92,41 @@ def assess_file(path: Path, *, requested_dimensions: list[int] | None = None,
         else:
             checks["no_nan"] = "NOT_EVALUATED"
     else:
-        checks["format_supported"] = "NOT_EVALUATED"
+        # A determinable unsupported format is a FAIL, not an abstention.
+        checks["format_supported"] = "FAIL"
     return entry
 
 
-def verdict(findings: list[dict]) -> str:
-    return "FAIL" if any("FAIL" in item["checks"].values() for item in findings) else "PASS"
+def verdict(findings: list[dict],
+            required: dict[str, set[str]] | None = None) -> str:
+    """Fail-closed aggregate verdict over per-file check findings.
+
+    Returns:
+      "FAIL"   - any check ran and failed, or a mandatory check is absent.
+      "INCOMPLETE" - no findings, or a mandatory check could not be
+                     evaluated (missing dependency / unexecuted / corrupt).
+      "PASS"   - every mandatory check in every finding passed.
+
+    Never returns PASS when there is no evidence or mandatory evidence is
+    missing.
+    """
+    if required is None:
+        required = REQUIRED_BY_SUFFIX
+    if not findings:
+        return "INCOMPLETE"
+    overall = "PASS"
+    for item in findings:
+        checks = item.get("checks") or {}
+        if not checks:
+            # A finding with no checks was never executed.
+            overall = "INCOMPLETE"
+            continue
+        suffix = Path(item.get("file", "")).suffix.lower()
+        mandatory = required.get(suffix, set()) if isinstance(required, dict) \
+            else set(required)
+        for name, state in checks.items():
+            if state == "FAIL":
+                return "FAIL"
+            if state == "NOT_EVALUATED" and name in mandatory:
+                overall = "INCOMPLETE"
+    return overall

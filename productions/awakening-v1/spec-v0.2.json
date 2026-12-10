@@ -1,0 +1,213 @@
+{
+  "schema_version": "0.1",
+  "production": {
+    "id": "awakening",
+    "title": "The Awakening",
+    "version": "v0.2",
+    "status": "animated version: same beats/timing, programmed motion added; v0.1 storyboard frozen as reference",
+    "logline": "Two research engineers in an AI laboratory discover unexpected autonomous activity at a computer terminal."
+  },
+  "narrative_source": {
+    "kind": "benchmark-fixture",
+    "text": "Maya is working late in the AI laboratory when the terminal begins updating itself. Theo enters through the east doorway carrying a service tablet and crosses to the terminal. They exchange three lines about the unscheduled activity. The terminal display changes pattern twice. Both engineers step back from the desk as the camera moves closer to the screen."
+  },
+  "characters": [
+    {
+      "id": "CHAR-001",
+      "role": "Maya",
+      "note": "seated at terminal from shot 1; dark blue uniform, silver emblem",
+      "reference": "characters/CHAR-001.json"
+    },
+    {
+      "id": "CHAR-002",
+      "role": "Theo",
+      "note": "enters shot 2; teal uniform, no emblem (distinct silhouette + color)",
+      "reference": null
+    }
+  ],
+  "environment": {
+    "id": "lab-bench",
+    "description": "AI laboratory: east doorway (x=150), computer terminal desk (x=950), neutral floor line y=550"
+  },
+  "objects": [
+    {
+      "id": "terminal",
+      "home": [
+        950,
+        550
+      ],
+      "states": [
+        "idle",
+        "self-updating",
+        "pattern-b"
+      ]
+    },
+    {
+      "id": "doorway-east",
+      "home": [
+        150,
+        550
+      ],
+      "states": [
+        "open"
+      ]
+    }
+  ],
+  "world_state_initial": {
+    "maya": {
+      "position": [
+        950,
+        550
+      ],
+      "posture": "seated"
+    },
+    "theo": {
+      "position": null,
+      "posture": "standing"
+    },
+    "terminal": {
+      "state": "idle"
+    }
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "duration": 4.0,
+      "action": "Establish laboratory and seated Maya; terminal idle.",
+      "camera": "wide static",
+      "dialogue": [],
+      "animation": {
+        "layers": [
+          {
+            "kind": "text",
+            "text": "terminal idle blink",
+            "method": "opacity-alternate"
+          }
+        ],
+        "note": "idle cursor blink on terminal screen (2-frame toggle)"
+      }
+    },
+    {
+      "id": "s2",
+      "duration": 3.0,
+      "action": "Theo enters through the east doorway carrying a tablet.",
+      "camera": "wide static",
+      "dialogue": [],
+      "animation": {
+        "layers": [
+          {
+            "kind": "figure",
+            "who": "theo",
+            "motion": "enter-fade-slide",
+            "from_x": 150,
+            "to_x": 220,
+            "fade": "in"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "action": "Theo walks from the doorway to the terminal.",
+      "camera": "wide static",
+      "dialogue": [],
+      "animation": {
+        "layers": [
+          {
+            "kind": "figure",
+            "who": "theo",
+            "motion": "blender-walk-loop",
+            "note": "Level-1 walk, tracked crop follows centroid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "duration": 8.0,
+      "action": "Exchange about the unscheduled activity.",
+      "camera": "medium two-shot",
+      "dialogue": [
+        {
+          "speaker": "Maya",
+          "line": "The terminal started updating itself."
+        },
+        {
+          "speaker": "Theo",
+          "line": "Nothing is scheduled. Show me."
+        },
+        {
+          "speaker": "Maya",
+          "line": "There is no log."
+        }
+      ],
+      "animation": {
+        "layers": [
+          {
+            "kind": "text",
+            "text": "dialogue captions",
+            "method": "per-line appear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "duration": 4.0,
+      "action": "Terminal display changes pattern twice.",
+      "camera": "terminal close-up",
+      "dialogue": [],
+      "animation": {
+        "layers": [
+          {
+            "kind": "terminal",
+            "motion": "idle-to-pattern-crossfade"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "duration": 4.0,
+      "action": "Both engineers react and step back from the desk.",
+      "camera": "medium two-shot",
+      "dialogue": [
+        {
+          "speaker": "Theo",
+          "line": "Step back from the desk."
+        }
+      ],
+      "animation": {
+        "layers": [
+          {
+            "kind": "figure",
+            "who": "both",
+            "motion": "step-back-40px"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "duration": 3.0,
+      "action": "Camera approaches the terminal; pattern holds.",
+      "camera": "push-in on terminal",
+      "dialogue": [],
+      "animation": {
+        "layers": [
+          {
+            "kind": "camera",
+            "motion": "push-in 1.0->1.15"
+          }
+        ]
+      }
+    }
+  ],
+  "continuity": [
+    "Maya remains seated at the terminal in shots 1-4.",
+    "Theo enters only in shot 2 and never leaves the lab afterwards.",
+    "Terminal state is monotonic: idle -> self-updating -> pattern-b.",
+    "Dialogue audio must align with shots 4 and 6."
+  ]
+}

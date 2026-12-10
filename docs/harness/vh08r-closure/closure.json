@@ -1,0 +1,31 @@
+{
+  "source_commit": "0e4c68e435457c593f62d2458cc7c08465e77ae7",
+  "python": "3.13.15 (venv)",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "pytest": {
+    "passed": 321,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 48.46
+  },
+  "orphan_lock_recovery": "PASS",
+  "concurrent_arena_updates": "PASS",
+  "interrupted_publication_gate": "PASS",
+  "resume_configuration_binding": "PASS",
+  "clean_workspace": {
+    "tracked_files": 723,
+    "walk_clip_sha256": "0f4cbea3b8100b0e2274f98b9d89117b0f7bd1d432b7e91093756d6434063d96",
+    "project_sha256": "aead1a0b3dada1f946b91cc95fec10557790cc7d97ce86c640d8d39f412ac4db",
+    "manifest_sha256": "0ab6fc0c4082c7bed3191d7bdd9f7fc248e4f25ed1b61a3017a109395b232486",
+    "project_rebuild_identical": true,
+    "manifest_rebuild_identical": true,
+    "replay_film_sha256": "b6ab67c4a1a55f30f8386c3fa57a9847a40405830dd8a55e2bdae937796b59f5",
+    "rebuilt_film_sha256": "b6ab67c4a1a55f30f8386c3fa57a9847a40405830dd8a55e2bdae937796b59f5",
+    "films_identical": true,
+    "duration_s": 30.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  }
+}

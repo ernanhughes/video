@@ -1,0 +1,828 @@
+{
+  "schema_version": "0.2",
+  "compiler": {
+    "name": "vh09a",
+    "version": "vh09a-0.2"
+  },
+  "production_id": "heldout-ferry-v1",
+  "title": "The Ferry Ticket",
+  "narrative_fingerprint": "acbb71b28a921827179b70fda6bddad6e52757b36b6e6c1ee07002c45b0a9f85",
+  "narrative_schema": "0.2",
+  "options": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_dialogue_s": 2.0,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "actions_per_shot": 2,
+    "dialogue_turns_per_shot": 1,
+    "pause_between_turns_s": null,
+    "reaction_hold_s": null,
+    "caption_font_size": 46,
+    "max_caption_chars": 110,
+    "panel_zoom": 1.03,
+    "timing_policy": "natural",
+    "target_duration_s": null,
+    "staging": true
+  },
+  "timing": {
+    "policy": "natural",
+    "target_duration_s": null,
+    "resolved": {
+      "lead_s": 0.35,
+      "tail_s": 0.45,
+      "min_dialogue_s": 2.0,
+      "pause_s": 0.25,
+      "reaction_s": 0.0
+    },
+    "diagnostics": [],
+    "actual_duration_s": 20.836
+  },
+  "speech_provider": "sapi",
+  "panel_provider": "template",
+  "voices": {
+    "lena": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": 2
+    },
+    "oskar": {
+      "voice": "Microsoft David Desktop",
+      "rate": 2
+    }
+  },
+  "shots": [
+    {
+      "id": "pier-01",
+      "scene_id": "pier",
+      "kind": "action",
+      "start_s": 0.0,
+      "duration_s": 2.2,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f1"
+      ],
+      "actions": [
+        {
+          "beat_id": "f1",
+          "kind": "walk",
+          "actor": "lena",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "resolved, not warm"
+      ]
+    },
+    {
+      "id": "pier-02",
+      "scene_id": "pier",
+      "kind": "dialogue",
+      "start_s": 2.2,
+      "duration_s": 2.054,
+      "speech_duration_s": 1.254,
+      "speech_asset": "assets/pier-02-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "oskar",
+          "speaker_name": "Oskar",
+          "text": "You are early.",
+          "measured_s": 1.254,
+          "asset": "assets/pier-02-line1.wav",
+          "caption": "Oskar: You are early."
+        }
+      ],
+      "caption": "Oskar: You are early.",
+      "speaker": "oskar",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f2"
+      ],
+      "actions": [],
+      "emotional_intent": []
+    },
+    {
+      "id": "pier-03",
+      "scene_id": "pier",
+      "kind": "action",
+      "start_s": 4.254,
+      "duration_s": 2.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f3"
+      ],
+      "actions": [
+        {
+          "beat_id": "f3",
+          "kind": "look",
+          "actor": "oskar",
+          "target_actor": "lena",
+          "object_id": "ticket",
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "trying not to hope"
+      ]
+    },
+    {
+      "id": "pier-04",
+      "scene_id": "pier",
+      "kind": "dialogue",
+      "start_s": 6.254,
+      "duration_s": 2.604,
+      "speech_duration_s": 1.804,
+      "speech_asset": "assets/pier-04-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "lena",
+          "speaker_name": "Lena",
+          "text": "The ferry waits for no one.",
+          "measured_s": 1.804,
+          "asset": "assets/pier-04-line1.wav",
+          "caption": "Lena: The ferry waits for no one."
+        }
+      ],
+      "caption": "Lena: The ferry waits for no one.",
+      "speaker": "lena",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f4"
+      ],
+      "actions": [],
+      "emotional_intent": []
+    },
+    {
+      "id": "pier-05",
+      "scene_id": "pier",
+      "kind": "action",
+      "start_s": 8.858,
+      "duration_s": 4.6,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f5",
+        "f6"
+      ],
+      "actions": [
+        {
+          "beat_id": "f5",
+          "kind": "transfer",
+          "actor": "lena",
+          "target_actor": "oskar",
+          "object_id": "ticket",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "f6",
+          "kind": "reaction",
+          "actor": "oskar",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "an apology that will not say its name",
+        "disbelief held still"
+      ]
+    },
+    {
+      "id": "pier-06",
+      "scene_id": "pier",
+      "kind": "dialogue",
+      "start_s": 13.458,
+      "duration_s": 2.324,
+      "speech_duration_s": 1.524,
+      "speech_asset": "assets/pier-06-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "oskar",
+          "speaker_name": "Oskar",
+          "text": "I will pay you back.",
+          "measured_s": 1.524,
+          "asset": "assets/pier-06-line1.wav",
+          "caption": "Oskar: I will pay you back."
+        }
+      ],
+      "caption": "Oskar: I will pay you back.",
+      "speaker": "oskar",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f7"
+      ],
+      "actions": [],
+      "emotional_intent": []
+    },
+    {
+      "id": "pier-07",
+      "scene_id": "pier",
+      "kind": "action",
+      "start_s": 15.782,
+      "duration_s": 2.4,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f8"
+      ],
+      "actions": [
+        {
+          "beat_id": "f8",
+          "kind": "release",
+          "actor": "oskar",
+          "target_actor": null,
+          "object_id": "ticket",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": null,
+                "surface": "railing",
+                "position": [
+                  0.62,
+                  0.0,
+                  1.0
+                ],
+                "env_ref": "pier"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "pride loosening into trust"
+      ]
+    },
+    {
+      "id": "pier-08",
+      "scene_id": "pier",
+      "kind": "dialogue",
+      "start_s": 18.182,
+      "duration_s": 2.654,
+      "speech_duration_s": 1.854,
+      "speech_asset": "assets/pier-08-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "lena",
+          "speaker_name": "Lena",
+          "text": "Some debts are not tickets.",
+          "measured_s": 1.854,
+          "asset": "assets/pier-08-line1.wav",
+          "caption": "Lena: Some debts are not tickets."
+        }
+      ],
+      "caption": "Lena: Some debts are not tickets.",
+      "speaker": "lena",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "f9"
+      ],
+      "actions": [],
+      "emotional_intent": []
+    }
+  ],
+  "staging": [
+    {
+      "scene_id": "pier",
+      "enabled": true,
+      "characters": [
+        "lena",
+        "oskar"
+      ],
+      "props": [
+        "ticket"
+      ],
+      "initial_state": {
+        "objects": {
+          "ticket": {
+            "holder": "lena",
+            "surface": null,
+            "position": null,
+            "env_ref": "pier"
+          }
+        }
+      },
+      "final_state": {
+        "objects": {
+          "ticket": {
+            "holder": null,
+            "surface": "railing",
+            "position": [
+              0.62,
+              0.0,
+              1.0
+            ],
+            "env_ref": "pier"
+          }
+        }
+      },
+      "transitions": [
+        {
+          "shot_id": "pier-01",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-02",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-03",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-04",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-05",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-06",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-07",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": null,
+                "surface": "railing",
+                "position": [
+                  0.62,
+                  0.0,
+                  1.0
+                ],
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "pier-08",
+          "before": {
+            "objects": {
+              "ticket": {
+                "holder": null,
+                "surface": "railing",
+                "position": [
+                  0.62,
+                  0.0,
+                  1.0
+                ],
+                "env_ref": "pier"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "ticket": {
+                "holder": null,
+                "surface": "railing",
+                "position": [
+                  0.62,
+                  0.0,
+                  1.0
+                ],
+                "env_ref": "pier"
+              }
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "beat_id": "f1",
+          "kind": "walk",
+          "actor": "lena",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "f3",
+          "kind": "look",
+          "actor": "oskar",
+          "target_actor": "lena",
+          "object_id": "ticket",
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "lena",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "f5",
+          "kind": "transfer",
+          "actor": "lena",
+          "target_actor": "oskar",
+          "object_id": "ticket",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "f6",
+          "kind": "reaction",
+          "actor": "oskar",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": "oskar",
+                "surface": null,
+                "position": null,
+                "env_ref": "pier"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "f8",
+          "kind": "release",
+          "actor": "oskar",
+          "target_actor": null,
+          "object_id": "ticket",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "ticket": {
+                "holder": null,
+                "surface": "railing",
+                "position": [
+                  0.62,
+                  0.0,
+                  1.0
+                ],
+                "env_ref": "pier"
+              }
+            }
+          }
+        }
+      ],
+      "prop_screen_x": {
+        "ticket": 793.6
+      }
+    }
+  ],
+  "action_coverage": [
+    {
+      "beat_id": "f1",
+      "kind": "walk",
+      "actor": "lena",
+      "target_actor": null,
+      "object_id": null,
+      "status": "visible_2d_translation",
+      "detail": "2D stage translation; no articulated rig",
+      "state_after": {
+        "objects": {
+          "ticket": {
+            "holder": "lena",
+            "surface": null,
+            "position": null,
+            "env_ref": "pier"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "f3",
+      "kind": "look",
+      "actor": "oskar",
+      "target_actor": "lena",
+      "object_id": "ticket",
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "ticket": {
+            "holder": "lena",
+            "surface": null,
+            "position": null,
+            "env_ref": "pier"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "f5",
+      "kind": "transfer",
+      "actor": "lena",
+      "target_actor": "oskar",
+      "object_id": "ticket",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "ticket": {
+            "holder": "oskar",
+            "surface": null,
+            "position": null,
+            "env_ref": "pier"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "f6",
+      "kind": "reaction",
+      "actor": "oskar",
+      "target_actor": null,
+      "object_id": null,
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "ticket": {
+            "holder": "oskar",
+            "surface": null,
+            "position": null,
+            "env_ref": "pier"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "f8",
+      "kind": "release",
+      "actor": "oskar",
+      "target_actor": null,
+      "object_id": "ticket",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop placed on surface in 2D",
+      "state_after": {
+        "objects": {
+          "ticket": {
+            "holder": null,
+            "surface": "railing",
+            "position": [
+              0.62,
+              0.0,
+              1.0
+            ],
+            "env_ref": "pier"
+          }
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "walk": "visible_2d_translation",
+    "reach": "approximated_2d_offset",
+    "turn/look/reaction": "approximated_static",
+    "pickup/release/transfer": "world_state_plus_visible_2d_attachment",
+    "articulated_rig": "existing Blender puppet (single character); not integrated in this compiler",
+    "facial_performance": "unsupported",
+    "director_model": "not_evaluated"
+  },
+  "total_duration_s": 20.836,
+  "project_sha256": "b9f60ec3f1a9fe7041ee4e3fb1f851325c26a28b4a802e52659e9507f8dfabdb",
+  "assets": {
+    "char-lena.png": "318f04ef4cba1fea97073d5fccf99b45357af0b3c3407b9328dbab07ed4f92c5",
+    "char-oskar.png": "28ec43ba57bba88096c01e06169473e0a2f539414cd2ab2b4e5cde59bc716c23",
+    "pier-01-panel.png": "613c6616fdeb97ffc548d74d5ccf7ce4bc699252e12e89a92d3ba6921e781291",
+    "pier-02-line1.txt": "e626dc38241d6412f9b5f05902999ac00488073a9436ea3c709aaefd8adc2386",
+    "pier-02-line1.wav": "94908a4c66ea40161827649f2c5da714ab34ecfae54a3fe0f6caeb5fa1ae32e0",
+    "pier-02-panel.png": "54c63f15f2f6af410b7bce47a97d4ea93f4dd41e7c1617b59d65f673d915b456",
+    "pier-03-panel.png": "5bc9f0fe9ddb65180b7a4c166b9d9f2b47a5a7de9926c1d7fefc5b397fd54ad5",
+    "pier-04-line1.txt": "364a3e6e46c6973bdb8fdaba878e6ec79bf1657473028e40ca3aaf575506f7b4",
+    "pier-04-line1.wav": "8b3ea5052b380cdae7f3727f741622360ee08d7dde819f6f7ec5da88332709f8",
+    "pier-04-panel.png": "ede48e3d8942cd096bce82cfcb6b722f6691159bf06b047e3fcbd944b7f2f351",
+    "pier-05-panel.png": "560f200c1b7f0219d7587ceb6897de541ca81fbc9b63d5f2f44e6831a98d3845",
+    "pier-06-line1.txt": "3d7209b4684669bfe6e5f9cccdfec82e1cec5fc2548b056288f8273d9a7334cb",
+    "pier-06-line1.wav": "d7b9c87c416296b10cf5870eab183b87a7db3e84a53f8cfd0100ad2ee98ca5bb",
+    "pier-06-panel.png": "e3e74913629104470516c997c847807c91f2636d232da0b44a89165e0248793d",
+    "pier-07-panel.png": "00339ad09a12f9128f2a38a714bb150c9143d1e5f92b13e5a825ecb725f792a4",
+    "pier-08-line1.txt": "ba34cdb45473e691a1700c57993ae82fd44f98d5c5c830f495e57963ec6fe817",
+    "pier-08-line1.wav": "160d2e494ce68f79f08e2d75842ae44e6f436e15cb5940e0d1bba813c2e71648",
+    "pier-08-panel.png": "e2deefc8ed461566823eab0930ee0ea71869e1c0d27b9a83628ce089e12df08a",
+    "prop-ticket.png": "9b9231715a2e58210dd0c930d627c33f6937b5d82784521d39da771a55cd33c1"
+  },
+  "reproducibility": {
+    "replay": true,
+    "rebuild": true,
+    "regenerate": true
+  }
+}

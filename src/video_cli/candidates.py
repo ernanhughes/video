@@ -8,6 +8,7 @@ missing steps execute.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import uuid
 from pathlib import Path
@@ -74,20 +75,22 @@ def _candidate_reusable(
     model: str,
     request,
     spec: dict,
+    execution_identity: str,
 ) -> bool:
     """True when a previously generated candidate can be safely reused.
 
-    Reuse is bound to the full execution configuration — generator (model)
-    identity and request fingerprint (prompt, seed, conditioning) — plus the
-    artifact still existing with its recorded digest. A matching output
-    digest alone is insufficient: the same bytes could have been produced by
-    a different model, prompt, seed or conditioning.
+    Reuse is bound to the complete execution identity — generator (model)
+    identity, request fingerprint (prompt, seed, conditioning), adapter
+    version and checkpoint identity — plus the artifact still existing with
+    its recorded digest. A matching output digest alone is insufficient.
     """
     if existing is None:
         return False
     if existing.generator != model:
         return False
     if existing.request_fingerprint != request.fingerprint:
+        return False
+    if not execution_identity or existing.execution_identity != execution_identity:
         return False
     if not existing.artifact_path or not existing.artifact_digest:
         return False
@@ -98,6 +101,22 @@ def _candidate_reusable(
         return sha256_file(artifact) == existing.artifact_digest
     except OSError:
         return False
+
+
+def _execution_identity(model: str, entry, request) -> str:
+    """Digest of everything that determines the requested execution."""
+    payload = {
+        "model_id": model,
+        "adapter": entry.adapter,
+        "adapter_version": entry.adapter_version,
+        "checkpoint_repo": entry.checkpoint.repo,
+        "checkpoint_revision": entry.checkpoint.revision,
+        "checkpoint_digests": dict(entry.checkpoint.digests),
+        "conditioning": request.conditioning,
+        "request_fingerprint": request.fingerprint,
+    }
+    return hashlib.sha256(
+        json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()
 
 def _build_jeveration(model: str, registry: str | None, hub_root: str,
                       runs_root: str | None):
@@ -185,7 +204,9 @@ def candidates_propose(
             seed=seed, conditioning={"jeveration_task": "text_to_image",
                                       "candidate_set": target},
             budget=ResourceBudget(max_wall_s=max_wall_s))
-        if _candidate_reusable(existing, model, request, candidate_set.spec):
+        identity = _execution_identity(model, _entry, request)
+        if _candidate_reusable(existing, model, request, candidate_set.spec,
+                               identity):
             typer.echo(f"{cand_id}: already present (seed {seed}), skipping")
             continue
         result = GuardedProvider(adapter).submit(request, allow_inference=True)
@@ -197,6 +218,7 @@ def candidates_propose(
                 request_fingerprint=request.fingerprint,
                 seed=seed, prompt=spec["prompt"], artifact_path="",
                 artifact_digest="", technical_valid=None,
+                execution_identity=identity,
                 technical_notes=f"{result.status.value}: {result.error or ''}",
                 created_run=str(result.provenance.params.get("run_id", ""))))
             store.save(candidate_set)
@@ -211,6 +233,7 @@ def candidates_propose(
             prompt=spec["prompt"], artifact_path=str(artifact),
             artifact_digest=sha256_file(artifact),
             technical_valid=ok,
+            execution_identity=identity,
             technical_notes="; ".join(f"{k}={v}" for k, v in findings["checks"].items()),
             created_run=str(result.provenance.params.get("run_id", ""))))
         store.save(candidate_set)

@@ -1,0 +1,833 @@
+{
+  "schema_version": "0.3",
+  "title": "The Ledger in the Rain (staged)",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "shelter-01",
+      "duration": 4.2,
+      "layers": [
+        {
+          "id": "shelter-01-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.2,
+          "source": "assets/shelter-01-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.2,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-01-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.2,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 384.0,
+              "to_value": 665.6,
+              "start": 0.0,
+              "duration": 4.2,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "shelter-01-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.2,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 819.1999999999998,
+              "start": 0.0,
+              "duration": 4.2,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "shelter-01-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.2,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 819.1999999999998,
+              "start": 0.0,
+              "duration": 4.2,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-02",
+      "duration": 2.169,
+      "layers": [
+        {
+          "id": "shelter-02-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.169,
+          "source": "assets/shelter-02-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.169,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-02-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.169,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-02-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.169,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-02-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.169,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-02-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.369,
+          "source": "assets/shelter-02-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-02-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.369,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Mira: You followed me.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-03",
+      "duration": 3.07,
+      "layers": [
+        {
+          "id": "shelter-03-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.07,
+          "source": "assets/shelter-03-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.07,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-03-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.07,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-03-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.07,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-03-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.07,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-03-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.27,
+          "source": "assets/shelter-03-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-03-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.27,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Soren: I wanted to return the page you dropped.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-04",
+      "duration": 2.4,
+      "layers": [
+        {
+          "id": "shelter-04-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/shelter-04-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.4,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-04-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-04-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-04-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 819.1999999999998,
+              "to_value": 704.0,
+              "start": 0.0,
+              "duration": 2.4,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-05",
+      "duration": 2.504,
+      "layers": [
+        {
+          "id": "shelter-05-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.504,
+          "source": "assets/shelter-05-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.504,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-05-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.504,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-05-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.504,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-05-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.504,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 704.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-05-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.704,
+          "source": "assets/shelter-05-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-05-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.704,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Mira: That page is not mine.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-06",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "shelter-06-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shelter-06-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-06-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-06-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-06-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 704.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 704.0,
+              "to_value": 819.1999999999998,
+              "start": 0.0,
+              "duration": 4.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-07",
+      "duration": 2.764,
+      "layers": [
+        {
+          "id": "shelter-07-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/shelter-07-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.764,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-07-char-mira",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/char-mira.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-07-char-soren",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/char-soren.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-07-prop-page",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/prop-page.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 819.1999999999998,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "shelter-07-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.964,
+          "source": "assets/shelter-07-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-07-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.964,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Soren: Then I will keep it until it is.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "compiler": "vh09a-0.2",
+    "production_id": "unseen-ledger-v2"
+  }
+}

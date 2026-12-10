@@ -1,0 +1,30 @@
+{
+  "compiler_freeze": {
+    "vh09": "26df7ea4f0dc58976dae84bfbbb515aa1fe0289a",
+    "vh09a": "dab282440c29b261fe41eea396e72f799beb217f"
+  },
+  "compiler_version": "vh09a-0.2",
+  "tests": {
+    "passed": 349,
+    "failed": 0,
+    "skipped": 0,
+    "command": ".\\venv\\Scripts\\python.exe -m pytest tests/ -o addopts=\\\"\\\" -q"
+  },
+  "artifacts": {
+    "v1_storyboard": {
+      "project": "productions/unseen-ledger-v1/compiled/project.json",
+      "sha256": "a251df7609f0889b213374d782e48db3131d6b81d9f82d70848dbc1d9ee696c9"
+    },
+    "v2_staged": {
+      "project": "productions/unseen-ledger-v1/compiled-v2/project.json",
+      "sha256": "71bb80626b27d3548555563396cb4527b8b15905187d1936b9968bec8a035429",
+      "film_sha256": "295bee043025db65fa49c5563815f6c2d7e20f28d7f3275736fce9ebbac33532"
+    },
+    "heldout": {
+      "project": "productions/heldout-vh09a/compiled/project.json",
+      "sha256": "b9f60ec3f1a9fe7041ee4e3fb1f851325c26a28b4a802e52659e9507f8dfabdb",
+      "film_sha256": "67877d59084c632a546814a0e16d9fc28d5c7db02ec6ab9ebf39e25dc1e1bbc1"
+    }
+  },
+  "classification": "v1 = animated storyboard (panels + zoom + captions + voice). v2/heldout = programmed 2D staging (character translation, prop attachment and hand-over) with symbolic WorldState. Not articulated 3D performance."
+}

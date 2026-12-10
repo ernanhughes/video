@@ -96,18 +96,19 @@ def _reuse_fixture(tmp_path: Path):
         id="c00", generator="jeveration-local",
         request_fingerprint=request.fingerprint, seed=7,
         prompt=request.prompt, artifact_path=str(artifact),
-        artifact_digest=sha256_file(artifact), technical_valid=True)
+        artifact_digest=sha256_file(artifact), technical_valid=True,
+        execution_identity="exec-identity")
     return _candidate_reusable, request, record, artifact
 
 
 def test_reuse_true_when_full_configuration_matches(tmp_path: Path) -> None:
     reusable, request, record, _ = _reuse_fixture(tmp_path)
-    assert reusable(record, "jeveration-local", request, {}) is True
+    assert reusable(record, "jeveration-local", request, {}, "exec-identity") is True
 
 
 def test_reuse_false_when_model_differs(tmp_path: Path) -> None:
     reusable, request, record, _ = _reuse_fixture(tmp_path)
-    assert reusable(record, "some-other-model", request, {}) is False
+    assert reusable(record, "some-other-model", request, {}, "exec-identity") is False
 
 
 def test_reuse_false_when_request_fingerprint_differs(tmp_path: Path) -> None:
@@ -119,7 +120,7 @@ def test_reuse_false_when_request_fingerprint_differs(tmp_path: Path) -> None:
         seed=7, conditioning={"jeveration_task": "text_to_image"},
         budget=ResourceBudget(max_wall_s=60))
     assert different.fingerprint != record.request_fingerprint
-    assert reusable(record, "jeveration-local", different, {}) is False
+    assert reusable(record, "jeveration-local", different, {}, "exec-identity") is False
 
 
 def test_reuse_false_when_seed_or_conditioning_differs(tmp_path: Path) -> None:
@@ -130,17 +131,57 @@ def test_reuse_false_when_seed_or_conditioning_differs(tmp_path: Path) -> None:
         id="cand-abc", kind="image", prompt="a portrait", seed=8,
         conditioning={"jeveration_task": "text_to_image"},
         budget=ResourceBudget(max_wall_s=60))
-    assert reusable(record, "jeveration-local", other_seed, {}) is False
+    assert reusable(record, "jeveration-local", other_seed, {}, "exec-identity") is False
     other_cond = GenerationRequest(
         id="cand-abc", kind="image", prompt="a portrait", seed=7,
         conditioning={"jeveration_task": "hed"},
         budget=ResourceBudget(max_wall_s=60))
-    assert reusable(record, "jeveration-local", other_cond, {}) is False
+    assert reusable(record, "jeveration-local", other_cond, {}, "exec-identity") is False
 
 
 def test_reuse_false_when_artifact_missing_or_altered(tmp_path: Path) -> None:
     reusable, request, record, artifact = _reuse_fixture(tmp_path)
     artifact.write_bytes(b"tampered bytes")
-    assert reusable(record, "jeveration-local", request, {}) is False
+    assert reusable(record, "jeveration-local", request, {}, "exec-identity") is False
     artifact.unlink()
-    assert reusable(record, "jeveration-local", request, {}) is False
+    assert reusable(record, "jeveration-local", request, {}, "exec-identity") is False
+
+
+def test_reuse_false_when_adapter_or_checkpoint_identity_differs(tmp_path: Path) -> None:
+    reusable, request, record, _ = _reuse_fixture(tmp_path)
+    # Same model/fingerprint/digest but a different adapter version or
+    # checkpoint digest must force regeneration.
+    assert reusable(record, "jeveration-local", request, {}, "other-exec") is False
+
+
+def test_execution_identity_binds_adapter_and_checkpoint() -> None:
+    from types import SimpleNamespace
+
+    from video_cli.candidates import _execution_identity
+    from video_runtime.providers import GenerationRequest, ResourceBudget
+
+    request = GenerationRequest(
+        id="cand-abc", kind="image", prompt="a portrait", seed=7,
+        conditioning={"jeveration_task": "text_to_image"},
+        budget=ResourceBudget(max_wall_s=60))
+    base = SimpleNamespace(
+        adapter="jeveration", adapter_version="0.1",
+        checkpoint=SimpleNamespace(
+            repo="repo", revision="rev", digests={"w.pt": "aaa"}))
+    same = SimpleNamespace(
+        adapter="jeveration", adapter_version="0.1",
+        checkpoint=SimpleNamespace(
+            repo="repo", revision="rev", digests={"w.pt": "aaa"}))
+    changed_digest = SimpleNamespace(
+        adapter="jeveration", adapter_version="0.1",
+        checkpoint=SimpleNamespace(
+            repo="repo", revision="rev", digests={"w.pt": "bbb"}))
+    changed_adapter = SimpleNamespace(
+        adapter="jeveration", adapter_version="0.2",
+        checkpoint=SimpleNamespace(
+            repo="repo", revision="rev", digests={"w.pt": "aaa"}))
+    identity = _execution_identity("jeveration-local", base, request)
+    assert identity == _execution_identity("jeveration-local", same, request)
+    assert identity != _execution_identity("jeveration-local", changed_digest, request)
+    assert identity != _execution_identity("jeveration-local", changed_adapter, request)
+

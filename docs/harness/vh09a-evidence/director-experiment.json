@@ -1,0 +1,17 @@
+{
+  "models_registry": [
+    "jeveration-local",
+    "qwen-vl-local"
+  ],
+  "suitable_reasoning_model": false,
+  "action": "no inference executed; no paid inference or download requested",
+  "contract": "video_harness.director.DirectorProposal",
+  "validator": "validate_director_proposal (coverage, duplicates, unsupported camera/motion, pause bounds)",
+  "tests": [
+    "valid proposal accepted",
+    "missing/duplicate beats rejected",
+    "unsupported camera/motion rejected",
+    "motion without typed source action warns"
+  ],
+  "verdict": "NOT_EVALUATED for model-assisted direction; seam and rejection rules are tested"
+}

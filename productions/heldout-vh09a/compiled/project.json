@@ -1,0 +1,915 @@
+{
+  "schema_version": "0.3",
+  "title": "The Ferry Ticket",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "pier-01",
+      "duration": 2.2,
+      "layers": [
+        {
+          "id": "pier-01-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.2,
+          "source": "assets/pier-01-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.2,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-01-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.2,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 384.0,
+              "to_value": 665.6,
+              "start": 0.0,
+              "duration": 2.2,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "pier-01-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.2,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-01-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.2,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 384.0,
+              "to_value": 665.6,
+              "start": 0.0,
+              "duration": 2.2,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-02",
+      "duration": 2.054,
+      "layers": [
+        {
+          "id": "pier-02-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.054,
+          "source": "assets/pier-02-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.054,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-02-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.054,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-02-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.054,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-02-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.054,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-02-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.254,
+          "source": "assets/pier-02-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "pier-02-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.254,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Oskar: You are early.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-03",
+      "duration": 2.0,
+      "layers": [
+        {
+          "id": "pier-03-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.0,
+          "source": "assets/pier-03-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-03-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.0,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-03-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.0,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-03-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.0,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-04",
+      "duration": 2.604,
+      "layers": [
+        {
+          "id": "pier-04-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.604,
+          "source": "assets/pier-04-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.604,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-04-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.604,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-04-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.604,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-04-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.604,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-04-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.804,
+          "source": "assets/pier-04-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "pier-04-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.804,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Lena: The ferry waits for no one.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-05",
+      "duration": 4.6,
+      "layers": [
+        {
+          "id": "pier-05-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.6,
+          "source": "assets/pier-05-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.6,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-05-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.6,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-05-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.6,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-05-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.6,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 665.6,
+              "to_value": 896.0,
+              "start": 0.0,
+              "duration": 4.6,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-06",
+      "duration": 2.324,
+      "layers": [
+        {
+          "id": "pier-06-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.324,
+          "source": "assets/pier-06-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.324,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-06-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.324,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-06-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.324,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-06-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.324,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-06-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.524,
+          "source": "assets/pier-06-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "pier-06-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.524,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Oskar: I will pay you back.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-07",
+      "duration": 2.4,
+      "layers": [
+        {
+          "id": "pier-07-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/pier-07-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.4,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-07-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-07-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-07-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 793.6,
+              "start": 0.0,
+              "duration": 2.4,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "pier-08",
+      "duration": 2.654,
+      "layers": [
+        {
+          "id": "pier-08-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.654,
+          "source": "assets/pier-08-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.654,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "pier-08-char-lena",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.654,
+          "source": "assets/char-lena.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 665.6,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-08-char-oskar",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.654,
+          "source": "assets/char-oskar.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-08-prop-ticket",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.654,
+          "source": "assets/prop-ticket.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 793.6,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "pier-08-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.854,
+          "source": "assets/pier-08-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "pier-08-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.854,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Lena: Some debts are not tickets.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "compiler": "vh09a-0.2",
+    "production_id": "heldout-ferry-v1"
+  }
+}

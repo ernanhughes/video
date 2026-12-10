@@ -1,0 +1,102 @@
+{
+  "video": "C:\\Projects\\video\\build\\vh09a\\heldout-ferry.mp4",
+  "color": "#5878a0",
+  "shots": [
+    {
+      "shot_id": "pier-01",
+      "time_s": 1.1,
+      "duration_s": 2.2,
+      "kind": "action",
+      "visible": true,
+      "pixels": 5223,
+      "x": 567.1,
+      "y": 543.0,
+      "width_px": 1088,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-02",
+      "time_s": 3.227,
+      "duration_s": 2.054,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 5156,
+      "x": 705.8,
+      "y": 528.8,
+      "width_px": 1090,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-03",
+      "time_s": 5.254,
+      "duration_s": 2.0,
+      "kind": "action",
+      "visible": true,
+      "pixels": 5951,
+      "x": 691.7,
+      "y": 543.6,
+      "width_px": 1090,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-04",
+      "time_s": 7.556,
+      "duration_s": 2.604,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 4968,
+      "x": 681.8,
+      "y": 541.0,
+      "width_px": 1090,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-05",
+      "time_s": 11.158,
+      "duration_s": 4.6,
+      "kind": "action",
+      "visible": true,
+      "pixels": 4740,
+      "x": 695.1,
+      "y": 600.2,
+      "width_px": 1090,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-06",
+      "time_s": 14.62,
+      "duration_s": 2.324,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 4553,
+      "x": 726.8,
+      "y": 600.0,
+      "width_px": 1090,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-07",
+      "time_s": 16.982,
+      "duration_s": 2.4,
+      "kind": "action",
+      "visible": true,
+      "pixels": 4878,
+      "x": 718.2,
+      "y": 594.2,
+      "width_px": 1090,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "pier-08",
+      "time_s": 19.509,
+      "duration_s": 2.654,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 5237,
+      "x": 704.3,
+      "y": 528.6,
+      "width_px": 1090,
+      "frame_width": 1280
+    }
+  ]
+}

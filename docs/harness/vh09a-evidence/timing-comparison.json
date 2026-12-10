@@ -1,0 +1,58 @@
+{
+  "source": "build/vh09a/awakening-narrative.json",
+  "source_sha256": "2b2122bc7c1c1e5ca2cd1c1594912d1b6376e474e697d8b840ff74de70c16cd4",
+  "cases": {
+    "a": {
+      "policy": "natural",
+      "target_s": null,
+      "shots": 8,
+      "total_s": 25.343,
+      "dialogue_lines": 4,
+      "captions": [
+        "Maya: The terminal started updating itself.",
+        "Theo: Nothing is scheduled. Show me.",
+        "Maya: There is no log.",
+        "Theo: Step back from the desk."
+      ],
+      "diagnostics": []
+    },
+    "b": {
+      "policy": "natural",
+      "target_s": null,
+      "shots": 6,
+      "total_s": 24.243,
+      "dialogue_lines": 4,
+      "captions": [
+        "Maya: The terminal started updating itself.",
+        "Theo: Nothing is scheduled. Show me.",
+        "Maya: There is no log.",
+        "Theo: Step back from the desk."
+      ],
+      "diagnostics": []
+    },
+    "c": {
+      "policy": "fixed",
+      "target_s": 30.0,
+      "shots": 6,
+      "total_s": 30.0,
+      "dialogue_lines": 4,
+      "captions": [
+        "Maya: The terminal started updating itself.",
+        "Theo: Nothing is scheduled. Show me.",
+        "Maya: There is no log.",
+        "Theo: Step back from the desk."
+      ],
+      "diagnostics": [
+        {
+          "kind": "timing_target_met",
+          "target_s": 30.0,
+          "actual_s": 30.0,
+          "added_hold_s": 5.757,
+          "detail": "target achieved by adding non-speech hold; no dialogue was clipped"
+        }
+      ]
+    }
+  },
+  "original_vh08_duration_s": 30.0,
+  "note": "A = VH-09 baseline (one turn/shot); B = natural multi-turn; C = fixed 30 s target. No benchmark file modified."
+}

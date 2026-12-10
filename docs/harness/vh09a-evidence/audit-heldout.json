@@ -1,0 +1,118 @@
+{
+  "project": "productions\\heldout-vh09a\\compiled\\project.json",
+  "scenes": [
+    {
+      "id": "pier-01",
+      "duration_s": 2.2,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 3,
+      "x_animations": 2,
+      "captions": []
+    },
+    {
+      "id": "pier-02",
+      "duration_s": 2.054,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Oskar: You are early."
+      ]
+    },
+    {
+      "id": "pier-03",
+      "duration_s": 2.0,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": []
+    },
+    {
+      "id": "pier-04",
+      "duration_s": 2.604,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Lena: The ferry waits for no one."
+      ]
+    },
+    {
+      "id": "pier-05",
+      "duration_s": 4.6,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 2,
+      "x_animations": 1,
+      "captions": []
+    },
+    {
+      "id": "pier-06",
+      "duration_s": 2.324,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Oskar: I will pay you back."
+      ]
+    },
+    {
+      "id": "pier-07",
+      "duration_s": 2.4,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 2,
+      "x_animations": 1,
+      "captions": []
+    },
+    {
+      "id": "pier-08",
+      "duration_s": 2.654,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Lena: Some debts are not tickets."
+      ]
+    }
+  ],
+  "total_scenes": 8
+}

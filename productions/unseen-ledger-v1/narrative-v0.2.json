@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.2",
+  "production_id": "unseen-ledger-v2",
+  "title": "The Ledger in the Rain (staged)",
+  "characters": [
+    {"id": "mira", "name": "Mira", "voice": "Microsoft Zira Desktop",
+     "rate": 2, "color": "#4a7fa8"},
+    {"id": "soren", "name": "Soren", "voice": "Microsoft David Desktop",
+     "rate": 2, "color": "#a85a6a"}
+  ],
+  "scenes": [
+    {
+      "id": "shelter",
+      "location": "Tram shelter, rain",
+      "time_of_day": "night",
+      "mood": "suspicion yielding to cautious trust",
+      "props": [
+        {"id": "page", "label": "folded page", "color": "#e8c84a",
+         "initial_holder": "soren"}
+      ],
+      "beats": [
+        {"id": "m1", "kind": "action", "hold_s": 2.2,
+         "summary": "Mira runs in from the rain, folding a ledger under her coat",
+         "emotional_intent": "guarded urgency",
+         "action": {"kind": "walk", "actor": "mira", "distance": 0.22,
+                    "label": "runs in"}},
+        {"id": "m2", "kind": "action", "hold_s": 2.0,
+         "summary": "Soren enters behind her and keeps his distance",
+         "emotional_intent": "hesitant concern",
+         "action": {"kind": "walk", "actor": "soren", "distance": -0.06,
+                    "label": "enters"}},
+        {"id": "m3", "kind": "dialogue", "emotional_intent": "accusation held back",
+         "dialogue": {"speaker": "mira", "text": "You followed me."}},
+        {"id": "m4", "kind": "dialogue", "emotional_intent": "offering, not demanding",
+         "dialogue": {"speaker": "soren",
+                      "text": "I wanted to return the page you dropped."}},
+        {"id": "m5", "kind": "action", "hold_s": 2.4,
+         "summary": "He lays the page on the bench between them",
+         "emotional_intent": "a truce without words",
+         "action": {"kind": "release", "actor": "soren", "object_id": "page",
+                    "surface": "bench", "position": [0.55, 0.0, 0.9],
+                    "label": "lays the page down"}},
+        {"id": "m6", "kind": "dialogue", "emotional_intent": "a lie told gently",
+         "dialogue": {"speaker": "mira", "text": "That page is not mine."}},
+        {"id": "m7", "kind": "action", "hold_s": 2.6,
+         "summary": "Wind lifts the page; Soren catches it; Mira almost smiles",
+         "emotional_intent": "tension released by a small rescue",
+         "action": {"kind": "pickup", "actor": "soren", "object_id": "page",
+                    "label": "catches the page"}},
+        {"id": "m7b", "kind": "action", "hold_s": 1.4,
+         "summary": "Mira's shoulders ease",
+         "emotional_intent": "almost a smile",
+         "action": {"kind": "reaction", "actor": "mira",
+                    "label": "shoulders ease"}},
+        {"id": "m8", "kind": "dialogue", "emotional_intent": "patience offered as a promise",
+         "dialogue": {"speaker": "soren",
+                      "text": "Then I will keep it until it is."}}
+      ]
+    }
+  ]
+}

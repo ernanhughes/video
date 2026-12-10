@@ -1,0 +1,90 @@
+{
+  "video": "C:\\Projects\\video\\build\\vh09a\\unseen-ledger-v2.mp4",
+  "color": "#a85a6a",
+  "shots": [
+    {
+      "shot_id": "shelter-01",
+      "time_s": 2.1,
+      "duration_s": 4.2,
+      "kind": "action",
+      "visible": true,
+      "pixels": 4048,
+      "x": 945.3,
+      "y": 639.1,
+      "width_px": 734,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "shelter-02",
+      "time_s": 5.285,
+      "duration_s": 2.169,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 4152,
+      "x": 890.7,
+      "y": 625.9,
+      "width_px": 822,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "shelter-03",
+      "time_s": 7.904,
+      "duration_s": 3.07,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 3837,
+      "x": 905.9,
+      "y": 639.3,
+      "width_px": 966,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "shelter-04",
+      "time_s": 10.639,
+      "duration_s": 2.4,
+      "kind": "action",
+      "visible": true,
+      "pixels": 4081,
+      "x": 903.5,
+      "y": 638.4,
+      "width_px": 804,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "shelter-05",
+      "time_s": 13.091,
+      "duration_s": 2.504,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 3912,
+      "x": 907.1,
+      "y": 638.5,
+      "width_px": 808,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "shelter-06",
+      "time_s": 16.343,
+      "duration_s": 4.0,
+      "kind": "action",
+      "visible": true,
+      "pixels": 4092,
+      "x": 902.4,
+      "y": 636.3,
+      "width_px": 824,
+      "frame_width": 1280
+    },
+    {
+      "shot_id": "shelter-07",
+      "time_s": 19.725,
+      "duration_s": 2.764,
+      "kind": "dialogue",
+      "visible": true,
+      "pixels": 3817,
+      "x": 907.0,
+      "y": 639.2,
+      "width_px": 738,
+      "frame_width": 1280
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "schema_version": "0.2",
+  "compiler": {
+    "name": "vh09a",
+    "version": "vh09a-0.2"
+  },
+  "production_id": "unseen-ledger-v2",
+  "title": "The Ledger in the Rain (staged)",
+  "narrative_fingerprint": "023e7f92b755c30036b64ea0251179931e76086be9552fe9cfb1887b1feab8cb",
+  "narrative_schema": "0.2",
+  "options": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_dialogue_s": 2.0,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "actions_per_shot": 2,
+    "dialogue_turns_per_shot": 1,
+    "pause_between_turns_s": null,
+    "reaction_hold_s": null,
+    "caption_font_size": 46,
+    "max_caption_chars": 110,
+    "panel_zoom": 1.03,
+    "timing_policy": "natural",
+    "target_duration_s": null,
+    "staging": true
+  },
+  "timing": {
+    "policy": "natural",
+    "target_duration_s": null,
+    "resolved": {
+      "lead_s": 0.35,
+      "tail_s": 0.45,
+      "min_dialogue_s": 2.0,
+      "pause_s": 0.25,
+      "reaction_s": 0.0
+    },
+    "diagnostics": [],
+    "actual_duration_s": 21.107
+  },
+  "speech_provider": "sapi",
+  "panel_provider": "template",
+  "voices": {
+    "mira": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": 2
+    },
+    "soren": {
+      "voice": "Microsoft David Desktop",
+      "rate": 2
+    }
+  },
+  "shots": [
+    {
+      "id": "shelter-01",
+      "scene_id": "shelter",
+      "kind": "action",
+      "start_s": 0.0,
+      "duration_s": 4.2,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m1",
+        "m2"
+      ],
+      "actions": [
+        {
+          "beat_id": "m1",
+          "kind": "walk",
+          "actor": "mira",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "m2",
+          "kind": "walk",
+          "actor": "soren",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "guarded urgency",
+        "hesitant concern"
+      ]
+    },
+    {
+      "id": "shelter-02",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 4.2,
+      "duration_s": 2.169,
+      "speech_duration_s": 1.369,
+      "speech_asset": "assets/shelter-02-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "mira",
+          "speaker_name": "Mira",
+          "text": "You followed me.",
+          "measured_s": 1.369,
+          "asset": "assets/shelter-02-line1.wav",
+          "caption": "Mira: You followed me."
+        }
+      ],
+      "caption": "Mira: You followed me.",
+      "speaker": "mira",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m3"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "accusation held back"
+      ]
+    },
+    {
+      "id": "shelter-03",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 6.369,
+      "duration_s": 3.07,
+      "speech_duration_s": 2.27,
+      "speech_asset": "assets/shelter-03-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "soren",
+          "speaker_name": "Soren",
+          "text": "I wanted to return the page you dropped.",
+          "measured_s": 2.27,
+          "asset": "assets/shelter-03-line1.wav",
+          "caption": "Soren: I wanted to return the page you dropped."
+        }
+      ],
+      "caption": "Soren: I wanted to return the page you dropped.",
+      "speaker": "soren",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m4"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "offering, not demanding"
+      ]
+    },
+    {
+      "id": "shelter-04",
+      "scene_id": "shelter",
+      "kind": "action",
+      "start_s": 9.439,
+      "duration_s": 2.4,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m5"
+      ],
+      "actions": [
+        {
+          "beat_id": "m5",
+          "kind": "release",
+          "actor": "soren",
+          "target_actor": null,
+          "object_id": "page",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": null,
+                "surface": "bench",
+                "position": [
+                  0.55,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "shelter"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "a truce without words"
+      ]
+    },
+    {
+      "id": "shelter-05",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 11.839,
+      "duration_s": 2.504,
+      "speech_duration_s": 1.704,
+      "speech_asset": "assets/shelter-05-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "mira",
+          "speaker_name": "Mira",
+          "text": "That page is not mine.",
+          "measured_s": 1.704,
+          "asset": "assets/shelter-05-line1.wav",
+          "caption": "Mira: That page is not mine."
+        }
+      ],
+      "caption": "Mira: That page is not mine.",
+      "speaker": "mira",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m6"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "a lie told gently"
+      ]
+    },
+    {
+      "id": "shelter-06",
+      "scene_id": "shelter",
+      "kind": "action",
+      "start_s": 14.343,
+      "duration_s": 4.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m7",
+        "m7b"
+      ],
+      "actions": [
+        {
+          "beat_id": "m7",
+          "kind": "pickup",
+          "actor": "soren",
+          "target_actor": null,
+          "object_id": "page",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "m7b",
+          "kind": "reaction",
+          "actor": "mira",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "tension released by a small rescue",
+        "almost a smile"
+      ]
+    },
+    {
+      "id": "shelter-07",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 18.343,
+      "duration_s": 2.764,
+      "speech_duration_s": 1.964,
+      "speech_asset": "assets/shelter-07-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "soren",
+          "speaker_name": "Soren",
+          "text": "Then I will keep it until it is.",
+          "measured_s": 1.964,
+          "asset": "assets/shelter-07-line1.wav",
+          "caption": "Soren: Then I will keep it until it is."
+        }
+      ],
+      "caption": "Soren: Then I will keep it until it is.",
+      "speaker": "soren",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "m8"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "patience offered as a promise"
+      ]
+    }
+  ],
+  "staging": [
+    {
+      "scene_id": "shelter",
+      "enabled": true,
+      "characters": [
+        "mira",
+        "soren"
+      ],
+      "props": [
+        "page"
+      ],
+      "initial_state": {
+        "objects": {
+          "page": {
+            "holder": "soren",
+            "surface": null,
+            "position": null,
+            "env_ref": "shelter"
+          }
+        }
+      },
+      "final_state": {
+        "objects": {
+          "page": {
+            "holder": "soren",
+            "surface": null,
+            "position": null,
+            "env_ref": "shelter"
+          }
+        }
+      },
+      "transitions": [
+        {
+          "shot_id": "shelter-01",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "shelter-02",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "shelter-03",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "shelter-04",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": null,
+                "surface": "bench",
+                "position": [
+                  0.55,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "shelter-05",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": null,
+                "surface": "bench",
+                "position": [
+                  0.55,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": null,
+                "surface": "bench",
+                "position": [
+                  0.55,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "shelter-06",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": null,
+                "surface": "bench",
+                "position": [
+                  0.55,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "shelter-07",
+          "before": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "beat_id": "m1",
+          "kind": "walk",
+          "actor": "mira",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "m2",
+          "kind": "walk",
+          "actor": "soren",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "m5",
+          "kind": "release",
+          "actor": "soren",
+          "target_actor": null,
+          "object_id": "page",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": null,
+                "surface": "bench",
+                "position": [
+                  0.55,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "m7",
+          "kind": "pickup",
+          "actor": "soren",
+          "target_actor": null,
+          "object_id": "page",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "m7b",
+          "kind": "reaction",
+          "actor": "mira",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "page": {
+                "holder": "soren",
+                "surface": null,
+                "position": null,
+                "env_ref": "shelter"
+              }
+            }
+          }
+        }
+      ],
+      "prop_screen_x": {
+        "page": 819.2
+      }
+    }
+  ],
+  "action_coverage": [
+    {
+      "beat_id": "m1",
+      "kind": "walk",
+      "actor": "mira",
+      "target_actor": null,
+      "object_id": null,
+      "status": "visible_2d_translation",
+      "detail": "2D stage translation; no articulated rig",
+      "state_after": {
+        "objects": {
+          "page": {
+            "holder": "soren",
+            "surface": null,
+            "position": null,
+            "env_ref": "shelter"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "m2",
+      "kind": "walk",
+      "actor": "soren",
+      "target_actor": null,
+      "object_id": null,
+      "status": "visible_2d_translation",
+      "detail": "2D stage translation; no articulated rig",
+      "state_after": {
+        "objects": {
+          "page": {
+            "holder": "soren",
+            "surface": null,
+            "position": null,
+            "env_ref": "shelter"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "m5",
+      "kind": "release",
+      "actor": "soren",
+      "target_actor": null,
+      "object_id": "page",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop placed on surface in 2D",
+      "state_after": {
+        "objects": {
+          "page": {
+            "holder": null,
+            "surface": "bench",
+            "position": [
+              0.55,
+              0.0,
+              0.9
+            ],
+            "env_ref": "shelter"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "m7",
+      "kind": "pickup",
+      "actor": "soren",
+      "target_actor": null,
+      "object_id": "page",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "page": {
+            "holder": "soren",
+            "surface": null,
+            "position": null,
+            "env_ref": "shelter"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "m7b",
+      "kind": "reaction",
+      "actor": "mira",
+      "target_actor": null,
+      "object_id": null,
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "page": {
+            "holder": "soren",
+            "surface": null,
+            "position": null,
+            "env_ref": "shelter"
+          }
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "walk": "visible_2d_translation",
+    "reach": "approximated_2d_offset",
+    "turn/look/reaction": "approximated_static",
+    "pickup/release/transfer": "world_state_plus_visible_2d_attachment",
+    "articulated_rig": "existing Blender puppet (single character); not integrated in this compiler",
+    "facial_performance": "unsupported",
+    "director_model": "not_evaluated"
+  },
+  "total_duration_s": 21.107,
+  "project_sha256": "71bb80626b27d3548555563396cb4527b8b15905187d1936b9968bec8a035429",
+  "assets": {
+    "char-mira.png": "8644c2bc3617daafd56e41953c147ee22b62237756d192b57f1e6cc4fba2b8aa",
+    "char-soren.png": "d85d24ae85cf0c6c2fde441a69b770ca569a77aa3737d2b35834c7afbaaef829",
+    "prop-page.png": "9b9231715a2e58210dd0c930d627c33f6937b5d82784521d39da771a55cd33c1",
+    "shelter-01-panel.png": "e1abdf8969914f1e63310a80bf67f2b8111e451154e3d67584469dbf7eacebe7",
+    "shelter-02-line1.txt": "c5d196a465c0678b3338b6336c69a03d78bbbc46e0fe13c5b12f54a24243c780",
+    "shelter-02-line1.wav": "31a2dacc3ff50d91e2e2e7383944f5abe40feea35e72776577d91d56bd78f767",
+    "shelter-02-panel.png": "13dfa127bce3c6f34db31ede4e7f7b27b0a270f1f4bee21a373c4753f315a9c0",
+    "shelter-03-line1.txt": "890043d84166265d200aa62c84edfdbe0fe7f556625db9870a1e050c153a8015",
+    "shelter-03-line1.wav": "ebc7f4b5313b298520f90eda93553ee4a9effab7c04cfb6a169f0d96fd8efdaa",
+    "shelter-03-panel.png": "2bfdd65e06b4a5a30fc8fde8010e5b4707de9c4777b4cd8a9f750a74faa5e55d",
+    "shelter-04-panel.png": "09eb75802a2485bc1689a2110c6f9ec7fe1672b1f3ea59ee87953273d036743a",
+    "shelter-05-line1.txt": "482a97938a3fcb7bc498ed42830bb4a2af14d4a5a1750b8209ad2bc101fa2496",
+    "shelter-05-line1.wav": "0fa9460316b3bec20118f85a5d7344cb2a38ccdc0e99d3ba38e1aa87f3c6a55c",
+    "shelter-05-panel.png": "fc4061c9ab5d728fe988e4eae008967b522f94a4a226a812258be60470ffe423",
+    "shelter-06-panel.png": "ed239820e5d6ee8ac6c574f8d938e0bc4a84a5d7069b7a770618e890fa574e94",
+    "shelter-07-line1.txt": "0c9e41fe0abcdc99d54de6b5e1e319be016030a909d8dec9c12073ff59eb371d",
+    "shelter-07-line1.wav": "ddb63fa9af2f734ca82aa8860bf74f57209426bf0e201bca8e40a2a304e09ff0",
+    "shelter-07-panel.png": "dac652a83fe6c115f8d1f3588137c923d1ee844812e6e302d88024e8d9bf8df5"
+  },
+  "reproducibility": {
+    "replay": true,
+    "rebuild": true,
+    "regenerate": true
+  }
+}

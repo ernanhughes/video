@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.2",
+  "production_id": "heldout-ferry-v1",
+  "title": "The Ferry Ticket",
+  "characters": [
+    {"id": "lena", "name": "Lena", "voice": "Microsoft Zira Desktop",
+     "rate": 2, "color": "#5878a0"},
+    {"id": "oskar", "name": "Oskar", "voice": "Microsoft David Desktop",
+     "rate": 2, "color": "#8a6a4a"}
+  ],
+  "scenes": [
+    {
+      "id": "pier",
+      "location": "Ferry pier, dawn",
+      "time_of_day": "dawn",
+      "mood": "wary gratitude",
+      "props": [
+        {"id": "ticket", "label": "ferry ticket", "color": "#e8c84a",
+         "initial_holder": "lena"}
+      ],
+      "beats": [
+        {"id": "f1", "kind": "action", "hold_s": 2.2,
+         "summary": "Lena crosses the wet pier toward Oskar",
+         "emotional_intent": "resolved, not warm",
+         "action": {"kind": "walk", "actor": "lena", "distance": 0.22,
+                    "label": "crosses the pier"}},
+        {"id": "f2", "kind": "dialogue",
+         "dialogue": {"speaker": "oskar", "text": "You are early."}},
+        {"id": "f3", "kind": "action", "hold_s": 1.6,
+         "summary": "Oskar looks at the ticket in her hand",
+         "emotional_intent": "trying not to hope",
+         "action": {"kind": "look", "actor": "oskar", "target_actor": "lena",
+                    "object_id": "ticket", "label": "looks at the ticket"}},
+        {"id": "f4", "kind": "dialogue",
+         "dialogue": {"speaker": "lena", "text": "The ferry waits for no one."}},
+        {"id": "f5", "kind": "action", "hold_s": 2.8,
+         "summary": "She presses the ticket into his hand",
+         "emotional_intent": "an apology that will not say its name",
+         "action": {"kind": "transfer", "actor": "lena",
+                    "target_actor": "oskar", "object_id": "ticket",
+                    "label": "presses the ticket into his hand"}},
+        {"id": "f6", "kind": "action", "hold_s": 1.8,
+         "summary": "Oskar's grip closes around it",
+         "emotional_intent": "disbelief held still",
+         "action": {"kind": "reaction", "actor": "oskar",
+                    "label": "grip closes"}},
+        {"id": "f7", "kind": "dialogue",
+         "dialogue": {"speaker": "oskar", "text": "I will pay you back."}},
+        {"id": "f8", "kind": "action", "hold_s": 2.4,
+         "summary": "He leaves the ticket on the railing, unclaimed",
+         "emotional_intent": "pride loosening into trust",
+         "action": {"kind": "release", "actor": "oskar",
+                    "object_id": "ticket", "surface": "railing",
+                    "position": [0.62, 0.0, 1.0],
+                    "label": "leaves it on the railing"}},
+        {"id": "f9", "kind": "dialogue",
+         "dialogue": {"speaker": "lena", "text": "Some debts are not tickets."}}
+      ]
+    }
+  ]
+}

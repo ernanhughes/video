@@ -1,0 +1,16 @@
+{
+  "first_unseen": {
+    "narrative": "productions/unseen-ledger-v1/narrative.json",
+    "added_after_freeze": "26df7ea4f0dc58976dae84bfbbb515aa1fe0289a",
+    "authored_by_implementing_agent": true,
+    "independent_external_holdout": false
+  },
+  "vh09a_heldout": {
+    "narrative": "productions/heldout-vh09a/narrative.json",
+    "added_after_freeze": "dab282440c29b261fe41eea396e72f799beb217f",
+    "authored_by_implementing_agent": true,
+    "independent_external_holdout": false
+  },
+  "post_freeze_compiler_diff": "empty (see no-post-freeze-compiler-changes.txt)",
+  "verdict": "process-held-out: compiler frozen before each narrative was authored; NOT an independently withheld evaluation, because the same agent had access to the compiler and capabilities."
+}

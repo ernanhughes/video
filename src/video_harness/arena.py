@@ -57,6 +57,7 @@ class CandidateRecord(BaseModel):
     technical_valid: bool | None = None
     technical_notes: str = ""
     created_run: str = ""
+    execution_identity: str = ""  # adapter+checkpoint+request digest
     # Lifecycle
     status: str = "generated"  # one of CANDIDATE_STATES
     technically_validated_at: str | None = None

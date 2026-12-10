@@ -1,0 +1,105 @@
+{
+  "project": "productions\\unseen-ledger-v1\\compiled-v2\\project.json",
+  "scenes": [
+    {
+      "id": "shelter-01",
+      "duration_s": 4.2,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 4,
+      "x_animations": 3,
+      "captions": []
+    },
+    {
+      "id": "shelter-02",
+      "duration_s": 2.169,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Mira: You followed me."
+      ]
+    },
+    {
+      "id": "shelter-03",
+      "duration_s": 3.07,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Soren: I wanted to return the page you dropped."
+      ]
+    },
+    {
+      "id": "shelter-04",
+      "duration_s": 2.4,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 2,
+      "x_animations": 1,
+      "captions": []
+    },
+    {
+      "id": "shelter-05",
+      "duration_s": 2.504,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Mira: That page is not mine."
+      ]
+    },
+    {
+      "id": "shelter-06",
+      "duration_s": 4.0,
+      "layers": 4,
+      "image_layers": 4,
+      "text_layers": 0,
+      "audio_layers": 0,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 2,
+      "x_animations": 1,
+      "captions": []
+    },
+    {
+      "id": "shelter-07",
+      "duration_s": 2.764,
+      "layers": 6,
+      "image_layers": 4,
+      "text_layers": 1,
+      "audio_layers": 1,
+      "character_layers": 2,
+      "prop_layers": 1,
+      "animated_layers": 1,
+      "x_animations": 0,
+      "captions": [
+        "Soren: Then I will keep it until it is."
+      ]
+    }
+  ],
+  "total_scenes": 7
+}

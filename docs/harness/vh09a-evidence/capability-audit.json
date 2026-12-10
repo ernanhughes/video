@@ -1,0 +1,21 @@
+{
+  "existing_capabilities_inspected": {
+    "video_runtime.cinematic.WorldState": "REUSED for pickup/release/check_teleport",
+    "video_runtime.cinematic.WorldBlock": "inspected; full environment/prop/attachment block NOT constructed (geometry NOT_EVALUATED)",
+    "video_runtime.cinematic.ShotManifest": "inspected; not used by this compiler path",
+    "video_runtime.cinematic.PoseTrack/AriaAnim": "inspected; no motion asset available for these characters",
+    "tools/anime02 Blender puppet": "single rigged character walk exists; not integrated into this compiler run",
+    "video_runtime.models VideoProject/Animation": "REUSED for visible 2D staging"
+  },
+  "action_capability_status": {
+    "walk": "demonstrated (2D translation)",
+    "turn/look/reaction": "approximated (static; diagnostic emitted)",
+    "reach": "approximated (small 2D offset)",
+    "pickup/release/transfer": "symbolic state + visible 2D attachment",
+    "articulated_rig": "NOT_EVALUATED in compiler",
+    "facial_performance": "unsupported",
+    "object_geometry/physics": "NOT_EVALUATED"
+  },
+  "director_model_available": false,
+  "writer_extraction": "only VE-00 audit/inventory docs present in this repo; no VE-01..VE-08 closure evidence found. Overlap risk recorded for VH-10 preparation."
+}

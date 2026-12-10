@@ -17,8 +17,8 @@ do not start on an unaccepted foundation.
 | VH-06 | Hybrid visual synthesis: reusable components + deterministic correction | **Done 2026-12-09** — see `docs/harness/VH-06-RESULTS.md` |
 | VH-06L | Visual Laboratory (interactive inspection) | Proposed, separate-agent task — see `docs/harness/VH-06L-LABORATORY.md` (static report starter done) |
 | VH-07 | Persistent world, programmed animation, temporal synthesis | **Done 2026-12-09** — see `docs/harness/VH-07-RESULTS.md` |
-| VH-08 | Audio production: voices, dialogue, sound, sync | Proposed — see `docs/harness/VH-08-PROPOSAL.md` (SAPI dialogue proven in VH-07; neural TTS blocked on weights) |
-| VH-09 | Book-to-film compiler | Not started |
+| VH-08 | Animated film: 7-shot persistent V2 (speech, walk loop, captions, crossfade) + opacity-alpha fix | **Done 2026-12-10** — see `docs/harness/VH-08-RESULTS.md`, verdict PASS (lip sync deferred by design; CHAR-001 stays unqualified) |
+| VH-09 | Book-to-film compiler | Proposed — see `docs/harness/VH-09-PROPOSAL.md` (beats→timeline compiler seam; not built) |
 | VH-10 | Production studio: inspect/edit/regenerate/assemble shots | Not started |
 | VH-11 | First complete 30–60 s benchmark film (8-shot facility/conversation spec) | Not started |
 | VH-12 | Component qualification and quality attribution | Not started |

@@ -379,19 +379,27 @@ class FFmpegRenderer:
             operations.append(f"rotate=angle='({expr})*PI/180':fillcolor=none")
 
         opacity_animation = self._animation(layer, AnimationProperty.OPACITY)
-        if opacity_animation:
-            # colorchannelmixer evaluates "aa" once at init and rejects the
-            # time variable. geq evaluates T per frame, so write the animated
-            # alpha there while preserving the RGB planes.
-            expr = self._value_expression(opacity_animation, 0.0, time_symbol="T")
-            operations.append(
-                "geq="
-                "r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':"
-                f"a='255*({expr})'"
-            )
-
-        operations.append(f"setpts=PTS+{local_start:g}/TB")
-        return f"[{input_index}:v]{','.join(operations)}[{output_label}]"
+        if opacity_animation is None:
+            operations.append(f"setpts=PTS+{local_start:g}/TB")
+            return f"[{input_index}:v]{','.join(operations)}[{output_label}]"
+        # Animated opacity must scale the SOURCE alpha per frame. geq's own
+        # alpha accessors do not expose it, so: split off a copy, extract its
+        # alpha as gray, scale that by the animated expression, and merge it
+        # back. Transparent regions stay transparent instead of turning into
+        # opaque black (their RGB is 0,0,0); opaque inputs are unaffected.
+        expr = self._value_expression(opacity_animation, 0.0, time_symbol="T")
+        base, mask = f"{output_label}_base", f"{output_label}_mask"
+        # rotate/scale may drop the alpha plane; reassert rgba so the
+        # extracted mask always exists (opaque inputs yield a full mask).
+        operations.append("format=rgba")
+        return (
+            f"[{input_index}:v]{','.join(operations)},split=2[{base}][{output_label}_src];"
+            f"[{output_label}_src]alphaextract,format=gray,"
+            f"geq=lum='p(X,Y)*({expr})'[{mask}];"
+            f"[{base}]format=yuv420p[{base}_v];"
+            f"[{base}_v][{mask}]alphamerge,format=rgba,"
+            f"setpts=PTS+{local_start:g}/TB[{output_label}]"
+        )
 
     def _text_filter(self, layer: Layer, start: float, end: float) -> str:
         props = layer.properties

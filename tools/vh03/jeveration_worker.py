@@ -134,16 +134,19 @@ def main() -> int:
                     if message["task"] == "colorize":
                         source = to_gray(source)
                     elif message.get("from_photo"):
+                        assert message["task"] in ("hed", "depth"), \
+                            "--from-photo applies to hed / depth"
                         from jeveration.annotators import structure_map
-                        source = structure_map(message["image"], message["task"])
+                        source = structure_map(source, message["task"], args.device)
                     gen = pipe.generator(int(message.get("seed", 0)))
                     if torch.cuda.is_available():
                         torch.cuda.synchronize()
                     t_infer = time.time()
                     images = pipe.image_to_image(
-                        source, message["task"],
+                        source[None], message["task"],
                         captions=[message.get("caption", "")],
-                        wording=int(message.get("wording", 0)), generator=gen)
+                        wording=int(message.get("wording", 0)),
+                        generator=gen)
                     if torch.cuda.is_available():
                         torch.cuda.synchronize()
                     t_done = time.time()

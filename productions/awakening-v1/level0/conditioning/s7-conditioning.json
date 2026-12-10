@@ -1,0 +1,35 @@
+{
+  "shot_id": "s7",
+  "panel_index": 0,
+  "resolution": [
+    1280,
+    720
+  ],
+  "coordinate_system": "pixels-top-left",
+  "producing_capability": "deterministic-pil-panels",
+  "provenance": "tools/vh07/conditioning.py from level-0 panels",
+  "unsupported": [
+    "depth_map (no 3D geometry in storyboard panels)",
+    "surface_normals",
+    "motion_vectors",
+    "protected_component_mask (no components in L0)"
+  ],
+  "artifacts": {
+    "edge_map": {
+      "path": "productions\\awakening-v1\\level0\\conditioning\\s7-edge.png",
+      "digest": "77236ac116711e0c750239e1ba674d540821369533779b825402a772f805abd0"
+    },
+    "mask_background": {
+      "path": "productions\\awakening-v1\\level0\\conditioning\\s7-mask-background.png",
+      "digest": "4b16d6b4a4b7102d06641312b1fa7a6267c54ec3530e5a634cc0b5f4a7a66bbf"
+    },
+    "mask_figures": {
+      "path": "productions\\awakening-v1\\level0\\conditioning\\s7-mask-figures.png",
+      "digest": "4b16d6b4a4b7102d06641312b1fa7a6267c54ec3530e5a634cc0b5f4a7a66bbf"
+    },
+    "mask_terminal_bright": {
+      "path": "productions\\awakening-v1\\level0\\conditioning\\s7-mask-terminal-bright.png",
+      "digest": "9e355810b89772e4a0bd95f4c5f78a0e7e7e4438334064d84d6dad53a54b614f"
+    }
+  }
+}

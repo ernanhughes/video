@@ -1,0 +1,276 @@
+{
+  "schema_version": "0.3",
+  "title": "The Awakening",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s1-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s1.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Establish laboratory and seated Maya; terminal idle.",
+        "camera": "wide static"
+      }
+    },
+    {
+      "id": "s2",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s2-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/s2.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Theo enters through the east doorway carrying a tablet.",
+        "camera": "wide static"
+      }
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s3-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s3.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Theo walks from the doorway to the terminal.",
+        "camera": "wide static"
+      }
+    },
+    {
+      "id": "s4",
+      "duration": 8.0,
+      "layers": [
+        {
+          "id": "s4-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "assets/s4.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s4-audio-0",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 2.244,
+          "source": "assets/s4-maya-0.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s4-audio-1",
+          "kind": "audio",
+          "start": 3.144,
+          "duration": 2.694,
+          "source": "assets/s4-theo-1.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s4-audio-2",
+          "kind": "audio",
+          "start": 6.238,
+          "duration": 1.434,
+          "source": "assets/s4-maya-2.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Exchange about the unscheduled activity.",
+        "camera": "medium two-shot"
+      }
+    },
+    {
+      "id": "s5",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s5-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s5.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Terminal display changes pattern twice.",
+        "camera": "terminal close-up"
+      }
+    },
+    {
+      "id": "s6",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s6-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/s6.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s6-audio-3",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 1.771,
+          "source": "assets/s6-theo-3.wav",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Both engineers react and step back from the desk.",
+        "camera": "medium two-shot"
+      }
+    },
+    {
+      "id": "s7",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s7-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/s7.png",
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.15,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "action": "Camera approaches the terminal; pattern holds.",
+        "camera": "push-in on terminal"
+      }
+    }
+  ],
+  "metadata": {
+    "benchmark": "awakening-v0.1",
+    "level": 0,
+    "audio_events": [
+      {
+        "shot": "s4",
+        "at": 11.5,
+        "speaker": "Maya",
+        "line": "The terminal started updating itself."
+      },
+      {
+        "shot": "s4",
+        "at": 14.14,
+        "speaker": "Theo",
+        "line": "Nothing is scheduled. Show me."
+      },
+      {
+        "shot": "s4",
+        "at": 17.24,
+        "speaker": "Maya",
+        "line": "There is no log."
+      },
+      {
+        "shot": "s6",
+        "at": 23.5,
+        "speaker": "Theo",
+        "line": "Step back from the desk."
+      }
+    ]
+  }
+}

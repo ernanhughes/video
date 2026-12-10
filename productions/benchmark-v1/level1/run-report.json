@@ -1,0 +1,18 @@
+{
+  "shot_id": "shot-baseline",
+  "manifest": "C:\\Projects\\video\\tools\\anime02\\manifests\\shot_baseline.json",
+  "manifest_sha256": "8bfe088f11ac6a57deb80ec3cc6a4a0ac7edbb09c2752474e10aa59e8120093f",
+  "anim_json": "",
+  "anim_sha256": "",
+  "blender_returncode": 0,
+  "blender_wall_s": 10.5,
+  "gpu_peak_used_mib": 3723,
+  "gpu_samples": 6,
+  "frames_rendered": 48,
+  "frame_bytes_total": 40635744,
+  "encode_wall_s": 0.3,
+  "mp4": "C:\\Projects\\video\\build\\vh07\\level1\\shot-baseline.mp4",
+  "mp4_bytes": 139308,
+  "mp4_sha256": "0f4cbea3b8100b0e2274f98b9d89117b0f7bd1d432b7e91093756d6434063d96",
+  "contact_sheet": "C:\\Projects\\video\\build\\vh07\\level1\\shot-baseline_contact.png"
+}

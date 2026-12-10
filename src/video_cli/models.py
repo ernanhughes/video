@@ -483,6 +483,25 @@ def models_qualify(
     typer.echo(f"bound to identity {fingerprint} (registry saved)")
 
 
+@models_app.command("leases")
+def models_leases(
+    runs_root: Annotated[str | None, typer.Option("--runs-root")] = None,
+) -> None:
+    """Show GPU lease state and free memory (read-only)."""
+    from video_harness import leases as lease_mod
+
+    root = (Path(runs_root) / ".leases"
+            if runs_root else _repo_root() / "runs" / ".leases")
+    lease = lease_mod.read_lease(root)
+    free = lease_mod.gpu_free_mb()
+    if lease is None:
+        typer.echo("GPU lease: free")
+    else:
+        typer.echo(f"GPU lease: held by {lease.owner} (model {lease.model_id}, "
+                   f"heartbeat {lease.heartbeat_at})")
+    typer.echo(f"GPU free: {free:.0f} MiB" if free is not None else "GPU free: unknown")
+
+
 @models_app.command("benchmark")
 def models_benchmark(
     model_id: str,

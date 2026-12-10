@@ -85,6 +85,11 @@ def _gpu_mem_for_pid(pid: int) -> float | None:
     Returns None (never a fabricated zero) when per-PID accounting is
     unavailable on this driver — absence from the compute-apps list then
     carries no information.
+
+    Caveat: some venv launchers respawn the interpreter, so the Popen PID
+    may be a stub whose child holds the GPU. Per-PID sampling can miss the
+    real holder there; total-GPU sampling (`_total_gpu_mem`) is unaffected
+    and is the primary measurement on such machines.
     """
     if not _pid_accounting_available():
         return None

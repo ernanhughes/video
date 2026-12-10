@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "root": ".",
+  "entries": [
+    {
+      "id": "char-001-portrait",
+      "version": "v1",
+      "kind": "character",
+      "path": null,
+      "sha256": null,
+      "inline": {
+        "character_id": "CHAR-001",
+        "appearance_version": "1.0",
+        "role": "primary-portrait",
+        "source_run": "R-20261209T233243-b9c41f",
+        "generator": "jeveration-local",
+        "seed": 21,
+        "digest": "cb3ddbbeca2ea91c5840bf4016d45d7c87062f4aa0beaadca38a61fda0630833"
+      },
+      "tags": ["portrait", "reference", "harness-generated", "human-accepted"],
+      "provenance": {
+        "arena_set": "arena-bench001-v1",
+        "candidate": "c00",
+        "accepted_by": "owner",
+        "character_record": "characters/CHAR-001.json"
+      },
+      "notes": "Production promotion of the VH-03 human-accepted candidate. The PNG itself lives in runs/ (content-addressed by digest); this entry is the reusable reference."
+    }
+  ],
+  "recipes": [],
+  "knowledge": []
+}

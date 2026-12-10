@@ -175,6 +175,54 @@ def discover_jeveration(
     )
 
 
+DEFAULT_QWEN_VL_DIRNAME = ".tools/anime05/models/Qwen2.5-VL-3B-Instruct"
+
+
+def discover_qwen_vl(repo_root: Path) -> ModelEntry | None:
+    """Describe the local Qwen2.5-VL copy if present, else None.
+
+    Declaration only (adapter=None): the weights existing does not imply
+    an integrated adapter. Pure path inspection, no imports, no inference.
+    """
+    installation = repo_root / DEFAULT_QWEN_VL_DIRNAME
+    if not installation.is_dir():
+        return None
+    weights = sorted(path.name for path in installation.glob("*.safetensors"))
+    evidence = [f"installation dir (research-local): {installation}"]
+    evidence.append(f"weight shards present: {weights}" if weights
+                    else "weight shards: none found")
+    config_present = (installation / "config.json").is_file()
+    evidence.append(f"config.json: {'present' if config_present else 'absent'}")
+    return ModelEntry(
+        id="qwen-vl-local",
+        name="Qwen2.5-VL-3B (local research copy)",
+        family="qwen2_5_vl",
+        adapter=None,
+        checkpoint=CheckpointRef(
+            repo="local:" + DEFAULT_QWEN_VL_DIRNAME,
+            revision=None,
+            files=weights,
+        ),
+        installation=str(installation),
+        execution=ExecutionEnvironment(mode="isolated_process", device="cuda"),
+        capabilities=[KnownCapability.VISION_SEMANTIC_EVALUATION],
+        inputs=["image", "neutral observation prompt"],
+        outputs=["typed JSON observation"],
+        supported_dimensions=None,
+        resources=ResourceRequirements(
+            measured=False,
+            notes="~7 GB bf16 weights; no genuine execution profile yet.",
+        ),
+        license=LicenseInfo(notes="Verify upstream license before any redistribution."),
+        availability=AvailabilityStatus.INSTALLED if weights and config_present
+        else AvailabilityStatus.UNKNOWN,
+        qualification=QualificationStatus.UNQUALIFIED,
+        evidence_refs=evidence,
+        notes=("Research copy from the ANIME-05 bench (tools/anime05/vlm_score.py). "
+               "Blind observation + deterministic alignment; never shown benchmark targets."),
+    )
+
+
 def discover_huggingface_hub(root: Path = DEFAULT_HF_HUB_ROOT) -> list[HubModel]:
     """List cached Hub repositories (directory names + snapshot revisions)."""
     found: list[HubModel] = []
@@ -218,6 +266,11 @@ def discover_all(
         report.entries.append(jeveration)
     else:
         report.notes.append(f"Jeveration not found at {jeveration_root}")
+    qwen_vl = discover_qwen_vl(repo_root)
+    if qwen_vl is not None:
+        report.entries.append(qwen_vl)
+    else:
+        report.notes.append(f"Qwen2.5-VL not found at {DEFAULT_QWEN_VL_DIRNAME}")
     report.hub_models = discover_huggingface_hub(hub_root)
     if not report.hub_models:
         report.notes.append(f"No cached Hub repositories at {hub_root}")

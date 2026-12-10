@@ -8,9 +8,9 @@ do not start on an unaccepted foundation.
 |---|---|---|
 | VH-00 | Baseline and architecture: inventory, test/render evidence, boundaries, promotion map | **Done 2026-12-09** — see `VH-00-BASELINE.md`, verdict PASS |
 | VH-01 | Model capability registry: versioned entries, discovery, CLI, Jeveration spec | **Done 2026-12-09** — see `VH-01-RESULTS.md`, verdict PASS (with follow-ups) |
-| VH-02 | Jeveration integration through a governed adapter | **Done 2026-12-09** — see `VH-02-RESULTS.md`, verdict ACCEPTED (merge `b01155d`) |
-| VH-03 | Multi-model scheduling: residency, VRAM budget, provider routing | In progress (branch `vh-03`, uncommitted WIP) |
-| VH-04 | Scene intelligence: persistent characters, environments, shot specs | Not started |
+<| VH-02 | Jeveration integration through a governed adapter | **Done 2026-12-09** — see `VH-02-RESULTS.md`, verdict ACCEPTED (merge `b01155d`) |
+| VH-03 | Multi-model scheduling: residency, VRAM budget, provider routing | **Done 2026-12-09** — see `docs/harness/VH-03-RESULTS.md`, verdict ACCEPTED (commit `3347d00`) |
+| VH-04 | Persistent characters and identity | **Done 2026-12-09** — see `docs/harness/VH-04-RESULTS.md` |
 | VH-05 | Geometry and conditioning: Blender, SVG, depth, edges, masks | Not started |
 | VH-06 | Visual synthesis: A/B/C/D experiment (direct / structural / transformative / compositional) | Not started |
 | VH-07 | Temporal coherence: keyframes, interpolation, video models | Not started |

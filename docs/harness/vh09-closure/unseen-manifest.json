@@ -1,0 +1,185 @@
+{
+  "schema_version": "0.1",
+  "compiler": {
+    "name": "vh09",
+    "version": "vh09-0.1"
+  },
+  "production_id": "unseen-ledger-v1",
+  "title": "The Ledger in the Rain",
+  "narrative_fingerprint": "488158b4ba228cf3ac344489f774dd7d32d8ddc0d2a627e3f40f52a7d3715339",
+  "narrative_schema": "0.1",
+  "options": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_dialogue_s": 2.0,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "actions_per_shot": 2,
+    "caption_font_size": 46,
+    "max_caption_chars": 110,
+    "panel_zoom": 1.03,
+    "title_font_size": 64
+  },
+  "speech_provider": "sapi",
+  "panel_provider": "template",
+  "voices": {
+    "mira": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": 2
+    },
+    "soren": {
+      "voice": "Microsoft David Desktop",
+      "rate": 2
+    }
+  },
+  "shots": [
+    {
+      "id": "shelter-01",
+      "scene_id": "shelter",
+      "kind": "action",
+      "start_s": 0.0,
+      "duration_s": 4.2,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "m1",
+        "m2"
+      ],
+      "emotional_intent": [
+        "guarded urgency",
+        "hesitant concern"
+      ]
+    },
+    {
+      "id": "shelter-02",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 4.2,
+      "duration_s": 2.169,
+      "speech_duration_s": 1.369,
+      "speech_asset": "assets/shelter-02-voice.wav",
+      "caption": "Mira: You followed me.",
+      "speaker": "mira",
+      "beats": [
+        "m3"
+      ],
+      "emotional_intent": [
+        "accusation held back"
+      ]
+    },
+    {
+      "id": "shelter-03",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 6.369,
+      "duration_s": 3.07,
+      "speech_duration_s": 2.27,
+      "speech_asset": "assets/shelter-03-voice.wav",
+      "caption": "Soren: I wanted to return the page you dropped.",
+      "speaker": "soren",
+      "beats": [
+        "m4"
+      ],
+      "emotional_intent": [
+        "offering, not demanding"
+      ]
+    },
+    {
+      "id": "shelter-04",
+      "scene_id": "shelter",
+      "kind": "action",
+      "start_s": 9.439,
+      "duration_s": 2.4,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "m5"
+      ],
+      "emotional_intent": [
+        "a truce without words"
+      ]
+    },
+    {
+      "id": "shelter-05",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 11.839,
+      "duration_s": 2.504,
+      "speech_duration_s": 1.704,
+      "speech_asset": "assets/shelter-05-voice.wav",
+      "caption": "Mira: That page is not mine.",
+      "speaker": "mira",
+      "beats": [
+        "m6"
+      ],
+      "emotional_intent": [
+        "a lie told gently"
+      ]
+    },
+    {
+      "id": "shelter-06",
+      "scene_id": "shelter",
+      "kind": "action",
+      "start_s": 14.343,
+      "duration_s": 2.6,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "m7"
+      ],
+      "emotional_intent": [
+        "tension released by a small rescue"
+      ]
+    },
+    {
+      "id": "shelter-07",
+      "scene_id": "shelter",
+      "kind": "dialogue",
+      "start_s": 16.943,
+      "duration_s": 2.764,
+      "speech_duration_s": 1.964,
+      "speech_asset": "assets/shelter-07-voice.wav",
+      "caption": "Soren: Then I will keep it until it is.",
+      "speaker": "soren",
+      "beats": [
+        "m8"
+      ],
+      "emotional_intent": [
+        "patience offered as a promise"
+      ]
+    }
+  ],
+  "total_duration_s": 19.707,
+  "project_sha256": "a251df7609f0889b213374d782e48db3131d6b81d9f82d70848dbc1d9ee696c9",
+  "assets": {
+    "shelter-01-panel.png": "833db9d2681862e88b0c0e3fe542f8f743bc0f1140d1ce19b856db4aa9644605",
+    "shelter-02-panel.png": "13dfa127bce3c6f34db31ede4e7f7b27b0a270f1f4bee21a373c4753f315a9c0",
+    "shelter-02-voice.txt": "c5d196a465c0678b3338b6336c69a03d78bbbc46e0fe13c5b12f54a24243c780",
+    "shelter-02-voice.wav": "31a2dacc3ff50d91e2e2e7383944f5abe40feea35e72776577d91d56bd78f767",
+    "shelter-03-panel.png": "2bfdd65e06b4a5a30fc8fde8010e5b4707de9c4777b4cd8a9f750a74faa5e55d",
+    "shelter-03-voice.txt": "890043d84166265d200aa62c84edfdbe0fe7f556625db9870a1e050c153a8015",
+    "shelter-03-voice.wav": "ebc7f4b5313b298520f90eda93553ee4a9effab7c04cfb6a169f0d96fd8efdaa",
+    "shelter-04-panel.png": "335515964d46f9bddd982131ea5621caf7b6d853bc91530f6a27324f3cccdab9",
+    "shelter-05-panel.png": "fc4061c9ab5d728fe988e4eae008967b522f94a4a226a812258be60470ffe423",
+    "shelter-05-voice.txt": "482a97938a3fcb7bc498ed42830bb4a2af14d4a5a1750b8209ad2bc101fa2496",
+    "shelter-05-voice.wav": "0fa9460316b3bec20118f85a5d7344cb2a38ccdc0e99d3ba38e1aa87f3c6a55c",
+    "shelter-06-panel.png": "fce538a024eb9e2bf1755466d7626989d2727bfb282dc73ebd2fa3559b0dbfd6",
+    "shelter-07-panel.png": "dac652a83fe6c115f8d1f3588137c923d1ee844812e6e302d88024e8d9bf8df5",
+    "shelter-07-voice.txt": "0c9e41fe0abcdc99d54de6b5e1e319be016030a909d8dec9c12073ff59eb371d",
+    "shelter-07-voice.wav": "ddb63fa9af2f734ca82aa8860bf74f57209426bf0e201bca8e40a2a304e09ff0"
+  },
+  "reproducibility": {
+    "replay": true,
+    "rebuild": true,
+    "regenerate": true
+  }
+}

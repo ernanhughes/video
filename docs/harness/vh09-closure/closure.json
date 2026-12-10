@@ -1,0 +1,26 @@
+{
+  "compiler_freeze_commit": "26df7ea4f0dc58976dae84bfbbb515aa1fe0289a",
+  "compiler_version": "vh09-0.1",
+  "unseen_narrative_sha256": "38bfa6dd86aefb3adf535ef39115414c6e902664924c8c96f4dd26125a38563c",
+  "unseen": {
+    "shots": 7,
+    "total_s": 19.707,
+    "project_sha256": "a251df7609f0889b213374d782e48db3131d6b81d9f82d70848dbc1d9ee696c9",
+    "manifest_sha256": "04ea1bd6d0cba84d75f6d73e654e1b9bbfb68a9578e5bbc965dd58ab377c3e95",
+    "film_sha256": "1eec6a3d7e11700ab231a302df9d0ebba39f5d49d43365ba56702715d1c779e3",
+    "deterministic_assets": true,
+    "retained_replay_identical": true
+  },
+  "awakening": {
+    "shots": 8,
+    "total_s": 25.343,
+    "film_duration_s": 25.333,
+    "benchmark_untouched": true,
+    "timing_parity": false
+  },
+  "tests": {
+    "passed": 333,
+    "failed": 0,
+    "skipped": 0
+  }
+}

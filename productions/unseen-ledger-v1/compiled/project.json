@@ -1,0 +1,389 @@
+{
+  "schema_version": "0.3",
+  "title": "The Ledger in the Rain",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "shelter-01",
+      "duration": 4.2,
+      "layers": [
+        {
+          "id": "shelter-01-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.2,
+          "source": "assets/shelter-01-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.2,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-02",
+      "duration": 2.169,
+      "layers": [
+        {
+          "id": "shelter-02-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.169,
+          "source": "assets/shelter-02-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.169,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-02-voice",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.369,
+          "source": "assets/shelter-02-voice.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-02-caption",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.369,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Mira: You followed me.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-03",
+      "duration": 3.07,
+      "layers": [
+        {
+          "id": "shelter-03-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.07,
+          "source": "assets/shelter-03-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.07,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-03-voice",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.27,
+          "source": "assets/shelter-03-voice.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-03-caption",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.27,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Soren: I wanted to return the page you dropped.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-04",
+      "duration": 2.4,
+      "layers": [
+        {
+          "id": "shelter-04-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.4,
+          "source": "assets/shelter-04-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.4,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-05",
+      "duration": 2.504,
+      "layers": [
+        {
+          "id": "shelter-05-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.504,
+          "source": "assets/shelter-05-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.504,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-05-voice",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.704,
+          "source": "assets/shelter-05-voice.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-05-caption",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.704,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Mira: That page is not mine.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-06",
+      "duration": 2.6,
+      "layers": [
+        {
+          "id": "shelter-06-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.6,
+          "source": "assets/shelter-06-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.6,
+              "easing": "linear"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "shelter-07",
+      "duration": 2.764,
+      "layers": [
+        {
+          "id": "shelter-07-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/shelter-07-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.764,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "shelter-07-voice",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.964,
+          "source": "assets/shelter-07-voice.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "shelter-07-caption",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.964,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Soren: Then I will keep it until it is.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "compiler": "vh09-0.1",
+    "production_id": "unseen-ledger-v1"
+  }
+}

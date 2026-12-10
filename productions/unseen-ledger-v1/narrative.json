@@ -1,0 +1,93 @@
+{
+  "schema_version": "0.1",
+  "production_id": "unseen-ledger-v1",
+  "title": "The Ledger in the Rain",
+  "characters": [
+    {
+      "id": "mira",
+      "name": "Mira",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 2
+    },
+    {
+      "id": "soren",
+      "name": "Soren",
+      "voice": "Microsoft David Desktop",
+      "rate": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "shelter",
+      "location": "Tram shelter, rain",
+      "time_of_day": "night",
+      "mood": "suspicion yielding to cautious trust",
+      "beats": [
+        {
+          "id": "m1",
+          "kind": "action",
+          "hold_s": 2.2,
+          "summary": "Mira runs in from the rain, folding a paper ledger under her coat",
+          "emotional_intent": "guarded urgency"
+        },
+        {
+          "id": "m2",
+          "kind": "action",
+          "hold_s": 2.0,
+          "summary": "Soren enters behind her with a broken umbrella and keeps his distance",
+          "emotional_intent": "hesitant concern"
+        },
+        {
+          "id": "m3",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "mira",
+            "text": "You followed me."
+          },
+          "emotional_intent": "accusation held back"
+        },
+        {
+          "id": "m4",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "soren",
+            "text": "I wanted to return the page you dropped."
+          },
+          "emotional_intent": "offering, not demanding"
+        },
+        {
+          "id": "m5",
+          "kind": "action",
+          "hold_s": 2.4,
+          "summary": "He lays the page on the bench between them; neither reaches for it",
+          "emotional_intent": "a truce without words"
+        },
+        {
+          "id": "m6",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "mira",
+            "text": "That page is not mine."
+          },
+          "emotional_intent": "a lie told gently"
+        },
+        {
+          "id": "m7",
+          "kind": "action",
+          "hold_s": 2.6,
+          "summary": "The tram light passes; wind lifts the page; Soren catches it; Mira almost smiles",
+          "emotional_intent": "tension released by a small rescue"
+        },
+        {
+          "id": "m8",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "soren",
+            "text": "Then I will keep it until it is."
+          },
+          "emotional_intent": "patience offered as a promise"
+        }
+      ]
+    }
+  ]
+}

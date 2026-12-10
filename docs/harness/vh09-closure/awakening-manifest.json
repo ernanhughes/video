@@ -1,0 +1,199 @@
+{
+  "schema_version": "0.1",
+  "compiler": {
+    "name": "vh09",
+    "version": "vh09-0.1"
+  },
+  "production_id": "awakening-vh09-compiled",
+  "title": "The Awakening (compiled from narrative contract)",
+  "narrative_fingerprint": "86f62c42c3502ac51116150e928d20812c411d56fe56f4694a07257bdc6a7197",
+  "narrative_schema": "0.1",
+  "options": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_dialogue_s": 2.0,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "actions_per_shot": 2,
+    "caption_font_size": 46,
+    "max_caption_chars": 110,
+    "panel_zoom": 1.03,
+    "title_font_size": 64
+  },
+  "speech_provider": "sapi",
+  "panel_provider": "template",
+  "voices": {
+    "CHAR-001": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": 2
+    },
+    "CHAR-002": {
+      "voice": "Microsoft David Desktop",
+      "rate": 2
+    }
+  },
+  "shots": [
+    {
+      "id": "lab-01",
+      "scene_id": "lab",
+      "kind": "action",
+      "start_s": 0.0,
+      "duration_s": 4.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "s1-action",
+        "s2-action"
+      ],
+      "emotional_intent": [
+        "uneasy curiosity",
+        "uneasy curiosity"
+      ]
+    },
+    {
+      "id": "lab-02",
+      "scene_id": "lab",
+      "kind": "action",
+      "start_s": 4.0,
+      "duration_s": 4.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "s3-action",
+        "s4-action"
+      ],
+      "emotional_intent": [
+        "uneasy curiosity",
+        "uneasy curiosity"
+      ]
+    },
+    {
+      "id": "lab-03",
+      "scene_id": "lab",
+      "kind": "dialogue",
+      "start_s": 8.0,
+      "duration_s": 3.044,
+      "speech_duration_s": 2.244,
+      "speech_asset": "assets/lab-03-voice.wav",
+      "caption": "Maya: The terminal started updating itself.",
+      "speaker": "CHAR-001",
+      "beats": [
+        "s4-line1"
+      ],
+      "emotional_intent": []
+    },
+    {
+      "id": "lab-04",
+      "scene_id": "lab",
+      "kind": "dialogue",
+      "start_s": 11.044,
+      "duration_s": 3.494,
+      "speech_duration_s": 2.694,
+      "speech_asset": "assets/lab-04-voice.wav",
+      "caption": "Theo: Nothing is scheduled. Show me.",
+      "speaker": "CHAR-002",
+      "beats": [
+        "s4-line2"
+      ],
+      "emotional_intent": []
+    },
+    {
+      "id": "lab-05",
+      "scene_id": "lab",
+      "kind": "dialogue",
+      "start_s": 14.538,
+      "duration_s": 2.234,
+      "speech_duration_s": 1.434,
+      "speech_asset": "assets/lab-05-voice.wav",
+      "caption": "Maya: There is no log.",
+      "speaker": "CHAR-001",
+      "beats": [
+        "s4-line3"
+      ],
+      "emotional_intent": []
+    },
+    {
+      "id": "lab-06",
+      "scene_id": "lab",
+      "kind": "action",
+      "start_s": 16.772,
+      "duration_s": 4.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "s5-action",
+        "s6-action"
+      ],
+      "emotional_intent": [
+        "uneasy curiosity",
+        "uneasy curiosity"
+      ]
+    },
+    {
+      "id": "lab-07",
+      "scene_id": "lab",
+      "kind": "dialogue",
+      "start_s": 20.772,
+      "duration_s": 2.571,
+      "speech_duration_s": 1.771,
+      "speech_asset": "assets/lab-07-voice.wav",
+      "caption": "Theo: Step back from the desk.",
+      "speaker": "CHAR-002",
+      "beats": [
+        "s6-line1"
+      ],
+      "emotional_intent": []
+    },
+    {
+      "id": "lab-08",
+      "scene_id": "lab",
+      "kind": "action",
+      "start_s": 23.343,
+      "duration_s": 2.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "caption": "",
+      "speaker": "",
+      "beats": [
+        "s7-action"
+      ],
+      "emotional_intent": [
+        "uneasy curiosity"
+      ]
+    }
+  ],
+  "total_duration_s": 25.343,
+  "project_sha256": "0bd4345966311d44a8560b26a5db325dc527f174cb9c54867a8a1d6c03637b8a",
+  "assets": {
+    "lab-01-panel.png": "2f2999242ad60f5e4d95277f679364f1f855f31d4db299dd0dd30bc1001821a0",
+    "lab-02-panel.png": "f1510975f1d9175b7f9544b5d8e3cc8028e8a24e6fec3d76935b31a20da4fb26",
+    "lab-03-panel.png": "b7043b94942ea2245952a33d30a2a169e056ee181b651d2cff6b8652c1f04956",
+    "lab-03-voice.txt": "8a63574dce07e54ebc0cae896ddbf038124fa6d7f08835d11791e6afa91c0400",
+    "lab-03-voice.wav": "ecedbc90134b43563b8fddae9d3822114be46480cc0195e94b80fcd0b32dcd8d",
+    "lab-04-panel.png": "3e5ad01aaff3f3372c1d77a3073f5627a3ee4377320f34f3509b894ac99904ae",
+    "lab-04-voice.txt": "e2df33bd72b83d46c3e872b73db97941743c11dd538c9052af86a537a1427a87",
+    "lab-04-voice.wav": "f894c15f311f2e89a3eaa78fbc6c5b611798090a204ee9ece14a5934b0739213",
+    "lab-05-panel.png": "cc495b579cd52bf18d4c1c4a2b4dce462edc6716e3069327f061280ddd5032fb",
+    "lab-05-voice.txt": "e1197d0d84541c72c2e3b73c92b4fc8b0d03bac76e1413343a8461355aeed6a8",
+    "lab-05-voice.wav": "d85b7e5f2fc47f5a6c9f54abdc4adceba4eca7aa95e1f43beed0aa185696c36a",
+    "lab-06-panel.png": "c74788fc16f02495ee26eaef9e2c5c81e1eb3d9d0e173925a11de25b21286bbd",
+    "lab-07-panel.png": "156e7db9dc1ce9535be2ec6a5d26304829522434749910df36373da747a7d011",
+    "lab-07-voice.txt": "fc75a0119917fcf0df3cfa5f2babb04091516f52118afebd744ce1580bef19af",
+    "lab-07-voice.wav": "227e5e9d566b720b0d8f8131a13da1d2debc580532f33765fe4a0d91dde7d65f",
+    "lab-08-panel.png": "b06eb9e16b9aabafc0368fee48a34ab179c2db813206fed9a1de98922d6b3a50"
+  },
+  "reproducibility": {
+    "replay": true,
+    "rebuild": true,
+    "regenerate": true
+  }
+}

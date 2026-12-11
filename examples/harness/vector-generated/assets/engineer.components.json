@@ -1,0 +1,216 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "VS03R-CONSTRAINED-ENGINEER",
+  "version": "v1",
+  "source_sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93",
+  "components": [
+    {
+      "id": "engineer",
+      "group_id": "engineer",
+      "parent": null,
+      "role": "engineer",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arm-left",
+      "group_id": "arm-left",
+      "parent": "engineer",
+      "role": "arm-left",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arm-right",
+      "group_id": "arm-right",
+      "parent": "engineer",
+      "role": "arm-right",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "legs",
+      "group_id": "legs",
+      "parent": "engineer",
+      "role": "legs",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "shoes",
+      "group_id": "shoes",
+      "parent": "engineer",
+      "role": "shoes",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "neck",
+      "group_id": "neck",
+      "parent": "engineer",
+      "role": "neck",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "torso",
+      "group_id": "torso",
+      "parent": "engineer",
+      "role": "torso",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "badge",
+      "group_id": "badge",
+      "parent": "torso",
+      "role": "badge",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "emblem",
+      "group_id": "emblem",
+      "parent": "torso",
+      "role": "emblem",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "belt",
+      "group_id": "belt",
+      "parent": "engineer",
+      "role": "belt",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "head",
+      "group_id": "head",
+      "parent": "engineer",
+      "role": "head",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "hair",
+      "group_id": "hair",
+      "parent": "engineer",
+      "role": "hair",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "face-details",
+      "group_id": "face-details",
+      "parent": "engineer",
+      "role": "face-details",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "id": "vs03r-terminal",
+  "spec": {
+    "asset": "terminal",
+    "model": "opencode/muse-ember-1.1-free"
+  },
+  "candidates": [
+    {
+      "id": "direct-terminal",
+      "generator": "opencode/muse-ember-1.1-free",
+      "request_fingerprint": "",
+      "seed": null,
+      "prompt": "",
+      "artifact_path": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\terminal.svg",
+      "artifact_digest": "54aa24fd6cfdfd8e4273a2b7b28f151484953d669fd954c1e4e3251996618149",
+      "technical_valid": false,
+      "technical_notes": "",
+      "created_run": "",
+      "execution_identity": "",
+      "representation": "vector",
+      "approach": "direct",
+      "status": "generated",
+      "technically_validated_at": null,
+      "semantically_assessed_at": null,
+      "eligible_for_recommendation": false,
+      "human_approved": false,
+      "production_admitted": false
+    },
+    {
+      "id": "constrained-terminal",
+      "generator": "opencode/muse-ember-1.1-free",
+      "request_fingerprint": "",
+      "seed": null,
+      "prompt": "",
+      "artifact_path": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\terminal.svg",
+      "artifact_digest": "03935637c6cd79af82c4f8f98b660bc88ca1f1d534212b9226192b885bdd25c3",
+      "technical_valid": true,
+      "technical_notes": "",
+      "created_run": "",
+      "execution_identity": "",
+      "representation": "vector",
+      "approach": "constrained",
+      "status": "generated",
+      "technically_validated_at": null,
+      "semantically_assessed_at": null,
+      "eligible_for_recommendation": false,
+      "human_approved": false,
+      "production_admitted": false
+    },
+    {
+      "id": "operations-terminal",
+      "generator": "opencode/muse-ember-1.1-free",
+      "request_fingerprint": "",
+      "seed": null,
+      "prompt": "",
+      "artifact_path": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\terminal.svg",
+      "artifact_digest": "6b676a4a892b3f623643174db45e6606a372140f9af82a9f08be352705875f58",
+      "technical_valid": true,
+      "technical_notes": "",
+      "created_run": "",
+      "execution_identity": "",
+      "representation": "vector",
+      "approach": "operations",
+      "status": "generated",
+      "technically_validated_at": null,
+      "semantically_assessed_at": null,
+      "eligible_for_recommendation": false,
+      "human_approved": false,
+      "production_admitted": false
+    }
+  ],
+  "assessments": {
+    "direct-terminal": {
+      "candidate_id": "direct-terminal",
+      "evaluator": "vs03:direct",
+      "observation": {
+        "metrics": {
+          "bytes": 5212,
+          "elements": 58,
+          "paths": 13,
+          "path_commands": 61,
+          "max_depth": 4,
+          "groups": 8,
+          "texts": 1,
+          "semantic_ids": 12,
+          "use_refs": 0
+        },
+        "render_path": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\terminal.png"
+      },
+      "verdicts": [
+        {
+          "requirement": "casing",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('casing', 'terminal')",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "screen",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('screen',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "SIGNAL text",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('SIGNAL',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "keyboard/desk",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('keyboard', 'desk')",
+          "evidence_source": "vs03-structural"
+        }
+      ],
+      "pass_rate": 1.0,
+      "evaluation_run": "",
+      "identity": {},
+      "representation": "vector",
+      "vector_metrics": {
+        "bytes": 5212,
+        "elements": 58,
+        "paths": 13,
+        "path_commands": 61,
+        "max_depth": 4,
+        "groups": 8,
+        "texts": 1,
+        "semantic_ids": 12,
+        "use_refs": 0
+      },
+      "editability": {}
+    },
+    "constrained-terminal": {
+      "candidate_id": "constrained-terminal",
+      "evaluator": "vs03:constrained",
+      "observation": {
+        "metrics": {
+          "bytes": 8137,
+          "elements": 75,
+          "paths": 1,
+          "path_commands": 2,
+          "max_depth": 5,
+          "groups": 6,
+          "texts": 1,
+          "semantic_ids": 68,
+          "use_refs": 0
+        },
+        "render_path": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\terminal.png"
+      },
+      "verdicts": [
+        {
+          "requirement": "casing",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('casing', 'terminal')",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "screen",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('screen',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "SIGNAL text",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('SIGNAL',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "keyboard/desk",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('keyboard', 'desk')",
+          "evidence_source": "vs03-structural"
+        }
+      ],
+      "pass_rate": 1.0,
+      "evaluation_run": "",
+      "identity": {},
+      "representation": "vector",
+      "vector_metrics": {
+        "bytes": 8137,
+        "elements": 75,
+        "paths": 1,
+        "path_commands": 2,
+        "max_depth": 5,
+        "groups": 6,
+        "texts": 1,
+        "semantic_ids": 68,
+        "use_refs": 0
+      },
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "lab",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "lab",
+              "desk",
+              "terminal",
+              "screen-group",
+              "indicators",
+              "keyboard"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "key-front-4",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "spacebar",
+                "attribute": "fill",
+                "before": "#64748B",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-front-3",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-front-2",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-front-1",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-7",
+                "attribute": "fill",
+                "before": "#FBBF24",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-6",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-5",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-4",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-3",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-2",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-1",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-6",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-5",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-4",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-3",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-2",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-1",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "keyboard-base",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "stand",
+                "attribute": "fill",
+                "before": "#16202C",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-bottom-right",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-bottom-left",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-top-right",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-top-left",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-bar-b",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-bar-a",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-red",
+                "attribute": "fill",
+                "before": "#F87171",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-amber",
+                "attribute": "fill",
+                "before": "#FBBF24",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-teal",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-status-b",
+                "attribute": "fill",
+                "before": "#ECFDF5",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-status-a",
+                "attribute": "fill",
+                "before": "#ECFDF5",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-data-dot",
+                "attribute": "fill",
+                "before": "#ECFDF5",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-text",
+                "attribute": "fill",
+                "before": "#F0FDFA",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-highlight",
+                "attribute": "fill",
+                "before": "#FFFFFF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen",
+                "attribute": "fill",
+                "before": "url(#screen-glow)",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-bezel",
+                "attribute": "fill",
+                "before": "#0B1220",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "top-vent-b",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "top-vent-a",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "casing-front",
+                "attribute": "fill",
+                "before": "#263241",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "casing-side",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "casing-top",
+                "attribute": "fill",
+                "before": "#334155",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-glow-halo",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "antenna-light",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-leg-right",
+                "attribute": "fill",
+                "before": "#1C2530",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-leg-left",
+                "attribute": "fill",
+                "before": "#1C2530",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-front",
+                "attribute": "fill",
+                "before": "#26313F",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-top",
+                "attribute": "fill",
+                "before": "#48566B",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "floor-shadow",
+                "attribute": "fill",
+                "before": "#E2E8F0",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "lab-wall",
+                "attribute": "fill",
+                "before": "#EEF3F7",
+                "after": "#D8C84A"
+              }
+            ],
+            "revised_sha256": "5a89ea7026c3e630edec53ca9386b686e2dae20810703be11c5068aca2585c26"
+          }
+        ],
+        "final_sha256": "5a89ea7026c3e630edec53ca9386b686e2dae20810703be11c5068aca2585c26"
+      }
+    },
+    "operations-terminal": {
+      "candidate_id": "operations-terminal",
+      "evaluator": "vs03:operations",
+      "observation": {
+        "metrics": {
+          "bytes": 3575,
+          "elements": 40,
+          "paths": 17,
+          "path_commands": 77,
+          "max_depth": 4,
+          "groups": 5,
+          "texts": 1,
+          "semantic_ids": 38,
+          "use_refs": 0
+        },
+        "render_path": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\terminal.png"
+      },
+      "verdicts": [
+        {
+          "requirement": "casing",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('casing', 'terminal')",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "screen",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('screen',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "SIGNAL text",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('SIGNAL',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "keyboard/desk",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('keyboard', 'desk')",
+          "evidence_source": "vs03-structural"
+        }
+      ],
+      "pass_rate": 1.0,
+      "evaluation_run": "",
+      "identity": {},
+      "representation": "vector",
+      "vector_metrics": {
+        "bytes": 3575,
+        "elements": 40,
+        "paths": 17,
+        "path_commands": 77,
+        "max_depth": 4,
+        "groups": 5,
+        "texts": 1,
+        "semantic_ids": 38,
+        "use_refs": 0
+      },
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "screen",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "terminal",
+              "screen"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "screen_label",
+                "attribute": "fill",
+                "before": "#ecfeff",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen_inner",
+                "attribute": "fill",
+                "before": "#0d9488",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen_display",
+                "attribute": "fill",
+                "before": "#14b8a6",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen_bezel",
+                "attribute": "fill",
+                "before": "#0b0f16",
+                "after": "#D8C84A"
+              }
+            ],
+            "revised_sha256": "3621f39c9d487d3079daadace037fc4eff00217779f750950647aaf3b7e05b0f"
+          }
+        ],
+        "final_sha256": "3621f39c9d487d3079daadace037fc4eff00217779f750950647aaf3b7e05b0f"
+      }
+    }
+  },
+  "ranking": [
+    {
+      "candidate_id": "constrained-terminal",
+      "score": 1.0,
+      "basis": "tier=0; technically valid; pass_rate=1.00"
+    },
+    {
+      "candidate_id": "operations-terminal",
+      "score": 1.0,
+      "basis": "tier=0; technically valid; pass_rate=1.00"
+    },
+    {
+      "candidate_id": "direct-terminal",
+      "score": 1.0,
+      "basis": "tier=2; technical issues; pass_rate=1.00"
+    }
+  ],
+  "human_decision": null,
+  "production_admission": null,
+  "created_at": "2026-12-11T20:55:29+00:00",
+  "revision": 5
+}

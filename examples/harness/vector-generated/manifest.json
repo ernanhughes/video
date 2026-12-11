@@ -1,0 +1,79 @@
+{
+  "schema_version": "vs-03r-production/0.1",
+  "model": "opencode/muse-ember-1.1-free",
+  "source": "constrained SVG outputs from the nine-cell benchmark",
+  "assets": {
+    "engineer": {
+      "svg": "assets/engineer.svg",
+      "sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93"
+    },
+    "engineer-head": {
+      "svg": "revisions/engineer-badge-tilt.svg",
+      "sha256": "fa836aa2acaadc17f4fcef943d830b82011d305e2afa917f25fc28c44bc6be7a"
+    },
+    "terminal": {
+      "svg": "assets/terminal.svg",
+      "sha256": "86df10bd188d2fd8fbf68279512e979a031f415aa8d12fc293f5dbcb7da1568f"
+    },
+    "terminal-ready": {
+      "svg": "revisions/terminal-ready.svg",
+      "sha256": "78a6cc44e526f59898eca37a64ad6d69622ecf5590947d4f4d024f6c7cb03cf3"
+    }
+  },
+  "locality": {
+    "ok": true,
+    "revision_count": 1,
+    "successful": 1,
+    "outside_change_total": 0,
+    "revisions": [
+      {
+        "component": "badge",
+        "op": "transform",
+        "ok": true,
+        "changed_components": [
+          "engineer",
+          "torso",
+          "badge"
+        ],
+        "outside_changes": [],
+        "diff": [
+          {
+            "element": "badge",
+            "attribute": "transform",
+            "before": null,
+            "after": "rotate(15 222 223)"
+          }
+        ],
+        "revised_sha256": "5db96ccb3298912a306c6177e99b44da291b2815ad45911700d4e0aea0e62c75"
+      }
+    ],
+    "final_sha256": "5db96ccb3298912a306c6177e99b44da291b2815ad45911700d4e0aea0e62c75"
+  },
+  "project": {
+    "path": "project.json",
+    "sha256": "9dc947d74384bed79d93b76d47ad63800378d27dfc0715ca65aab37b2bd904ed"
+  },
+  "film": {
+    "path": "film.mp4",
+    "sha256": "e1900dbc0da09947b6a883cb081ee3de4d0cdba60773d77eb7abe166ccaa00d9",
+    "size_bytes": 47041,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "6.000000",
+        "size": "47041"
+      }
+    },
+    "render_wall_s": 1.33
+  },
+  "build_wall_s": 4.17
+}

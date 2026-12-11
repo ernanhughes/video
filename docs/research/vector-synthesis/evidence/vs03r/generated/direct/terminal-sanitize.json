@@ -1,0 +1,88 @@
+{
+  "unsupported_elements": [],
+  "unsupported_attributes": [
+    {
+      "tag": "text",
+      "id": "signal-text",
+      "attribute": "font-weight",
+      "value": "bold"
+    },
+    {
+      "tag": "text",
+      "id": "signal-text",
+      "attribute": "letter-spacing",
+      "value": "3"
+    }
+  ],
+  "duplicate_ids": {},
+  "removed_elements": [],
+  "removed_attributes": [],
+  "fallback_references": [],
+  "cycles_before": [],
+  "cycles_after": [],
+  "validation": {
+    "ok": true,
+    "profile_version": "vs-01/0.1",
+    "errors": [],
+    "metrics": {
+      "bytes": 5219,
+      "elements": 58,
+      "paths": 13,
+      "path_commands": 61,
+      "max_depth": 4,
+      "groups": 8,
+      "texts": 1,
+      "semantic_ids": 12,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "cable",
+      "casing",
+      "controls",
+      "desk",
+      "ground-shadow",
+      "keyboard",
+      "mouse",
+      "screen",
+      "screenGradient",
+      "signal-text",
+      "stand"
+    ]
+  },
+  "raw_sha256": "54aa24fd6cfdfd8e4273a2b7b28f151484953d669fd954c1e4e3251996618149",
+  "sanitized_sha256": "b6189b416bdaf23dae9a9fee65ea678aea2716d668b6bade345b854735059876",
+  "raw_profile": {
+    "ok": false,
+    "profile_version": "vs-01/0.1",
+    "errors": [
+      "attribute 'font-weight' not in safe profile",
+      "attribute 'letter-spacing' not in safe profile"
+    ],
+    "metrics": {
+      "bytes": 5212,
+      "elements": 58,
+      "paths": 13,
+      "path_commands": 61,
+      "max_depth": 4,
+      "groups": 8,
+      "texts": 1,
+      "semantic_ids": 12,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "cable",
+      "casing",
+      "controls",
+      "desk",
+      "ground-shadow",
+      "keyboard",
+      "mouse",
+      "screen",
+      "screenGradient",
+      "signal-text",
+      "stand"
+    ]
+  }
+}

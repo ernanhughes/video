@@ -1,0 +1,104 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "VS03R-CONSTRAINED-TERMINAL",
+  "version": "v1",
+  "source_sha256": "03935637c6cd79af82c4f8f98b660bc88ca1f1d534212b9226192b885bdd25c3",
+  "components": [
+    {
+      "id": "lab",
+      "group_id": "lab",
+      "parent": null,
+      "role": "lab",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "desk",
+      "group_id": "desk",
+      "parent": "lab",
+      "role": "desk",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "terminal",
+      "group_id": "terminal",
+      "parent": "lab",
+      "role": "terminal",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "screen-group",
+      "group_id": "screen-group",
+      "parent": "terminal",
+      "role": "screen-group",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "indicators",
+      "group_id": "indicators",
+      "parent": "terminal",
+      "role": "indicators",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "keyboard",
+      "group_id": "keyboard",
+      "parent": "lab",
+      "role": "keyboard",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

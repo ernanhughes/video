@@ -78,6 +78,8 @@ examples/harness/**/assets/*.png
 !examples/harness/vector-synthesis/film.mp4
 !examples/harness/vector-operations/assets/*.png
 !examples/harness/vector-operations/film.mp4
+!examples/harness/vector-generated/assets/*.png
+!examples/harness/vector-generated/film.mp4
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/

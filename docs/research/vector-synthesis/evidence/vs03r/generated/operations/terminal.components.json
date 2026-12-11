@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "VS03R-OPS-TERMINAL",
+  "version": "v1",
+  "source_sha256": "6b676a4a892b3f623643174db45e6606a372140f9af82a9f08be352705875f58",
+  "components": [
+    {
+      "id": "terminal",
+      "group_id": "terminal",
+      "parent": null,
+      "role": "terminal",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "casing",
+      "group_id": "casing",
+      "parent": "terminal",
+      "role": "casing",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "screen",
+      "group_id": "screen",
+      "parent": "terminal",
+      "role": "screen",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "desk",
+      "group_id": "desk",
+      "parent": "terminal",
+      "role": "desk",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "controls",
+      "group_id": "controls",
+      "parent": "terminal",
+      "role": "controls",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

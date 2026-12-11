@@ -1,0 +1,129 @@
+{
+  "unsupported_elements": [
+    "pattern"
+  ],
+  "unsupported_attributes": [],
+  "duplicate_ids": {
+    "neck": 2,
+    "hair": 2
+  },
+  "removed_elements": [
+    "pattern"
+  ],
+  "removed_attributes": [],
+  "fallback_references": [
+    {
+      "id": null,
+      "attribute": "fill",
+      "reference": "stubble",
+      "fallback": "#8A8A8A"
+    },
+    {
+      "id": null,
+      "attribute": "fill",
+      "reference": "stubble",
+      "fallback": "#8A8A8A"
+    },
+    {
+      "id": null,
+      "attribute": "fill",
+      "reference": "stubble",
+      "fallback": "#8A8A8A"
+    }
+  ],
+  "cycles_before": [],
+  "cycles_after": [],
+  "validation": {
+    "ok": true,
+    "profile_version": "vs-01/0.1",
+    "errors": [],
+    "metrics": {
+      "bytes": 18113,
+      "elements": 214,
+      "paths": 118,
+      "path_commands": 438,
+      "max_depth": 4,
+      "groups": 10,
+      "texts": 0,
+      "semantic_ids": 25,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "bg",
+      "cheek",
+      "collar",
+      "collar-and-insignia",
+      "ear",
+      "ears",
+      "face",
+      "faceclip",
+      "facial-features",
+      "forehead",
+      "hair",
+      "hair__dup2",
+      "hairshine",
+      "iris",
+      "lip",
+      "metal",
+      "neck",
+      "neck__dup2",
+      "nose",
+      "shadow",
+      "shirt",
+      "skin",
+      "sleeve",
+      "uniform"
+    ]
+  },
+  "raw_sha256": "5a2c9711d04fcebb5dbb7ba8be78bd04243f46214f086966f198c368c12d4d84",
+  "sanitized_sha256": "85ab3f0f67d3efcb72f6ebf78fd9aa4c2cd6cd5ed7abf53bf016069d45a2aca7",
+  "raw_profile": {
+    "ok": false,
+    "profile_version": "vs-01/0.1",
+    "errors": [
+      "element <pattern> not in safe profile",
+      "attribute 'patternUnits' not in safe profile",
+      "duplicate id 'hair'",
+      "duplicate id 'neck'",
+      "recursive local reference detected"
+    ],
+    "metrics": {
+      "bytes": 18118,
+      "elements": 216,
+      "paths": 119,
+      "path_commands": 440,
+      "max_depth": 4,
+      "groups": 10,
+      "texts": 0,
+      "semantic_ids": 24,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "bg",
+      "cheek",
+      "collar",
+      "collar-and-insignia",
+      "ear",
+      "ears",
+      "face",
+      "faceclip",
+      "facial-features",
+      "forehead",
+      "hair",
+      "hairshine",
+      "iris",
+      "lip",
+      "metal",
+      "neck",
+      "nose",
+      "shadow",
+      "shirt",
+      "skin",
+      "sleeve",
+      "stubble",
+      "uniform"
+    ]
+  }
+}

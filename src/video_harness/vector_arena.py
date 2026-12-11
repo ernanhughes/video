@@ -43,6 +43,21 @@ def _ancestors(mapping: VectorComponentMap, component_id: str) -> set[str]:
     return out
 
 
+def _descendants(mapping: VectorComponentMap, component_id: str) -> set[str]:
+    by_id = {c.id: c for c in mapping.components}
+    out: set[str] = set()
+    for component in mapping.components:
+        current = component
+        while current and current.id != component_id:
+            parent = by_id.get(current.parent) if current.parent else None
+            if parent is None:
+                break
+            current = parent
+        if current and current.id == component_id and component.id != component_id:
+            out.add(component.id)
+    return out
+
+
 def measure_editability(svg_text: str, mapping: VectorComponentMap,
                         revisions: list[VectorRevision]) -> dict[str, Any]:
     """Run bounded revisions and measure locality, not just success."""
@@ -65,8 +80,9 @@ def measure_editability(svg_text: str, mapping: VectorComponentMap,
         after = {c.id: _group_signature(applied.svg, c.group_id)
                  for c in current_map.components}
         changed = [cid for cid in before if before[cid] != after.get(cid)]
-        allowed = {revision.component_id} | _ancestors(
-            current_map, revision.component_id)
+        allowed = ({revision.component_id}
+                   | _ancestors(current_map, revision.component_id)
+                   | _descendants(current_map, revision.component_id))
         outside = [cid for cid in changed if cid not in allowed]
         if outside:
             overall_ok = False

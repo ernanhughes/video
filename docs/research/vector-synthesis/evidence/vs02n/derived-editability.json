@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "revision_count": 1,
+  "successful": 1,
+  "outside_change_total": 0,
+  "revisions": [
+    {
+      "component": "uniform",
+      "op": "recolour",
+      "ok": true,
+      "changed_components": [
+        "uniform"
+      ],
+      "outside_changes": [],
+      "diff": [
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#020c14",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#0b1b27",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#0a1b27",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#020b12",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#10212e",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "url(#sleeve)",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#1b2b37",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#0b1b27",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#020a10",
+          "after": "#2C4874"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "url(#shirt)",
+          "after": "#2C4874"
+        }
+      ],
+      "revised_sha256": "7618eda6bbf0a279968b199c9b6d9bf486a7aba8c239b12668bb8ab4aaa118f2"
+    }
+  ],
+  "final_sha256": "7618eda6bbf0a279968b199c9b6d9bf486a7aba8c239b12668bb8ab4aaa118f2"
+}

@@ -1,5 +1,8 @@
 # VS-03 — Results and acceptance verdicts
 
+> Superseded for model execution by VS-03R-RESULTS.md (actual free-model
+> nine-cell benchmark). The infrastructure verdicts below remain accepted.
+
 Recorded 2026-12-11. Baseline `5635535` (VS-00/01). Branch continuing
 vector work. No model inference was executed; no paid service or new model
 download for VS-03.

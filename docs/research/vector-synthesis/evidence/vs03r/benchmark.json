@@ -1,0 +1,1260 @@
+{
+  "model": "opencode/muse-ember-1.1-free",
+  "approaches": [
+    "direct",
+    "constrained",
+    "operations"
+  ],
+  "assets": [
+    "soldier",
+    "engineer",
+    "terminal"
+  ],
+  "cells": [
+    {
+      "asset": "soldier",
+      "approach": "direct",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "head",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('head',)"
+        },
+        {
+          "id": "helmet",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('helmet',)"
+        },
+        {
+          "id": "backpack",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('backpack',)"
+        },
+        {
+          "id": "boots",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('boots', 'shoe')"
+        },
+        {
+          "id": "torso",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('torso', 'body', 'character')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#557639",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#557639",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#314a20",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#314a20",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#314a20",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#425e2d",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#4c6c33",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#62853f",
+                "after": "#3A5F8A"
+              }
+            ],
+            "revised_sha256": "28a29e6bb7ca67741319d5871acea7eae5ee6c648fa935aa007d5bfb775969c5"
+          }
+        ],
+        "final_sha256": "28a29e6bb7ca67741319d5871acea7eae5ee6c648fa935aa007d5bfb775969c5"
+      },
+      "svg_bytes": 5155,
+      "svg_sha256": "84da262a241963ec56f8f502ff13a44f3748bc66285806e36c778eb17b88ccd7",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\soldier.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "soldier",
+      "approach": "constrained",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "head",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('head',)"
+        },
+        {
+          "id": "helmet",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('helmet',)"
+        },
+        {
+          "id": "backpack",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('backpack',)"
+        },
+        {
+          "id": "boots",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('boots', 'shoe')"
+        },
+        {
+          "id": "torso",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('torso', 'body', 'character')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "soldier",
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "chest-pocket",
+                "attribute": "fill",
+                "before": "#4E6B33",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "torso-shading",
+                "attribute": "fill",
+                "before": "#547437",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "torso-uniform",
+                "attribute": "fill",
+                "before": "#5F7F40",
+                "after": "#3A5F8A"
+              }
+            ],
+            "revised_sha256": "28464ff064ff2be1d2a8ae4daa88d32493e384c566c182cbdcc57590990f48dc"
+          }
+        ],
+        "final_sha256": "28464ff064ff2be1d2a8ae4daa88d32493e384c566c182cbdcc57590990f48dc"
+      },
+      "svg_bytes": 6384,
+      "svg_sha256": "cd82fe527e031fce6c24d5e61bf5d81461b7254fa25396bf4f7251c6fd6bda2b",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\soldier.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "soldier",
+      "approach": "operations",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "head",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('head',)"
+        },
+        {
+          "id": "helmet",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('helmet',)"
+        },
+        {
+          "id": "backpack",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('backpack',)"
+        },
+        {
+          "id": "boots",
+          "required": true,
+          "present": false,
+          "evidence": "no matching id/text"
+        },
+        {
+          "id": "torso",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('torso', 'body', 'character')"
+        }
+      ],
+      "coverage": 0.8,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "character",
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "ammo_pouch",
+                "attribute": "fill",
+                "before": "#5a6e45",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "belt_buckle",
+                "attribute": "fill",
+                "before": "#c9a227",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "belt",
+                "attribute": "fill",
+                "before": "#3a2817",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "chest_pocket",
+                "attribute": "fill",
+                "before": "#3a6332",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "diagonal_strap",
+                "attribute": "fill",
+                "before": "#687d4c",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "collar",
+                "attribute": "fill",
+                "before": "#334f2b",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "torso_body",
+                "attribute": "fill",
+                "before": "#466f3d",
+                "after": "#3A5F8A"
+              }
+            ],
+            "revised_sha256": "3d614785d7b4ecb0213c58b8e7596c2d1c7d55d8a0dba13b3f56dc559809b0b7"
+          }
+        ],
+        "final_sha256": "3d614785d7b4ecb0213c58b8e7596c2d1c7d55d8a0dba13b3f56dc559809b0b7"
+      },
+      "svg_bytes": 3716,
+      "svg_sha256": "98d661dfda86e251e2409e86eab106668708290e0e27204ccca50fc6fa133141",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\soldier.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "engineer",
+      "approach": "direct",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "head",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('head',)"
+        },
+        {
+          "id": "torso",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('torso', 'body', 'character', 'engineer')"
+        },
+        {
+          "id": "hair",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('hair',)"
+        },
+        {
+          "id": "emblem",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('emblem', 'badge')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#132740",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#1a324f",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#1a324f",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#a9bfd4",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#a9bfd4",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#a9bfd4",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#2d4e75",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#2d4e75",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#c9d6e4",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#1f3a5e",
+                "after": "#7A3F55"
+              }
+            ],
+            "revised_sha256": "6b0f5f1a7eeb8e9a3cdceca925a2b5af62591fae4e6d10e837261bfd5380640d"
+          }
+        ],
+        "final_sha256": "6b0f5f1a7eeb8e9a3cdceca925a2b5af62591fae4e6d10e837261bfd5380640d"
+      },
+      "svg_bytes": 5511,
+      "svg_sha256": "01f6461467111212e0895076c4845fff503b3f233bc07aca2a287a07b15d1af0",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\engineer.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "engineer",
+      "approach": "constrained",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "head",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('head',)"
+        },
+        {
+          "id": "torso",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('torso', 'body', 'character', 'engineer')"
+        },
+        {
+          "id": "hair",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('hair',)"
+        },
+        {
+          "id": "emblem",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('emblem', 'badge')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "engineer",
+              "torso",
+              "badge",
+              "emblem"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "pocket-right",
+                "attribute": "fill",
+                "before": "#1A3355",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "pocket-left",
+                "attribute": "fill",
+                "before": "#1A3355",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "emblem-center",
+                "attribute": "fill",
+                "before": "#E6EEF5",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "emblem-diamond",
+                "attribute": "fill",
+                "before": "#2A9DB8",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "emblem-disc",
+                "attribute": "fill",
+                "before": "#C7CFD6",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "badge-dot",
+                "attribute": "fill",
+                "before": "#2A9DB8",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "badge-plate",
+                "attribute": "fill",
+                "before": "#DDE5EE",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "zipper-pull",
+                "attribute": "fill",
+                "before": "#C7CFD6",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "collar-shape",
+                "attribute": "fill",
+                "before": "#12263F",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "shoulder-light-right",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "shoulder-light-left",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "shoulder-panel-right",
+                "attribute": "fill",
+                "before": "#182F4F",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "shoulder-panel-left",
+                "attribute": "fill",
+                "before": "#182F4F",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "torso-uniform",
+                "attribute": "fill",
+                "before": "#21406B",
+                "after": "#7A3F55"
+              }
+            ],
+            "revised_sha256": "dcd1ec790a0756cf7034e552300b9bd67c1ed2a1e2d42e98bb64a51e3263c48f"
+          }
+        ],
+        "final_sha256": "dcd1ec790a0756cf7034e552300b9bd67c1ed2a1e2d42e98bb64a51e3263c48f"
+      },
+      "svg_bytes": 7009,
+      "svg_sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\engineer.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "engineer",
+      "approach": "operations",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "head",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('head',)"
+        },
+        {
+          "id": "torso",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('torso', 'body', 'character', 'engineer')"
+        },
+        {
+          "id": "hair",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('hair',)"
+        },
+        {
+          "id": "emblem",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('emblem', 'badge')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "engineer",
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "belt_buckle",
+                "attribute": "fill",
+                "before": "#c7cfdb",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "belt",
+                "attribute": "fill",
+                "before": "#101827",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "right_pocket",
+                "attribute": "fill",
+                "before": "#1a2f5c",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "left_pocket",
+                "attribute": "fill",
+                "before": "#1a2f5c",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "id_badge_line_2",
+                "attribute": "fill",
+                "before": "#7a8799",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "id_badge_line_1",
+                "attribute": "fill",
+                "before": "#7a8799",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "id_badge",
+                "attribute": "fill",
+                "before": "#e8eef7",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "chest_light",
+                "attribute": "fill",
+                "before": "#2dd4bf",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "emblem_inner",
+                "attribute": "fill",
+                "before": "#5e6d82",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "chest_emblem",
+                "attribute": "fill",
+                "before": "#c7cfdb",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "right_shoulder_trim",
+                "attribute": "fill",
+                "before": "#38558f",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "left_shoulder_trim",
+                "attribute": "fill",
+                "before": "#38558f",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "zipper",
+                "attribute": "fill",
+                "before": "#314f86",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "shirt_v",
+                "attribute": "fill",
+                "before": "#d9e6f5",
+                "after": "#7A3F55"
+              },
+              {
+                "element": "torso_body",
+                "attribute": "fill",
+                "before": "#213a6e",
+                "after": "#7A3F55"
+              }
+            ],
+            "revised_sha256": "c013ea81d942b87282893d0b4d131c7eef74bf704abb62c2bc0dca9e59ebe427"
+          }
+        ],
+        "final_sha256": "c013ea81d942b87282893d0b4d131c7eef74bf704abb62c2bc0dca9e59ebe427"
+      },
+      "svg_bytes": 3783,
+      "svg_sha256": "8e8da2c63ae4728ecafe09c02e27d4251b62696b6e82772eb4393d893fb20b35",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\engineer.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "terminal",
+      "approach": "direct",
+      "technical_valid": false,
+      "requirements": [
+        {
+          "id": "casing",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('casing', 'terminal')"
+        },
+        {
+          "id": "screen",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('screen',)"
+        },
+        {
+          "id": "SIGNAL text",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('SIGNAL',)"
+        },
+        {
+          "id": "keyboard/desk",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('keyboard', 'desk')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": null,
+      "svg_bytes": 5212,
+      "svg_sha256": "54aa24fd6cfdfd8e4273a2b7b28f151484953d669fd954c1e4e3251996618149",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\terminal.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "terminal",
+      "approach": "constrained",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "casing",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('casing', 'terminal')"
+        },
+        {
+          "id": "screen",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('screen',)"
+        },
+        {
+          "id": "SIGNAL text",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('SIGNAL',)"
+        },
+        {
+          "id": "keyboard/desk",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('keyboard', 'desk')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "lab",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "lab",
+              "desk",
+              "terminal",
+              "screen-group",
+              "indicators",
+              "keyboard"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "key-front-4",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "spacebar",
+                "attribute": "fill",
+                "before": "#64748B",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-front-3",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-front-2",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-front-1",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-7",
+                "attribute": "fill",
+                "before": "#FBBF24",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-6",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-5",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-4",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-3",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-2",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-mid-1",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-6",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-5",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-4",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-3",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-2",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "key-back-1",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "keyboard-base",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "stand",
+                "attribute": "fill",
+                "before": "#16202C",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-bottom-right",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-bottom-left",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-top-right",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screw-top-left",
+                "attribute": "fill",
+                "before": "#94A3B8",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-bar-b",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-bar-a",
+                "attribute": "fill",
+                "before": "#475569",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-red",
+                "attribute": "fill",
+                "before": "#F87171",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-amber",
+                "attribute": "fill",
+                "before": "#FBBF24",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "indicator-teal",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-status-b",
+                "attribute": "fill",
+                "before": "#ECFDF5",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-status-a",
+                "attribute": "fill",
+                "before": "#ECFDF5",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-data-dot",
+                "attribute": "fill",
+                "before": "#ECFDF5",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-text",
+                "attribute": "fill",
+                "before": "#F0FDFA",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-highlight",
+                "attribute": "fill",
+                "before": "#FFFFFF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen",
+                "attribute": "fill",
+                "before": "url(#screen-glow)",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-bezel",
+                "attribute": "fill",
+                "before": "#0B1220",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "top-vent-b",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "top-vent-a",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "casing-front",
+                "attribute": "fill",
+                "before": "#263241",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "casing-side",
+                "attribute": "fill",
+                "before": "#1E2938",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "casing-top",
+                "attribute": "fill",
+                "before": "#334155",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen-glow-halo",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "antenna-light",
+                "attribute": "fill",
+                "before": "#2DD4BF",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-leg-right",
+                "attribute": "fill",
+                "before": "#1C2530",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-leg-left",
+                "attribute": "fill",
+                "before": "#1C2530",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-front",
+                "attribute": "fill",
+                "before": "#26313F",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "desk-top",
+                "attribute": "fill",
+                "before": "#48566B",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "floor-shadow",
+                "attribute": "fill",
+                "before": "#E2E8F0",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "lab-wall",
+                "attribute": "fill",
+                "before": "#EEF3F7",
+                "after": "#D8C84A"
+              }
+            ],
+            "revised_sha256": "5a89ea7026c3e630edec53ca9386b686e2dae20810703be11c5068aca2585c26"
+          }
+        ],
+        "final_sha256": "5a89ea7026c3e630edec53ca9386b686e2dae20810703be11c5068aca2585c26"
+      },
+      "svg_bytes": 8137,
+      "svg_sha256": "03935637c6cd79af82c4f8f98b660bc88ca1f1d534212b9226192b885bdd25c3",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\terminal.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    },
+    {
+      "asset": "terminal",
+      "approach": "operations",
+      "technical_valid": true,
+      "requirements": [
+        {
+          "id": "casing",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('casing', 'terminal')"
+        },
+        {
+          "id": "screen",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('screen',)"
+        },
+        {
+          "id": "SIGNAL text",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('SIGNAL',)"
+        },
+        {
+          "id": "keyboard/desk",
+          "required": true,
+          "present": true,
+          "evidence": "matched one of ('keyboard', 'desk')"
+        }
+      ],
+      "coverage": 1.0,
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "screen",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "terminal",
+              "screen"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "screen_label",
+                "attribute": "fill",
+                "before": "#ecfeff",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen_inner",
+                "attribute": "fill",
+                "before": "#0d9488",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen_display",
+                "attribute": "fill",
+                "before": "#14b8a6",
+                "after": "#D8C84A"
+              },
+              {
+                "element": "screen_bezel",
+                "attribute": "fill",
+                "before": "#0b0f16",
+                "after": "#D8C84A"
+              }
+            ],
+            "revised_sha256": "3621f39c9d487d3079daadace037fc4eff00217779f750950647aaf3b7e05b0f"
+          }
+        ],
+        "final_sha256": "3621f39c9d487d3079daadace037fc4eff00217779f750950647aaf3b7e05b0f"
+      },
+      "svg_bytes": 3575,
+      "svg_sha256": "6b676a4a892b3f623643174db45e6606a372140f9af82a9f08be352705875f58",
+      "preview": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\terminal.png",
+      "model": "opencode/muse-ember-1.1-free",
+      "tokens": null,
+      "cost_usd": 0.0
+    }
+  ],
+  "rankings": {
+    "soldier": [
+      {
+        "candidate": "constrained-soldier",
+        "score": 1.0
+      },
+      {
+        "candidate": "direct-soldier",
+        "score": 1.0
+      },
+      {
+        "candidate": "operations-soldier",
+        "score": 0.8
+      }
+    ],
+    "engineer": [
+      {
+        "candidate": "constrained-engineer",
+        "score": 1.0
+      },
+      {
+        "candidate": "direct-engineer",
+        "score": 1.0
+      },
+      {
+        "candidate": "operations-engineer",
+        "score": 1.0
+      }
+    ],
+    "terminal": [
+      {
+        "candidate": "constrained-terminal",
+        "score": 1.0
+      },
+      {
+        "candidate": "operations-terminal",
+        "score": 1.0
+      },
+      {
+        "candidate": "direct-terminal",
+        "score": 1.0
+      }
+    ]
+  }
+}

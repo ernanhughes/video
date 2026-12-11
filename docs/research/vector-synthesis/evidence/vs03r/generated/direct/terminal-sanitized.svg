@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="screenGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ff2e6" />
+      <stop offset="0.55" stop-color="#12c6c9" />
+      <stop offset="1" stop-color="#0a8fa8" />
+    </linearGradient>
+  </defs>
+
+  <rect id="background" x="0" y="0" width="512" height="512" fill="#ffffff" />
+  <ellipse id="ground-shadow" cx="256" cy="492" rx="210" ry="12" fill="#1a1a1a" opacity="0.08" />
+
+  <g id="desk">
+    <polygon points="70,395 440,395 485,475 25,475" fill="#616a74" stroke="#31363e" stroke-width="3" stroke-linejoin="round" />
+    <polygon points="25,475 485,475 485,505 25,505" fill="#383f47" stroke="#23282f" stroke-width="3" />
+    <path d="M70 395 L440 395 M25 475 L485 475" fill="none" stroke="#2b3138" stroke-width="3" />
+    <path d="M92 435 L410 435" fill="none" stroke="#4b535c" stroke-width="2" />
+  </g>
+
+  <g id="cable">
+    <path d="M390 318 C424 344 418 378 392 402" fill="none" stroke="#171c22" stroke-width="6" stroke-linecap="round" />
+    <path d="M390 318 C424 344 418 378 392 402" fill="none" stroke="#343d47" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <g id="stand">
+    <polygon points="218,332 302,332 318,398 202,398" fill="#20262e" stroke="#11161c" stroke-width="3" stroke-linejoin="round" />
+    <polygon points="185,388 335,388 362,410 158,410" fill="#2a3139" stroke="#14181d" stroke-width="3" stroke-linejoin="round" />
+    <path d="M245 350 L275 350 L282 388 L238 388 Z" fill="#2e3640" />
+  </g>
+
+  <g id="casing">
+    <polygon points="105,120 143,88 403,88 365,120" fill="#3b444f" stroke="#14181d" stroke-width="3" stroke-linejoin="round" />
+    <polygon points="365,120 403,88 403,303 365,335" fill="#1b2129" stroke="#11161c" stroke-width="3" stroke-linejoin="round" />
+    <rect x="105" y="120" width="260" height="215" rx="9" fill="#262d36" stroke="#11161c" stroke-width="3" />
+    <path d="M118 134 L352 134" fill="none" stroke="#49535f" stroke-width="3" stroke-linecap="round" />
+    <path d="M378 150 L392 138 M378 182 L392 170 M378 214 L392 202 M378 246 L392 234" fill="none" stroke="#3b454f" stroke-width="5" stroke-linecap="round" />
+    <circle cx="386" cy="282" r="5" fill="#19d3da" />
+  </g>
+
+  <g id="screen">
+    <rect x="136" y="150" width="198" height="134" rx="10" fill="#54f7ec" opacity="0.18" />
+    <rect x="128" y="142" width="214" height="150" rx="8" fill="#0d1218" stroke="#3d4753" stroke-width="3" />
+    <rect x="142" y="156" width="186" height="122" rx="5" fill="url(#screenGradient)" />
+    <circle cx="158" cy="171" r="4" fill="#eaffff" />
+    <circle cx="172" cy="171" r="4" fill="#bffcf4" />
+    <rect x="184" y="167" width="72" height="8" rx="4" fill="#eaffff" opacity="0.65" />
+    <path d="M142 190 L328 190 M142 222 L328 222 M142 254 L328 254" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.25" />
+    <text id="signal-text" x="240" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#f2ffff">SIGNAL</text>
+    <polyline points="154,252 178,234 202,258 226,226 250,252 274,238 298,256 316,244" fill="none" stroke="#eaffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="226" cy="226" r="4" fill="#ffffff" />
+    <rect x="154" y="264" width="36" height="6" rx="3" fill="#d8fffc" opacity="0.8" />
+    <rect x="280" y="264" width="36" height="6" rx="3" fill="#d8fffc" opacity="0.8" />
+  </g>
+
+  <g id="controls">
+    <circle cx="152" cy="309" r="6" fill="#3ee08d" stroke="#11161c" stroke-width="2" />
+    <circle cx="178" cy="309" r="6" fill="#ffd166" stroke="#11161c" stroke-width="2" />
+    <circle cx="204" cy="309" r="6" fill="#39e6dd" stroke="#11161c" stroke-width="2" />
+    <rect x="238" y="302" width="34" height="13" rx="3" fill="#39434e" stroke="#141a20" stroke-width="2" />
+    <rect x="282" y="302" width="18" height="13" rx="3" fill="#59636f" stroke="#141a20" stroke-width="2" />
+    <rect x="312" y="302" width="30" height="13" rx="3" fill="#c3ccd5" stroke="#141a20" stroke-width="2" />
+    <path d="M318 306 L336 306 M318 310 L336 310" fill="none" stroke="#59636f" stroke-width="2" />
+  </g>
+
+  <g id="keyboard">
+    <polygon points="158,416 342,416 380,462 120,462" fill="#252b33" stroke="#12161b" stroke-width="3" stroke-linejoin="round" />
+    <path d="M150 426 L350 426 M141 436 L359 436 M133 446 L367 446" fill="none" stroke="#59626d" stroke-width="2" />
+    <path d="M181 416 L153 462 M204 416 L185 462 M227 416 L218 462 M250 416 L250 462 M273 416 L283 462 M296 416 L315 462 M319 416 L348 462" fill="none" stroke="#59626d" stroke-width="2" />
+    <polygon points="205,452 315,452 322,460 198,460" fill="#3d454f" stroke="#171c22" stroke-width="2" stroke-linejoin="round" />
+    <circle cx="350" cy="442" r="4" fill="#19d3da" />
+  </g>
+
+  <g id="mouse">
+    <ellipse cx="410" cy="440" rx="24" ry="14" fill="#2c333c" stroke="#14181d" stroke-width="3" />
+    <path d="M410 427 L410 441 M398 432 C404 428 416 428 422 432" fill="none" stroke="#59626d" stroke-width="2" stroke-linecap="round" />
+    <path d="M398 448 C410 454 424 448 430 440" fill="none" stroke="#59626d" stroke-width="2" />
+  </g>
+</svg>

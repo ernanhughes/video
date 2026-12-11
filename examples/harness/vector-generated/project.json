@@ -1,0 +1,206 @@
+{
+  "schema_version": "0.3",
+  "title": "VS-03R Generated Vector Production",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "vs03r-a",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "a-bg",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/environment-lab.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "a-engineer",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/engineer.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 140,
+            "y": 100,
+            "width": 360,
+            "height": 540
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 140.0,
+              "to_value": 480.0,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "a-terminal",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/terminal.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 820,
+            "y": 330,
+            "width": 300,
+            "height": 300
+          },
+          "animations": []
+        },
+        {
+          "id": "a-caption",
+          "kind": "text",
+          "start": 0.2,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Model-constrained engineer approaches the terminal",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs03r-b",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "b-bg",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/environment-lab.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "b-engineer",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/engineer-badge-tilt.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 480,
+            "y": 100,
+            "width": 360,
+            "height": 540
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 480.0,
+              "to_value": 700.0,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "b-terminal",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/terminal-ready.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 820,
+            "y": 330,
+            "width": 300,
+            "height": 300
+          },
+          "animations": []
+        },
+        {
+          "id": "b-caption",
+          "kind": "text",
+          "start": 0.2,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Same character reused — badge rotated, terminal OK",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

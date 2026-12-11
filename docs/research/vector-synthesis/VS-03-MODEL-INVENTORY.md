@@ -25,6 +25,9 @@ new model download was used. **No model inference was executed for VS-03.**
 | Qwen-SVG | no weights/inference released | not a capability |
 | Unlimited-SVG | image→SVG only, qualification blocked | not a text-to-SVG model |
 
+> Update: VS-03R executed the free route opencode/muse-ember-1.1-free.
+> See VS-03R-MODEL-RUNS.md and VS-03R-RESULTS.md.
+
 ## 3. Consequence
 
 The model comparison in VS-03 is **NOT_EVALUATED**. The operation compiler,

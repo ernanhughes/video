@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "VS03R-OPS-SOLDIER",
+  "version": "v1",
+  "source_sha256": "98d661dfda86e251e2409e86eab106668708290e0e27204ccca50fc6fa133141",
+  "components": [
+    {
+      "id": "character",
+      "group_id": "character",
+      "parent": null,
+      "role": "soldier",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "legs",
+      "group_id": "legs",
+      "parent": "character",
+      "role": "legs",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "backpack",
+      "group_id": "backpack",
+      "parent": "character",
+      "role": "backpack",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "torso",
+      "group_id": "torso",
+      "parent": "character",
+      "role": "torso",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "head",
+      "group_id": "head",
+      "parent": "character",
+      "role": "head",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arms",
+      "group_id": "arms",
+      "parent": "character",
+      "role": "arms",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "equipment",
+      "group_id": "equipment",
+      "parent": "character",
+      "role": "equipment",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

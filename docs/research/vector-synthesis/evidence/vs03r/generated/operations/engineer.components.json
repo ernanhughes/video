@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "VS03R-OPS-ENGINEER",
+  "version": "v1",
+  "source_sha256": "8e8da2c63ae4728ecafe09c02e27d4251b62696b6e82772eb4393d893fb20b35",
+  "components": [
+    {
+      "id": "engineer",
+      "group_id": "engineer",
+      "parent": null,
+      "role": "engineer",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "legs",
+      "group_id": "legs",
+      "parent": "engineer",
+      "role": "legs",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "torso",
+      "group_id": "torso",
+      "parent": "engineer",
+      "role": "torso",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "head",
+      "group_id": "head",
+      "parent": "engineer",
+      "role": "head",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arms",
+      "group_id": "arms",
+      "parent": "engineer",
+      "role": "arms",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "UNLIMITED-SVG-CHAR001-DERIVED",
+  "version": "v1",
+  "source_sha256": "85ab3f0f67d3efcb72f6ebf78fd9aa4c2cd6cd5ed7abf53bf016069d45a2aca7",
+  "components": [
+    {
+      "id": "background",
+      "group_id": "background",
+      "parent": null,
+      "role": "background",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "uniform",
+      "group_id": "uniform",
+      "parent": null,
+      "role": "uniform",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "face",
+      "group_id": "face",
+      "parent": null,
+      "role": "face",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "facial-features",
+      "group_id": "facial-features",
+      "parent": null,
+      "role": "features",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "hair__dup2",
+      "group_id": "hair__dup2",
+      "parent": null,
+      "role": "hair",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "collar-and-insignia",
+      "group_id": "collar-and-insignia",
+      "parent": null,
+      "role": "collar-emblem",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "ears",
+      "group_id": "ears",
+      "parent": null,
+      "role": "ears",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

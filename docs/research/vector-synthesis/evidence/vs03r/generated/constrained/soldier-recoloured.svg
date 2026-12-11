@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Stylised soldier in side view facing right">
+  <title>Soldier</title>
+  <desc>Simple stylised soldier, side view facing right, in green uniform with helmet, backpack, boots and visible belt.</desc>
+  <rect id="background" x="0" y="0" width="512" height="512" fill="#FFFFFF" />
+  <g id="soldier">
+    <ellipse id="ground-shadow" cx="256" cy="458" rx="150" ry="13" fill="#E3E8D8" />
+    <line id="ground-line" x1="80" y1="456" x2="432" y2="456" stroke="#B9C49E" stroke-width="6" stroke-linecap="round" />
+    <path id="grass-left" d="M112 456 L102 434 M112 456 L114 432 M112 456 L124 438" fill="none" stroke="#7A9A52" stroke-width="4" stroke-linecap="round" />
+    <path id="grass-right" d="M394 456 L384 436 M394 456 L397 434 M394 456 L406 440" fill="none" stroke="#7A9A52" stroke-width="4" stroke-linecap="round" />
+    <g id="legs">
+      <path id="leg-rear" d="M228 292 L264 300 L236 394 L242 418 L200 418 L194 390 L216 330 Z" fill="#4E6339" stroke="#26351B" stroke-width="6" stroke-linejoin="round" />
+      <path id="leg-front" d="M260 298 L296 298 L304 392 L306 418 L264 418 L262 360 Z" fill="#5F7F40" stroke="#2E3D1E" stroke-width="6" stroke-linejoin="round" />
+    </g>
+    <g id="boots">
+      <path id="boot-rear" d="M196 400 L244 400 L246 434 L272 442 L272 456 L196 456 Z" fill="#4A3520" stroke="#241708" stroke-width="5" stroke-linejoin="round" />
+      <path id="boot-front" d="M262 400 L310 400 L312 434 L340 442 L340 456 L262 456 Z" fill="#5A4028" stroke="#241708" stroke-width="5" stroke-linejoin="round" />
+      <path id="sole-rear" d="M198 446 L270 446" fill="none" stroke="#241708" stroke-width="4" />
+      <path id="sole-front" d="M264 446 L338 446" fill="none" stroke="#241708" stroke-width="4" />
+    </g>
+    <g id="backpack">
+      <rect id="backpack-bedroll" x="162" y="170" width="70" height="26" rx="13" fill="#8A7A52" stroke="#4A3E24" stroke-width="5" />
+      <line id="bedroll-strap-a" x1="186" y1="172" x2="186" y2="194" stroke="#4A3E24" stroke-width="4" />
+      <line id="bedroll-strap-b" x1="208" y1="172" x2="208" y2="194" stroke="#4A3E24" stroke-width="4" />
+      <rect id="backpack-body" x="164" y="190" width="64" height="114" rx="16" fill="#718047" stroke="#33411F" stroke-width="6" />
+      <path id="backpack-flap" d="M164 206 Q164 190 180 190 L212 190 Q228 190 228 206 L228 230 L164 230 Z" fill="#5F6F3A" stroke="#33411F" stroke-width="4" stroke-linejoin="round" />
+      <line id="backpack-strap-v" x1="196" y1="232" x2="196" y2="302" stroke="#33411F" stroke-width="5" />
+      <rect id="backpack-pocket" x="178" y="252" width="36" height="32" rx="8" fill="#82945A" stroke="#33411F" stroke-width="4" />
+    </g>
+    <g id="arm-far">
+      <path id="arm-far-sleeve" d="M216 192 L244 198 L240 272 L246 298 L220 302 L210 250 Z" fill="#4E6339" stroke="#26351B" stroke-width="6" stroke-linejoin="round" />
+      <circle id="hand-far" cx="233" cy="306" r="13" fill="#D9A97E" stroke="#7A5230" stroke-width="4" />
+    </g>
+    <g id="torso">
+      <path id="torso-uniform" d="M222 174 L302 174 L314 296 L231 300 Z" fill="#3A5F8A" stroke="#2E3D1E" stroke-width="6" stroke-linejoin="round" />
+      <path id="torso-shading" d="M222 174 L252 174 L246 298 L231 300 Z" fill="#3A5F8A" opacity="0.55" />
+      <path id="chest-strap" d="M234 184 L292 262" fill="none" stroke="#33411F" stroke-width="9" stroke-linecap="round" />
+      <rect id="chest-pocket" x="242" y="214" width="28" height="24" rx="4" fill="#3A5F8A" stroke="#2E3D1E" stroke-width="4" />
+      <path id="pocket-flap" d="M242 222 L270 222" fill="none" stroke="#2E3D1E" stroke-width="3" />
+    </g>
+    <g id="belt">
+      <path id="belt-band" d="M230 284 L314 284 L316 310 L232 312 Z" fill="#4A3520" stroke="#241708" stroke-width="5" stroke-linejoin="round" />
+      <rect id="belt-buckle" x="254" y="289" width="20" height="16" rx="3" fill="#C7CFD6" stroke="#6B7680" stroke-width="4" />
+      <rect id="belt-buckle-inner" x="261" y="294" width="7" height="6" fill="#4A3520" />
+      <circle id="belt-hole-a" cx="240" cy="297" r="2.5" fill="#D8C84A" />
+      <circle id="belt-hole-b" cx="285" cy="297" r="2.5" fill="#D8C84A" />
+    </g>
+    <g id="arm-near">
+      <path id="arm-near-sleeve" d="M276 182 L312 192 L320 258 L314 282 L288 284 L280 236 Z" fill="#5F7F40" stroke="#2E3D1E" stroke-width="6" stroke-linejoin="round" />
+      <path id="arm-near-cuff" d="M289 276 L315 274 L317 290 L291 292 Z" fill="#4E6B33" stroke="#2E3D1E" stroke-width="4" stroke-linejoin="round" />
+      <circle id="hand-near" cx="303" cy="304" r="14" fill="#EBC49C" stroke="#7A5230" stroke-width="4" />
+      <path id="hand-near-lines" d="M296 310 L310 308" fill="none" stroke="#B07A52" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="head">
+      <rect id="neck" x="256" y="152" width="32" height="34" rx="8" fill="#D9A97E" stroke="#7A5230" stroke-width="4" />
+      <ellipse id="face" cx="284" cy="126" rx="38" ry="42" fill="#EBC49C" stroke="#7A5230" stroke-width="5" />
+      <path id="nose" d="M314 126 L338 142 L315 152 Z" fill="#EBC49C" stroke="#7A5230" stroke-width="4" stroke-linejoin="round" />
+      <circle id="ear" cx="266" cy="140" r="9" fill="#EBC49C" stroke="#7A5230" stroke-width="4" />
+    </g>
+    <g id="collar">
+      <path id="collar-shape" d="M250 166 L298 166 L290 190 L258 190 Z" fill="#4E6B33" stroke="#2E3D1E" stroke-width="4" stroke-linejoin="round" />
+    </g>
+    <g id="helmet">
+      <path id="helmet-dome" d="M238 120 Q242 60 288 58 Q334 60 344 120 Z" fill="#4E6339" stroke="#2E3D1E" stroke-width="6" stroke-linejoin="round" />
+      <path id="helmet-highlight" d="M258 92 Q272 70 298 68" fill="none" stroke="#8AA86B" stroke-width="5" stroke-linecap="round" />
+      <ellipse id="helmet-brim" cx="291" cy="118" rx="67" ry="11" fill="#5F7F40" stroke="#2E3D1E" stroke-width="5" />
+      <path id="chin-strap" d="M340 120 L308 164 L284 160" fill="none" stroke="#33261A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="face-details">
+      <path id="eyebrow" d="M289 131 L307 132" fill="none" stroke="#3A2E28" stroke-width="4" stroke-linecap="round" />
+      <circle id="eye" cx="299" cy="142" r="4.5" fill="#1E2731" />
+      <path id="mouth" d="M296 158 L308 157" fill="none" stroke="#8A5A50" stroke-width="3.5" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

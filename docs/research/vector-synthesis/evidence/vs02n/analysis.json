@@ -1,0 +1,379 @@
+{
+  "path": "build\\vs02r\\runs\\char001-bf16\\raw.svg",
+  "bytes": 18118,
+  "elements": 216,
+  "tags": {
+    "path": 119,
+    "stop": 53,
+    "ellipse": 14,
+    "linearGradient": 12,
+    "g": 10,
+    "radialGradient": 4,
+    "svg": 1,
+    "defs": 1,
+    "pattern": 1,
+    "clipPath": 1
+  },
+  "duplicate_ids": {
+    "neck": 2,
+    "hair": 2
+  },
+  "ids": [
+    "background",
+    "bg",
+    "cheek",
+    "collar",
+    "collar-and-insignia",
+    "ear",
+    "ears",
+    "face",
+    "faceclip",
+    "facial-features",
+    "forehead",
+    "hair",
+    "hairshine",
+    "iris",
+    "lip",
+    "metal",
+    "neck",
+    "nose",
+    "shadow",
+    "shirt",
+    "skin",
+    "sleeve",
+    "stubble",
+    "uniform"
+  ],
+  "unsupported_tags": [
+    "pattern"
+  ],
+  "attribute_counts": {
+    "d": 119,
+    "fill": 108,
+    "stroke": 60,
+    "stroke-width": 60,
+    "opacity": 60,
+    "stop-color": 53,
+    "offset": 37,
+    "id": 26,
+    "cx": 17,
+    "cy": 17,
+    "rx": 14,
+    "ry": 14,
+    "x1": 12,
+    "y1": 12,
+    "x2": 12,
+    "y2": 12,
+    "stop-opacity": 10,
+    "stroke-linecap": 4,
+    "r": 3,
+    "transform": 3,
+    "width": 2,
+    "height": 2,
+    "viewBox": 1,
+    "patternUnits": 1,
+    "x": 1,
+    "y": 1,
+    "clip-path": 1
+  },
+  "references": [
+    [
+      null,
+      "stroke",
+      "#4b3b2c"
+    ],
+    [
+      null,
+      "fill",
+      "url(#bg)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#shirt)"
+    ],
+    [
+      null,
+      "fill",
+      "#020a10"
+    ],
+    [
+      null,
+      "fill",
+      "#0b1b27"
+    ],
+    [
+      null,
+      "stroke",
+      "#020a10"
+    ],
+    [
+      null,
+      "fill",
+      "#1b2b37"
+    ],
+    [
+      null,
+      "stroke",
+      "#020b12"
+    ],
+    [
+      null,
+      "fill",
+      "url(#sleeve)"
+    ],
+    [
+      null,
+      "stroke",
+      "#020b12"
+    ],
+    [
+      null,
+      "stroke",
+      "#1a2b37"
+    ],
+    [
+      null,
+      "fill",
+      "#10212e"
+    ],
+    [
+      null,
+      "fill",
+      "#020b12"
+    ],
+    [
+      null,
+      "stroke",
+      "#1b2a34"
+    ],
+    [
+      null,
+      "fill",
+      "#0a1b27"
+    ],
+    [
+      null,
+      "stroke",
+      "#020c14"
+    ],
+    [
+      null,
+      "stroke",
+      "#1b2b35"
+    ],
+    [
+      null,
+      "fill",
+      "#0b1b27"
+    ],
+    [
+      null,
+      "stroke",
+      "#020c14"
+    ],
+    [
+      null,
+      "stroke",
+      "#1b2b36"
+    ],
+    [
+      null,
+      "fill",
+      "#020c14"
+    ],
+    [
+      null,
+      "fill",
+      "url(#neck)"
+    ],
+    [
+      null,
+      "fill",
+      "#5b3d2b"
+    ],
+    [
+      null,
+      "fill",
+      "#d09a73"
+    ],
+    [
+      null,
+      "stroke",
+      "#e0ad85"
+    ],
+    [
+      null,
+      "fill",
+      "#a66b4c"
+    ],
+    [
+      null,
+      "fill",
+      "#6e422e"
+    ],
+    [
+      null,
+      "fill",
+      "url(#ear)"
+    ],
+    [
+      null,
+      "fill",
+      "#b87558"
+    ],
+    [
+      null,
+      "stroke",
+      "#f4c0a0"
+    ],
+    [
+      null,
+      "fill",
+      "#d18b6b"
+    ],
+    [
+      null,
+      "stroke",
+      "#f0b99a"
+    ],
+    [
+      null,
+      "fill",
+      "url(#skin)"
+    ],
+    [
+      null,
+      "clip-path",
+      "url(#faceclip)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#forehead)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#cheek)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#shadow)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#shadow)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#shadow)"
+    ],
+    [
+      null,
+      "fill",
+      "#8b5b3e"
+    ],
+    [
+      null,
+      "fill",
+      "#b47b59"
+    ],
+    [
+      null,
+      "fill",
+      "#d99b75"
+    ],
+    [
+      null,
+      "fill",
+      "#f0b99a"
+    ],
+    [
+      null,
+      "fill",
+      "#6b4b35"
+    ],
+    [
+      null,
+      "fill",
+      "#8b5b40"
+    ],
+    [
+      null,
+      "fill",
+      "#e0a17c"
+    ],
+    [
+      null,
+      "fill",
+      "url(#stubble)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#stubble)"
+    ],
+    [
+      null,
+      "fill",
+      "url(#stubble)"
+    ],
+    [
+      null,
+      "stroke",
+      "#5b4431"
+    ]
+  ],
+  "profile": {
+    "ok": false,
+    "profile_version": "vs-01/0.1",
+    "errors": [
+      "element <pattern> not in safe profile",
+      "attribute 'patternUnits' not in safe profile",
+      "duplicate id 'hair'",
+      "duplicate id 'neck'",
+      "recursive local reference detected"
+    ],
+    "metrics": {
+      "bytes": 18118,
+      "elements": 216,
+      "paths": 119,
+      "path_commands": 440,
+      "max_depth": 4,
+      "groups": 10,
+      "texts": 0,
+      "semantic_ids": 24,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "bg",
+      "cheek",
+      "collar",
+      "collar-and-insignia",
+      "ear",
+      "ears",
+      "face",
+      "faceclip",
+      "facial-features",
+      "forehead",
+      "hair",
+      "hairshine",
+      "iris",
+      "lip",
+      "metal",
+      "neck",
+      "nose",
+      "shadow",
+      "shirt",
+      "skin",
+      "sleeve",
+      "stubble",
+      "uniform"
+    ]
+  }
+}

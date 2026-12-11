@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Laboratory terminal in three quarter view with SIGNAL on screen">
+  <title>Laboratory Terminal</title>
+  <desc>Laboratory terminal in three-quarter view, dark casing, glowing teal screen showing SIGNAL, with keyboard on a desk.</desc>
+  <defs>
+    <linearGradient id="screen-glow" x1="154" y1="154" x2="324" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2DD4BF" />
+      <stop offset="0.55" stop-color="#14B8A6" />
+      <stop offset="1" stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+  <rect id="background" x="0" y="0" width="512" height="512" fill="#FFFFFF" />
+  <g id="lab" display="none">
+    <rect id="lab-wall" x="40" y="44" width="432" height="300" rx="18" fill="#EEF3F7" stroke="#D7E1EA" stroke-width="4" />
+    <line id="wall-panel-a" x1="150" y1="44" x2="150" y2="344" stroke="#DDE6EE" stroke-width="3" />
+    <line id="wall-panel-b" x1="256" y1="44" x2="256" y2="344" stroke="#DDE6EE" stroke-width="3" />
+    <line id="wall-panel-c" x1="362" y1="44" x2="362" y2="344" stroke="#DDE6EE" stroke-width="3" />
+    <ellipse id="floor-shadow" cx="256" cy="496" rx="185" ry="12" fill="#E2E8F0" />
+    <g id="desk">
+      <polygon id="desk-top" points="58,430 128,338 384,338 454,430" fill="#48566B" stroke="#1C2530" stroke-width="5" stroke-linejoin="round" />
+      <polygon id="desk-front" points="58,430 454,430 454,456 58,456" fill="#26313F" stroke="#1C2530" stroke-width="5" stroke-linejoin="round" />
+      <rect id="desk-leg-left" x="92" y="456" width="24" height="36" fill="#1C2530" stroke="#0A0F16" stroke-width="4" />
+      <rect id="desk-leg-right" x="396" y="456" width="24" height="36" fill="#1C2530" stroke="#0A0F16" stroke-width="4" />
+    </g>
+    <g id="terminal">
+      <line id="antenna" x1="398" y1="88" x2="428" y2="40" stroke="#334155" stroke-width="6" stroke-linecap="round" />
+      <circle id="antenna-light" cx="431" cy="36" r="8" fill="#2DD4BF" stroke="#0F766E" stroke-width="4" />
+      <ellipse id="screen-glow-halo" cx="255" cy="215" rx="168" ry="122" fill="#2DD4BF" opacity="0.16" />
+      <polygon id="casing-top" points="118,118 168,78 410,78 360,118" fill="#334155" stroke="#0F1722" stroke-width="6" stroke-linejoin="round" />
+      <polygon id="casing-side" points="360,118 410,78 410,306 360,346" fill="#1E2938" stroke="#0F1722" stroke-width="6" stroke-linejoin="round" />
+      <rect id="casing-front" x="118" y="118" width="242" height="228" rx="10" fill="#263241" stroke="#0F1722" stroke-width="6" />
+      <polygon id="top-vent-a" points="185,106 265,106 285,90 205,90" fill="#1E2938" stroke="#0F1722" stroke-width="3" stroke-linejoin="round" />
+      <polygon id="top-vent-b" points="300,106 352,106 372,90 320,90" fill="#1E2938" stroke="#0F1722" stroke-width="3" stroke-linejoin="round" />
+      <line id="side-vent-a" x1="373" y1="152" x2="399" y2="132" stroke="#475569" stroke-width="5" stroke-linecap="round" />
+      <line id="side-vent-b" x1="373" y1="178" x2="399" y2="158" stroke="#475569" stroke-width="5" stroke-linecap="round" />
+      <line id="side-vent-c" x1="373" y1="204" x2="399" y2="184" stroke="#475569" stroke-width="5" stroke-linecap="round" />
+      <g id="screen-group">
+        <rect id="screen-bezel" x="142" y="142" width="194" height="158" rx="14" fill="#0B1220" stroke="#05080E" stroke-width="5" />
+        <rect id="screen" x="154" y="154" width="170" height="134" rx="10" fill="url(#screen-glow)" stroke="#0F766E" stroke-width="3" />
+        <polygon id="screen-highlight" points="168,154 214,154 176,288 154,288 154,240" fill="#FFFFFF" opacity="0.16" />
+        <text id="screen-text" x="239" y="200" text-anchor="middle" font-size="38" font-family="monospace" fill="#F0FDFA">OK</text>
+        <polyline id="signal-wave" points="170,232 192,232 202,208 216,254 228,232 260,232 272,216 284,244 294,232 308,232" fill="none" stroke="#ECFDF5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <line id="screen-data-a" x1="172" y1="268" x2="230" y2="268" stroke="#99F6E4" stroke-width="5" stroke-linecap="round" />
+        <line id="screen-data-b" x1="242" y1="268" x2="272" y2="268" stroke="#99F6E4" stroke-width="5" stroke-linecap="round" />
+        <circle id="screen-data-dot" cx="288" cy="268" r="4" fill="#ECFDF5" />
+        <rect id="screen-status-a" x="286" y="164" width="26" height="8" rx="4" fill="#ECFDF5" opacity="0.9" />
+        <rect id="screen-status-b" x="286" y="178" width="18" height="8" rx="4" fill="#ECFDF5" opacity="0.7" />
+      </g>
+      <g id="indicators">
+        <circle id="indicator-teal" cx="165" cy="320" r="7" fill="#2DD4BF" stroke="#0F1722" stroke-width="3" />
+        <circle id="indicator-amber" cx="190" cy="320" r="7" fill="#FBBF24" stroke="#0F1722" stroke-width="3" />
+        <circle id="indicator-red" cx="215" cy="320" r="7" fill="#F87171" stroke="#0F1722" stroke-width="3" />
+        <rect id="indicator-bar-a" x="236" y="316" width="58" height="8" rx="4" fill="#475569" />
+        <rect id="indicator-bar-b" x="304" y="316" width="32" height="8" rx="4" fill="#475569" />
+      </g>
+      <circle id="screw-top-left" cx="132" cy="132" r="4" fill="#94A3B8" />
+      <circle id="screw-top-right" cx="346" cy="132" r="4" fill="#94A3B8" />
+      <circle id="screw-bottom-left" cx="132" cy="332" r="4" fill="#94A3B8" />
+      <circle id="screw-bottom-right" cx="346" cy="332" r="4" fill="#94A3B8" />
+      <polygon id="stand" points="205,346 315,346 335,364 185,364" fill="#16202C" stroke="#0A0F16" stroke-width="5" stroke-linejoin="round" />
+      <path id="terminal-cable" d="M400 318 Q408 352 388 374" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round" />
+    </g>
+    <g id="keyboard">
+      <polygon id="keyboard-base" points="132,422 178,370 376,370 422,422" fill="#1E2938" stroke="#0A0F16" stroke-width="6" stroke-linejoin="round" />
+      <rect id="key-back-1" x="202" y="378" width="20" height="9" rx="2" fill="#2DD4BF" stroke="#111827" stroke-width="2" />
+      <rect id="key-back-2" x="228" y="378" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-back-3" x="254" y="378" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-back-4" x="280" y="378" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-back-5" x="306" y="378" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-back-6" x="332" y="378" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-1" x="188" y="392" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-2" x="214" y="392" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-3" x="240" y="392" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-4" x="266" y="392" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-5" x="292" y="392" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-6" x="318" y="392" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-mid-7" x="344" y="392" width="20" height="9" rx="2" fill="#FBBF24" stroke="#111827" stroke-width="2" />
+      <rect id="key-front-1" x="178" y="406" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-front-2" x="204" y="406" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="key-front-3" x="230" y="406" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+      <rect id="spacebar" x="262" y="406" width="84" height="9" rx="3" fill="#64748B" stroke="#111827" stroke-width="2" />
+      <rect id="key-front-4" x="356" y="406" width="20" height="9" rx="2" fill="#475569" stroke="#111827" stroke-width="2" />
+    </g>
+  </g>
+</svg>

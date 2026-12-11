@@ -168,3 +168,25 @@ def test_invalid_transform_rejected_after_group_exists() -> None:
     result = compile_operations(ops, asset_id="BAD")
     assert not result.ok
     assert any("not allowed" in d for d in result.diagnostics)
+
+
+def test_editability_allows_target_descendants() -> None:
+    ops = [
+        GraphicalOperation.model_validate(
+            {"op": "create_group", "params": {"id": "root"}}),
+        GraphicalOperation.model_validate(
+            {"op": "create_group", "params": {"id": "child", "parent": "root"}}),
+        GraphicalOperation.model_validate(
+            {"op": "add_circle", "params": {"id": "dot", "group": "child",
+                                            "cx": 10, "cy": 10, "r": 5,
+                                            "fill": "#112233"}}),
+    ]
+    compiled = compile_operations(ops, asset_id="NESTED")
+    assert compiled.ok, compiled.diagnostics
+    result = measure_editability(
+        compiled.svg, compiled.component_map,
+        [VectorRevision(asset_id="NESTED", component_id="root",
+                        op="recolour", params={"attribute": "fill",
+                                               "color": "#445566"})])
+    assert result["ok"], result
+    assert result["outside_change_total"] == 0

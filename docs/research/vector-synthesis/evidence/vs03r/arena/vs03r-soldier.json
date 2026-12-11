@@ -1,0 +1,478 @@
+{
+  "id": "vs03r-soldier",
+  "spec": {
+    "asset": "soldier",
+    "model": "opencode/muse-ember-1.1-free"
+  },
+  "candidates": [
+    {
+      "id": "direct-soldier",
+      "generator": "opencode/muse-ember-1.1-free",
+      "request_fingerprint": "",
+      "seed": null,
+      "prompt": "",
+      "artifact_path": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\soldier.svg",
+      "artifact_digest": "84da262a241963ec56f8f502ff13a44f3748bc66285806e36c778eb17b88ccd7",
+      "technical_valid": true,
+      "technical_notes": "",
+      "created_run": "",
+      "execution_identity": "",
+      "representation": "vector",
+      "approach": "direct",
+      "status": "generated",
+      "technically_validated_at": null,
+      "semantically_assessed_at": null,
+      "eligible_for_recommendation": false,
+      "human_approved": false,
+      "production_admitted": false
+    },
+    {
+      "id": "constrained-soldier",
+      "generator": "opencode/muse-ember-1.1-free",
+      "request_fingerprint": "",
+      "seed": null,
+      "prompt": "",
+      "artifact_path": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\soldier.svg",
+      "artifact_digest": "cd82fe527e031fce6c24d5e61bf5d81461b7254fa25396bf4f7251c6fd6bda2b",
+      "technical_valid": true,
+      "technical_notes": "",
+      "created_run": "",
+      "execution_identity": "",
+      "representation": "vector",
+      "approach": "constrained",
+      "status": "generated",
+      "technically_validated_at": null,
+      "semantically_assessed_at": null,
+      "eligible_for_recommendation": false,
+      "human_approved": false,
+      "production_admitted": false
+    },
+    {
+      "id": "operations-soldier",
+      "generator": "opencode/muse-ember-1.1-free",
+      "request_fingerprint": "",
+      "seed": null,
+      "prompt": "",
+      "artifact_path": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\soldier.svg",
+      "artifact_digest": "98d661dfda86e251e2409e86eab106668708290e0e27204ccca50fc6fa133141",
+      "technical_valid": true,
+      "technical_notes": "",
+      "created_run": "",
+      "execution_identity": "",
+      "representation": "vector",
+      "approach": "operations",
+      "status": "generated",
+      "technically_validated_at": null,
+      "semantically_assessed_at": null,
+      "eligible_for_recommendation": false,
+      "human_approved": false,
+      "production_admitted": false
+    }
+  ],
+  "assessments": {
+    "direct-soldier": {
+      "candidate_id": "direct-soldier",
+      "evaluator": "vs03:direct",
+      "observation": {
+        "metrics": {
+          "bytes": 5155,
+          "elements": 56,
+          "paths": 27,
+          "path_commands": 118,
+          "max_depth": 3,
+          "groups": 8,
+          "texts": 0,
+          "semantic_ids": 10,
+          "use_refs": 0
+        },
+        "render_path": "C:\\Projects\\video\\build\\vs03r\\generated\\direct\\soldier.png"
+      },
+      "verdicts": [
+        {
+          "requirement": "head",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('head',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "helmet",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('helmet',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "backpack",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('backpack',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "boots",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('boots', 'shoe')",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "torso",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('torso', 'body', 'character')",
+          "evidence_source": "vs03-structural"
+        }
+      ],
+      "pass_rate": 1.0,
+      "evaluation_run": "",
+      "identity": {},
+      "representation": "vector",
+      "vector_metrics": {
+        "bytes": 5155,
+        "elements": 56,
+        "paths": 27,
+        "path_commands": 118,
+        "max_depth": 3,
+        "groups": 8,
+        "texts": 0,
+        "semantic_ids": 10,
+        "use_refs": 0
+      },
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#557639",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "rect",
+                "attribute": "fill",
+                "before": "#557639",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#314a20",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#314a20",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "circle",
+                "attribute": "fill",
+                "before": "#314a20",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#425e2d",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#4c6c33",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "path",
+                "attribute": "fill",
+                "before": "#62853f",
+                "after": "#3A5F8A"
+              }
+            ],
+            "revised_sha256": "28a29e6bb7ca67741319d5871acea7eae5ee6c648fa935aa007d5bfb775969c5"
+          }
+        ],
+        "final_sha256": "28a29e6bb7ca67741319d5871acea7eae5ee6c648fa935aa007d5bfb775969c5"
+      }
+    },
+    "constrained-soldier": {
+      "candidate_id": "constrained-soldier",
+      "evaluator": "vs03:constrained",
+      "observation": {
+        "metrics": {
+          "bytes": 6384,
+          "elements": 61,
+          "paths": 25,
+          "path_commands": 114,
+          "max_depth": 4,
+          "groups": 12,
+          "texts": 0,
+          "semantic_ids": 58,
+          "use_refs": 0
+        },
+        "render_path": "C:\\Projects\\video\\build\\vs03r\\generated\\constrained\\soldier.png"
+      },
+      "verdicts": [
+        {
+          "requirement": "head",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('head',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "helmet",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('helmet',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "backpack",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('backpack',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "boots",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('boots', 'shoe')",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "torso",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('torso', 'body', 'character')",
+          "evidence_source": "vs03-structural"
+        }
+      ],
+      "pass_rate": 1.0,
+      "evaluation_run": "",
+      "identity": {},
+      "representation": "vector",
+      "vector_metrics": {
+        "bytes": 6384,
+        "elements": 61,
+        "paths": 25,
+        "path_commands": 114,
+        "max_depth": 4,
+        "groups": 12,
+        "texts": 0,
+        "semantic_ids": 58,
+        "use_refs": 0
+      },
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "soldier",
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "chest-pocket",
+                "attribute": "fill",
+                "before": "#4E6B33",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "torso-shading",
+                "attribute": "fill",
+                "before": "#547437",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "torso-uniform",
+                "attribute": "fill",
+                "before": "#5F7F40",
+                "after": "#3A5F8A"
+              }
+            ],
+            "revised_sha256": "28464ff064ff2be1d2a8ae4daa88d32493e384c566c182cbdcc57590990f48dc"
+          }
+        ],
+        "final_sha256": "28464ff064ff2be1d2a8ae4daa88d32493e384c566c182cbdcc57590990f48dc"
+      }
+    },
+    "operations-soldier": {
+      "candidate_id": "operations-soldier",
+      "evaluator": "vs03:operations",
+      "observation": {
+        "metrics": {
+          "bytes": 3716,
+          "elements": 42,
+          "paths": 10,
+          "path_commands": 55,
+          "max_depth": 4,
+          "groups": 7,
+          "texts": 0,
+          "semantic_ids": 40,
+          "use_refs": 0
+        },
+        "render_path": "C:\\Projects\\video\\build\\vs03r\\generated\\operations\\soldier.png"
+      },
+      "verdicts": [
+        {
+          "requirement": "head",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('head',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "helmet",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('helmet',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "backpack",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('backpack',)",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "boots",
+          "kind": "required",
+          "verdict": "FAIL",
+          "detail": "no matching id/text",
+          "evidence_source": "vs03-structural"
+        },
+        {
+          "requirement": "torso",
+          "kind": "required",
+          "verdict": "PASS",
+          "detail": "matched one of ('torso', 'body', 'character')",
+          "evidence_source": "vs03-structural"
+        }
+      ],
+      "pass_rate": 0.8,
+      "evaluation_run": "",
+      "identity": {},
+      "representation": "vector",
+      "vector_metrics": {
+        "bytes": 3716,
+        "elements": 42,
+        "paths": 10,
+        "path_commands": 55,
+        "max_depth": 4,
+        "groups": 7,
+        "texts": 0,
+        "semantic_ids": 40,
+        "use_refs": 0
+      },
+      "editability": {
+        "ok": true,
+        "revision_count": 1,
+        "successful": 1,
+        "outside_change_total": 0,
+        "revisions": [
+          {
+            "component": "torso",
+            "op": "recolour",
+            "ok": true,
+            "changed_components": [
+              "character",
+              "torso"
+            ],
+            "outside_changes": [],
+            "diff": [
+              {
+                "element": "ammo_pouch",
+                "attribute": "fill",
+                "before": "#5a6e45",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "belt_buckle",
+                "attribute": "fill",
+                "before": "#c9a227",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "belt",
+                "attribute": "fill",
+                "before": "#3a2817",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "chest_pocket",
+                "attribute": "fill",
+                "before": "#3a6332",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "diagonal_strap",
+                "attribute": "fill",
+                "before": "#687d4c",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "collar",
+                "attribute": "fill",
+                "before": "#334f2b",
+                "after": "#3A5F8A"
+              },
+              {
+                "element": "torso_body",
+                "attribute": "fill",
+                "before": "#466f3d",
+                "after": "#3A5F8A"
+              }
+            ],
+            "revised_sha256": "3d614785d7b4ecb0213c58b8e7596c2d1c7d55d8a0dba13b3f56dc559809b0b7"
+          }
+        ],
+        "final_sha256": "3d614785d7b4ecb0213c58b8e7596c2d1c7d55d8a0dba13b3f56dc559809b0b7"
+      }
+    }
+  },
+  "ranking": [
+    {
+      "candidate_id": "constrained-soldier",
+      "score": 1.0,
+      "basis": "tier=0; technically valid; pass_rate=1.00"
+    },
+    {
+      "candidate_id": "direct-soldier",
+      "score": 1.0,
+      "basis": "tier=0; technically valid; pass_rate=1.00"
+    },
+    {
+      "candidate_id": "operations-soldier",
+      "score": 0.8,
+      "basis": "tier=0; technically valid; pass_rate=0.80"
+    }
+  ],
+  "human_decision": null,
+  "production_admission": null,
+  "created_at": "2026-12-11T20:55:28+00:00",
+  "revision": 5
+}

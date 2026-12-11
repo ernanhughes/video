@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Signal lamp prop</title>
+  <g id="prop">
+    <g id="base"><rect x="62" y="186" width="132" height="30" rx="8" fill="#3A3F46" stroke="#1E2228" stroke-width="5"/></g>
+    <g id="lens"><circle cx="128" cy="128" r="56" fill="#D8C84A" stroke="#6B5B2A" stroke-width="6"/><circle cx="128" cy="128" r="30" fill="#F4E6A0"/></g>
+    <g id="handle"><path d="M92 82 Q128 34 164 82" fill="none" stroke="#3A3F46" stroke-width="12" stroke-linecap="round"/></g>
+  </g>
+</svg>

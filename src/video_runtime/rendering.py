@@ -55,4 +55,15 @@ def render_project(
     renderer: str = "ffmpeg",
     source_root: Path = Path("."),
 ) -> RenderResult:
+    # Guard every execution path (CLI or direct API) against structurally
+    # invalid projects such as duplicate layer ids, which otherwise let a
+    # renderer silently reuse a later layer.
+    from .validation import validate_project
+
+    report = validate_project(project, probe_assets=False)
+    if not report.ok:
+        problems = "; ".join(
+            f"{issue.code}:{issue.path}" for issue in report.issues
+            if issue.severity == "error")
+        raise RenderError(f"refusing to render invalid project: {problems}")
     return get_renderer(renderer).render(project, output_path, source_root=source_root)

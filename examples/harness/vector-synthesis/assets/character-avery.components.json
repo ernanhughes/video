@@ -1,0 +1,298 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "CHAR-AVERY",
+  "version": "v1",
+  "source_sha256": "ad381a73b86cb2f5c14ff39f019436610a33454780420526cb86c5dcc8dce128",
+  "components": [
+    {
+      "id": "character",
+      "group_id": "character",
+      "parent": null,
+      "role": "character-root",
+      "anchors": {
+        "ground": [
+          256.0,
+          750.0
+        ],
+        "chest": [
+          256.0,
+          330.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        768.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "head",
+      "group_id": "head",
+      "parent": "character",
+      "role": "head",
+      "anchors": {
+        "face": [
+          256.0,
+          176.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        170.0,
+        80.0,
+        172.0,
+        200.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "hair",
+      "group_id": "hair",
+      "parent": "character",
+      "role": "hair",
+      "anchors": {
+        "crown": [
+          256.0,
+          80.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        170.0,
+        60.0,
+        172.0,
+        120.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "torso",
+      "group_id": "torso",
+      "parent": "character",
+      "role": "torso",
+      "anchors": {
+        "center": [
+          256.0,
+          360.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        170.0,
+        245.0,
+        172.0,
+        230.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "costume",
+      "group_id": "costume",
+      "parent": "character",
+      "role": "coat",
+      "anchors": {
+        "chest": [
+          256.0,
+          300.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        160.0,
+        255.0,
+        192.0,
+        240.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arm-left",
+      "group_id": "arm-left",
+      "parent": "character",
+      "role": "arm",
+      "anchors": {
+        "hand": [
+          142.0,
+          414.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        120.0,
+        270.0,
+        110.0,
+        160.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arm-right",
+      "group_id": "arm-right",
+      "parent": "character",
+      "role": "arm",
+      "anchors": {
+        "hand": [
+          370.0,
+          414.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        290.0,
+        270.0,
+        110.0,
+        160.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "leg-left",
+      "group_id": "leg-left",
+      "parent": "character",
+      "role": "leg",
+      "anchors": {
+        "foot": [
+          220.0,
+          700.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        190.0,
+        465.0,
+        65.0,
+        240.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "leg-right",
+      "group_id": "leg-right",
+      "parent": "character",
+      "role": "leg",
+      "anchors": {
+        "foot": [
+          292.0,
+          700.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        258.0,
+        465.0,
+        65.0,
+        240.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "emblem",
+      "group_id": "emblem",
+      "parent": "character",
+      "role": "emblem",
+      "anchors": {
+        "center": [
+          256.0,
+          330.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        228.0,
+        302.0,
+        56.0,
+        56.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "label",
+      "group_id": "name-label",
+      "parent": "character",
+      "role": "text",
+      "anchors": {
+        "center": [
+          256.0,
+          742.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        180.0,
+        730.0,
+        152.0,
+        30.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

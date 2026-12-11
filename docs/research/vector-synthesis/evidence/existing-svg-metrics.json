@@ -1,0 +1,912 @@
+{
+  "count": 33,
+  "valid": 33,
+  "invalid": 0,
+  "elements_min": 6,
+  "elements_max": 40,
+  "paths_min": 0,
+  "paths_max": 25,
+  "path_commands_max": 157,
+  "files": [
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/A-historical/soldier_alive.svg",
+      "sha256": "f8b5c9b824f6d63c3c8bfe443d58299ae6f7c63886472a9e5a16e2bba158b280",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2955,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/A-historical/soldier_dead.svg",
+      "sha256": "1ce17d2066aa1bbb96e49ae261ae2e3c5dc5e12489c3d6d443b80ad5aeda8ade",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2481,
+        "elements": 33,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 12,
+        "texts": 0,
+        "semantic_ids": 12,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/A-historical/soldier_injured.svg",
+      "sha256": "2cfe1a77bf4176f3b0aff651ccf74a5f5e37cd4ce36d6cbad9cc4762b0a97423",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2328,
+        "elements": 31,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 11,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/B-editorial/soldier_alive.svg",
+      "sha256": "6c635a8dc0c7099c592c31dd412c3bcdcce697dba93e7308f47b01450d05e30c",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 688,
+        "elements": 8,
+        "paths": 4,
+        "path_commands": 16,
+        "max_depth": 2,
+        "groups": 0,
+        "texts": 0,
+        "semantic_ids": 0,
+        "use_refs": 0
+      },
+      "ids": []
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/B-editorial/soldier_dead.svg",
+      "sha256": "1c590df8185904474b1ac7223ffa7e4228298d7fbedcefdeb933dde5c454fd2e",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 461,
+        "elements": 6,
+        "paths": 1,
+        "path_commands": 2,
+        "max_depth": 2,
+        "groups": 0,
+        "texts": 0,
+        "semantic_ids": 0,
+        "use_refs": 0
+      },
+      "ids": []
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/B-editorial/soldier_injured.svg",
+      "sha256": "0b417aa945c2e95059f00a77a785771332199682744e2e3404732d6078ae7f33",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 447,
+        "elements": 6,
+        "paths": 2,
+        "path_commands": 4,
+        "max_depth": 2,
+        "groups": 0,
+        "texts": 0,
+        "semantic_ids": 0,
+        "use_refs": 0
+      },
+      "ids": []
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/C-articulated/soldier_alive.svg",
+      "sha256": "88c35907fdf39c70d15e08bd8360862f7882cbd02c2024cb1a9e38c9f69bf2c6",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 1026,
+        "elements": 14,
+        "paths": 3,
+        "path_commands": 17,
+        "max_depth": 2,
+        "groups": 0,
+        "texts": 0,
+        "semantic_ids": 0,
+        "use_refs": 0
+      },
+      "ids": []
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/C-articulated/soldier_dead.svg",
+      "sha256": "e834899f6c9bd9282082e48a1850cf2f8a5d4c26d31e6c2c7c425a546ab9c58f",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 719,
+        "elements": 10,
+        "paths": 2,
+        "path_commands": 8,
+        "max_depth": 2,
+        "groups": 0,
+        "texts": 0,
+        "semantic_ids": 0,
+        "use_refs": 0
+      },
+      "ids": []
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/C-articulated/soldier_injured.svg",
+      "sha256": "6c84c6a19a168107050946d5d4639002a1e8f8a8c9702afa9cd80c5907e3c77c",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 661,
+        "elements": 9,
+        "paths": 2,
+        "path_commands": 11,
+        "max_depth": 2,
+        "groups": 0,
+        "texts": 0,
+        "semantic_ids": 0,
+        "use_refs": 0
+      },
+      "ids": []
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/injured/soldier_injured_01.svg",
+      "sha256": "62280b023e1c995faae9fd5c124c7bd65567a4b5e6c6cdc61ad5c02b3776615e",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2325,
+        "elements": 31,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 11,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/injured/soldier_injured_02.svg",
+      "sha256": "c416d67904ee99e733ffbf84137aea650a3c3ce4e1abfc2def22c01e9c0017f1",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2325,
+        "elements": 31,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 11,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/injured/soldier_injured_03.svg",
+      "sha256": "307c8d38d5c315169cff35e3d460882c66c00a7c2253dce82629ed1a461f5558",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2325,
+        "elements": 31,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 11,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_01.svg",
+      "sha256": "6183d6792f14717504bec1f7a814a7797b9bb576a4765a662b5eec2ca7edbba9",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2950,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_02.svg",
+      "sha256": "bdf595ea311e887381154a1bdcad179332fed1a055d63f17ab504bc36dd69701",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 3248,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_03.svg",
+      "sha256": "bc9bc2389b2431870107b08fbac9e8af0e2c9c83d1ab25a8b2e6a325ce853893",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2944,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_04.svg",
+      "sha256": "744a9dc63701933884bf8de90ca65fa78104f94c3f8af18b31841210bd93f95c",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 3248,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_05.svg",
+      "sha256": "4925ff74678231c0c8d44ebeb411d70dd0bf2dfae23be4c3997294a08bb889ad",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2950,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_06.svg",
+      "sha256": "36cda08074d0c9f10fe2961971ae52ed7d234a98d5d96a513dcc1ba9fd8689b9",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 3257,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_07.svg",
+      "sha256": "ca111cb1c3dbf9d1dc8ef5373744a30f17e9aa6efe3061e4f8df0e51f62182f8",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2953,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/animation/walk/soldier_walk_08.svg",
+      "sha256": "55645e02d72e1a70221fd0dc400f867f88b9faad2ea6565d5e22a7fb8723a94f",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 3257,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/field/soldier_alive.svg",
+      "sha256": "9c3ba1b32d2998d09b3b7695221aa8cb61f70f504b6cb29955903a479800c6f4",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 390,
+        "elements": 7,
+        "paths": 0,
+        "path_commands": 0,
+        "max_depth": 3,
+        "groups": 1,
+        "texts": 0,
+        "semantic_ids": 1,
+        "use_refs": 0
+      },
+      "ids": [
+        "glyph"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/field/soldier_dead.svg",
+      "sha256": "9e6c51a956ccda0338a6ad8eaf65dc412c438ff3447b15abe21e61e904154bf2",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 391,
+        "elements": 7,
+        "paths": 0,
+        "path_commands": 0,
+        "max_depth": 3,
+        "groups": 1,
+        "texts": 0,
+        "semantic_ids": 1,
+        "use_refs": 0
+      },
+      "ids": [
+        "glyph"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/field/soldier_injured.svg",
+      "sha256": "baaf4b433e777ab950d61a263c4ecf17f4bfbb9aa81bfd91c603eb80071d3f8f",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 409,
+        "elements": 7,
+        "paths": 1,
+        "path_commands": 2,
+        "max_depth": 3,
+        "groups": 1,
+        "texts": 0,
+        "semantic_ids": 1,
+        "use_refs": 0
+      },
+      "ids": [
+        "glyph"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/final/soldier_alive.svg",
+      "sha256": "84a89a157cb7c8d8c11aa94e3cf6d4e44fb5897b8a1e7abb1a10b6286115a656",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 3106,
+        "elements": 40,
+        "paths": 25,
+        "path_commands": 157,
+        "max_depth": 4,
+        "groups": 12,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/final/soldier_dead.svg",
+      "sha256": "73883ef6541cae01e557a3aa7a1ed0078d215e854f56fa4dc6fc37c922793d8d",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2561,
+        "elements": 33,
+        "paths": 19,
+        "path_commands": 117,
+        "max_depth": 4,
+        "groups": 11,
+        "texts": 0,
+        "semantic_ids": 10,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/final/soldier_injured.svg",
+      "sha256": "613ffad9afcbfc4b5a5e314576a656e53ab38195d332c203bf722a04b05c025e",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2961,
+        "elements": 37,
+        "paths": 22,
+        "path_commands": 139,
+        "max_depth": 4,
+        "groups": 12,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/hero/soldier_alive.svg",
+      "sha256": "f8b5c9b824f6d63c3c8bfe443d58299ae6f7c63886472a9e5a16e2bba158b280",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2955,
+        "elements": 40,
+        "paths": 12,
+        "path_commands": 45,
+        "max_depth": 3,
+        "groups": 13,
+        "texts": 0,
+        "semantic_ids": 13,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "detail",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/hero/soldier_dead.svg",
+      "sha256": "1ce17d2066aa1bbb96e49ae261ae2e3c5dc5e12489c3d6d443b80ad5aeda8ade",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2481,
+        "elements": 33,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 12,
+        "texts": 0,
+        "semantic_ids": 12,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/hero/soldier_injured.svg",
+      "sha256": "2cfe1a77bf4176f3b0aff651ccf74a5f5e37cd4ce36d6cbad9cc4762b0a97423",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 2328,
+        "elements": 31,
+        "paths": 10,
+        "path_commands": 37,
+        "max_depth": 3,
+        "groups": 11,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_near",
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "hands",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/medium/soldier_alive.svg",
+      "sha256": "59c28eb2e3d5b64b6b4fb9b5cd804da2bc7f7209efb578607a21c739f2d0afc4",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 1986,
+        "elements": 27,
+        "paths": 8,
+        "path_commands": 32,
+        "max_depth": 3,
+        "groups": 10,
+        "texts": 0,
+        "semantic_ids": 10,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "head",
+        "helmet",
+        "leg_far",
+        "leg_near",
+        "torso"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/medium/soldier_dead.svg",
+      "sha256": "83645fc7b9b875cd9eb96e24535ab783c3f07a758113d63dcd18c57fe635bd39",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 1342,
+        "elements": 19,
+        "paths": 5,
+        "path_commands": 19,
+        "max_depth": 3,
+        "groups": 6,
+        "texts": 0,
+        "semantic_ids": 6,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm",
+        "boots",
+        "head",
+        "helmet",
+        "legs",
+        "torso"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/medium/soldier_injured.svg",
+      "sha256": "1394f70771b445455b09985ebf2e223281a91e636af4c457016cef8dafda8cb1",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 1670,
+        "elements": 23,
+        "paths": 7,
+        "path_commands": 27,
+        "max_depth": 3,
+        "groups": 8,
+        "texts": 0,
+        "semantic_ids": 8,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_support",
+        "boot_front",
+        "boot_rear",
+        "head",
+        "helmet",
+        "leg_far",
+        "leg_near",
+        "torso"
+      ]
+    },
+    {
+      "path": "examples/infographics/irish-war-losses/assets/svg/previews/_nostrip.svg",
+      "sha256": "798939c09494da6be296c69362ebb04a4e22cd62e6a09c7b00f6661df82b0bd7",
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "bytes": 3081,
+        "elements": 40,
+        "paths": 25,
+        "path_commands": 157,
+        "max_depth": 4,
+        "groups": 12,
+        "texts": 0,
+        "semantic_ids": 11,
+        "use_refs": 0
+      },
+      "ids": [
+        "arm_far",
+        "arm_near",
+        "boot_front",
+        "boot_rear",
+        "equipment",
+        "head",
+        "helmet",
+        "neck",
+        "torso",
+        "upper_leg_far",
+        "upper_leg_near"
+      ]
+    }
+  ]
+}

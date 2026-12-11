@@ -73,6 +73,9 @@ runs/*
 !runs/receipts.jsonl
 benchmarks/**/outputs/
 examples/harness/**/assets/*.png
+# VS-01 vector demo retains source-derived previews and the rendered film.
+!examples/harness/vector-synthesis/assets/*.png
+!examples/harness/vector-synthesis/film.mp4
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/

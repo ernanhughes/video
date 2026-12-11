@@ -1,0 +1,84 @@
+{
+  "schema_version": "vs-02-corpus/0.1",
+  "execution_status": "BLOCKED_PENDING_AUTHORIZATION",
+  "reason": "Unlimited-SVG weights are not downloaded; no approval to download a ~6.7 GB BF16 checkpoint. Classical vectoriser not installed.",
+  "vectors": [
+    "original-raster",
+    "classical-vectorisation",
+    "unlimited-svg",
+    "language-model-svg"
+  ],
+  "corpus": [
+    {
+      "id": "simple-soldier",
+      "path": "examples/infographics/irish-war-losses/assets/svg/hero/soldier_alive.svg",
+      "exists": true,
+      "sha256": "f8b5c9b824f6d63c3c8bfe443d58299ae6f7c63886472a9e5a16e2bba158b280",
+      "status": "planned"
+    },
+    {
+      "id": "detailed-soldier",
+      "path": "examples/infographics/irish-war-losses/assets/svg/alternatives/A-historical/soldier_alive.svg",
+      "exists": true,
+      "sha256": "f8b5c9b824f6d63c3c8bfe443d58299ae6f7c63886472a9e5a16e2bba158b280",
+      "status": "planned"
+    },
+    {
+      "id": "char001-reference",
+      "path": "runs/R-20261209T233243-b9c41f/outputs/00000.png",
+      "exists": true,
+      "sha256": "cb3ddbbeca2ea91c5840bf4016d45d7c87062f4aa0beaadca38a61fda0630833",
+      "status": "planned-local"
+    },
+    {
+      "id": "emblem-crop",
+      "path": "build/vh05/emblem-source.png",
+      "exists": false,
+      "sha256": null,
+      "status": "missing"
+    },
+    {
+      "id": "terminal-panel",
+      "path": "productions/awakening-v1/v2/assets/s1.png",
+      "exists": true,
+      "sha256": "136c83aab96584dc360c91c4bfe6c49f2248b9ef39fa2c0c2f4809a9324c6f26",
+      "status": "planned"
+    },
+    {
+      "id": "jeveration-lab",
+      "path": "build/vh02/jev01-sunflowers.png",
+      "exists": true,
+      "sha256": "e9de6da3f253b62917e614bc77035f583f943407cd4c66e8c3f261828d5ec587",
+      "status": "planned-local"
+    },
+    {
+      "id": "generated-character",
+      "path": "characters/CHAR-001.json",
+      "exists": true,
+      "sha256": "2e160414c78890b66458ab69d51b99702cfd0e476f303cefbcef63aee6fe9244",
+      "status": "planned"
+    },
+    {
+      "id": "complex-scene",
+      "path": "productions/awakening-v1/level0/assets/s4.png",
+      "exists": true,
+      "sha256": "3556b6468797b302047244628495f0de196bf7691dcaeb62d578ddf43b358d93",
+      "status": "planned"
+    }
+  ],
+  "planned_measures": [
+    "technical SVG validity",
+    "render success",
+    "visual fidelity",
+    "shape agreement",
+    "colour agreement",
+    "region preservation",
+    "text preservation",
+    "semantic group usefulness",
+    "editing complexity",
+    "file size",
+    "render cost",
+    "inference cost",
+    "peak resource usage"
+  ]
+}

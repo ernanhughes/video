@@ -1,0 +1,176 @@
+{
+  "schema_version": "vs-01-demo/0.1",
+  "profile_version": "vs-01/0.1",
+  "assets": [
+    {
+      "id": "CHAR-AVERY",
+      "version": "v1",
+      "kind": "character",
+      "path": "assets/character-avery.svg",
+      "sha256": "ad381a73b86cb2f5c14ff39f019436610a33454780420526cb86c5dcc8dce128",
+      "inline": {},
+      "tags": [
+        "svg",
+        "vector",
+        "character",
+        "persistent"
+      ],
+      "provenance": {
+        "source": "VS-01 programmatic SVG",
+        "profile": "vs-01/0.1"
+      },
+      "notes": ""
+    },
+    {
+      "id": "ENV-LAB",
+      "version": "v1",
+      "kind": "environment",
+      "path": "assets/environment-lab.svg",
+      "sha256": "338b41a533d12b13930347fd618282d340d69db17302d61b44481f21ea32f771",
+      "inline": {},
+      "tags": [
+        "svg",
+        "vector",
+        "environment"
+      ],
+      "provenance": {
+        "source": "VS-01 programmatic SVG",
+        "profile": "vs-01/0.1"
+      },
+      "notes": ""
+    },
+    {
+      "id": "PROP-SIGNAL-LAMP",
+      "version": "v1",
+      "kind": "prop",
+      "path": "assets/prop-signal-lamp.svg",
+      "sha256": "d17314639d8af87ff7f80d9b568ada456e2e3e976984ddd67301f3a52826a494",
+      "inline": {},
+      "tags": [
+        "svg",
+        "vector",
+        "prop",
+        "reusable"
+      ],
+      "provenance": {
+        "source": "VS-01 programmatic SVG",
+        "profile": "vs-01/0.1"
+      },
+      "notes": ""
+    }
+  ],
+  "svg_validation": {
+    "character": {
+      "bytes": 2184,
+      "elements": 30,
+      "paths": 10,
+      "path_commands": 46,
+      "max_depth": 4,
+      "groups": 10,
+      "texts": 1,
+      "semantic_ids": 27,
+      "use_refs": 0
+    },
+    "environment": {
+      "bytes": 1140,
+      "elements": 19,
+      "paths": 3,
+      "path_commands": 10,
+      "max_depth": 3,
+      "groups": 5,
+      "texts": 0,
+      "semantic_ids": 5,
+      "use_refs": 0
+    },
+    "prop": {
+      "bytes": 557,
+      "elements": 10,
+      "paths": 1,
+      "path_commands": 2,
+      "max_depth": 4,
+      "groups": 4,
+      "texts": 0,
+      "semantic_ids": 4,
+      "use_refs": 0
+    }
+  },
+  "component_maps": [
+    {
+      "asset": "CHAR-AVERY",
+      "path": "assets/character-avery.components.json",
+      "sha256": "99f4863d1147b93c83e4859cadeb52a1336e5beab39f730b7a496258e0b68662"
+    },
+    {
+      "asset": "PROP-SIGNAL-LAMP",
+      "path": "assets/prop-signal-lamp.components.json",
+      "sha256": "8b626eb9df7049b5959b282953551815ec6558bae9c8cf498e6fcbda51b248cd"
+    }
+  ],
+  "revisions": [
+    {
+      "revision": "costume-recolour",
+      "path": "revisions\\character-avery.costume.svg",
+      "component": "costume",
+      "diff": [
+        {
+          "element": "coat",
+          "attribute": "fill",
+          "before": "#2F4C6A",
+          "after": "#8A4A5A"
+        }
+      ],
+      "original_sha256": "ad381a73b86cb2f5c14ff39f019436610a33454780420526cb86c5dcc8dce128",
+      "revised_sha256": "538ca042c2b8c113b8ad3501967bec16af008b167deba2720b782a66a7616abe"
+    },
+    {
+      "revision": "emblem-hidden",
+      "path": "revisions\\character-avery.revised.svg",
+      "component": "emblem",
+      "diff": [
+        {
+          "element": "emblem",
+          "attribute": "display",
+          "before": null,
+          "after": "none"
+        }
+      ],
+      "original_sha256": "538ca042c2b8c113b8ad3501967bec16af008b167deba2720b782a66a7616abe",
+      "revised_sha256": "fb2952a7c1261ead39ba78b4c6b98ea4e8208b0b7305203a60c2639c67832829"
+    }
+  ],
+  "project": {
+    "path": "project.json",
+    "sha256": "b4ea03664e81bb196ae73ebc4caa4811f58d8261efe3652e41e8e27022a0ac64"
+  },
+  "previews": {
+    "character": "previews/character.png",
+    "revision": "previews/character-revised.png",
+    "pose": "previews/character-pose.png",
+    "environment": "previews/environment.png",
+    "prop": "previews/prop.png"
+  },
+  "contact_sheet": "contact-sheet.png",
+  "film": {
+    "path": "examples/harness/vector-synthesis/film.mp4",
+    "sha256": "6b1a09b4d73992bfecdc1a65d77e0ad93fee9c4fbf452b5acc212c2ef6253bf0",
+    "size_bytes": 80089,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "6.000000",
+        "size": "80089"
+      }
+    },
+    "render_wall_s": 1.42
+  },
+  "build_wall_s": 2.18
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "0.3",
+  "title": "VS-01 Vector Synthesis Demo",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "vs01-original",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s1-bg",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/environment-lab.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-character",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/character-avery.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 120,
+            "y": 80,
+            "width": 400,
+            "height": 600
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 120.0,
+              "to_value": 700.0,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s1-prop",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/prop-signal-lamp.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 980,
+            "y": 430,
+            "width": 130,
+            "height": 130
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-caption",
+          "kind": "text",
+          "start": 0.2,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Persistent vector character — original costume",
+          "properties": {
+            "x": 640,
+            "y": 660,
+            "align": "center",
+            "font_size": 34,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs01-revised",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s2-bg",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/environment-lab.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-character",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/character-revised.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 700,
+            "y": 80,
+            "width": 400,
+            "height": 600
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 700.0,
+              "to_value": 980.0,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s2-prop",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/prop-signal-lamp.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 980,
+            "y": 430,
+            "width": 130,
+            "height": 130
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-caption",
+          "kind": "text",
+          "start": 0.2,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Bounded revision — costume recoloured, emblem hidden",
+          "properties": {
+            "x": 640,
+            "y": 660,
+            "align": "center",
+            "font_size": 34,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

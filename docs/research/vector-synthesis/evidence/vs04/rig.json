@@ -1,0 +1,84 @@
+{
+  "schema_version": "vs04-rig/0.1",
+  "actor_id": "CHAR-VS04-ENGINEER",
+  "source_sha256": "3ca5432547e4c9d0a9111dc32a16c7e1a7e88b6fcb79d75723ec2a26f4e77832",
+  "joints": [
+    {
+      "id": "actor-root",
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "kind": "root"
+    },
+    {
+      "id": "hips",
+      "parent": "actor-root",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "leg-left-joint",
+      "parent": "hips",
+      "pivot": [
+        248.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "leg-right-joint",
+      "parent": "hips",
+      "pivot": [
+        264.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "torso-joint",
+      "parent": "hips",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "arm-left",
+      "parent": "torso-joint",
+      "pivot": [
+        196.0,
+        192.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "arm-right",
+      "parent": "torso-joint",
+      "pivot": [
+        316.0,
+        192.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "head-joint",
+      "parent": "torso-joint",
+      "pivot": [
+        256.0,
+        165.0
+      ],
+      "kind": "rotate"
+    }
+  ],
+  "mouth_line_id": "mouth",
+  "mouth_open_id": "mouth-open",
+  "eyebrow_left_id": "eyebrow-left",
+  "eyebrow_right_id": "eyebrow-right",
+  "emblem_id": "emblem"
+}

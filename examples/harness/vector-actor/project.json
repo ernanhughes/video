@@ -1,0 +1,170 @@
+{
+  "schema_version": "0.3",
+  "title": "VS-04 Articulated Engineer Performance",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "vs04-enter",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s1-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shots/shot1.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-caption",
+          "kind": "text",
+          "start": 0.3,
+          "duration": 3.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "The engineer enters the laboratory.",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs04-examine",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s2-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shots/shot2.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-caption",
+          "kind": "text",
+          "start": 0.3,
+          "duration": 3.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "He examines the display, hesitates, then reaches for the control.",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs04-react",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s3-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shots/shot3.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s3-voice",
+          "kind": "audio",
+          "start": 0.8,
+          "duration": 1.189,
+          "source": "assets/voice-line.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s3-caption",
+          "kind": "text",
+          "start": 0.3,
+          "duration": 3.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "It responds. \"It answered.\"",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

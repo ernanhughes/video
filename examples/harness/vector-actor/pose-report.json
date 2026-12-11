@@ -1,0 +1,17 @@
+{
+  "rig": "assets/engineer-rig.svg",
+  "rig_sha256": "3ca5432547e4c9d0a9111dc32a16c7e1a7e88b6fcb79d75723ec2a26f4e77832",
+  "poses": [
+    "idle",
+    "walk-contact",
+    "point",
+    "reach",
+    "concerned",
+    "surprised",
+    "speaking"
+  ],
+  "pose_render_wall_s": 0.27,
+  "pose_sheet": "pose-sheet.png",
+  "walk_strip": "walk-strip.png",
+  "note": "Articulated 2D cutout poses; mouth opening is approximate, not lip-sync."
+}

@@ -1,0 +1,115 @@
+{
+  "source": "build\\vs03r\\generated\\constrained\\engineer.svg",
+  "source_sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93",
+  "rig_sha256": "3ca5432547e4c9d0a9111dc32a16c7e1a7e88b6fcb79d75723ec2a26f4e77832",
+  "joints": [
+    {
+      "id": "actor-root",
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "kind": "root"
+    },
+    {
+      "id": "hips",
+      "parent": "actor-root",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "leg-left-joint",
+      "parent": "hips",
+      "pivot": [
+        248.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "leg-right-joint",
+      "parent": "hips",
+      "pivot": [
+        264.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "torso-joint",
+      "parent": "hips",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "arm-left",
+      "parent": "torso-joint",
+      "pivot": [
+        196.0,
+        192.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "arm-right",
+      "parent": "torso-joint",
+      "pivot": [
+        316.0,
+        192.0
+      ],
+      "kind": "rotate"
+    },
+    {
+      "id": "head-joint",
+      "parent": "torso-joint",
+      "pivot": [
+        256.0,
+        165.0
+      ],
+      "kind": "rotate"
+    }
+  ],
+  "groups": [
+    "actor-root",
+    "hips",
+    "leg-left-joint",
+    "leg-right-joint",
+    "torso-joint",
+    "arm-left",
+    "arm-right",
+    "neck",
+    "torso",
+    "badge",
+    "emblem",
+    "belt",
+    "head-joint",
+    "head",
+    "hair",
+    "face-details"
+  ],
+  "profile_metrics": {
+    "bytes": 6891,
+    "elements": 71,
+    "paths": 24,
+    "path_commands": 89,
+    "max_depth": 7,
+    "groups": 16,
+    "texts": 0,
+    "semantic_ids": 68,
+    "use_refs": 0
+  },
+  "source_preserved": true,
+  "refinements": [
+    "split combined legs/shoes into independent leg joints",
+    "wrapped head/hair/face-details under a head joint",
+    "added mouth-open ellipse for approximate speaking",
+    "removed background/ground-shadow/ground-line from actor asset"
+  ]
+}

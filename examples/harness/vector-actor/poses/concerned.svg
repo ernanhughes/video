@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Articulated research engineer"><title>Articulated engineer</title><desc>Derived from the accepted constrained engineer; groups wrapped with joint transforms only.</desc><g id="actor-root" transform="translate(0.000 0.000)"><g id="hips" transform="rotate(0.000 256.000 300.000)"><g id="leg-left-joint" transform="rotate(0.000 248.000 300.000)"><path id="leg-left" d="M206 300 L248 300 L252 436 L212 436 Z" fill="#182F4F" stroke="#0B1728" stroke-width="6" stroke-linejoin="round" />
+      <path id="leg-stripe-left" d="M218 332 L224 424" fill="none" stroke="#2A9DB8" stroke-width="4" stroke-linecap="round" />
+      <rect id="shoe-left" x="198" y="434" width="58" height="24" rx="10" fill="#12161D" stroke="#05070A" stroke-width="5" />
+      </g><g id="leg-right-joint" transform="rotate(0.000 264.000 300.000)"><path id="leg-right" d="M264 300 L306 300 L300 436 L260 436 Z" fill="#182F4F" stroke="#0B1728" stroke-width="6" stroke-linejoin="round" />
+      <path id="leg-stripe-right" d="M294 332 L288 424" fill="none" stroke="#2A9DB8" stroke-width="4" stroke-linecap="round" />
+    <rect id="shoe-right" x="256" y="434" width="58" height="24" rx="10" fill="#12161D" stroke="#05070A" stroke-width="5" />
+    </g><g id="torso-joint" transform="rotate(-1.000 256.000 300.000)"><g id="arm-left" transform="rotate(6.000 196.000 192.000)">
+      <path id="arm-left-sleeve" d="M196 192 L166 204 L152 286 L160 310 L188 302 L192 240 Z" fill="#1D3557" stroke="#0B1728" stroke-width="6" stroke-linejoin="round" />
+      <path id="arm-left-cuff" d="M160 286 L190 280 L192 300 L162 308 Z" fill="#2A6FA6" stroke="#0B1728" stroke-width="4" stroke-linejoin="round" />
+      <ellipse id="hand-left" cx="164" cy="322" rx="16" ry="20" fill="#EBC49C" stroke="#7A5230" stroke-width="4" />
+      <path id="hand-left-lines" d="M154 328 L174 326 M156 336 L174 334" fill="none" stroke="#B07A52" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="arm-right" transform="rotate(-6.000 316.000 192.000)">
+      <path id="arm-right-sleeve" d="M316 192 L346 204 L360 286 L352 310 L324 302 L320 240 Z" fill="#1D3557" stroke="#0B1728" stroke-width="6" stroke-linejoin="round" />
+      <path id="arm-right-cuff" d="M352 286 L322 280 L320 300 L350 308 Z" fill="#2A6FA6" stroke="#0B1728" stroke-width="4" stroke-linejoin="round" />
+      <ellipse id="hand-right" cx="348" cy="322" rx="16" ry="20" fill="#EBC49C" stroke="#7A5230" stroke-width="4" />
+      <path id="hand-right-lines" d="M338 326 L358 328 M338 334 L356 336" fill="none" stroke="#B07A52" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="neck">
+      <rect id="neck-shape" x="238" y="148" width="36" height="36" rx="10" fill="#D9A97E" stroke="#7A5230" stroke-width="4" />
+    </g>
+    <g id="torso">
+      <path id="torso-uniform" d="M188 178 L324 178 L338 312 L174 312 Z" fill="#21406B" stroke="#0F1E33" stroke-width="6" stroke-linejoin="round" />
+      <path id="shoulder-panel-left" d="M188 178 L228 178 L224 212 L184 220 Z" fill="#182F4F" />
+      <path id="shoulder-panel-right" d="M324 178 L284 178 L288 212 L328 220 Z" fill="#182F4F" />
+      <circle id="shoulder-light-left" cx="208" cy="196" r="4" fill="#2DD4BF" />
+      <circle id="shoulder-light-right" cx="304" cy="196" r="4" fill="#2DD4BF" />
+      <polygon id="collar-shape" points="232,178 280,178 256,208" fill="#12263F" stroke="#0B1728" stroke-width="4" stroke-linejoin="round" />
+      <path id="collar-trim" d="M232 178 L256 208 L280 178" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="zipper" d="M256 208 L256 296" fill="none" stroke="#C7CFD6" stroke-width="4" />
+      <rect id="zipper-pull" x="251" y="212" width="10" height="16" rx="3" fill="#C7CFD6" stroke="#6B7680" stroke-width="3" />
+      <g id="badge">
+        <rect id="badge-plate" x="202" y="214" width="40" height="18" rx="4" fill="#DDE5EE" stroke="#7E8A94" stroke-width="3" />
+        <path id="badge-line" d="M208 223 L232 223" fill="none" stroke="#5B6B7A" stroke-width="3" stroke-linecap="round" />
+        <circle id="badge-dot" cx="232" cy="228" r="3" fill="#2A9DB8" />
+      </g>
+      <g id="emblem" display="inline">
+        <circle id="emblem-disc" cx="296" cy="220" r="15" fill="#C7CFD6" stroke="#7E8A94" stroke-width="4" />
+        <polygon id="emblem-diamond" points="296,209 301,220 296,231 291,220" fill="#2A9DB8" />
+        <circle id="emblem-center" cx="296" cy="220" r="3" fill="#E6EEF5" />
+      </g>
+      <rect id="pocket-left" x="198" y="244" width="46" height="38" rx="7" fill="#1A3355" stroke="#0F1E33" stroke-width="4" />
+      <path id="pocket-left-flap" d="M198 256 L244 256" fill="none" stroke="#0F1E33" stroke-width="3" />
+      <rect id="pocket-right" x="268" y="244" width="46" height="38" rx="7" fill="#1A3355" stroke="#0F1E33" stroke-width="4" />
+      <path id="pocket-right-flap" d="M268 256 L314 256" fill="none" stroke="#0F1E33" stroke-width="3" />
+      <path id="hem-line" d="M182 290 L330 290" fill="none" stroke="#162A47" stroke-width="4" />
+    </g>
+    <g id="belt">
+      <rect id="belt-band" x="176" y="298" width="160" height="26" rx="6" fill="#101E33" stroke="#050A12" stroke-width="5" />
+      <rect id="belt-buckle" x="240" y="303" width="32" height="16" rx="4" fill="#C7CFD6" stroke="#7E8A94" stroke-width="3" />
+    </g>
+    <g id="head-joint" transform="rotate(7.000 256.000 165.000)"><g id="head">
+      <circle id="ear-left" cx="200" cy="120" r="10" fill="#EBC49C" stroke="#7A5230" stroke-width="4" />
+      <circle id="ear-right" cx="312" cy="120" r="10" fill="#EBC49C" stroke="#7A5230" stroke-width="4" />
+      <ellipse id="face" cx="256" cy="112" rx="54" ry="58" fill="#EBC49C" stroke="#7A5230" stroke-width="5" />
+    </g>
+    <g id="hair">
+      <path id="hair-shape" d="M204 116 Q206 50 256 48 Q306 50 308 116 Q296 80 256 78 Q216 80 204 116 Z" fill="#22262D" stroke="#11141A" stroke-width="5" stroke-linejoin="round" />
+      <rect id="sideburn-left" x="204" y="110" width="10" height="24" fill="#22262D" />
+      <rect id="sideburn-right" x="298" y="110" width="10" height="24" fill="#22262D" />
+    </g>
+    <g id="face-details">
+      <path id="eyebrow-left" d="M220 106 L246 105" fill="none" stroke="#22262D" stroke-width="5" stroke-linecap="round" transform="rotate(9 233 106)" />
+      <path id="eyebrow-right" d="M266 105 L292 106" fill="none" stroke="#22262D" stroke-width="5" stroke-linecap="round" transform="rotate(-9 279 106)" />
+      <circle id="eye-left" cx="233" cy="122" r="5" fill="#14181F" />
+      <circle id="eye-right" cx="279" cy="122" r="5" fill="#14181F" />
+      <circle id="eye-left-highlight" cx="235" cy="120" r="1.5" fill="#FFFFFF" />
+      <circle id="eye-right-highlight" cx="281" cy="120" r="1.5" fill="#FFFFFF" />
+      <path id="nose" d="M256 124 L252 142 Q256 148 264 144" fill="none" stroke="#B07A52" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="mouth" d="M238 160 L274 160" fill="none" stroke="#8A5A50" stroke-width="5" stroke-linecap="round" display="inline" />
+    <ellipse id="mouth-open" cx="256" cy="160" rx="13" ry="2.00" fill="#5B2E2A" stroke="#8A5A50" stroke-width="2" display="none" /></g>
+  </g></g></g></g></svg>

@@ -1,0 +1,120 @@
+{
+  "schema_version": "vs-04-production/0.1",
+  "actor": "CHAR-VS04-ENGINEER",
+  "rig": {
+    "path": "assets/engineer-rig.svg",
+    "sha256": "3ca5432547e4c9d0a9111dc32a16c7e1a7e88b6fcb79d75723ec2a26f4e77832",
+    "joints": 8
+  },
+  "source_artwork": {
+    "path": "assets/source-engineer.svg",
+    "sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93"
+  },
+  "frames": {
+    "walk": 60,
+    "shots": 3,
+    "per_shot": 120,
+    "fps": 30,
+    "total": 360
+  },
+  "films": {
+    "walk": {
+      "path": "walk-demo.mp4",
+      "sha256": "d873c143ceb985614687cc7cacf95265b390c6786d468818f8ee2de591fdc54a"
+    },
+    "final": {
+      "path": "film.mp4",
+      "sha256": "c5c718d3cf1ede11cf631260e49feea8594f014f9f2953058a014e75e3b80d7a",
+      "size_bytes": 189433,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "12.000000",
+          "size": "189433"
+        }
+      },
+      "render_wall_s": 1.53,
+      "reproducible": true
+    }
+  },
+  "timings_s": {
+    "walk_generation": 5.72,
+    "walk_encode": 0.43,
+    "shots_generation": [
+      11.57,
+      10.28,
+      13.34
+    ],
+    "final_render": 1.53,
+    "build_total": 46.01
+  },
+  "pose_hash_sample": [
+    "5f68c38f95f739bd17f4ab4638366bcbd8773d9c14d6768c6195e92ada862e80",
+    "f7c72bd74a49010debf42a2ee89e00b22e6d20c9cd49ef94f536687af2917c12",
+    "02e1d5949d701d01c4a5f45ab59b4c49ff1375df927f77821c6910a4acb79298"
+  ],
+  "world_state": {
+    "initial": {
+      "objects": {
+        "terminal-control": {
+          "holder": null,
+          "surface": "terminal",
+          "position": [
+            0.75,
+            0.0,
+            0.6
+          ]
+        }
+      }
+    },
+    "pressed": {
+      "objects": {
+        "terminal-control": {
+          "holder": "engineer",
+          "surface": null,
+          "position": null
+        }
+      }
+    },
+    "released": {
+      "objects": {
+        "terminal-control": {
+          "holder": null,
+          "surface": "terminal",
+          "position": [
+            0.75,
+            0.0,
+            0.6
+          ],
+          "env_ref": ""
+        }
+      }
+    },
+    "semantics": "symbolic press; visible hand reach is approximate"
+  },
+  "speech": {
+    "voice": "Microsoft David Desktop",
+    "measured_s": 1.189,
+    "text": "It answered.",
+    "note": "approximate mouth opening; no lip-sync claim"
+  },
+  "limitations": [
+    "2D cutout rig, not skeletal/mesh",
+    "arm/leg pivots are approximate; shoulder/hip seams can appear",
+    "speaking is approximate mouth opening, not lip-sync",
+    "terminal control interaction is symbolic + visible hand reach"
+  ]
+}

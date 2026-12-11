@@ -10,7 +10,7 @@ does not start the next one automatically.
 | **VS-02** | Local Unlimited-SVG qualification and raster→vector benchmark | **EXECUTED, NOT PRODUCTION-QUALIFIED** — BF16 local run; 2/3 unique outputs safe; see VS-02R | **VS-02N** | Static sanitisation of rejected CHAR-001 | **EXECUTED** — valid derived asset; not a raw pass |
 | **VS-03** | Text-to-SVG / graphical construction + Vector Arena | **EXECUTED (VS-03R)** — free-model nine-cell benchmark; model not production-qualified |
 | **VS-03R** | Actual free-model nine-cell benchmark and generated production | **EXECUTED** — 8/9 safe; contact sheet + 6 s film |
-| VS-04 | Persistent vector characters/components across productions | Proposed — demo proves the asset contract, not library-wide adoption |
+| **VS-04** | Articulated vector actor, poses, 12 s performance | **EXECUTED** — 2D cutout rig; functional, not polished |
 | VS-05 | Reusable vector motion/animation | Proposed — current demo uses VideoProject x-motion; SVG-native animation separate |
 | VS-06 | Complete SVG-based Awakening production | Proposed — compare vector vs Blender vs raster |
 | VS-07 | Hybrid raster/vector/geometry synthesis | Later |

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="768" viewBox="0 0 512 768">
+  <title>Avery — persistent vector character</title>
+  <desc>Original programmatic vector artwork, VS-01 demo.</desc>
+  <g id="character">
+    <g id="leg-left"><path id="leg-l" d="M205 470 L195 700 L240 700 L250 470 Z" fill="#2F3B4A" stroke="#1E2731" stroke-width="6" /></g>
+    <g id="leg-right"><path id="leg-r" d="M262 470 L272 700 L317 700 L307 470 Z" fill="#2F3B4A" stroke="#1E2731" stroke-width="6" /></g>
+    <g id="torso"><path id="torso-shape" d="M190 250 L322 250 L338 470 L174 470 Z" fill="#5878A0" stroke="#2C405A" stroke-width="6" /></g>
+    <g id="costume"><path id="coat" d="M176 260 L336 260 L348 490 L164 490 Z" fill="#8A4A5A" stroke="#1B2E42" stroke-width="6" /><path id="lapel" d="M230 262 L256 330 L282 262" fill="none" stroke="#A8BED6" stroke-width="6" /></g>
+    <g id="arm-left"><path id="arm-l" d="M188 278 L132 400 L154 414 L214 300 Z" fill="#5878A0" stroke="#2C405A" stroke-width="6" /><circle id="hand-l" cx="142" cy="414" r="18" fill="#E8D2BE" stroke="#2C405A" stroke-width="5" /></g>
+    <g id="arm-right"><path id="arm-r" d="M324 278 L380 400 L358 414 L298 300 Z" fill="#5878A0" stroke="#2C405A" stroke-width="6" /><circle id="hand-r" cx="370" cy="414" r="18" fill="#E8D2BE" stroke="#2C405A" stroke-width="5" /></g>
+    <g id="head"><ellipse id="face" cx="256" cy="176" rx="78" ry="92" fill="#E8D2BE" stroke="#2C405A" stroke-width="6" /><circle id="eye-l" cx="228" cy="170" r="7" fill="#1E2731" /><circle id="eye-r" cx="284" cy="170" r="7" fill="#1E2731" /><path id="mouth" d="M238 210 Q256 220 274 210" fill="none" stroke="#8A5A50" stroke-width="4" /></g>
+    <g id="hair"><path id="hair-shape" d="M176 168 Q178 78 256 70 Q334 78 336 168 Q310 118 256 116 Q202 118 176 168 Z" fill="#3A2E28" stroke="#241C18" stroke-width="5" /></g>
+    <g id="emblem" display="none"><circle id="emblem-disc" cx="256" cy="330" r="26" fill="#D8C84A" stroke="#6B5B2A" stroke-width="5" /><path id="emblem-glyph" d="M256 310 L264 330 L256 350 L248 330 Z" fill="#6B5B2A" /></g>
+    <text id="name-label" x="256" y="750" text-anchor="middle" font-family="Arial" font-size="24" fill="#E8E8E8">AVERY</text>
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "PROP-SIGNAL-LAMP",
+  "version": "v1",
+  "source_sha256": "d17314639d8af87ff7f80d9b568ada456e2e3e976984ddd67301f3a52826a494",
+  "components": [
+    {
+      "id": "prop",
+      "group_id": "prop",
+      "parent": null,
+      "role": "prop-root",
+      "anchors": {
+        "center": [
+          128.0,
+          128.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        40.0,
+        30.0,
+        176.0,
+        200.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "base",
+      "group_id": "base",
+      "parent": "prop",
+      "role": "base",
+      "anchors": {
+        "center": [
+          128.0,
+          200.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        55.0,
+        180.0,
+        146.0,
+        44.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "lens",
+      "group_id": "lens",
+      "parent": "prop",
+      "role": "lens",
+      "anchors": {
+        "center": [
+          128.0,
+          128.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        66.0,
+        66.0,
+        124.0,
+        124.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "handle",
+      "group_id": "handle",
+      "parent": "prop",
+      "role": "handle",
+      "anchors": {
+        "center": [
+          128.0,
+          60.0
+        ]
+      },
+      "pivot": null,
+      "bbox": [
+        80.0,
+        30.0,
+        96.0,
+        60.0
+      ],
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

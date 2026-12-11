@@ -7,7 +7,7 @@ does not start the next one automatically.
 |---|---|---|
 | **VS-00** | Audit Qwen-SVG, Unlimited-SVG, `code2video`, existing SVG pipeline | **PASS** — research + inventory; model execution blocked |
 | **VS-01** | Safe SVG profile, persistent components, bounded revisions, demo | **PASS** — profile + component map + revisions + rendered MP4 |
-| **VS-02** | Local Unlimited-SVG qualification and raster→vector benchmark | **BLOCKED_PENDING_AUTHORIZATION** — no weight download approval; Linux/BF16 uncertainty |
+| **VS-02** | Local Unlimited-SVG qualification and raster→vector benchmark | **EXECUTED, NOT PRODUCTION-QUALIFIED** — BF16 local run; 2/3 unique outputs safe; see VS-02R |
 | VS-03 | Text-to-SVG with existing authorised models | Proposed — no general coding/LLM in registry; requires Worker/provider decision |
 | VS-04 | Persistent vector characters/components across productions | Proposed — demo proves the asset contract, not library-wide adoption |
 | VS-05 | Reusable vector motion/animation | Proposed — current demo uses VideoProject x-motion; SVG-native animation separate |

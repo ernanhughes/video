@@ -1,6 +1,6 @@
 # VS-02 — Unlimited-SVG local qualification
 
-Status: **BLOCKED_PENDING_AUTHORIZATION**. No model weights were downloaded
+Status: **EXECUTED — see VS-02R-RESULTS.md** (original plan below retained). No model weights were downloaded
 and no inference was executed. This document is an installation and
 qualification plan, not a capability claim.
 

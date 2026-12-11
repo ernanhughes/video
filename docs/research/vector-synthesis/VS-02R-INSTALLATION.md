@@ -67,7 +67,24 @@ numerical stability are tested separately, not assumed from this flag.
 executed under the model environment; model output is validated by the
 canonical repo tooling.
 
-## 6. Verdict
+## 6. Checkpoint download result
+
+Completed 2026-12-11. Model directory: `/home/ernan/vs02r/model`.
+
+| Item | Value |
+|---|---|
+| Weight file | `model-00001-of-000001.safetensors` |
+| Bytes | 6,672,547,088 |
+| SHA-256 | `50b172bc0f6537cb5c941f3fd0e449e0a96758f2dafde79d42799c648f818cdc` |
+| `modeling_unlimitedsvg.py` (reviewed patch) | `2df564f3a75d0ec0c2afba199daaa3825b698fb2d21879f1f158f5cf3331a424` |
+| `deepencoder.py` | `0ae2fb6d1e5ae8cf100fc32f854830acd08c821a0a1f23a94a76588c222ddcf2` |
+| `config.json` | `3e2add1fd92fdb163f02be3af1ae9b765f3e1bf3cd018ea0b6fbce9207ca3f7f` |
+
+The single-shard checkpoint has no safetensors metadata, so the official
+`infer_hf.py` fallback (`state_dict=load_file(...)`, `low_cpu_mem_usage=False`)
+was required. This is recorded in the smoke receipt.
+
+## 7. Verdict
 
 Installation: **PASS** (isolated). Checkpoint download: **AUTHORISED and
 attempted**. Execution result: see `VS-02R-RESULTS.md`.

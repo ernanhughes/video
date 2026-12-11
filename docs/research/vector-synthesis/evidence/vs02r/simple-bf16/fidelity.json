@@ -1,0 +1,9 @@
+{
+  "source": "build/vs02r/corpus/simple-soldier.png",
+  "generated_preview": "build\\vs02r\\runs\\simple-bf16\\preview.png",
+  "mean_absolute_error_0_255": 3.43,
+  "foreground_mask_iou": 0.9149,
+  "source_foreground_pixels": 9365,
+  "generated_foreground_pixels": 8802,
+  "note": "Basic pixel metrics only; independent visual review is separate."
+}

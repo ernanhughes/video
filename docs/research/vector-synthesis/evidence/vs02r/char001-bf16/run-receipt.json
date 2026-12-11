@@ -1,0 +1,16 @@
+{
+  "model": "baidu/Unlimited-SVG",
+  "revision": "b639846504cd82058351bd2db65da17c4a848b6c",
+  "dtype": "bfloat16",
+  "base_size": 1024,
+  "image_size": 1024,
+  "image": "runs\\R-20261209T233243-b9c41f\\outputs\\00000.png",
+  "out": "build\\vs02r\\runs\\char001-bf16",
+  "lease_token": "f69181ec",
+  "exit_code": 0,
+  "stdout_tail": "=====================\nBASE:  torch.Size([1, 256, 1280])\nNO PATCHES\n=====================\n{\n  \"dtype\": \"bfloat16\",\n  \"max_new_tokens\": 8192,\n  \"base_size\": 1024,\n  \"image_size\": 1024,\n  \"model\": \"/home/ernan/vs02r/model\",\n  \"image\": \"/mnt/c/Projects/video/runs/R-20261209T233243-b9c41f/outputs/00000.png\",\n  \"weight_files\": [\n    \"model-00001-of-000001.safetensors\"\n  ],\n  \"load_fallback\": \"state_dict_no_safetensors_metadata\",\n  \"load_s\": 7.57,\n  \"infer_s\": 229.64,\n  \"raw_chars\": 18118,\n  \"svg_found\": true,\n  \"svg_bytes\": 18118,\n  \"xml_valid\": true,\n  \"status\": \"succeeded\",\n  \"peak_gpu_mib\": 11837,\n  \"gpu_samples\": 458,\n  \"gpu_after_cleanup_mib\": 2694\n}\n",
+  "stderr_tail": "You are using a model of type deepseek_vl_v2 to instantiate a model of type unlimited_svg. This is not supported for all configurations of models and can yield errors.\nSome weights of UnlimitedSVGForCausalLM were not initialized from the model checkpoint at /home/ernan/vs02r/model and are newly initialized: ['model.vision_model.embeddings.position_ids']\nYou should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n/home/ernan/vs02r/.venv-svg-hf/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.\n  warnings.warn(\nThe attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.\nSetting `pad_token_id` to `eos_token_id`:None for open-end generation.\nThe attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.\nThe `seen_tokens` attribute is deprecated and will be removed in v4.41. Use the `cache_position` model input instead.\n`get_max_cache()` is deprecated for all Cache classes. Use `get_max_cache_shape()` instead. Calling `get_max_cache()` will raise error from v4.48\nThe attention layers in this model are transitioning from computing the RoPE embeddings internally through `position_ids` (2D tensor with the indexes of the tokens), to using externally computed `position_embeddings` (Tuple of tensors, containing cos and sin). In v4.46 `position_ids` will be removed and `position_embeddings` will be mandatory.\n",
+  "status": "succeeded",
+  "lease_released": true,
+  "wall_s": 241.31
+}

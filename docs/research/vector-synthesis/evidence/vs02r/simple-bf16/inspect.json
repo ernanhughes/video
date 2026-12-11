@@ -1,0 +1,32 @@
+{
+  "svg": "C:\\Projects\\video\\build\\vs02r\\runs\\simple-bf16\\raw.svg",
+  "bytes": 3525,
+  "validation": {
+    "ok": true,
+    "profile_version": "vs-01/0.1",
+    "errors": [],
+    "metrics": {
+      "bytes": 3525,
+      "elements": 38,
+      "paths": 27,
+      "path_commands": 136,
+      "max_depth": 3,
+      "groups": 9,
+      "texts": 0,
+      "semantic_ids": 9,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "backpack",
+      "boots",
+      "ground-shadow",
+      "helmet",
+      "legs",
+      "neck-and-head",
+      "torso",
+      "utility-belt"
+    ]
+  },
+  "preview": "C:\\Projects\\video\\build\\vs02r\\runs\\simple-bf16\\preview.png"
+}

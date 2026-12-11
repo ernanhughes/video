@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#fff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="head">
+    <path fill="#8aaf6c" stroke="#35452a" d="M528 160C532 128 560 104 598 104 636 104 664 128 670 160Z" stroke-width="16"/>
+    <path fill="#8aaf6c" stroke="#35452a" d="M670 264C670 300 638 332 598 332 558 332 526 300 526 264 526 224 558 192 598 192 638 192 670 224 670 264Z" stroke-width="16"/>
+  </g>
+  <g id="body-shadow">
+    <path fill="#35452a" d="M512 360H656L696 676H664L632 680H560L528 676H472Z"/>
+  </g>
+  <g id="body">
+    <path fill="#7fa660" d="M512 376H652L680 592 732 884C740 912 724 932 700 936 676 940 660 924 656 900L600 676H568L512 900C508 924 492 940 468 936 444 932 428 912 436 884L488 592Z"/>
+  </g>
+  <g id="arm-contours">
+    <path fill="#35452a" d="M508 480 500 528 484 676H472Z"/>
+    <path fill="#35452a" d="M656 480 692 676H680L664 528Z"/>
+  </g>
+</svg>

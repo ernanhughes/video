@@ -1,6 +1,6 @@
 # VS-02 — Raster-to-vector benchmark results
 
-Status: **NOT EXECUTED for Unlimited-SVG**. Execution blocked pending weight
+Status: **EXECUTED — see VS-02R-BENCHMARK-RESULTS.md**; original plan below retained. Execution blocked pending weight
 download authorisation (VS-02 qualification). Keep this document honest: no
 fidelity, editability, resource or comparison claims are made.
 

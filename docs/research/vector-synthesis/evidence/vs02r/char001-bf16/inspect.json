@@ -1,0 +1,52 @@
+{
+  "svg": "C:\\Projects\\video\\build\\vs02r\\runs\\char001-bf16\\raw.svg",
+  "bytes": 18118,
+  "validation": {
+    "ok": false,
+    "profile_version": "vs-01/0.1",
+    "errors": [
+      "element <pattern> not in safe profile",
+      "attribute 'patternUnits' not in safe profile",
+      "duplicate id 'hair'",
+      "duplicate id 'neck'",
+      "recursive local reference detected"
+    ],
+    "metrics": {
+      "bytes": 18118,
+      "elements": 216,
+      "paths": 119,
+      "path_commands": 440,
+      "max_depth": 4,
+      "groups": 10,
+      "texts": 0,
+      "semantic_ids": 24,
+      "use_refs": 0
+    },
+    "ids": [
+      "background",
+      "bg",
+      "cheek",
+      "collar",
+      "collar-and-insignia",
+      "ear",
+      "ears",
+      "face",
+      "faceclip",
+      "facial-features",
+      "forehead",
+      "hair",
+      "hairshine",
+      "iris",
+      "lip",
+      "metal",
+      "neck",
+      "nose",
+      "shadow",
+      "shirt",
+      "skin",
+      "sleeve",
+      "stubble",
+      "uniform"
+    ]
+  }
+}

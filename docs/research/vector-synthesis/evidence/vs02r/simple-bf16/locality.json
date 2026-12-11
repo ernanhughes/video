@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "revision_count": 3,
+  "successful": 3,
+  "outside_change_total": 0,
+  "revisions": [
+    {
+      "component": "torso",
+      "op": "recolour",
+      "ok": true,
+      "changed_components": [
+        "torso"
+      ],
+      "outside_changes": [],
+      "diff": [
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#4c5e35",
+          "after": "#3A5F8A"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#4b6134",
+          "after": "#3A5F8A"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#8baa65",
+          "after": "#3A5F8A"
+        },
+        {
+          "element": "path",
+          "attribute": "fill",
+          "before": "#7e9e5b",
+          "after": "#3A5F8A"
+        }
+      ],
+      "revised_sha256": "f1aad7fc3305f967dbdbdbee6f65bfa68ff6ccbac82a3f89c00b4e2d11c8694d"
+    },
+    {
+      "component": "backpack",
+      "op": "visibility",
+      "ok": true,
+      "changed_components": [
+        "backpack"
+      ],
+      "outside_changes": [],
+      "diff": [
+        {
+          "element": "backpack",
+          "attribute": "display",
+          "before": null,
+          "after": "none"
+        }
+      ],
+      "revised_sha256": "f7166e11b9b42548ad94b6312ce3ddd66a790494d67fa3e690aa4625c3378263"
+    },
+    {
+      "component": "legs",
+      "op": "transform",
+      "ok": true,
+      "changed_components": [
+        "legs"
+      ],
+      "outside_changes": [],
+      "diff": [
+        {
+          "element": "legs",
+          "attribute": "transform",
+          "before": null,
+          "after": "rotate(-8 512 720)"
+        }
+      ],
+      "revised_sha256": "2fe28c56ac6ce61c8bc0440aa4b3a396e57c39410c86a50a5038e3d3e8d638ba"
+    }
+  ],
+  "final_sha256": "2fe28c56ac6ce61c8bc0440aa4b3a396e57c39410c86a50a5038e3d3e8d638ba"
+}

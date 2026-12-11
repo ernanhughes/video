@@ -1,0 +1,22 @@
+{
+  "dtype": "bfloat16",
+  "max_new_tokens": 8192,
+  "base_size": 1024,
+  "image_size": 1024,
+  "model": "/home/ernan/vs02r/model",
+  "image": "/mnt/c/Projects/video/build/vs02r/corpus/simple-soldier.png",
+  "weight_files": [
+    "model-00001-of-000001.safetensors"
+  ],
+  "load_fallback": "state_dict_no_safetensors_metadata",
+  "load_s": 31.77,
+  "infer_s": 55.19,
+  "raw_chars": 3525,
+  "svg_found": true,
+  "svg_bytes": 3525,
+  "xml_valid": true,
+  "status": "succeeded",
+  "peak_gpu_mib": 11700,
+  "gpu_samples": 111,
+  "gpu_after_cleanup_mib": 2615
+}

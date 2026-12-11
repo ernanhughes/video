@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#fff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="ground-shadow">
+    <ellipse cx="520" cy="938" rx="216" ry="28" fill="#a5a5a4"/>
+  </g>
+  <g id="backpack">
+    <path d="M500 400H560L576 512 540 600H480L472 556Z" fill="#6d8b4e" stroke="#3e4d2c" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M432 396H480Q512 396 512 428V528Q512 560 480 560H432Q392 560 392 524V436Q392 396 432 396Z" fill="#7d9b5b" stroke="#3e4d2c" stroke-width="8"/>
+    <path d="M396 448H508V472H396ZM396 500H508V524H396Z" fill="#4e6538"/>
+    <path d="M404 432Q408 408 432 408H476Q492 408 496 420H432Q412 420 404 432Z" fill="#a0b77b" opacity=".55"/>
+  </g>
+  <g id="legs">
+    <path d="M492 580 580 584 596 664 640 732 660 828H616L592 760 540 688H512L460 760 424 836H380L416 736 464 668Z" fill="#7b9b59" stroke="#4b5d35" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M492 596 540 600 528 680H464Z" fill="#8ba967"/>
+    <path d="M580 608 592 664 632 732 648 796H620L592 736 544 676 556 612Z" fill="#8baa66"/>
+    <path d="M364 772H408V780H364ZM628 772H680V780H628Z" fill="#7b8e5b"/>
+  </g>
+  <g id="boots">
+    <path d="M352 828H424L448 880V896H352Z" fill="#3d3d2e" stroke="#292c20" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M616 828H684L712 880V896H616Z" fill="#3d3d2e" stroke="#292c20" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M360 836H416L432 872H360ZM624 836H676L696 872H624Z" fill="#4b4b36" opacity=".55"/>
+  </g>
+  <g id="neck-and-head">
+    <path d="M560 232C548 256 552 288 568 308 580 324 600 332 620 328L612 380 624 400 612 440 560 420 564 320 556 280Z" fill="#7e9e5b" stroke="#3e4e2b" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M608 320 612 380 624 400 612 436 592 420 600 380 592 324Z" fill="#6e8c4d"/>
+    <path d="M676 248C680 280 660 312 632 320 604 328 576 312 564 288 552 268 552 244 564 224Z" fill="#7e9e5b" stroke="#3e4e2b" stroke-width="8"/>
+    <path d="M652 256C660 260 660 272 652 276 644 280 636 272 640 264 640 256 648 252 652 256Z" fill="#4b6235"/>
+    <path d="M572 240C592 232 620 232 640 240L632 252 580 256Z" fill="#a0b97a" opacity=".55"/>
+  </g>
+  <g id="helmet">
+    <path d="M520 220C528 184 564 160 612 160 660 160 700 184 708 220L704 232C660 252 568 252 524 232Z" fill="#7d9b59" stroke="#3c4b29" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M528 212C576 192 652 192 700 212L708 228C660 248 568 248 520 228Z" fill="#8daa68" stroke="#3e4d2b" stroke-linejoin="round" stroke-width="7"/>
+    <path d="M540 212C580 200 640 200 680 212 636 208 584 208 540 220Z" fill="#aac184" opacity=".55"/>
+  </g>
+  <g id="torso">
+    <path d="M560 404 608 408 620 444 648 508 620 580 592 604 488 592 512 520 528 420Z" fill="#7e9e5b" stroke="#4b5e35" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M560 416 592 420 580 500 556 568 512 576 532 508 544 424Z" fill="#8baa65"/>
+    <path d="M600 500 608 512 596 560 588 564Z" fill="#4b6134"/>
+    <path d="M472 572H512V596H472Z" fill="#4c5e35"/>
+  </g>
+  <g id="utility-belt">
+    <path d="M504 568H592L600 600H496Z" fill="#4b5d34"/>
+    <path d="M540 572C552 572 560 580 560 592 560 604 552 612 540 612 528 612 520 604 520 592 520 580 528 572 540 572Z" fill="#7b9955" stroke="#4b5d34" stroke-width="7"/>
+    <path d="M600 580C612 580 620 588 620 600 620 612 612 620 600 620 588 620 580 612 580 600 580 588 588 580 600 580Z" fill="#8ba763" stroke="#4b5d34" stroke-width="7"/>
+  </g>
+</svg>

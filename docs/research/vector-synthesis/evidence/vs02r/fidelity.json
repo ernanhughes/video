@@ -1,0 +1,42 @@
+{
+  "simple-bf16": {
+    "source": "build/vs02r/corpus/simple-soldier.png",
+    "metrics": {
+      "mean_absolute_error_0_255": 3.43,
+      "foreground_mask_iou": 0.9149,
+      "source_foreground_pixels": 9365,
+      "generated_foreground_pixels": 8802
+    },
+    "validation": {
+      "bytes": 3525,
+      "elements": 38,
+      "paths": 27,
+      "path_commands": 136,
+      "max_depth": 3,
+      "groups": 9,
+      "texts": 0,
+      "semantic_ids": 9,
+      "use_refs": 0
+    }
+  },
+  "editorial-bf16": {
+    "source": "build/vs02r/corpus/editorial-soldier.png",
+    "metrics": {
+      "mean_absolute_error_0_255": 4.13,
+      "foreground_mask_iou": 0.8222,
+      "source_foreground_pixels": 9750,
+      "generated_foreground_pixels": 8262
+    },
+    "validation": {
+      "bytes": 964,
+      "elements": 13,
+      "paths": 7,
+      "path_commands": 37,
+      "max_depth": 3,
+      "groups": 5,
+      "texts": 0,
+      "semantic_ids": 5,
+      "use_refs": 0
+    }
+  }
+}

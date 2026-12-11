@@ -1,0 +1,22 @@
+{
+  "dtype": "bfloat16",
+  "max_new_tokens": 8192,
+  "base_size": 1024,
+  "image_size": 1024,
+  "model": "/home/ernan/vs02r/model",
+  "image": "/mnt/c/Projects/video/runs/R-20261209T233243-b9c41f/outputs/00000.png",
+  "weight_files": [
+    "model-00001-of-000001.safetensors"
+  ],
+  "load_fallback": "state_dict_no_safetensors_metadata",
+  "load_s": 7.57,
+  "infer_s": 229.64,
+  "raw_chars": 18118,
+  "svg_found": true,
+  "svg_bytes": 18118,
+  "xml_valid": true,
+  "status": "succeeded",
+  "peak_gpu_mib": 11837,
+  "gpu_samples": 458,
+  "gpu_after_cleanup_mib": 2694
+}

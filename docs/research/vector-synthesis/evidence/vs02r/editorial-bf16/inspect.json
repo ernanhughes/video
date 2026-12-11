@@ -1,0 +1,28 @@
+{
+  "svg": "C:\\Projects\\video\\build\\vs02r\\runs\\editorial-bf16\\raw.svg",
+  "bytes": 964,
+  "validation": {
+    "ok": true,
+    "profile_version": "vs-01/0.1",
+    "errors": [],
+    "metrics": {
+      "bytes": 964,
+      "elements": 13,
+      "paths": 7,
+      "path_commands": 37,
+      "max_depth": 3,
+      "groups": 5,
+      "texts": 0,
+      "semantic_ids": 5,
+      "use_refs": 0
+    },
+    "ids": [
+      "arm-contours",
+      "background",
+      "body",
+      "body-shadow",
+      "head"
+    ]
+  },
+  "preview": "C:\\Projects\\video\\build\\vs02r\\runs\\editorial-bf16\\preview.png"
+}

@@ -2,7 +2,7 @@
 
 Recorded 2026-12-11. Branch `vs-05-performance`, built on accepted VS-04
 `c2e10dc`. No new model download, no paid inference, no Ollama, no VH-10.
-Canonical regression: **417 passed, 0 failed, 0 skipped** (400 at VS-04).
+Canonical regression: **418 passed, 0 failed, 0 skipped** (400 at VS-04).
 
 VS-05 is a performance stage, not a new infrastructure stage. Its claim is
 narrower than “better animation”: the same accepted artwork is driven by a
@@ -113,7 +113,7 @@ gait; the 0.06 px penetration is the measured residue of the swing profile.
 | **VS-05F** Directorial intelligence | **NOT_EVALUATED** | no director model was run in this bounded stage |
 | **VS-05G** Emotional performance | **PASS as authored performance; audience recognition NOT_EVALUATED** | three clips with distinct channel signatures and contact sheet; no observer study |
 | **VS-05H** Production | **PASS (bounded)** | 12 s film + 3 clips + comparison + contact sheet + canonical project; static camera, simple staging |
-| **VS-05I** Reliability | **PASS** | 417 tests; project validates; fresh-clone rebuild reproduces all committed media hashes |
+| **VS-05I** Reliability | **PASS** | 418 tests; project validates; fresh-clone rebuild reproduces all committed media hashes |
 
 ## 4. Defects fixed from VS-04
 

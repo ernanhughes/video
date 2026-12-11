@@ -94,6 +94,6 @@ Does not prove:
 
 ## 5. Regression
 
-- Full suite: **417 passed**.
+- Full suite: **418 passed**.
 - Canonical project validation: `OK`.
 - Film probe: 12.000 s, 1280×720, 30 fps, audio.

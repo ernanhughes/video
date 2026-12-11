@@ -20,6 +20,11 @@ The limb silhouettes were redrawn from the source palette/proportions, not
 extracted by skeletonisation. The source is the provenance record; the derived
 rig is not claimed to be a pixel-identical deformation of it.
 
+Hands remain part of the forearm groups and the neck remains under the
+torso/head groups: there are no independent wrist, finger or neck joints.
+Those were not fabricated because the source artwork does not provide separate
+hand/finger/neck geometry.
+
 ### Joint hierarchy
 
 | Joint | Parent | Pivot | Limits (deg) |
@@ -131,6 +136,10 @@ legs in a front-facing wide stance. It reads as a stylized side-step/shuffle,
 not a heel-toe walk. A future stage needs a lateral step-together controller or
 a proper 2.5D foot plant; that work is **not** claimed here.
 
+VS-04 did not record foot-contact metrics; its own results note that feet could
+slide or float. VS-05 is therefore the first measured baseline (0 px endpoint
+slide), not a numerical improvement over an unknown VS-04 measurement.
+
 ## 6. Tests
 
 New tests in VS-05:
@@ -141,4 +150,4 @@ New tests in VS-05:
 - `tests/test_vector_performance.py` — contact gate, mouth mapping, WAV
   envelope.
 
-Full suite at VS-05: **417 passed**.
+Full suite at VS-05: **418 passed**.

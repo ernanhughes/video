@@ -47,6 +47,15 @@ def test_near_singular_target_does_not_crash() -> None:
     assert result.elbow is not None
 
 
+def test_elbow_orientation_changes_the_solution() -> None:
+    up = solve_two_link((0, 0), (80, 40), 60, 60, elbow_up=True)
+    down = solve_two_link((0, 0), (80, 40), 60, 60, elbow_up=False)
+    assert up.reachable and down.reachable
+    assert up.elbow is not None and down.elbow is not None
+    assert up.elbow[1] != down.elbow[1]
+    assert up.hand == down.hand == (80, 40)
+
+
 def test_parent_translation_preserves_local_solution() -> None:
     a = solve_two_link((0, 0), (80, 40), 60, 60)
     b = solve_two_link((200, 100), (280, 140), 60, 60)

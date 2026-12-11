@@ -1,6 +1,9 @@
 from pathlib import Path
 
+import pytest
+
 from video_runtime.ffmpeg_renderer import FFmpegRenderer
+from video_runtime.rendering import RenderError, render_project
 from video_runtime.models import (
     Animation,
     AnimationProperty,
@@ -243,3 +246,18 @@ def test_looping_media_uses_stream_loop() -> None:
 def test_filter_text_is_escaped() -> None:
     escaped = FFmpegRenderer._escape_filter_text("It's 10%: ready")
     assert escaped == "It\\'s 10\\%\\: ready"
+
+
+def test_render_project_rejects_duplicate_layer_ids(tmp_path: Path) -> None:
+    project = VideoProject(
+        title="dup", canvas=Canvas(width=320, height=180, fps=30),
+        scenes=[
+            Scene(id="s1", duration=1.0, layers=[
+                Layer(id="shared", kind=LayerKind.TEXT, duration=1.0,
+                      text="a", properties={"x": 10, "y": 10})]),
+            Scene(id="s2", duration=1.0, layers=[
+                Layer(id="shared", kind=LayerKind.TEXT, duration=1.0,
+                      text="b", properties={"x": 10, "y": 10})]),
+        ])
+    with pytest.raises(RenderError, match="duplicate_layer_id"):
+        render_project(project, tmp_path / "out.mp4")

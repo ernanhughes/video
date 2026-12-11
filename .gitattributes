@@ -1,0 +1,6 @@
+# Vector text assets are digest-bound; canonical LF keeps text stable.
+examples/harness/vector-synthesis/**/*.svg text eol=lf
+examples/harness/vector-synthesis/**/*.json text eol=lf
+examples/harness/vector-operations/**/*.svg text eol=lf
+examples/harness/vector-operations/**/*.json text eol=lf
+*.svg text eol=lf

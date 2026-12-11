@@ -1,0 +1,157 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "CHAR-AVERY-OPS",
+  "version": "v1",
+  "source_sha256": "efa2c7614c10bd1fa2a05d1eecaef69f29adb95c06aecaddbc197a3c1653f92b",
+  "components": [
+    {
+      "id": "character",
+      "group_id": "character",
+      "parent": null,
+      "role": "root",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "legs",
+      "group_id": "legs",
+      "parent": "character",
+      "role": "legs",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "torso",
+      "group_id": "torso",
+      "parent": "character",
+      "role": "torso",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "costume",
+      "group_id": "costume",
+      "parent": "character",
+      "role": "costume",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arm-left",
+      "group_id": "arm-left",
+      "parent": "character",
+      "role": "arm",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "arm-right",
+      "group_id": "arm-right",
+      "parent": "character",
+      "role": "arm",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "head",
+      "group_id": "head",
+      "parent": "character",
+      "role": "head",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "hair",
+      "group_id": "hair",
+      "parent": "character",
+      "role": "hair",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "emblem",
+      "group_id": "emblem",
+      "parent": "character",
+      "role": "emblem",
+      "anchors": {
+        "center": [
+          162.0,
+          240.0
+        ]
+      },
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

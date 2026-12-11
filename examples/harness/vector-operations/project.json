@@ -1,0 +1,282 @@
+{
+  "schema_version": "0.3",
+  "title": "VS-03 Graphical Operations Demo",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "vs03-locked",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s1-bg",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/environment-lab.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-char",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/character-avery-ops.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 160,
+            "y": 110,
+            "width": 300,
+            "height": 450
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 160.0,
+              "to_value": 480.0,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s1-door",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/door-closed.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 820,
+            "y": 250,
+            "width": 260,
+            "height": 300
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-terminal",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/terminal-locked.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 40,
+            "y": 40,
+            "width": 300,
+            "height": 210
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-lamp",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/lamp-on.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1120,
+            "y": 470,
+            "width": 110,
+            "height": 110
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-caption",
+          "kind": "text",
+          "start": 0.2,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Operation-built asset set — door closed, signal locked, lamp on",
+          "properties": {
+            "x": 640,
+            "y": 670,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs03-received",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s2-bg",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/environment-lab.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-char",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/character-arm-raised.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 480,
+            "y": 110,
+            "width": 300,
+            "height": 450
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 480.0,
+              "to_value": 780.0,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "s2-door",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/door-open.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 820,
+            "y": 250,
+            "width": 260,
+            "height": 300
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-terminal",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/terminal-received.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 40,
+            "y": 40,
+            "width": 300,
+            "height": 210
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-lamp",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/lamp-off.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1120,
+            "y": 470,
+            "width": 110,
+            "height": 110
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-caption",
+          "kind": "text",
+          "start": 0.2,
+          "duration": 2.6,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Same character reused — arm rotated, door open, signal received, lamp off",
+          "properties": {
+            "x": 640,
+            "y": 670,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

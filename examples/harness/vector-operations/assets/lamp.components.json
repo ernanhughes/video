@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "PROP-LAMP-OPS",
+  "version": "v1",
+  "source_sha256": "d754f0f8db7d0e52c03a9b65ceafbb93244af08419906549649cedf78523782a",
+  "components": [
+    {
+      "id": "lamp",
+      "group_id": "lamp",
+      "parent": null,
+      "role": "root",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "lamp-base",
+      "group_id": "lamp-base",
+      "parent": "lamp",
+      "role": "base",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "lens",
+      "group_id": "lens",
+      "parent": "lamp",
+      "role": "lens",
+      "anchors": {
+        "center": [
+          100.0,
+          100.0
+        ]
+      },
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

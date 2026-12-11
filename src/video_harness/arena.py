@@ -58,6 +58,8 @@ class CandidateRecord(BaseModel):
     technical_notes: str = ""
     created_run: str = ""
     execution_identity: str = ""  # adapter+checkpoint+request digest
+    representation: str = "raster"  # "raster" | "vector" | "geometry"
+    approach: str = ""  # e.g. direct-svg, constrained-svg, operations
     # Lifecycle
     status: str = "generated"  # one of CANDIDATE_STATES
     technically_validated_at: str | None = None
@@ -75,6 +77,9 @@ class AssessmentRecord(BaseModel):
     pass_rate: float | None = None
     evaluation_run: str = ""
     identity: dict = Field(default_factory=dict)
+    representation: str = "raster"
+    vector_metrics: dict = Field(default_factory=dict)
+    editability: dict = Field(default_factory=dict)
 
 
 class RankingEntry(BaseModel):

@@ -76,6 +76,8 @@ examples/harness/**/assets/*.png
 # VS-01 vector demo retains source-derived previews and the rendered film.
 !examples/harness/vector-synthesis/assets/*.png
 !examples/harness/vector-synthesis/film.mp4
+!examples/harness/vector-operations/assets/*.png
+!examples/harness/vector-operations/film.mp4
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/

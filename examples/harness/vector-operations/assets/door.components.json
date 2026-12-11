@@ -1,0 +1,77 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "PROP-DOOR-OPS",
+  "version": "v1",
+  "source_sha256": "0b25841e9bbd22a8dc4e48b809e4a3118c2737b2e484e9161b7d013bf0258906",
+  "components": [
+    {
+      "id": "door-root",
+      "group_id": "door-root",
+      "parent": null,
+      "role": "root",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "frame",
+      "group_id": "frame",
+      "parent": "door-root",
+      "role": "frame",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "door",
+      "group_id": "door",
+      "parent": "door-root",
+      "role": "door",
+      "anchors": {
+        "hinge": [
+          75.0,
+          335.0
+        ]
+      },
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "handle",
+      "group_id": "handle",
+      "parent": "door",
+      "role": "handle",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

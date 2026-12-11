@@ -553,7 +553,10 @@ def render_svg(svg_path: Path, png_path: Path, *,
 
 
 def sha256_text(text: str) -> str:
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+    # Canonical text digest: Git checkout may translate line endings on
+    # Windows, so normalize CRLF/CR to LF before hashing.
+    normalized = text.replace("\r\n", "\n").replace("\r", "\n")
+    return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
 
 
 def write_svg_text(path: Path, text: str) -> Path:

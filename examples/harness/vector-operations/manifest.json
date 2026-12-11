@@ -1,0 +1,71 @@
+{
+  "schema_version": "vs-03-demo/0.1",
+  "model_execution": "NOT_EVALUATED (no authorised text model executed)",
+  "assets": {
+    "character": {
+      "svg": "assets/character-avery-ops.svg",
+      "sha256": "efa2c7614c10bd1fa2a05d1eecaef69f29adb95c06aecaddbc197a3c1653f92b",
+      "operations": 20
+    },
+    "door": {
+      "svg": "assets/door.svg",
+      "sha256": "0b25841e9bbd22a8dc4e48b809e4a3118c2737b2e484e9161b7d013bf0258906",
+      "operations": 9
+    },
+    "terminal": {
+      "svg": "assets/terminal.svg",
+      "sha256": "286072badf54191f161ba09afea1ca4e0d2ab8425871fbdddaa4739ba87834f0",
+      "operations": 7
+    },
+    "lamp": {
+      "svg": "assets/lamp.svg",
+      "sha256": "d754f0f8db7d0e52c03a9b65ceafbb93244af08419906549649cedf78523782a",
+      "operations": 7
+    }
+  },
+  "revisions": {
+    "arm": {
+      "path": "revisions/character-arm-raised.svg",
+      "sha256": "402c747ac6e3b55d5ab86d8a862fc1969d33013cea3237e257fe805e9817d547"
+    },
+    "door-open": {
+      "path": "revisions/door-open.svg",
+      "sha256": "b9644c93d44daa7bac953abcfc263e7e4ce980e1cf5c62b67ee854fd30334662"
+    },
+    "terminal-received": {
+      "path": "revisions/terminal-received.svg",
+      "sha256": "b0560ca5237522c4589cf1a7e3b8842c8b1d78ce1bf3018f62566f959bf52e02"
+    },
+    "lamp-off": {
+      "path": "revisions/lamp-off.svg",
+      "sha256": "e07265846f5d57f44f6ff8acc85b9944e798303c04aa0244083401e00d4a2f47"
+    }
+  },
+  "project": {
+    "path": "project.json",
+    "sha256": "7ddcf0182184fd89bb69e96484a56de9bc7f167888579381e2144be4380d48a6"
+  },
+  "film": {
+    "path": "film.mp4",
+    "sha256": "409a8f124674650bf75c228fd07960a67a21237d164ac9078cb1847f49cbe5c7",
+    "size_bytes": 48444,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "6.000000",
+        "size": "48444"
+      }
+    },
+    "render_wall_s": 1.05
+  },
+  "build_wall_s": 1.44
+}

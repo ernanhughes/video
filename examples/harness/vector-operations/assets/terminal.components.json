@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.1",
+  "asset_id": "PROP-TERMINAL-OPS",
+  "version": "v1",
+  "source_sha256": "286072badf54191f161ba09afea1ca4e0d2ab8425871fbdddaa4739ba87834f0",
+  "components": [
+    {
+      "id": "terminal",
+      "group_id": "terminal",
+      "parent": null,
+      "role": "root",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "screen",
+      "group_id": "screen",
+      "parent": "terminal",
+      "role": "screen",
+      "anchors": {
+        "center": [
+          200.0,
+          120.0
+        ]
+      },
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    },
+    {
+      "id": "terminal-text",
+      "group_id": "terminal-text",
+      "parent": "terminal",
+      "role": "text",
+      "anchors": {},
+      "pivot": null,
+      "bbox": null,
+      "allowed_transforms": [
+        "translate",
+        "rotate",
+        "scale"
+      ],
+      "palette_roles": [],
+      "visible": true
+    }
+  ]
+}

@@ -123,6 +123,8 @@ def prop_map(svg_text: str) -> VectorComponentMap:
 
 
 def _digest(path: Path) -> str:
+    if path.suffix.lower() in (".svg", ".json", ".txt"):
+        return sha256_text(path.read_text(encoding="utf-8"))
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 

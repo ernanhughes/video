@@ -37,6 +37,13 @@ Retained under `docs/research/vector-synthesis/evidence/vs03r/generated/`:
 
 The contact sheet is `evidence/vs03r/contact-sheet.png`.
 
+## 3b. Method limitation
+
+The three generation sessions were **tool-using agent sessions**, not single-shot
+completions. The model could inspect the workspace and write files. This is
+valid for producing actual assets, but it is not a controlled single-response
+prompt benchmark. Token counts and per-session wall time were not exposed.
+
 ## 4. Cost measurement
 
 - Monetary cost: **$0.00** (free model route; no paid provider used).

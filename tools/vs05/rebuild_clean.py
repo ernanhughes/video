@@ -92,6 +92,11 @@ def main() -> int:
             "ok": expected["contact"]["shot_local_frame"]
             == produced["contact"]["shot_local_frame"],
         },
+        "trace_sha256": {
+            "expected": expected["trace"]["sha256"],
+            "produced": produced["trace"]["sha256"],
+            "ok": expected["trace"]["sha256"] == produced["trace"]["sha256"],
+        },
         "comparison_sha256": {
             "expected": expected_emotions["comparison"]["sha256"],
             "produced": produced_emotions["comparison"]["sha256"],

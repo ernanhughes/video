@@ -28,6 +28,7 @@ Every mechanical claim below has a measurement or a framed counter-example.
 | Contact-frame comparison | `examples/harness/vector-actor/v2/comparison-frame.png` |
 | Canonical project | `examples/harness/vector-actor/v2/project.json` |
 | Production manifest | `examples/harness/vector-actor/v2/manifest.json` |
+| Per-frame walk/reach/speech trace | `examples/harness/vector-actor/v2/trace.json` |
 | Emotional performance spec | `examples/harness/vector-actor/v2/emotions/performance-spec.json` |
 | Clean-clone rebuild report | `examples/harness/vector-actor/v2/clean-rebuild.json` |
 
@@ -56,6 +57,10 @@ The VS-04 baseline directory is untouched. VS-05 lives under `v2/`.
   residual ≤ 2 px, authored reach blend complete.
 - The screen revision changes `SIGNAL` → `OK` only after that gate. Before the
   gate the signal asset is shown.
+- Per-frame evidence is retained in `trace.json`: actor X/root Y, stance side,
+  contact X, sole height, slide and swing lift for 120 walk frames; blend,
+  reachability, residual, contact flag and terminal state for 120 reach
+  frames; audio level and mouth openness for 36 speech frames.
 - The interaction is recorded as a **press** with before/after state. A press
   is not represented as a `WorldState` pickup/release, because that would be
   semantically false. `WorldState` remains the canonical object state and is

@@ -117,6 +117,8 @@ Measured over 120 frames:
 
 These numbers are internally consistent because the root is solved from the
 planted endpoint. They demonstrate contact consistency, not natural gait.
+Per-frame values are retained in `v2/trace.json` (120 walk frames, 120 reach
+frames, 36 speech frames), not only in the aggregate manifest.
 
 ## 5. Locomotion limitation
 

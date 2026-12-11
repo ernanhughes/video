@@ -157,6 +157,13 @@
       "text": "OK"
     }
   ],
+  "trace": {
+    "path": "trace.json",
+    "sha256": "92fab4e7ec0d14c3e0a14b0019fc5793cfbd8314260797ec142f0237d470c353",
+    "walk_frames": 120,
+    "reach_frames": 120,
+    "speech_frames": 36
+  },
   "interaction": {
     "type": "press",
     "control": "terminal-control",
@@ -229,7 +236,7 @@
         }
       },
       "reproducible": true,
-      "render_wall_s": 1.68
+      "render_wall_s": 1.38
     },
     "walk": {
       "path": "walk-contact.mp4",
@@ -238,15 +245,15 @@
     }
   },
   "timing_s": {
-    "walk_generation": 12.37,
-    "walk_encode": 0.54,
+    "walk_generation": 12.28,
+    "walk_encode": 0.52,
     "shot_generation": [
-      12.33,
-      12.27,
-      12.23
+      12.21,
+      11.97,
+      12.02
     ],
-    "final_render": 1.68,
-    "build_total": 52.83
+    "final_render": 1.38,
+    "build_total": 51.52
   },
   "limitations": [
     "2D cutout rig; not mesh/skeletal anatomy",

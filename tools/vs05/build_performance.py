@@ -200,6 +200,7 @@ def simulate_walk(duration: float) -> dict:
     penetrations: list[float] = []
     previous_x = None
     speeds: list[float] = []
+    trace_frames: list[dict] = []
     for index in range(int(duration * FPS)):
         t = index / FPS
         phase = (t / WALK_CYCLE_S) % 1.0
@@ -225,6 +226,15 @@ def simulate_walk(duration: float) -> dict:
         penetrations.append(max(0.0, (root_y + ankle[1] + SHOE_SOLE_OFFSET)
                                 - GROUND_Y))
         penetrations.append(max(0.0, swing_sole - GROUND_Y))
+        trace_frames.append({
+            "frame": index, "time_s": round(t, 4),
+            "actor_x": round(x, 3), "root_y": round(root_y, 3),
+            "stance": stance, "contact_x": round(contact_x, 3),
+            "stance_ankle": [round(ankle[0], 3), round(ankle[1], 3)],
+            "sole_y": round(root_y + ankle[1] + SHOE_SOLE_OFFSET, 3),
+            "slide_px": round(abs((x + ankle[0]) - contact_x), 6),
+            "swing_lift_px": round(max(0.0, GROUND_Y - swing_sole), 3),
+        })
         if previous_x is not None:
             speeds.append(abs(x - previous_x) * FPS)
         previous_x = x
@@ -243,6 +253,7 @@ def simulate_walk(duration: float) -> dict:
         "root_speed_max_px_s": max(speeds),
         "duration_s": duration,
         "frames": len(trajectory),
+        "trace_frames": trace_frames,
     }
 
 
@@ -364,6 +375,8 @@ def main() -> int:
     shot_contact_frame = None
     mouth_during_speech: list[float] = []
     audio_during_speech: list[float] = []
+    reach_trace: list[dict] = []
+    speech_trace: list[dict] = []
     for shot in range(3):
         directory = FRAMES / f"shot{shot + 1}"
         directory.mkdir(parents=True, exist_ok=True)
@@ -376,6 +389,8 @@ def main() -> int:
                 terminal = signal
             elif shot == 1:
                 x = final_x
+                blend = None
+                result = None
                 if t < 1.0:
                     breathe = 0.6 * math.sin(2 * math.pi * 0.5 * t)
                     pose = VectorPose(
@@ -397,6 +412,15 @@ def main() -> int:
                         first_contact_frame = index
                         shot_contact_frame = index
                 terminal = ready if contact else signal
+                reach_trace.append({
+                    "frame": index, "time_s": round(t, 4),
+                    "blend": None if blend is None else round(blend, 4),
+                    "reachable": None if result is None else result.reachable,
+                    "residual_px": None if result is None else result.residual,
+                    "violations": [] if result is None else result.violations,
+                    "contact": contact,
+                    "terminal_state": "OK" if contact else "SIGNAL",
+                })
             else:
                 x = final_x
                 if t < 0.8:
@@ -411,6 +435,10 @@ def main() -> int:
                     mouth = mouth_open_from_level(level)
                     mouth_during_speech.append(mouth)
                     audio_during_speech.append(level)
+                    speech_trace.append({
+                        "frame": index, "time_s": round(t, 4),
+                        "audio_level": level, "mouth_open": mouth,
+                    })
                     pose = VectorPose(
                         expression="neutral", mouth_open=mouth,
                         rotations={"head-joint": 1.5,
@@ -430,6 +458,25 @@ def main() -> int:
 
     if first_contact_frame is None:
         raise SystemExit("terminal state never gated by measured contact")
+
+    trace_path = V2 / "trace.json"
+    trace = {
+        "schema_version": "vs-05-trace/0.1",
+        "fps": FPS,
+        "walk": walk["trace_frames"],
+        "reach": reach_trace,
+        "speech": speech_trace,
+        "contact": {
+            "shot_local_frame": shot_contact_frame,
+            "world_target": list(target_world),
+            "terminal_state_before": "SIGNAL",
+            "terminal_state_after": "OK",
+            "release": None,
+            "semantic": "press; no release event",
+        },
+    }
+    trace_path.write_text(json.dumps(trace, indent=2) + "\n",
+                          encoding="utf-8")
 
     project = VideoProject(
         title="VS-05 Articulated Performance (IK/contact)",
@@ -536,6 +583,10 @@ def main() -> int:
                         "recorded press interaction; not rigid-body physics",
         },
         "terminal_revisions": revisions,
+        "trace": {"path": "trace.json", "sha256": sha(trace_path),
+                  "walk_frames": len(walk["trace_frames"]),
+                  "reach_frames": len(reach_trace),
+                  "speech_frames": len(speech_trace)},
         "interaction": {
             "type": "press",
             "control": "terminal-control",

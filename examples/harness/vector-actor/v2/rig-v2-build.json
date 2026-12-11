@@ -1,0 +1,228 @@
+{
+  "source": "examples\\harness\\vector-actor\\v2\\assets\\source-engineer.svg",
+  "source_sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93",
+  "rig_sha256": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+  "joints": [
+    {
+      "id": "actor-root",
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "kind": "root",
+      "limits": null
+    },
+    {
+      "id": "hips",
+      "parent": "actor-root",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": null
+    },
+    {
+      "id": "leg-left-thigh",
+      "parent": "hips",
+      "pivot": [
+        232.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -32.0,
+        32.0
+      ]
+    },
+    {
+      "id": "leg-left-shin",
+      "parent": "leg-left-thigh",
+      "pivot": [
+        226.0,
+        380.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -55.0,
+        5.0
+      ]
+    },
+    {
+      "id": "foot-left",
+      "parent": "leg-left-shin",
+      "pivot": [
+        220.0,
+        456.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "id": "leg-right-thigh",
+      "parent": "hips",
+      "pivot": [
+        280.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -32.0,
+        32.0
+      ]
+    },
+    {
+      "id": "leg-right-shin",
+      "parent": "leg-right-thigh",
+      "pivot": [
+        286.0,
+        380.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -55.0,
+        5.0
+      ]
+    },
+    {
+      "id": "foot-right",
+      "parent": "leg-right-shin",
+      "pivot": [
+        292.0,
+        456.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "id": "torso-joint",
+      "parent": "hips",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -12.0,
+        12.0
+      ]
+    },
+    {
+      "id": "arm-left-upper",
+      "parent": "torso-joint",
+      "pivot": [
+        196.0,
+        192.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -120.0,
+        95.0
+      ]
+    },
+    {
+      "id": "arm-left-fore",
+      "parent": "arm-left-upper",
+      "pivot": [
+        176.0,
+        256.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        0.0,
+        145.0
+      ]
+    },
+    {
+      "id": "arm-right-upper",
+      "parent": "torso-joint",
+      "pivot": [
+        316.0,
+        192.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -120.0,
+        95.0
+      ]
+    },
+    {
+      "id": "arm-right-fore",
+      "parent": "arm-right-upper",
+      "pivot": [
+        336.0,
+        256.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -145.0,
+        0.0
+      ]
+    },
+    {
+      "id": "head-joint",
+      "parent": "torso-joint",
+      "pivot": [
+        256.0,
+        165.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -22.0,
+        22.0
+      ]
+    }
+  ],
+  "groups": [
+    "actor-root",
+    "hips",
+    "leg-left-thigh",
+    "leg-left-shin",
+    "foot-left",
+    "leg-right-thigh",
+    "leg-right-shin",
+    "foot-right",
+    "torso-joint",
+    "arm-left-upper",
+    "arm-left-fore",
+    "arm-right-upper",
+    "arm-right-fore",
+    "torso",
+    "badge",
+    "emblem",
+    "belt",
+    "neck",
+    "head-joint",
+    "head",
+    "hair",
+    "face-details",
+    "gaze-left",
+    "gaze-right"
+  ],
+  "profile_metrics": {
+    "bytes": 7697,
+    "elements": 84,
+    "paths": 30,
+    "path_commands": 103,
+    "max_depth": 8,
+    "groups": 24,
+    "texts": 0,
+    "semantic_ids": 82,
+    "use_refs": 0
+  },
+  "refinements": [
+    "segmented upper/lower arms with elbow pivots",
+    "segmented thighs/shins with knee pivots",
+    "independent foot groups",
+    "independent sclera/pupils for gaze",
+    "smile/tense mouth variants and open mouth",
+    "joint limits recorded and enforced"
+  ]
+}

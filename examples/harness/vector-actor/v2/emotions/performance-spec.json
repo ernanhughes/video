@@ -1,0 +1,114 @@
+{
+  "schema_version": "vs-05-performance/0.2",
+  "actor": "CHAR-VS05-ENGINEER",
+  "narrative": "The engineer approaches a terminal and reacts to it.",
+  "staging": {
+    "actor_x": 462.006,
+    "terminal_x": 712.006,
+    "ground_y": 470.0
+  },
+  "intended_emotions": {
+    "excited": "quick posture bob, arms held out, smile, gaze on terminal",
+    "frightened": "recoil, raised guard, tense mouth, gaze held on terminal",
+    "concealed": "startle, controlled tension, delayed return to neutral"
+  },
+  "observable_channels": [
+    "root",
+    "torso",
+    "head",
+    "upper arm",
+    "forearm",
+    "gaze",
+    "eyebrows",
+    "mouth"
+  ],
+  "disclaimer": "intended emotion is separated from observable actions; no audience emotion recognition is claimed",
+  "clips": {
+    "excited": {
+      "path": "excited.mp4",
+      "sha256": "a3ee0c75e1236e181efc312111521ccd35e871b20a9bc4d2cfed362d6483e36f",
+      "frames": 150,
+      "channels": {
+        "upper_arm_max_deg": 93.0,
+        "forearm_max_deg": 15.0,
+        "torso_range_deg": [
+          -2.0,
+          2.0
+        ],
+        "head_range_deg": [
+          -3.0,
+          3.0
+        ],
+        "gaze_max_px": 2.24,
+        "mouth_open_range": [
+          0.0,
+          0.0
+        ],
+        "root_offset_max_px": 2.5,
+        "expression_sequence": [
+          "happy"
+        ]
+      },
+      "generation_wall_s": 15.54,
+      "encode_wall_s": 0.66
+    },
+    "frightened": {
+      "path": "frightened.mp4",
+      "sha256": "2289858b9fe3b7bfc44d3c3c53823329cecb91ffb5df73dc8fa55d207e17a568",
+      "frames": 150,
+      "channels": {
+        "upper_arm_max_deg": 68.0,
+        "forearm_max_deg": 45.0,
+        "torso_range_deg": [
+          -8.0,
+          -8.0
+        ],
+        "head_range_deg": [
+          -10.0,
+          -10.0
+        ],
+        "gaze_max_px": 2.5,
+        "mouth_open_range": [
+          0.0,
+          0.0
+        ],
+        "root_offset_max_px": 5.5,
+        "expression_sequence": [
+          "tense"
+        ]
+      },
+      "generation_wall_s": 15.7,
+      "encode_wall_s": 0.6
+    },
+    "concealed": {
+      "path": "concealed.mp4",
+      "sha256": "2472f73de88c49e5422d04e224c31c9c1fc208e30dfc279d3d8dcc2af666fff4",
+      "frames": 150,
+      "channels": {
+        "upper_arm_max_deg": 40.0,
+        "forearm_max_deg": 28.0,
+        "torso_range_deg": [
+          -3.0,
+          2.0
+        ],
+        "head_range_deg": [
+          -5.0,
+          2.0
+        ],
+        "gaze_max_px": 2.24,
+        "mouth_open_range": [
+          0.0,
+          0.0
+        ],
+        "root_offset_max_px": 0.0,
+        "expression_sequence": [
+          "surprised",
+          "tense",
+          "neutral"
+        ]
+      },
+      "generation_wall_s": 15.11,
+      "encode_wall_s": 0.53
+    }
+  }
+}

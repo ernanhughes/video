@@ -1,0 +1,262 @@
+{
+  "schema_version": "vs-05-production/0.2",
+  "rig": {
+    "path": "assets/engineer-rig-v2.svg",
+    "sha256": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+    "joints": 14,
+    "segments": [
+      "upper/lower arm",
+      "thigh/shin",
+      "foot",
+      "torso",
+      "head"
+    ]
+  },
+  "source": {
+    "engineer": "assets/source-engineer.svg",
+    "engineer_sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93",
+    "terminal": "assets/source-terminal.svg",
+    "terminal_sha256": "03935637c6cd79af82c4f8f98b660bc88ca1f1d534212b9226192b885bdd25c3"
+  },
+  "staging": {
+    "ground_y": 470.0,
+    "actor_y": 0,
+    "terminal_scale": 0.62,
+    "terminal_offset_x": 250.0,
+    "terminal_y": 152.56,
+    "target_local": [
+      400.0,
+      285.0
+    ],
+    "target_world": [
+      862.006,
+      285.0
+    ],
+    "target_terminal_local": [
+      241.94,
+      213.61
+    ],
+    "note": "hand target lands on the terminal screen; terminal is fixed in world space"
+  },
+  "walk": {
+    "start_x": 100.0,
+    "final_x": 462.006,
+    "duration_s": 4.0,
+    "frames": 120,
+    "cycle_s": 1.6,
+    "stance_count": 5,
+    "contacts": [
+      {
+        "frame": 0,
+        "time_s": 0.0,
+        "side": "left",
+        "x": 358.096
+      },
+      {
+        "frame": 24,
+        "time_s": 0.8,
+        "side": "right",
+        "x": 501.83
+      },
+      {
+        "frame": 48,
+        "time_s": 1.6,
+        "side": "left",
+        "x": 502.876
+      },
+      {
+        "frame": 73,
+        "time_s": 2.433,
+        "side": "right",
+        "x": 646.61
+      },
+      {
+        "frame": 96,
+        "time_s": 3.2,
+        "side": "left",
+        "x": 647.656
+      }
+    ],
+    "slide_max_px": 0.0,
+    "vertical_error_max_px": 0.0,
+    "swing_lift_max_px": 10.942,
+    "penetration_max_px": 0.060239,
+    "root_speed_mean_px_s": 90.5,
+    "root_speed_max_px_s": 95.57,
+    "root_y_range": [
+      -0.459,
+      7.537
+    ],
+    "note": "endpoint foot planting (x and y) with sole counter-rotation; not a full foot-roll gait"
+  },
+  "contact": {
+    "tolerance_px": 2.0,
+    "shot_local_frame": 102,
+    "shot_local_time_s": 3.4,
+    "world_target": [
+      862.006,
+      285.0
+    ],
+    "terminal_local_target": [
+      241.94,
+      213.61
+    ],
+    "ik": {
+      "reachable": true,
+      "residual_px": 0.0,
+      "elbow": [
+        346.2612028847839,
+        251.83278449116293
+      ],
+      "note": ""
+    },
+    "gated": true,
+    "semantic": "reachable IK with residual <= tolerance and full authored blend gates the terminal revision and a symbolic WorldState change; not rigid-body physics"
+  },
+  "terminal_revisions": [
+    {
+      "op": "visibility",
+      "component": "background",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "lab-wall",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "wall-panel-a",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "wall-panel-b",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "wall-panel-c",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "floor-shadow",
+      "visible": false
+    },
+    {
+      "op": "set_text_layout",
+      "component": "screen-group",
+      "x": 256,
+      "y": 200,
+      "font_size": 30
+    },
+    {
+      "op": "update_text",
+      "component": "screen-group",
+      "text": "OK"
+    }
+  ],
+  "world_state": {
+    "initial": {
+      "objects": {
+        "terminal-control": {
+          "holder": null,
+          "surface": "terminal",
+          "position": [
+            0.75,
+            0.0,
+            0.6
+          ]
+        }
+      }
+    },
+    "after_press": {
+      "objects": {
+        "terminal-control": {
+          "holder": null,
+          "surface": "terminal",
+          "position": [
+            0.75,
+            0.0,
+            0.6
+          ],
+          "env_ref": ""
+        }
+      }
+    }
+  },
+  "speech": {
+    "path": "assets/voice-line.wav",
+    "sha256": "a57c4cb90bb1604b192065816e62624d3ab190bf137f6c986c1371f92db33ea0",
+    "voice": "Microsoft David Desktop",
+    "rate": 2,
+    "measured_s": 1.1894,
+    "source": "committed voice-line.wav reused for deterministic rebuild",
+    "text": "It answered.",
+    "mouth_frames": 36,
+    "mouth_open_range": [
+      0.05,
+      1.0
+    ],
+    "audio_level_range": [
+      0.0,
+      1.0
+    ],
+    "envelope_correlation": 0.9904,
+    "note": "amplitude-driven mouth activity from the SAPI waveform; not lip-sync"
+  },
+  "films": {
+    "final": {
+      "path": "film.mp4",
+      "sha256": "21aa4df856b3f942e38e9e8c5bc13e28836a606f245b1e16ccf8589fb120c85f",
+      "size_bytes": 225514,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "12.000000",
+          "size": "225514"
+        }
+      },
+      "reproducible": true,
+      "render_wall_s": 1.58
+    },
+    "walk": {
+      "path": "walk-contact.mp4",
+      "sha256": "4ca3097fc9586452d22d4b9103475a8539c961298892b7331c52c8f4649a1a9b",
+      "size_bytes": 199625
+    }
+  },
+  "timing_s": {
+    "walk_generation": 16.36,
+    "walk_encode": 1.04,
+    "shot_generation": [
+      15.51,
+      14.83,
+      14.39
+    ],
+    "final_render": 1.58,
+    "build_total": 64.61
+  },
+  "limitations": [
+    "2D cutout rig; not mesh/skeletal anatomy",
+    "contact is a geometric 2D hand/screen target, not rigid-body simulation",
+    "walking plants foot endpoints with sole counter-rotation; no foot roll/heel-toe",
+    "mouth activity is amplitude-driven from speech audio, not lip-sync",
+    "WorldState pickup/release is symbolic bookkeeping, gated by measured contact",
+    "emotion is authored through observable channels; no observer study"
+  ]
+}

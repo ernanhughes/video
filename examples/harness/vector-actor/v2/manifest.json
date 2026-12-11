@@ -111,7 +111,7 @@
       "note": ""
     },
     "gated": true,
-    "semantic": "reachable IK with residual <= tolerance and full authored blend gates the terminal revision and a symbolic WorldState change; not rigid-body physics"
+    "semantic": "reachable IK with residual <= tolerance and full authored blend gates the terminal revision and the recorded press interaction; not rigid-body physics"
   },
   "terminal_revisions": [
     {
@@ -157,6 +157,16 @@
       "text": "OK"
     }
   ],
+  "interaction": {
+    "type": "press",
+    "control": "terminal-control",
+    "anchor": "screen",
+    "contact_frame": 102,
+    "state_before": "SIGNAL",
+    "state_after": "OK",
+    "gated_by": "IK reachability, residual <= tolerance, full blend",
+    "note": "a screen press is not a pickup; WorldState is kept for object bookkeeping only and is not mutated by the press"
+  },
   "world_state": {
     "initial": {
       "objects": {
@@ -171,20 +181,7 @@
         }
       }
     },
-    "after_press": {
-      "objects": {
-        "terminal-control": {
-          "holder": null,
-          "surface": "terminal",
-          "position": [
-            0.75,
-            0.0,
-            0.6
-          ],
-          "env_ref": ""
-        }
-      }
-    }
+    "note": "WorldState models pickup/release only; the terminal press is recorded as an interaction and asset revision instead of a misleading pickup/release pair"
   },
   "speech": {
     "path": "assets/voice-line.wav",
@@ -232,7 +229,7 @@
         }
       },
       "reproducible": true,
-      "render_wall_s": 1.58
+      "render_wall_s": 1.68
     },
     "walk": {
       "path": "walk-contact.mp4",
@@ -241,22 +238,22 @@
     }
   },
   "timing_s": {
-    "walk_generation": 16.36,
-    "walk_encode": 1.04,
+    "walk_generation": 12.37,
+    "walk_encode": 0.54,
     "shot_generation": [
-      15.51,
-      14.83,
-      14.39
+      12.33,
+      12.27,
+      12.23
     ],
-    "final_render": 1.58,
-    "build_total": 64.61
+    "final_render": 1.68,
+    "build_total": 52.83
   },
   "limitations": [
     "2D cutout rig; not mesh/skeletal anatomy",
     "contact is a geometric 2D hand/screen target, not rigid-body simulation",
     "walking plants foot endpoints with sole counter-rotation; no foot roll/heel-toe",
     "mouth activity is amplitude-driven from speech audio, not lip-sync",
-    "WorldState pickup/release is symbolic bookkeeping, gated by measured contact",
+    "the press is recorded as an interaction + terminal revision; WorldState is not mutated with a misleading pickup/release",
     "emotion is authored through observable channels; no observer study"
   ]
 }

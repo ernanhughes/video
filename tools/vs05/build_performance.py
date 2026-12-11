@@ -485,8 +485,6 @@ def main() -> int:
 
     initial = WorldState(objects={"terminal-control": {
         "holder": None, "surface": "terminal", "position": [0.75, 0.0, 0.6]}})
-    contact_state = initial.pickup("terminal-control", "engineer").release(
-        "terminal-control", "terminal", [0.75, 0.0, 0.6])
     manifest = {
         "schema_version": "vs-05-production/0.2",
         "rig": {"path": "assets/engineer-rig-v2.svg",
@@ -534,12 +532,27 @@ def main() -> int:
                    "note": probe.note},
             "gated": True,
             "semantic": "reachable IK with residual <= tolerance and full "
-                        "authored blend gates the terminal revision and a "
-                        "symbolic WorldState change; not rigid-body physics",
+                        "authored blend gates the terminal revision and the "
+                        "recorded press interaction; not rigid-body physics",
         },
         "terminal_revisions": revisions,
-        "world_state": {"initial": initial.model_dump(),
-                        "after_press": contact_state.model_dump()},
+        "interaction": {
+            "type": "press",
+            "control": "terminal-control",
+            "anchor": "screen",
+            "contact_frame": shot_contact_frame,
+            "state_before": "SIGNAL",
+            "state_after": "OK",
+            "gated_by": "IK reachability, residual <= tolerance, full blend",
+            "note": "a screen press is not a pickup; WorldState is kept for "
+                    "object bookkeeping only and is not mutated by the press",
+        },
+        "world_state": {
+            "initial": initial.model_dump(),
+            "note": "WorldState models pickup/release only; the terminal press "
+                    "is recorded as an interaction and asset revision instead "
+                    "of a misleading pickup/release pair",
+        },
         "speech": {
             "path": "assets/voice-line.wav", "sha256": sha(VOICE),
             "voice": "Microsoft David Desktop", "rate": 2,
@@ -574,7 +587,8 @@ def main() -> int:
             "contact is a geometric 2D hand/screen target, not rigid-body simulation",
             "walking plants foot endpoints with sole counter-rotation; no foot roll/heel-toe",
             "mouth activity is amplitude-driven from speech audio, not lip-sync",
-            "WorldState pickup/release is symbolic bookkeeping, gated by measured contact",
+            "the press is recorded as an interaction + terminal revision; "
+            "WorldState is not mutated with a misleading pickup/release",
             "emotion is authored through observable channels; no observer study",
         ],
     }

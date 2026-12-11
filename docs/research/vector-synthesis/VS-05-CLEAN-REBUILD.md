@@ -15,7 +15,7 @@ $env:PYTHONPATH = "$PWD\src"
 C:\Projects\video\venv\Scripts\python.exe tools\vs05\rebuild_clean.py
 ```
 
-The clone starts at commit `37ec8ee`, with a clean working tree
+The clone starts at commit `4af9763`, with a clean working tree
 (`clean_before_build: true`). It contains only committed files: no prior frame
 directories, no generated terminal PNGs, no film, no SAPI compiler scratch.
 
@@ -39,6 +39,7 @@ with the hashes produced in the clone.
 | Final film SHA-256 | **PASS** (`21aa4df8…20c85f`) |
 | Walk SHA-256 | **PASS** (`4ca3097f…9a1a9b`) |
 | Contact gate frame | **PASS** (102) |
+| Per-frame trace SHA-256 | **PASS** (`92fab4e7…70c353`) |
 | Comparison SHA-256 | **PASS** (`a9ede767…25513d`) |
 | Excited clip SHA-256 | **PASS** (`a3ee0c75…e36f`) |
 | Frightened clip SHA-256 | **PASS** (`2289858b…a568`) |

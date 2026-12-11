@@ -1,7 +1,7 @@
 {
   "schema_version": "vs-05-clean-rebuild/0.1",
   "workspace": "fresh clone of the committed VS-05 revision",
-  "commit": "37ec8ee6e2b0a3c30444be739860f0566834d08f",
+  "commit": "4af976330dd305c9e5b98860d5689323e8015e0e",
   "clean_before_build": true,
   "dirty_after_build": [
     "M examples/harness/vector-actor/v2/assets/rig-v2-components.json",
@@ -18,11 +18,11 @@
     },
     {
       "script": "build_performance.py",
-      "wall_s": 67.25
+      "wall_s": 66.26
     },
     {
       "script": "emotions.py",
-      "wall_s": 64.49
+      "wall_s": 60.37
     }
   ],
   "checks": {
@@ -44,6 +44,11 @@
     "contact_shot_local_frame": {
       "expected": 102,
       "produced": 102,
+      "ok": true
+    },
+    "trace_sha256": {
+      "expected": "92fab4e7ec0d14c3e0a14b0019fc5793cfbd8314260797ec142f0237d470c353",
+      "produced": "92fab4e7ec0d14c3e0a14b0019fc5793cfbd8314260797ec142f0237d470c353",
       "ok": true
     },
     "comparison_sha256": {

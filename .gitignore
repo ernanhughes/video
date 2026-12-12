@@ -85,6 +85,12 @@ examples/harness/vector-actor/.compiler/
 !examples/harness/vector-actor/assets/*.png
 !examples/harness/vector-actor/assets/shots/*.mp4
 !examples/harness/vector-actor/*.mp4
+# VS-05 performance productions and their source-derived staging assets.
+!examples/harness/vector-actor/v2/*.mp4
+!examples/harness/vector-actor/v2/assets/shots/*.mp4
+!examples/harness/vector-actor/v2/emotions/*.mp4
+!examples/harness/vector-actor/v2/assets/*.png
+examples/harness/vector-actor/v2/**/.compiler/
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/

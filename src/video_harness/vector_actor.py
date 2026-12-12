@@ -33,6 +33,8 @@ class VectorJoint(BaseModel):
     parent: str | None = None
     pivot: list[float] = Field(min_length=2, max_length=2)
     kind: Literal["root", "rotate"] = "rotate"
+    limits: list[float] | None = Field(default=None, min_length=2,
+                                       max_length=2)
 
 
 class ActorRig(BaseModel):
@@ -42,19 +44,25 @@ class ActorRig(BaseModel):
     joints: list[VectorJoint] = Field(min_length=1)
     mouth_line_id: str = "mouth"
     mouth_open_id: str = "mouth-open"
+    mouth_smile_id: str | None = None
+    mouth_tense_id: str | None = None
     eyebrow_left_id: str = "eyebrow-left"
     eyebrow_right_id: str = "eyebrow-right"
     emblem_id: str = "emblem"
+    pupil_left_id: str | None = None
+    pupil_right_id: str | None = None
 
 
 class VectorPose(BaseModel):
     root: list[float] = Field(default_factory=lambda: [0.0, 0.0],
                               min_length=2, max_length=2)
     rotations: dict[str, float] = Field(default_factory=dict)
-    expression: Literal["neutral", "concerned", "surprised",
-                        "speaking"] = "neutral"
+    expression: Literal["neutral", "concerned", "surprised", "speaking",
+                        "happy", "tense"] = "neutral"
     mouth_open: float = Field(default=0.0, ge=0.0, le=1.0)
     emblem_visible: bool = True
+    gaze: list[float] = Field(default_factory=lambda: [0.0, 0.0],
+                              min_length=2, max_length=2)
 
 
 def _find(root: ET.Element, element_id: str) -> ET.Element | None:
@@ -78,6 +86,11 @@ def validate_rig(rig_svg: str, rig: ActorRig) -> list[str]:
             errors.append(f"joint {joint.id} parent {joint.parent} missing")
         if not (0 <= joint.pivot[0] <= 512 and 0 <= joint.pivot[1] <= 512):
             errors.append(f"joint {joint.id} pivot outside canvas")
+        if joint.limits is not None:
+            if joint.limits[0] > joint.limits[1]:
+                errors.append(f"joint {joint.id} limits reversed")
+            elif not (-180 <= joint.limits[0] <= joint.limits[1] <= 180):
+                errors.append(f"joint {joint.id} limits outside [-180,180]")
     # parent cycle
     by_id = {joint.id: joint for joint in rig.joints}
     for joint in rig.joints:
@@ -107,6 +120,11 @@ def evaluate_pose(rig_svg: str, rig: ActorRig,
                       f"translate({pose.root[0]:.3f} {pose.root[1]:.3f})")
         else:
             angle = float(pose.rotations.get(joint.id, 0.0))
+            if joint.limits is not None and not (
+                    joint.limits[0] <= angle <= joint.limits[1]):
+                raise RigError(
+                    f"joint {joint.id} angle {angle:.2f} outside "
+                    f"{joint.limits}")
             group.set("transform",
                       f"rotate({angle:.3f} {joint.pivot[0]:.3f} "
                       f"{joint.pivot[1]:.3f})")
@@ -124,6 +142,21 @@ def evaluate_pose(rig_svg: str, rig: ActorRig,
         mouth.set("display", "none" if openness > 0.05 else "inline")
         mouth_open.set("display", "inline" if openness > 0.05 else "none")
         mouth_open.set("ry", f"{2 + 7 * openness:.2f}")
+    smile = _find(root, rig.mouth_smile_id) if rig.mouth_smile_id else None
+    tense = _find(root, rig.mouth_tense_id) if rig.mouth_tense_id else None
+    if smile is not None and tense is not None:
+        smile.set("display", "inline" if pose.expression == "happy"
+                  and openness <= 0.05 else "none")
+        tense.set("display", "inline" if pose.expression == "tense"
+                  and openness <= 0.05 else "none")
+        if pose.expression in ("happy", "tense"):
+            if mouth is not None:
+                mouth.set("display", "none")
+    for pupil_id in (rig.pupil_left_id, rig.pupil_right_id):
+        pupil = _find(root, pupil_id) if pupil_id else None
+        if pupil is not None:
+            pupil.set("transform",
+                      f"translate({pose.gaze[0]:.2f} {pose.gaze[1]:.2f})")
     left = _find(root, rig.eyebrow_left_id)
     right = _find(root, rig.eyebrow_right_id)
     if left is not None and right is not None:

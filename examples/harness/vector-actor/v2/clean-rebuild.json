@@ -1,0 +1,77 @@
+{
+  "schema_version": "vs-05-clean-rebuild/0.1",
+  "workspace": "fresh clone of the committed VS-05 revision",
+  "commit": "4af976330dd305c9e5b98860d5689323e8015e0e",
+  "clean_before_build": true,
+  "dirty_after_build": [
+    "M examples/harness/vector-actor/v2/assets/rig-v2-components.json",
+    " M examples/harness/vector-actor/v2/assets/rig-v2.json",
+    " M examples/harness/vector-actor/v2/emotions/manifest.json",
+    " M examples/harness/vector-actor/v2/emotions/performance-spec.json",
+    " M examples/harness/vector-actor/v2/manifest.json",
+    " M examples/harness/vector-actor/v2/rig-v2-build.json"
+  ],
+  "steps": [
+    {
+      "script": "build_rig_v2.py",
+      "wall_s": 0.51
+    },
+    {
+      "script": "build_performance.py",
+      "wall_s": 66.26
+    },
+    {
+      "script": "emotions.py",
+      "wall_s": 60.37
+    }
+  ],
+  "checks": {
+    "rig_sha256": {
+      "expected": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+      "produced": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+      "ok": true
+    },
+    "film_sha256": {
+      "expected": "21aa4df856b3f942e38e9e8c5bc13e28836a606f245b1e16ccf8589fb120c85f",
+      "produced": "21aa4df856b3f942e38e9e8c5bc13e28836a606f245b1e16ccf8589fb120c85f",
+      "ok": true
+    },
+    "walk_sha256": {
+      "expected": "4ca3097fc9586452d22d4b9103475a8539c961298892b7331c52c8f4649a1a9b",
+      "produced": "4ca3097fc9586452d22d4b9103475a8539c961298892b7331c52c8f4649a1a9b",
+      "ok": true
+    },
+    "contact_shot_local_frame": {
+      "expected": 102,
+      "produced": 102,
+      "ok": true
+    },
+    "trace_sha256": {
+      "expected": "92fab4e7ec0d14c3e0a14b0019fc5793cfbd8314260797ec142f0237d470c353",
+      "produced": "92fab4e7ec0d14c3e0a14b0019fc5793cfbd8314260797ec142f0237d470c353",
+      "ok": true
+    },
+    "comparison_sha256": {
+      "expected": "a9ede767334f4313ed8c82db30dcdeccbb9f68a80d17144bebda7b7a2825513d",
+      "produced": "a9ede767334f4313ed8c82db30dcdeccbb9f68a80d17144bebda7b7a2825513d",
+      "ok": true
+    },
+    "clip_excited_sha256": {
+      "expected": "a3ee0c75e1236e181efc312111521ccd35e871b20a9bc4d2cfed362d6483e36f",
+      "produced": "a3ee0c75e1236e181efc312111521ccd35e871b20a9bc4d2cfed362d6483e36f",
+      "ok": true
+    },
+    "clip_frightened_sha256": {
+      "expected": "2289858b9fe3b7bfc44d3c3c53823329cecb91ffb5df73dc8fa55d207e17a568",
+      "produced": "2289858b9fe3b7bfc44d3c3c53823329cecb91ffb5df73dc8fa55d207e17a568",
+      "ok": true
+    },
+    "clip_concealed_sha256": {
+      "expected": "2472f73de88c49e5422d04e224c31c9c1fc208e30dfc279d3d8dcc2af666fff4",
+      "produced": "2472f73de88c49e5422d04e224c31c9c1fc208e30dfc279d3d8dcc2af666fff4",
+      "ok": true
+    }
+  },
+  "verdict": "PASS",
+  "note": "generated frame directories are gitignored; hash equality of the committed rig, film, walk and emotional clips is the rebuild evidence"
+}

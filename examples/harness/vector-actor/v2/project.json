@@ -1,0 +1,170 @@
+{
+  "schema_version": "0.3",
+  "title": "VS-05 Articulated Performance (IK/contact)",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "vs05-enter",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s1-v",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shots/shot1.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-c",
+          "kind": "text",
+          "start": 0.3,
+          "duration": 3.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Contact-constrained entry toward the terminal.",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs05-examine",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s2-v",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shots/shot2.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-c",
+          "kind": "text",
+          "start": 0.3,
+          "duration": 3.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Gaze, concern, and a measured reach to the control.",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "vs05-react",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s3-v",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/shots/shot3.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s3-a",
+          "kind": "audio",
+          "start": 0.8,
+          "duration": 1.1894,
+          "source": "assets/voice-line.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "s3-c",
+          "kind": "text",
+          "start": 0.3,
+          "duration": 3.4,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "The terminal answers: \"It answered.\"",
+          "properties": {
+            "x": 640,
+            "y": 665,
+            "align": "center",
+            "font_size": 30,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

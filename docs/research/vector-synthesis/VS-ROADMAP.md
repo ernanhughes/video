@@ -10,9 +10,9 @@ does not start the next one automatically.
 | **VS-02** | Local Unlimited-SVG qualification and raster→vector benchmark | **EXECUTED, NOT PRODUCTION-QUALIFIED** — BF16 local run; 2/3 unique outputs safe; see VS-02R | **VS-02N** | Static sanitisation of rejected CHAR-001 | **EXECUTED** — valid derived asset; not a raw pass |
 | **VS-03** | Text-to-SVG / graphical construction + Vector Arena | **EXECUTED (VS-03R)** — free-model nine-cell benchmark; model not production-qualified |
 | **VS-03R** | Actual free-model nine-cell benchmark and generated production | **EXECUTED** — 8/9 safe; contact sheet + 6 s film |
-| **VS-04** | Articulated vector actor, poses, 12 s performance | **EXECUTED** — 2D cutout rig; functional, not polished |
-| VS-05 | Reusable vector motion/animation | Proposed — current demo uses VideoProject x-motion; SVG-native animation separate |
-| VS-06 | Complete SVG-based Awakening production | Proposed — compare vector vs Blender vs raster |
+| **VS-04** | Articulated vector actor, poses, 12 s performance | **EXECUTED** - 2D cutout rig; functional, not polished |
+| **VS-05** | Performance refinement: segmented rig, IK contact, contact-constrained walk, gaze/emotion/speech channels | **EXECUTED** - 417 tests; 12 s film + 3 emotional clips; clean-clone rebuild; physical contact/lip-sync/natural gait not granted |
+| **VS-06** | Complete SVG-based Awakening production and comparison | **PROPOSED** - comparative production; not started |
 | VS-07 | Hybrid raster/vector/geometry synthesis | Later |
 | VS-08 | Vector Arena and targeted correction | Later |
 | VS-09 | Qwen-SVG native model integration | Release dependent — do not treat as executable |
@@ -29,13 +29,12 @@ does not start the next one automatically.
 - SVG never replaces `VideoProject`. It is an asset source and optional
   rendering representation.
 
-## Immediate next step after this branch
+## Immediate next step after VS-05
 
-If VS-01 is accepted, either:
+Review `VS-05-RESULTS.md` and its separate gate verdicts. If VS-05 is accepted:
 
-1. authorise Unlimited-SVG download and run VS-02A/B in an isolated
-   Linux/WSL2 environment, or
-2. proceed to VS-03 with an authorised text model and the constrained
-   operation language, leaving VS-02 blocked.
+1. choose whether VS-06 proceeds as a comparative production, or
+2. commission a smaller VS-05R for gait/staging repairs first.
 
+`VS-06-PROPOSAL.md` records the proposed scope but no VS-06 work has started.
 No later stage should auto-commence.

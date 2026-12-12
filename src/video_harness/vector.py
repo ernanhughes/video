@@ -375,7 +375,8 @@ class VectorRevision(BaseModel):
     version: str = "0.1"
     asset_id: str = Field(min_length=1)
     component_id: str = Field(min_length=1)
-    op: Literal["recolour", "transform", "visibility", "update_text"]
+    op: Literal["recolour", "transform", "visibility", "update_text",
+                "set_text_layout"]
     params: dict[str, Any] = Field(default_factory=dict)
     rationale: str = ""
 
@@ -480,6 +481,38 @@ def apply_vector_revision(svg_text: str, mapping: VectorComponentMap,
                 before = found.text
                 found.text = text_value
                 record(found, "text", before, text_value)
+    elif revision.op == "set_text_layout":
+        element_id = str(revision.params.get("element_id", ""))
+        found = None
+        for node, _depth in _walk(target):
+            if node.get("id") == element_id:
+                found = node
+                break
+        if found is None:
+            errors.append(f"text element {element_id!r} not in component")
+        elif _local(found.tag) != "text":
+            errors.append(f"element {element_id!r} is not <text>")
+        else:
+            for key in ("x", "y", "font_size"):
+                if key in revision.params:
+                    value = revision.params[key]
+                    try:
+                        number = float(value)
+                    except (TypeError, ValueError):
+                        errors.append(f"{key} must be numeric")
+                        continue
+                    attribute = "font-size" if key == "font_size" else key
+                    before = found.get(attribute)
+                    found.set(attribute, f"{number:g}")
+                    record(found, attribute, before, f"{number:g}")
+            if "text_anchor" in revision.params:
+                anchor = str(revision.params["text_anchor"])
+                if anchor not in ("start", "middle", "end"):
+                    errors.append("text_anchor must be start/middle/end")
+                else:
+                    before = found.get("text-anchor")
+                    found.set("text-anchor", anchor)
+                    record(found, "text-anchor", before, anchor)
     else:
         errors.append(f"unsupported revision op {revision.op!r}")
 

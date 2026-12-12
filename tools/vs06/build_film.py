@@ -404,6 +404,12 @@ def main() -> int:
                 background.paste(terminal, (280, 0), terminal)
                 frame = background
                 terminal_changes_marker = terminal_state
+                if t >= 0.8 and not any(item["shot"] == "s5"
+                                        for item in terminal_changes):
+                    terminal_changes.append({
+                        "shot": "s5", "frame": index, "time_s": 0.8,
+                        "from": "self-updating", "to": "pattern-b",
+                        "cause": "autonomous"})
             else:
                 maya_pose = idle_pose(t, gaze=(2.2, 1.0))
                 maya_x_now = maya_x

@@ -744,7 +744,7 @@
   },
   "trace": {
     "path": "trace.json",
-    "sha256": "411c09db8c40728455c8a9c358cadbef80e8ecddba71c70caaeb7bdcdce42ebb",
+    "sha256": "c0b922a7dcc1535b987e4d7830899dc2ab01f73707324cab3c7fc7664449581e",
     "frames": 900
   },
   "film": {
@@ -774,10 +774,10 @@
       }
     },
     "reproducible": true,
-    "render_wall_s": 4.32
+    "render_wall_s": 5.04
   },
   "timing_s": {
-    "build": 194.79
+    "build": 141.33
   },
   "limitations": [
     "2D cutout actors; no mesh, fingers or cloth",

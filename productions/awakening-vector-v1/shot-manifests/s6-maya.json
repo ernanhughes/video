@@ -90,9 +90,9 @@
     "lens_mm": 50.0,
     "movement": "static",
     "movement_params": {
-      "zoom": 1.25,
+      "zoom": 1.18,
       "center": [
-        720,
+        760,
         350
       ],
       "projection_note": "2D crop/scale, not 3D rotation"
@@ -125,9 +125,9 @@
     "renderer": "vector-svg + FFmpeg",
     "shot_name": "Contrasting reactions",
     "composition": {
-      "zoom": 1.25,
+      "zoom": 1.18,
       "center": [
-        720,
+        760,
         350
       ],
       "note": "2D crop/scale"

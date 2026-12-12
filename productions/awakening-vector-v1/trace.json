@@ -37198,6 +37198,14 @@
       "from": "idle",
       "to": "self-updating",
       "cause": "autonomous"
+    },
+    {
+      "shot": "s5",
+      "frame": 24,
+      "time_s": 0.8,
+      "from": "self-updating",
+      "to": "pattern-b",
+      "cause": "autonomous"
     }
   ]
 }

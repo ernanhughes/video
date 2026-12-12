@@ -168,8 +168,8 @@ dialogue, autonomous terminal states and a 30-second canonical
 <code>VideoProject</code>. This report links the inspectable production; it is
 not an independent artistic rating.</p>
 
-<video controls src="film.mp4"></video>
-<p><a href="film.mp4">film.mp4</a> · {manifest['film']['probe']['format']['duration']}s ·
+<video controls src="../film.mp4"></video>
+<p><a href="../film.mp4">film.mp4</a> · {manifest['film']['probe']['format']['duration']}s ·
 {manifest['film']['size_bytes']} bytes · SHA-256
 <code>{manifest['film']['sha256']}</code></p>
 
@@ -180,16 +180,16 @@ not an independent artistic rating.</p>
 {rows}</table>
 
 <h2>Contact sheet</h2>
-<img src="{contact['path']}" alt="VS-06 contact sheet">
-<p><a href="{contact['path']}">contact-sheet.png</a></p>
+<img src="contact-sheet.png" alt="VS-06 contact sheet">
+<p><a href="contact-sheet.png">contact-sheet.png</a></p>
 
 <h2>Comparisons</h2>
 <div class="grid">
-<div><h3>Vector actors</h3><img src="{stills['path']}">
-<p><a href="{stills['path']}">vector actor comparison</a></p></div>
+<div><h3>Vector actors</h3><img src="comparison-vector-actors.png">
+<p><a href="comparison-vector-actors.png">vector actor comparison</a></p></div>
 <div><h3>Awakening productions</h3>
-<video controls src="{comparisons['matched']['path']}"></video>
-<p><a href="{comparisons['matched']['path']}">matched-duration comparison</a></p>
+<video controls src="comparison-original-vs-vs06.mp4"></video>
+<p><a href="comparison-original-vs-vs06.mp4">matched-duration comparison</a></p>
 </div></div>
 <p class="meta">The VS-06 actor is staged differently from VS-04/VS-05; the
 comparison is a representation comparison, not a matched-camera experiment.</p>
@@ -213,14 +213,14 @@ Model: <code>{director.get('model_execution', {}).get('model', 'not requested')}
 Proposal validation:
 <code>{json.dumps(director.get('validation', {}).get('accepted'))}</code>.
 The deterministic film does not depend on this run. See
-<a href="director/result.json">director/result.json</a>.</p>
+<a href="../director/result.json">director/result.json</a>.</p>
 
 <h2>Trace and contracts</h2>
-<p><a href="trace.json">trace.json</a> (900 frames) ·
-<a href="manifest.json">manifest.json</a> ·
-<a href="contracts.json">contracts.json</a> ·
-<a href="world/world.json">world/world.json</a> ·
-<a href="catalogue/catalogue.json">catalogue/catalogue.json</a></p>
+<p><a href="../trace.json">trace.json</a> (900 frames) ·
+<a href="../manifest.json">manifest.json</a> ·
+<a href="../contracts.json">contracts.json</a> ·
+<a href="../world/world.json">world/world.json</a> ·
+<a href="../catalogue/catalogue.json">catalogue/catalogue.json</a></p>
 
 <h2>Known deficiencies</h2>
 <ul>

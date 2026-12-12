@@ -1,0 +1,115 @@
+{
+  "schema_version": "vs-06-clean-rebuild/0.1",
+  "workspace": "fresh clone of the committed VS-06 revision",
+  "commit": "1e3ed110eb7b4fc467089ad875cf770e51503efc",
+  "clean_before_build": true,
+  "dirty_after_build": [
+    "M productions/awakening-vector-v1/manifest.json"
+  ],
+  "steps": [
+    {
+      "script": "build_assets.py",
+      "wall_s": 1.45
+    },
+    {
+      "script": "build_film.py",
+      "wall_s": 183.12
+    },
+    {
+      "script": "build_contracts.py",
+      "wall_s": 0.48
+    },
+    {
+      "script": "build_reports.py",
+      "wall_s": 4.42
+    },
+    {
+      "script": "build_director_stills.py",
+      "wall_s": 1.52
+    }
+  ],
+  "checks": {
+    "film_sha256": {
+      "expected": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+      "produced": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+      "ok": true
+    },
+    "trace_sha256": {
+      "expected": "c0b922a7dcc1535b987e4d7830899dc2ab01f73707324cab3c7fc7664449581e",
+      "produced": "c0b922a7dcc1535b987e4d7830899dc2ab01f73707324cab3c7fc7664449581e",
+      "ok": true
+    },
+    "project_sha256": {
+      "expected": "52e6619ec2643a6da7bd9e5d4db2ccbeac487583e40bff3542f8177f65db1b48",
+      "produced": "52e6619ec2643a6da7bd9e5d4db2ccbeac487583e40bff3542f8177f65db1b48",
+      "ok": true
+    },
+    "contracts_sha256": {
+      "expected": "44ed37bb254e2393df2338c37fdb22f9fd9414196e8cd1ae28f7ab39e309b89b",
+      "produced": "44ed37bb254e2393df2338c37fdb22f9fd9414196e8cd1ae28f7ab39e309b89b",
+      "ok": true
+    },
+    "environment_sha256": {
+      "expected": "814b2e0178a3191d90da438c4227e1c4355d4c7500d6d1b5bad3db09c262d3d4",
+      "produced": "814b2e0178a3191d90da438c4227e1c4355d4c7500d6d1b5bad3db09c262d3d4",
+      "ok": true
+    },
+    "maya_rig_sha256": {
+      "expected": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+      "produced": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+      "ok": true
+    },
+    "theo_rig_sha256": {
+      "expected": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52",
+      "produced": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52",
+      "ok": true
+    },
+    "contact_sheet_sha256": {
+      "expected": "52c7a31b108d7efa0c4e90e3b9a496fd24cad61edc70ffc0fe796878fe9f7286",
+      "produced": "52c7a31b108d7efa0c4e90e3b9a496fd24cad61edc70ffc0fe796878fe9f7286",
+      "ok": true
+    },
+    "comparison_sha256": {
+      "expected": "669eed37331b787bd40c0dc049ff8c2d4fa843ee250f5e464d4def6452bd25af",
+      "produced": "669eed37331b787bd40c0dc049ff8c2d4fa843ee250f5e464d4def6452bd25af",
+      "ok": true
+    },
+    "shot_s1_sha256": {
+      "expected": "6d92dd8019840e1406783f1e0be6b2bef36f1fc225efced12072b8b8a0dba14a",
+      "produced": "6d92dd8019840e1406783f1e0be6b2bef36f1fc225efced12072b8b8a0dba14a",
+      "ok": true
+    },
+    "shot_s2_sha256": {
+      "expected": "70d493ea37b0cd23ad8a0115d2f4d852cde2b416c71c0f75da90def9e8a45d0e",
+      "produced": "70d493ea37b0cd23ad8a0115d2f4d852cde2b416c71c0f75da90def9e8a45d0e",
+      "ok": true
+    },
+    "shot_s3_sha256": {
+      "expected": "0174726746b5045142d576c943f5cfa0860cfb4a9dc9f363982c6676d7a22173",
+      "produced": "0174726746b5045142d576c943f5cfa0860cfb4a9dc9f363982c6676d7a22173",
+      "ok": true
+    },
+    "shot_s4_sha256": {
+      "expected": "08aa2ac312af8485c8e0f9feb77d81e1934a1087972c59575ee92d0e2a33099b",
+      "produced": "08aa2ac312af8485c8e0f9feb77d81e1934a1087972c59575ee92d0e2a33099b",
+      "ok": true
+    },
+    "shot_s5_sha256": {
+      "expected": "a33bb733be9fa4d8d6a44f984784b13d8bca8955bd5ff7aa581ecbc0abb6d0fa",
+      "produced": "a33bb733be9fa4d8d6a44f984784b13d8bca8955bd5ff7aa581ecbc0abb6d0fa",
+      "ok": true
+    },
+    "shot_s6_sha256": {
+      "expected": "84ddeb2049446344a094aa88a8e587d74606a3ad0477ec9dd6f7e6caee3933dd",
+      "produced": "84ddeb2049446344a094aa88a8e587d74606a3ad0477ec9dd6f7e6caee3933dd",
+      "ok": true
+    },
+    "shot_s7_sha256": {
+      "expected": "22e6ea0bf5b47e51ee92cf941cb51d76993c0246ab39759cf97731756940856e",
+      "produced": "22e6ea0bf5b47e51ee92cf941cb51d76993c0246ab39759cf97731756940856e",
+      "ok": true
+    }
+  },
+  "verdict": "PASS",
+  "note": "the model is not rerun; the retained proposal drives the director stills. Generated frame directories are ignored."
+}

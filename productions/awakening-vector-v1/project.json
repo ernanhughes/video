@@ -1,0 +1,386 @@
+{
+  "schema_version": "0.3",
+  "title": "The Awakening — vector production v1",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s1-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "shots/shot-1.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/audio/scene-1-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "s2",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s2-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "shots/shot-2.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/audio/scene-2-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s3-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "shots/shot-3.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s3-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/audio/scene-3-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "s4",
+      "duration": 8.0,
+      "layers": [
+        {
+          "id": "s4-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "shots/shot-4.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s4-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "assets/audio/scene-4-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "caption-line-maya-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.394,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "MAYA: The terminal started updating itself.",
+          "properties": {
+            "x": 640,
+            "y": 684,
+            "align": "center",
+            "font_size": 26,
+            "color": "#BFE8DF"
+          },
+          "animations": []
+        },
+        {
+          "id": "caption-line-theo-2",
+          "kind": "text",
+          "start": 3.2,
+          "duration": 2.844,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "THEO: Nothing is scheduled. Show me.",
+          "properties": {
+            "x": 640,
+            "y": 684,
+            "align": "center",
+            "font_size": 26,
+            "color": "#F2C14E"
+          },
+          "animations": []
+        },
+        {
+          "id": "caption-line-maya-3",
+          "kind": "text",
+          "start": 6.15,
+          "duration": 1.584,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "MAYA: There is no log.",
+          "properties": {
+            "x": 640,
+            "y": 684,
+            "align": "center",
+            "font_size": 26,
+            "color": "#BFE8DF"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "s5",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "s5-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "shots/shot-5.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s5-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/audio/scene-5-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "s6",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s6-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "shots/shot-6.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s6-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/audio/scene-6-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "caption-line-theo-4",
+          "kind": "text",
+          "start": 0.7,
+          "duration": 1.921,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "THEO: Step back from the desk.",
+          "properties": {
+            "x": 640,
+            "y": 684,
+            "align": "center",
+            "font_size": 26,
+            "color": "#F2C14E"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "s7",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s7-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "shots/shot-7.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s7-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "assets/audio/scene-7-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

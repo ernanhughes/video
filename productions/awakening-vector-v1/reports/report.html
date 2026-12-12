@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Awakening — VS-06 vector production</title>
+<style>
+body { margin:0; background:#0c1118; color:#dce6ef;
+       font:16px/1.55 Segoe UI, Arial, sans-serif; }
+main { max-width:1180px; margin:0 auto; padding:32px; }
+h1,h2 { font-weight:600; letter-spacing:.02em; }
+h2 { margin-top:38px; border-bottom:1px solid #263748; padding-bottom:8px; }
+a { color:#7dd3c7; }
+video,img { max-width:100%; border:1px solid #263748; background:#000; }
+table { width:100%; border-collapse:collapse; margin:12px 0; }
+th,td { text-align:left; padding:8px 10px; border-bottom:1px solid #1b2836;
+         vertical-align:top; }
+th { color:#8fa6b8; font-weight:600; }
+.meta { color:#8fa6b8; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+code { color:#f2c14e; }
+</style></head><body><main>
+<h1>The Awakening — VS-06 vector production</h1>
+<p class="meta">Two persistent vector actors, a fixed laboratory, retained
+dialogue, autonomous terminal states and a 30-second canonical
+<code>VideoProject</code>. This report links the inspectable production; it is
+not an independent artistic rating.</p>
+
+<video controls src="../film.mp4"></video>
+<p><a href="../film.mp4">film.mp4</a> · 30.000000s ·
+1524895 bytes · SHA-256
+<code>d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a</code></p>
+
+<h2>Shots and dialogue</h2>
+<table><tr><th>Shot</th><th>Name</th><th>Duration</th><th>Camera</th>
+<th>Dialogue</th></tr><tr><td>s1</td><td>Establish laboratory</td><td>3.0s</td><td>wide static</td><td>0 line(s)</td></tr><tr><td>s2</td><td>Second engineer enters</td><td>4.0s</td><td>wide static</td><td>0 line(s)</td></tr><tr><td>s3</td><td>Approach the terminal</td><td>4.0s</td><td>medium-wide static</td><td>0 line(s)</td></tr><tr><td>s4</td><td>Dialogue exchange</td><td>8.0s</td><td>medium two-shot</td><td>3 line(s)</td></tr><tr><td>s5</td><td>Unexpected response</td><td>3.0s</td><td>terminal insert</td><td>0 line(s)</td></tr><tr><td>s6</td><td>Contrasting reactions</td><td>4.0s</td><td>reaction two-shot</td><td>1 line(s)</td></tr><tr><td>s7</td><td>Revelation</td><td>4.0s</td><td>push-in on terminal</td><td>0 line(s)</td></tr></table>
+<table><tr><th>Speaker</th><th>Line</th><th>Start</th><th>Duration</th></tr>
+<tr><td>MAYA</td><td>The terminal started updating itself.</td><td>11.50s</td><td>2.24s</td></tr><tr><td>THEO</td><td>Nothing is scheduled. Show me.</td><td>14.20s</td><td>2.69s</td></tr><tr><td>MAYA</td><td>There is no log.</td><td>17.15s</td><td>1.43s</td></tr><tr><td>THEO</td><td>Step back from the desk.</td><td>22.70s</td><td>1.77s</td></tr></table>
+
+<h2>Contact sheet</h2>
+<img src="contact-sheet.png" alt="VS-06 contact sheet">
+<p><a href="contact-sheet.png">contact-sheet.png</a></p>
+
+<h2>Comparisons</h2>
+<div class="grid">
+<div><h3>Vector actors</h3><img src="comparison-vector-actors.png">
+<p><a href="comparison-vector-actors.png">vector actor comparison</a></p></div>
+<div><h3>Awakening productions</h3>
+<video controls src="comparison-original-vs-vs06.mp4"></video>
+<p><a href="comparison-original-vs-vs06.mp4">matched-duration comparison</a></p>
+</div></div>
+<p class="meta">The VS-06 actor is staged differently from VS-04/VS-05; the
+comparison is a representation comparison, not a matched-camera experiment.</p>
+
+<h2>Interaction and world state</h2>
+<p>Hand contact: Maya, frame(s) [29]…[38],
+target [1075.6, 382.0], residual
+0.0 px. <strong>Not causal:</strong> the
+terminal changes autonomously in shots 1 and 5, preserving the frozen
+narrative.</p>
+<p>Terminal: idle → self-updating → pattern-b. Dialogue is retained from the
+frozen benchmark; no new lines were written.</p>
+
+<h2>Performance recipes</h2>
+<table><tr><th>Recipe</th><th>Intended</th><th>Observable channels</th></tr>
+<tr><td>attentive_listening</td><td>attention</td><td>head turn, gaze held on speaker, still mouth</td></tr><tr><td>guarded_listening</td><td>caution</td><td>head turn, tense mouth, slightly raised arms</td></tr><tr><td>discovery</td><td>surprise</td><td>head recoil, raised eyebrows, open mouth</td></tr><tr><td>concern</td><td>concern</td><td>eyebrow angle, head tilt, still mouth</td></tr><tr><td>concealed_fear</td><td>fear held under control</td><td>lean back, raised guard, tense mouth</td></tr><tr><td>hesitation</td><td>uncertainty</td><td>partial arm lift, head check, shifted gaze</td></tr><tr><td>reassurance</td><td>relief</td><td>smile, small head nod</td></tr></table>
+
+<h2>Director experiment</h2>
+<p>Status: <strong>ACCEPTED</strong>.
+Model: <code>opencode/seaglass-alpha-free</code>.
+Proposal validation:
+<code>true</code>.
+The deterministic film does not depend on this run. See
+<a href="../director/result.json">director/result.json</a>.</p>
+
+<h2>Trace and contracts</h2>
+<p><a href="../trace.json">trace.json</a> (900 frames) ·
+<a href="../manifest.json">manifest.json</a> ·
+<a href="../contracts.json">contracts.json</a> ·
+<a href="../world/world.json">world/world.json</a> ·
+<a href="../catalogue/catalogue.json">catalogue/catalogue.json</a></p>
+
+<h2>Known deficiencies</h2>
+<ul>
+<li>2D cutout animation; no fingers, cloth, mesh or true 3D camera.</li>
+<li>The terminal transition is autonomous; the hand contact is visible but
+not the cause.</li>
+<li>The retreat is bounded root translation, not contact-constrained foot IK.</li>
+<li>Mouths follow audio energy; this is not lip-sync.</li>
+<li>No independent observer has validated emotion or cinematic quality.</li>
+</ul>
+<p class="meta">VS-06 does not commence VS-07 or VH-10.</p>
+</main></body></html>

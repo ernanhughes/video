@@ -1,0 +1,71 @@
+{
+  "schema_version": "vs-06-assets/0.1",
+  "environment": {
+    "svg": "assets/environment-lab.svg",
+    "png": "assets/environment-lab.png",
+    "sha256": "814b2e0178a3191d90da438c4227e1c4355d4c7500d6d1b5bad3db09c262d3d4",
+    "ground_y": 562
+  },
+  "terminal": {
+    "source_sha256": "03935637c6cd79af82c4f8f98b660bc88ca1f1d534212b9226192b885bdd25c3",
+    "states": {
+      "idle": {
+        "text": "IDLE",
+        "sha256": "e8dfcabbc0ea94453bc4be9b3ab3fb39908cbe74d6d25fd1c6610652a564d74b",
+        "estimated_text_width_px": 52.8,
+        "screen_width_px": 160
+      },
+      "self-updating": {
+        "text": "UPDATING",
+        "sha256": "ae3ff6b92373d1c42e97a8c250706def9da9f4f2a62212767e997af23101a55e",
+        "estimated_text_width_px": 105.6,
+        "screen_width_px": 160
+      },
+      "pattern-b": {
+        "text": "PATTERN B",
+        "sha256": "a55f436274f24cd8341f9f1509a8d11410c614dec6c9c3d27da035b44e2962e4",
+        "estimated_text_width_px": 118.8,
+        "screen_width_px": 160
+      }
+    }
+  },
+  "characters": {
+    "maya": {
+      "rig_sha256": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+      "source_sha256": "a9cc5c89e68b8f23120ad771ac01cbe56b27a5ac7686eb631db991773c1d6a93"
+    },
+    "theo": {
+      "rig_sha256": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52",
+      "joints": 14,
+      "profile": {
+        "bytes": 8522,
+        "elements": 92,
+        "paths": 36,
+        "path_commands": 117,
+        "max_depth": 8,
+        "groups": 25,
+        "texts": 0,
+        "semantic_ids": 90,
+        "use_refs": 0
+      }
+    }
+  },
+  "dialogue": {
+    "s4-maya-0": {
+      "sha256": "ecedbc90134b43563b8fddae9d3822114be46480cc0195e94b80fcd0b32dcd8d",
+      "bytes": 99012
+    },
+    "s4-theo-1": {
+      "sha256": "f894c15f311f2e89a3eaa78fbc6c5b611798090a204ee9ece14a5934b0739213",
+      "bytes": 118860
+    },
+    "s4-maya-2": {
+      "sha256": "d85b7e5f2fc47f5a6c9f54abdc4adceba4eca7aa95e1f43beed0aa185696c36a",
+      "bytes": 63298
+    },
+    "s6-theo-3": {
+      "sha256": "227e5e9d566b720b0d8f8131a13da1d2debc580532f33765fe4a0d91dde7d65f",
+      "bytes": 78142
+    }
+  }
+}

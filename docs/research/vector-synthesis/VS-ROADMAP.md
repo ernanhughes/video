@@ -11,9 +11,9 @@ does not start the next one automatically.
 | **VS-03** | Text-to-SVG / graphical construction + Vector Arena | **EXECUTED (VS-03R)** — free-model nine-cell benchmark; model not production-qualified |
 | **VS-03R** | Actual free-model nine-cell benchmark and generated production | **EXECUTED** — 8/9 safe; contact sheet + 6 s film |
 | **VS-04** | Articulated vector actor, poses, 12 s performance | **EXECUTED** - 2D cutout rig; functional, not polished |
-| **VS-05** | Performance refinement: segmented rig, IK contact, contact-constrained walk, gaze/emotion/speech channels | **EXECUTED** - 417 tests; 12 s film + 3 emotional clips; clean-clone rebuild; physical contact/lip-sync/natural gait not granted |
-| **VS-06** | Complete SVG-based Awakening production and comparison | **PROPOSED** - comparative production; not started |
-| VS-07 | Hybrid raster/vector/geometry synthesis | Later |
+| **VS-05** | Performance refinement: segmented rig, IK contact, contact-constrained walk, gaze/emotion/speech channels | **EXECUTED** - 418 tests; 12 s film + 3 emotional clips; clean-clone rebuild; physical contact/lip-sync/natural gait not granted |
+| **VS-06** | Complete SVG-based Awakening production and comparison | **EXECUTED** - 30 s, two actors, four retained dialogue lines, autonomous terminal states, free-model proposal; 437 tests; clean rebuild. Cinematic quality / physical contact / full model cut not granted |
+| **VS-07** | Hybrid raster/vector production and matched coverage | **PROPOSED** - `VS-07-PROPOSAL.md`; not started |
 | VS-08 | Vector Arena and targeted correction | Later |
 | VS-09 | Qwen-SVG native model integration | Release dependent — do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
@@ -29,12 +29,11 @@ does not start the next one automatically.
 - SVG never replaces `VideoProject`. It is an asset source and optional
   rendering representation.
 
-## Immediate next step after VS-05
+## Immediate next step after VS-06
 
-Review `VS-05-RESULTS.md` and its separate gate verdicts. If VS-05 is accepted:
+Review `VS-06-RESULTS.md` and its separate gate verdicts. The delivered film is
+complete and reproducible; cinematic quality, physical contact, natural gait
+and a full model-directed cut are not granted.
 
-1. choose whether VS-06 proceeds as a comparative production, or
-2. commission a smaller VS-05R for gait/staging repairs first.
-
-`VS-06-PROPOSAL.md` records the proposed scope but no VS-06 work has started.
-No later stage should auto-commence.
+`VS-07-PROPOSAL.md` proposes hybrid production and matched coverage. No VS-07
+or VH-10 work has started. No later stage should auto-commence.

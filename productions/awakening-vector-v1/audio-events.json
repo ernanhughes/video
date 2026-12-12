@@ -1,0 +1,195 @@
+{
+  "scenes": [
+    {
+      "shot": "s1",
+      "duration": 3.0,
+      "path": "assets/audio/scene-1-mix.wav",
+      "sha256": "5efaf312555c14f7709fff35ce4f2062b9f0cc1310d29d3c25c42c82f18c432b",
+      "events": [
+        {
+          "kind": "terminal-beep",
+          "start": 2.2,
+          "source": "procedural terminal state tone"
+        }
+      ],
+      "peak": 0.1586
+    },
+    {
+      "shot": "s2",
+      "duration": 4.0,
+      "path": "assets/audio/scene-2-mix.wav",
+      "sha256": "ca8c3e122147eb5be9ecf7a5b36011a29e254867b7ce70a8fe6bc46aef4dfb7d",
+      "events": [
+        {
+          "kind": "door",
+          "start": 0.02,
+          "duration": 0.9,
+          "source": "procedural door slide"
+        },
+        {
+          "kind": "footstep",
+          "start": 0.0,
+          "source": "procedural heel contact",
+          "contact": {
+            "frame": 0,
+            "time_s": 0.0,
+            "side": "left",
+            "x": 363.096
+          }
+        },
+        {
+          "kind": "footstep",
+          "start": 1.2,
+          "source": "procedural heel contact",
+          "contact": {
+            "frame": 36,
+            "time_s": 1.2,
+            "side": "right",
+            "x": 507.843
+          }
+        },
+        {
+          "kind": "footstep",
+          "start": 2.4,
+          "source": "procedural heel contact",
+          "contact": {
+            "frame": 72,
+            "time_s": 2.4,
+            "side": "left",
+            "x": 509.939
+          }
+        }
+      ],
+      "peak": 0.5782
+    },
+    {
+      "shot": "s3",
+      "duration": 4.0,
+      "path": "assets/audio/scene-3-mix.wav",
+      "sha256": "4bec9dbf3667a7ac658ecd7a746f13ee9bee97810ba3a706a952ed10738a51dd",
+      "events": [
+        {
+          "kind": "footstep",
+          "start": 0.0,
+          "source": "procedural heel contact",
+          "contact": {
+            "frame": 0,
+            "time_s": 0.0,
+            "side": "left",
+            "x": 533.18
+          }
+        },
+        {
+          "kind": "footstep",
+          "start": 1.2,
+          "source": "procedural heel contact",
+          "contact": {
+            "frame": 36,
+            "time_s": 1.2,
+            "side": "right",
+            "x": 677.927
+          }
+        }
+      ],
+      "peak": 0.5782
+    },
+    {
+      "shot": "s4",
+      "duration": 8.0,
+      "path": "assets/audio/scene-4-mix.wav",
+      "sha256": "eab11e72dac32b1dd7988d681caaeff28c6a5417523c9450c1273dd9ca93d23e",
+      "events": [
+        {
+          "kind": "dialogue",
+          "start": 0.5,
+          "duration": 2.2441,
+          "speaker": "maya",
+          "text": "The terminal started updating itself.",
+          "source": "s4-maya-0.wav",
+          "voice": "Microsoft Zira Desktop"
+        },
+        {
+          "kind": "dialogue",
+          "start": 3.2,
+          "duration": 2.6942,
+          "speaker": "theo",
+          "text": "Nothing is scheduled. Show me.",
+          "source": "s4-theo-1.wav",
+          "voice": "Microsoft David Desktop"
+        },
+        {
+          "kind": "dialogue",
+          "start": 6.15,
+          "duration": 1.4343,
+          "speaker": "maya",
+          "text": "There is no log.",
+          "source": "s4-maya-2.wav",
+          "voice": "Microsoft Zira Desktop"
+        }
+      ],
+      "peak": 0.6944
+    },
+    {
+      "shot": "s5",
+      "duration": 3.0,
+      "path": "assets/audio/scene-5-mix.wav",
+      "sha256": "4e161bac972aa0299a6184ab40c98c5385529336eee284866a6590877f9fe889",
+      "events": [
+        {
+          "kind": "terminal-beep",
+          "start": 0.8,
+          "source": "procedural terminal state tone"
+        }
+      ],
+      "peak": 0.1838
+    },
+    {
+      "shot": "s6",
+      "duration": 4.0,
+      "path": "assets/audio/scene-6-mix.wav",
+      "sha256": "8771c71cf84b8aef606ec5347a213e49e2a5183937b232d2f599ecda038ebec9",
+      "events": [
+        {
+          "kind": "retreat-step",
+          "start": 0.15,
+          "source": "procedural boot step"
+        },
+        {
+          "kind": "retreat-step",
+          "start": 0.45,
+          "source": "procedural boot step"
+        },
+        {
+          "kind": "retreat-step",
+          "start": 0.75,
+          "source": "procedural boot step"
+        },
+        {
+          "kind": "dialogue",
+          "start": 0.7,
+          "duration": 1.7709,
+          "speaker": "theo",
+          "text": "Step back from the desk.",
+          "source": "s6-theo-3.wav",
+          "voice": "Microsoft David Desktop"
+        }
+      ],
+      "peak": 0.9259
+    },
+    {
+      "shot": "s7",
+      "duration": 4.0,
+      "path": "assets/audio/scene-7-mix.wav",
+      "sha256": "57d565b35b47f80091ec63e83973b2749c5ea21be24a51e97f1c0ebdc7381359",
+      "events": [
+        {
+          "kind": "terminal-pulse",
+          "start": 0.6,
+          "source": "procedural system pulse"
+        }
+      ],
+      "peak": 0.0867
+    }
+  ],
+  "sample_rate": 44100
+}

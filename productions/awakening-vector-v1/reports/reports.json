@@ -1,0 +1,26 @@
+{
+  "schema_version": "vs-06-reports/0.1",
+  "contact_sheet": {
+    "path": "reports/contact-sheet.png",
+    "sha256": "52c7a31b108d7efa0c4e90e3b9a496fd24cad61edc70ffc0fe796878fe9f7286",
+    "stills": 14
+  },
+  "vector_still_comparison": {
+    "path": "reports/comparison-vector-actors.png",
+    "sha256": "b484b8b1809c646693255c3177da27077f615068fda07b3dfd4d1d1d67624d89"
+  },
+  "comparisons": {
+    "matched": {
+      "path": "reports/comparison-original-vs-vs06.mp4",
+      "sha256": "669eed37331b787bd40c0dc049ff8c2d4fa843ee250f5e464d4def6452bd25af"
+    },
+    "vector": {
+      "path": "reports/comparison-vector.mp4",
+      "sha256": "ed103129e37687b50ab52b797645675b21fd79e28dbdf8bd0985318c3d3dc792"
+    }
+  },
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "ac9b909d016d943fec5e8f5938b421ab422d708903530582a811d9801841efab"
+  }
+}

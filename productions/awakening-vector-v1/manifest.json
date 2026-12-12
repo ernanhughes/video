@@ -1,0 +1,790 @@
+{
+  "schema_version": "vs-06-production/0.1",
+  "title": "The Awakening \u2014 vector production v1",
+  "narrative": {
+    "source": "narrative/source-spec-v0.2.json",
+    "source_sha256": "ca5737bd414c184e037f4ac46b7f6cc924b11b7ccef95c075b23e5a085701fce",
+    "version": "v0.2",
+    "frozen": true
+  },
+  "characters": {
+    "maya": {
+      "id": "CHAR-VS06-MAYA",
+      "version": "v1",
+      "kind": "vector-cutout-rig",
+      "skeleton": [
+        "actor-root",
+        "hips",
+        "torso-joint",
+        "head-joint",
+        "arm-left-upper",
+        "arm-left-fore",
+        "arm-right-upper",
+        "arm-right-fore",
+        "leg-left-thigh",
+        "leg-left-shin",
+        "foot-left",
+        "leg-right-thigh",
+        "leg-right-shin",
+        "foot-right"
+      ],
+      "costumes": [
+        "night-shift-uniform"
+      ],
+      "provenance": {
+        "license": "repo-generated / accepted benchmark artwork",
+        "authors": "Video Harness vector programme",
+        "created": "2026-12-12",
+        "source": "VS-05 accepted engineer rig",
+        "asset_hash": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5"
+      },
+      "paths": {
+        "rig": "assets/characters/maya-rig.svg",
+        "rig_json": "assets/characters/maya-rig.json",
+        "source": "assets/source/source-engineer.svg"
+      },
+      "voice": "Microsoft Zira Desktop",
+      "stage_scale": 0.82
+    },
+    "theo": {
+      "id": "CHAR-VS06-THEO",
+      "version": "v1",
+      "kind": "vector-cutout-rig-derived",
+      "skeleton": [
+        "actor-root",
+        "hips",
+        "torso-joint",
+        "head-joint",
+        "arm-left-upper",
+        "arm-left-fore",
+        "arm-right-upper",
+        "arm-right-fore",
+        "leg-left-thigh",
+        "leg-left-shin",
+        "foot-left",
+        "leg-right-thigh",
+        "leg-right-shin",
+        "foot-right"
+      ],
+      "costumes": [
+        "field-service-vest"
+      ],
+      "provenance": {
+        "license": "repo-generated / accepted benchmark artwork",
+        "authors": "Video Harness vector programme",
+        "created": "2026-12-12",
+        "source": "derived from accepted VS-05 engineer rig; new face/glasses/hair/teal costume/tablet",
+        "asset_hash": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52"
+      },
+      "paths": {
+        "rig": "assets/characters/theo-rig.svg",
+        "rig_json": "assets/characters/theo-rig.json",
+        "source": "assets/source/source-engineer.svg"
+      },
+      "voice": "Microsoft David Desktop",
+      "stage_scale": 0.78,
+      "distinctions": [
+        "glasses",
+        "brown swept hair",
+        "teal field vest",
+        "amber trim",
+        "service tablet",
+        "shorter staging",
+        "David voice"
+      ]
+    }
+  },
+  "environment": {
+    "path": "assets/environment-lab.png",
+    "sha256": "e71cc5e1329ff2d325da2e226e67b55b0dd4f10223e1054f7dd37d186b27fc69",
+    "ground_y": 562.0
+  },
+  "terminal": {
+    "states": [
+      "idle",
+      "self-updating",
+      "pattern-b"
+    ],
+    "change_1": {
+      "shot": "s1",
+      "frame": 66,
+      "time_s": 2.2,
+      "from": "idle",
+      "to": "self-updating",
+      "cause": "autonomous"
+    },
+    "change_2": {
+      "shot": "s5",
+      "frame": 24,
+      "time_s": 0.8,
+      "from": "self-updating",
+      "to": "pattern-b",
+      "cause": "autonomous"
+    }
+  },
+  "dialogue": [
+    {
+      "id": "line-maya-1",
+      "shot": "s4",
+      "start": 0.5,
+      "speaker": "maya",
+      "text": "The terminal started updating itself.",
+      "asset": "s4-maya-0.wav",
+      "voice": "Microsoft Zira Desktop",
+      "duration": 2.2441,
+      "start_global": 11.5,
+      "envelope_frames": 68
+    },
+    {
+      "id": "line-theo-2",
+      "shot": "s4",
+      "start": 3.2,
+      "speaker": "theo",
+      "text": "Nothing is scheduled. Show me.",
+      "asset": "s4-theo-1.wav",
+      "voice": "Microsoft David Desktop",
+      "duration": 2.6942,
+      "start_global": 14.2,
+      "envelope_frames": 81
+    },
+    {
+      "id": "line-maya-3",
+      "shot": "s4",
+      "start": 6.15,
+      "speaker": "maya",
+      "text": "There is no log.",
+      "asset": "s4-maya-2.wav",
+      "voice": "Microsoft Zira Desktop",
+      "duration": 1.4343,
+      "start_global": 17.15,
+      "envelope_frames": 44
+    },
+    {
+      "id": "line-theo-4",
+      "shot": "s6",
+      "start": 0.7,
+      "speaker": "theo",
+      "text": "Step back from the desk.",
+      "asset": "s6-theo-3.wav",
+      "voice": "Microsoft David Desktop",
+      "duration": 1.7709,
+      "start_global": 22.7,
+      "envelope_frames": 54
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "duration": 3.0,
+      "name": "Establish laboratory",
+      "camera": "wide static",
+      "zoom": 1.0,
+      "center": [
+        640,
+        360
+      ],
+      "path": "shots/shot-1.mp4",
+      "sha256": "6d92dd8019840e1406783f1e0be6b2bef36f1fc225efced12072b8b8a0dba14a",
+      "lines": []
+    },
+    {
+      "id": "s2",
+      "duration": 4.0,
+      "name": "Second engineer enters",
+      "camera": "wide static",
+      "zoom": 1.0,
+      "center": [
+        640,
+        360
+      ],
+      "path": "shots/shot-2.mp4",
+      "sha256": "70d493ea37b0cd23ad8a0115d2f4d852cde2b416c71c0f75da90def9e8a45d0e",
+      "lines": []
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "name": "Approach the terminal",
+      "camera": "medium-wide static",
+      "zoom": 1.06,
+      "center": [
+        660,
+        360
+      ],
+      "path": "shots/shot-3.mp4",
+      "sha256": "0174726746b5045142d576c943f5cfa0860cfb4a9dc9f363982c6676d7a22173",
+      "lines": []
+    },
+    {
+      "id": "s4",
+      "duration": 8.0,
+      "name": "Dialogue exchange",
+      "camera": "medium two-shot",
+      "zoom": 1.32,
+      "center": [
+        740,
+        350
+      ],
+      "path": "shots/shot-4.mp4",
+      "sha256": "08aa2ac312af8485c8e0f9feb77d81e1934a1087972c59575ee92d0e2a33099b",
+      "lines": [
+        "line-maya-1",
+        "line-theo-2",
+        "line-maya-3"
+      ]
+    },
+    {
+      "id": "s5",
+      "duration": 3.0,
+      "name": "Unexpected response",
+      "camera": "terminal insert",
+      "zoom": 1.0,
+      "center": [
+        640,
+        360
+      ],
+      "path": "shots/shot-5.mp4",
+      "sha256": "a33bb733be9fa4d8d6a44f984784b13d8bca8955bd5ff7aa581ecbc0abb6d0fa",
+      "lines": []
+    },
+    {
+      "id": "s6",
+      "duration": 4.0,
+      "name": "Contrasting reactions",
+      "camera": "reaction two-shot",
+      "zoom": 1.18,
+      "center": [
+        760,
+        350
+      ],
+      "path": "shots/shot-6.mp4",
+      "sha256": "84ddeb2049446344a094aa88a8e587d74606a3ad0477ec9dd6f7e6caee3933dd",
+      "lines": [
+        "line-theo-4"
+      ]
+    },
+    {
+      "id": "s7",
+      "duration": 4.0,
+      "name": "Revelation",
+      "camera": "push-in on terminal",
+      "zoom": 1.2,
+      "center": [
+        760,
+        350
+      ],
+      "path": "shots/shot-7.mp4",
+      "sha256": "22e6ea0bf5b47e51ee92cf941cb51d76993c0246ab39759cf97731756940856e",
+      "lines": []
+    }
+  ],
+  "motion": {
+    "walk_s2": {
+      "start_x": 105.0,
+      "final_x": 275.084,
+      "duration_s": 2.8,
+      "cycle_s": 2.4,
+      "slide_max_px": 5.684341886080802e-14,
+      "vertical_error_max_px": 0.0,
+      "swing_lift_max_px": 10.942209052172245,
+      "penetration_max_px": 0.08199029434052818,
+      "root_speed_mean_px_s": 60.744285714285716,
+      "root_speed_max_px_s": 63.71703493532266
+    },
+    "walk_s3": {
+      "start_x": 275.084,
+      "final_x": 396.535,
+      "duration_s": 2.0,
+      "cycle_s": 2.4,
+      "slide_max_px": 0.0,
+      "vertical_error_max_px": 0.0,
+      "swing_lift_max_px": 10.942209052172245,
+      "penetration_max_px": 0.08199029434052818,
+      "root_speed_mean_px_s": 60.72550000000001,
+      "root_speed_max_px_s": 63.71703493532266
+    },
+    "final_positions": {
+      "maya": 701.0,
+      "theo": 362.535
+    }
+  },
+  "contact": {
+    "actor": "maya",
+    "target_world": [
+      1075.6,
+      382.0
+    ],
+    "target_local": [
+      415.366,
+      250.488
+    ],
+    "reachable": true,
+    "residual_px": 0.0,
+    "violations": [],
+    "frames": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "causal": false,
+    "note": "visible hand/screen contact; terminal transitions are autonomous per the frozen narrative, not gated by it"
+  },
+  "performance": {
+    "recipes": {
+      "schema_version": "vs06-recipes/0.1",
+      "recipes": [
+        {
+          "id": "attentive_listening",
+          "capability": "listening",
+          "intended_emotion": "attention",
+          "channels": {
+            "rotations": {
+              "head-joint": 2.0,
+              "torso-joint": 1.0
+            },
+            "expression": "neutral",
+            "mouth_open": 0.0,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "head turn",
+            "gaze held on speaker",
+            "still mouth"
+          ],
+          "limitations": "no breathing variation unless the base pose adds it"
+        },
+        {
+          "id": "guarded_listening",
+          "capability": "listening",
+          "intended_emotion": "caution",
+          "channels": {
+            "rotations": {
+              "head-joint": 3.0,
+              "torso-joint": -2.0,
+              "arm-left-upper": 10.0,
+              "arm-right-upper": -10.0
+            },
+            "expression": "tense",
+            "mouth_open": 0.0,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "head turn",
+            "tense mouth",
+            "slightly raised arms"
+          ],
+          "limitations": "arms remain cutout groups; no hand guarding"
+        },
+        {
+          "id": "discovery",
+          "capability": "reaction",
+          "intended_emotion": "surprise",
+          "channels": {
+            "rotations": {
+              "head-joint": -4.0,
+              "torso-joint": -2.0
+            },
+            "expression": "surprised",
+            "mouth_open": 0.35,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "head recoil",
+            "raised eyebrows",
+            "open mouth"
+          ],
+          "limitations": "no startle timing curve beyond caller weight"
+        },
+        {
+          "id": "concern",
+          "capability": "reaction",
+          "intended_emotion": "concern",
+          "channels": {
+            "rotations": {
+              "head-joint": 4.0,
+              "torso-joint": -1.0
+            },
+            "expression": "concerned",
+            "mouth_open": 0.0,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "eyebrow angle",
+            "head tilt",
+            "still mouth"
+          ],
+          "limitations": "no physiological stress channels"
+        },
+        {
+          "id": "concealed_fear",
+          "capability": "reaction",
+          "intended_emotion": "fear held under control",
+          "channels": {
+            "rotations": {
+              "head-joint": -6.0,
+              "torso-joint": -4.0,
+              "arm-left-upper": 30.0,
+              "arm-right-upper": -30.0,
+              "arm-left-fore": 20.0,
+              "arm-right-fore": -20.0
+            },
+            "expression": "tense",
+            "mouth_open": 0.0,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "lean back",
+            "raised guard",
+            "tense mouth"
+          ],
+          "limitations": "no trembling or gaze aversion unless parameterised"
+        },
+        {
+          "id": "hesitation",
+          "capability": "action",
+          "intended_emotion": "uncertainty",
+          "channels": {
+            "rotations": {
+              "head-joint": -2.0,
+              "torso-joint": 1.0,
+              "arm-left-upper": 8.0,
+              "arm-right-upper": -8.0
+            },
+            "expression": "concerned",
+            "mouth_open": 0.0,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "partial arm lift",
+            "head check",
+            "shifted gaze"
+          ],
+          "limitations": "does not add a stepping conflict"
+        },
+        {
+          "id": "reassurance",
+          "capability": "reaction",
+          "intended_emotion": "relief",
+          "channels": {
+            "rotations": {
+              "head-joint": 1.0,
+              "torso-joint": 1.0
+            },
+            "expression": "happy",
+            "mouth_open": 0.0,
+            "gaze": [
+              0.0,
+              0.0
+            ]
+          },
+          "observable": [
+            "smile",
+            "small head nod"
+          ],
+          "limitations": "no dialogue change or breathing cadence"
+        }
+      ],
+      "note": "intended emotion is authored; perceived emotion is not measured by this module"
+    },
+    "speech_frames": 246,
+    "speaker_mouth_alignment": "mouth activity is audio-envelope driven; not lip-sync"
+  },
+  "world_state": {
+    "initial": {
+      "objects": {
+        "terminal": {
+          "state": "idle",
+          "surface": "desk"
+        },
+        "doorway": {
+          "state": "open"
+        },
+        "tablet": {
+          "holder": "theo",
+          "surface": null
+        }
+      }
+    },
+    "after": {
+      "objects": {
+        "terminal": {
+          "state": "pattern-b",
+          "surface": "desk"
+        },
+        "doorway": {
+          "state": "open"
+        },
+        "tablet": {
+          "holder": "theo",
+          "surface": null
+        }
+      }
+    },
+    "note": "terminal state is autonomous; tablet is held by Theo; WorldState is not used for a press"
+  },
+  "audio": {
+    "scenes": [
+      {
+        "shot": "s1",
+        "duration": 3.0,
+        "path": "assets/audio/scene-1-mix.wav",
+        "sha256": "5efaf312555c14f7709fff35ce4f2062b9f0cc1310d29d3c25c42c82f18c432b",
+        "events": [
+          {
+            "kind": "terminal-beep",
+            "start": 2.2,
+            "source": "procedural terminal state tone"
+          }
+        ],
+        "peak": 0.1586
+      },
+      {
+        "shot": "s2",
+        "duration": 4.0,
+        "path": "assets/audio/scene-2-mix.wav",
+        "sha256": "ca8c3e122147eb5be9ecf7a5b36011a29e254867b7ce70a8fe6bc46aef4dfb7d",
+        "events": [
+          {
+            "kind": "door",
+            "start": 0.02,
+            "duration": 0.9,
+            "source": "procedural door slide"
+          },
+          {
+            "kind": "footstep",
+            "start": 0.0,
+            "source": "procedural heel contact",
+            "contact": {
+              "frame": 0,
+              "time_s": 0.0,
+              "side": "left",
+              "x": 363.096
+            }
+          },
+          {
+            "kind": "footstep",
+            "start": 1.2,
+            "source": "procedural heel contact",
+            "contact": {
+              "frame": 36,
+              "time_s": 1.2,
+              "side": "right",
+              "x": 507.843
+            }
+          },
+          {
+            "kind": "footstep",
+            "start": 2.4,
+            "source": "procedural heel contact",
+            "contact": {
+              "frame": 72,
+              "time_s": 2.4,
+              "side": "left",
+              "x": 509.939
+            }
+          }
+        ],
+        "peak": 0.5782
+      },
+      {
+        "shot": "s3",
+        "duration": 4.0,
+        "path": "assets/audio/scene-3-mix.wav",
+        "sha256": "4bec9dbf3667a7ac658ecd7a746f13ee9bee97810ba3a706a952ed10738a51dd",
+        "events": [
+          {
+            "kind": "footstep",
+            "start": 0.0,
+            "source": "procedural heel contact",
+            "contact": {
+              "frame": 0,
+              "time_s": 0.0,
+              "side": "left",
+              "x": 533.18
+            }
+          },
+          {
+            "kind": "footstep",
+            "start": 1.2,
+            "source": "procedural heel contact",
+            "contact": {
+              "frame": 36,
+              "time_s": 1.2,
+              "side": "right",
+              "x": 677.927
+            }
+          }
+        ],
+        "peak": 0.5782
+      },
+      {
+        "shot": "s4",
+        "duration": 8.0,
+        "path": "assets/audio/scene-4-mix.wav",
+        "sha256": "eab11e72dac32b1dd7988d681caaeff28c6a5417523c9450c1273dd9ca93d23e",
+        "events": [
+          {
+            "kind": "dialogue",
+            "start": 0.5,
+            "duration": 2.2441,
+            "speaker": "maya",
+            "text": "The terminal started updating itself.",
+            "source": "s4-maya-0.wav",
+            "voice": "Microsoft Zira Desktop"
+          },
+          {
+            "kind": "dialogue",
+            "start": 3.2,
+            "duration": 2.6942,
+            "speaker": "theo",
+            "text": "Nothing is scheduled. Show me.",
+            "source": "s4-theo-1.wav",
+            "voice": "Microsoft David Desktop"
+          },
+          {
+            "kind": "dialogue",
+            "start": 6.15,
+            "duration": 1.4343,
+            "speaker": "maya",
+            "text": "There is no log.",
+            "source": "s4-maya-2.wav",
+            "voice": "Microsoft Zira Desktop"
+          }
+        ],
+        "peak": 0.6944
+      },
+      {
+        "shot": "s5",
+        "duration": 3.0,
+        "path": "assets/audio/scene-5-mix.wav",
+        "sha256": "4e161bac972aa0299a6184ab40c98c5385529336eee284866a6590877f9fe889",
+        "events": [
+          {
+            "kind": "terminal-beep",
+            "start": 0.8,
+            "source": "procedural terminal state tone"
+          }
+        ],
+        "peak": 0.1838
+      },
+      {
+        "shot": "s6",
+        "duration": 4.0,
+        "path": "assets/audio/scene-6-mix.wav",
+        "sha256": "8771c71cf84b8aef606ec5347a213e49e2a5183937b232d2f599ecda038ebec9",
+        "events": [
+          {
+            "kind": "retreat-step",
+            "start": 0.15,
+            "source": "procedural boot step"
+          },
+          {
+            "kind": "retreat-step",
+            "start": 0.45,
+            "source": "procedural boot step"
+          },
+          {
+            "kind": "retreat-step",
+            "start": 0.75,
+            "source": "procedural boot step"
+          },
+          {
+            "kind": "dialogue",
+            "start": 0.7,
+            "duration": 1.7709,
+            "speaker": "theo",
+            "text": "Step back from the desk.",
+            "source": "s6-theo-3.wav",
+            "voice": "Microsoft David Desktop"
+          }
+        ],
+        "peak": 0.9259
+      },
+      {
+        "shot": "s7",
+        "duration": 4.0,
+        "path": "assets/audio/scene-7-mix.wav",
+        "sha256": "57d565b35b47f80091ec63e83973b2749c5ea21be24a51e97f1c0ebdc7381359",
+        "events": [
+          {
+            "kind": "terminal-pulse",
+            "start": 0.6,
+            "source": "procedural system pulse"
+          }
+        ],
+        "peak": 0.0867
+      }
+    ],
+    "sample_rate": 44100
+  },
+  "trace": {
+    "path": "trace.json",
+    "sha256": "c0b922a7dcc1535b987e4d7830899dc2ab01f73707324cab3c7fc7664449581e",
+    "frames": 900
+  },
+  "film": {
+    "path": "film.mp4",
+    "sha256": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+    "size_bytes": 1524895,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "1524895"
+      }
+    },
+    "reproducible": true,
+    "render_wall_s": 5.04
+  },
+  "timing_s": {
+    "build": 141.33
+  },
+  "limitations": [
+    "2D cutout actors; no mesh, fingers or cloth",
+    "camera composition is 2D crop/scale, not 3D camera rotation",
+    "terminal transitions are autonomous and are not contact-gated",
+    "contact is a visible hand/screen intersection, not physical force",
+    "retreat is bounded root translation with braced legs, not foot IK",
+    "authoritative dialogue is retained from the frozen benchmark; no new lines were invented"
+  ]
+}

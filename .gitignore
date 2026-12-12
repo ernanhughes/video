@@ -91,6 +91,10 @@ examples/harness/vector-actor/.compiler/
 !examples/harness/vector-actor/v2/emotions/*.mp4
 !examples/harness/vector-actor/v2/assets/*.png
 examples/harness/vector-actor/v2/**/.compiler/
+# VS-06 retained production media.
+!productions/awakening-vector-v1/film.mp4
+!productions/awakening-vector-v1/shots/*.mp4
+!productions/awakening-vector-v1/reports/*.mp4
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/
@@ -101,3 +105,10 @@ frames/
 *.vrm
 *.fbx
 *.bvh
+
+# Worker / ACPX local data
+data/
+
+# Retain the original Awakening baseline films for VS-06 comparisons.
+!productions/awakening-v1/level0/storyboard.mp4
+!productions/awakening-v1/v2/film-v2.mp4

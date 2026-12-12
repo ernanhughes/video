@@ -1,0 +1,35 @@
+{
+  "id": "motion-idle",
+  "version": "v1",
+  "kind": "procedural-idle",
+  "duration": 4.0,
+  "fps": 30.0,
+  "source_skeleton": [],
+  "target_skeleton": [
+    "actor-root",
+    "hips",
+    "torso-joint",
+    "head-joint",
+    "arm-left-upper",
+    "arm-left-fore",
+    "arm-right-upper",
+    "arm-right-fore",
+    "leg-left-thigh",
+    "leg-left-shin",
+    "foot-left",
+    "leg-right-thigh",
+    "leg-right-shin",
+    "foot-right"
+  ],
+  "loop": false,
+  "root_motion": "in_place",
+  "provenance": {
+    "source": "VS-06 procedural vector motion",
+    "license": "repo-generated",
+    "license_url": null,
+    "authors": "Video Harness vector programme",
+    "created": "2026-12-12",
+    "asset_hash": "",
+    "notes": "2D cutout pose track; not extracted 3D motion"
+  }
+}

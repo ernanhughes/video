@@ -1,0 +1,68 @@
+{
+  "schema_version": "vs-06-director/0.1",
+  "model_requested": "opencode/seaglass-alpha-free",
+  "worker_exit": 0,
+  "elapsed_s": 84.13,
+  "workspace": "temporary empty workspace",
+  "status": "ACCEPTED",
+  "model_execution": {
+    "backend": "opencode",
+    "model": "opencode/seaglass-alpha-free",
+    "engine": "acpx"
+  },
+  "validation": {
+    "accepted": true,
+    "coverage": 1.0,
+    "diagnostics": [
+      {
+        "severity": "warning",
+        "code": "motion_without_source_action",
+        "detail": "beat 'beat-2' proposes 'walk' but the source beat carries no typed action; nothing would execute"
+      },
+      {
+        "severity": "warning",
+        "code": "motion_without_source_action",
+        "detail": "beat 'beat-3' proposes 'walk' but the source beat carries no typed action; nothing would execute"
+      },
+      {
+        "severity": "warning",
+        "code": "motion_without_source_action",
+        "detail": "beat 'beat-4' proposes 'turn' but the source beat carries no typed action; nothing would execute"
+      },
+      {
+        "severity": "warning",
+        "code": "motion_without_source_action",
+        "detail": "beat 'beat-5' proposes 'look' but the source beat carries no typed action; nothing would execute"
+      },
+      {
+        "severity": "warning",
+        "code": "motion_without_source_action",
+        "detail": "beat 'beat-6' proposes 'reaction' but the source beat carries no typed action; nothing would execute"
+      }
+    ],
+    "beat_to_group": {
+      "beat-1": 0,
+      "beat-2": 1,
+      "beat-3": 2,
+      "beat-4": 3,
+      "beat-5": 4,
+      "beat-6": 5,
+      "beat-7": 6
+    }
+  },
+  "work_request_id": "wrq_db24074bafd706ce4b4bf4c79e1bba37",
+  "raw_output": "{\"version\":\"0.1\",\"shot_groups\":[[\"beat-1\"],[\"beat-2\"],[\"beat-3\"],[\"beat-4\"],[\"beat-5\"],[\"beat-6\"],[\"beat-7\"]],\"camera_by_beat\":{\"beat-1\":\"static\",\"beat-2\":\"static\",\"beat-3\":\"static\",\"beat-4\":\"static\",\"beat-5\":\"static\",\"beat-6\":\"static\",\"beat-7\":\"push_in\"},\"motion_by_beat\":{\"beat-1\":\"none\",\"beat-2\":\"walk\",\"beat-3\":\"walk\",\"beat-4\":\"turn\",\"beat-5\":\"look\",\"beat-6\":\"reaction\",\"beat-7\":\"none\"},\"pauses_s\":{\"beat-4\":0.4,\"beat-5\":0.5,\"beat-6\":0.4,\"beat-7\":0.8},\"reaction_beat_ids\":[\"beat-6\"],\"performance_by_beat\":{\"beat-1\":\"attentive_listening\",\"beat-2\":\"attentive_listening\",\"beat-3\":\"discovery\",\"beat-4\":\"concern\",\"beat-5\":\"discovery\",\"beat-6\":\"concern\",\"beat-7\":\"concern\"},\"rationale\":\"Keep the frame steady through Maya and Theo's exchange, letting the terminal change independently with brief pauses; cue restrained concern and discovery, shift to reaction as both engineers step back in beat-6, then make one push-in on the terminal while its pattern holds.\"}",
+  "performance_validation": {
+    "proposal": {
+      "beat-1": "attentive_listening",
+      "beat-2": "attentive_listening",
+      "beat-3": "discovery",
+      "beat-4": "concern",
+      "beat-5": "discovery",
+      "beat-6": "concern",
+      "beat-7": "concern"
+    },
+    "errors": [],
+    "accepted": true
+  }
+}

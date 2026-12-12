@@ -1,0 +1,201 @@
+{
+  "environment": {
+    "id": "awakening-lab",
+    "version": "v1",
+    "units": "meters",
+    "floor_z": 0.0,
+    "bounds": [
+      0.0,
+      0.0,
+      12.8,
+      7.2
+    ],
+    "instances": [
+      {
+        "instance_id": "terminal",
+        "prop_ref": "terminal@v1",
+        "position": [
+          9.7,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "scale": 1.0,
+        "flat_color": null
+      },
+      {
+        "instance_id": "doorway-east",
+        "prop_ref": "doorway-east@v1",
+        "position": [
+          1.6,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "scale": 1.0,
+        "flat_color": null
+      },
+      {
+        "instance_id": "service-tablet",
+        "prop_ref": "service-tablet@v1",
+        "position": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "scale": 1.0,
+        "flat_color": null
+      }
+    ],
+    "lighting": {
+      "preset": "day-soft",
+      "sun_energy": 3.0,
+      "fill_energy": 120.0,
+      "world_color": [
+        0.62,
+        0.68,
+        0.78
+      ]
+    },
+    "provenance": {
+      "source": "VS-06 persistent Awakening laboratory",
+      "license": "repo-generated",
+      "license_url": null,
+      "authors": "Video Harness vector programme",
+      "created": "2026-12-12",
+      "asset_hash": "",
+      "notes": ""
+    }
+  },
+  "props": [
+    {
+      "id": "terminal",
+      "version": "v1",
+      "kind": "terminal",
+      "source_file": "assets/terminal/terminal-idle.svg",
+      "fixture": null,
+      "anchors": [
+        {
+          "id": "screen",
+          "kind": "surface",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "extent": [
+            1.6,
+            0.9
+          ]
+        },
+        {
+          "id": "control",
+          "kind": "grasp",
+          "position": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "yaw": 0.0,
+          "extent": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "provenance": {
+        "source": "VS-06 persistent Awakening laboratory",
+        "license": "repo-generated",
+        "license_url": null,
+        "authors": "Video Harness vector programme",
+        "created": "2026-12-12",
+        "asset_hash": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "doorway-east",
+      "version": "v1",
+      "kind": "doorway",
+      "source_file": "assets/environment-lab.svg",
+      "fixture": null,
+      "anchors": [
+        {
+          "id": "hinge",
+          "kind": "hinge",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "extent": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "provenance": {
+        "source": "VS-06 persistent Awakening laboratory",
+        "license": "repo-generated",
+        "license_url": null,
+        "authors": "Video Harness vector programme",
+        "created": "2026-12-12",
+        "asset_hash": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "service-tablet",
+      "version": "v1",
+      "kind": "tablet",
+      "source_file": "assets/props/service-tablet.svg",
+      "fixture": null,
+      "anchors": [
+        {
+          "id": "grip",
+          "kind": "grasp",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "extent": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "provenance": {
+        "source": "VS-06 persistent Awakening laboratory",
+        "license": "repo-generated",
+        "license_url": null,
+        "authors": "Video Harness vector programme",
+        "created": "2026-12-12",
+        "asset_hash": "",
+        "notes": ""
+      }
+    }
+  ],
+  "state": {
+    "objects": {
+      "terminal": {
+        "state": "idle",
+        "surface": "desk",
+        "holder": null
+      },
+      "doorway-east": {
+        "state": "open"
+      },
+      "service-tablet": {
+        "holder": "theo",
+        "surface": null
+      }
+    }
+  },
+  "attachments": [],
+  "reach": null
+}

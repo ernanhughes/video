@@ -1,0 +1,29 @@
+{
+  "schema_version": "vs-06-contracts/0.1",
+  "characters": [
+    "CHAR-VS06-MAYA@v1",
+    "CHAR-VS06-THEO@v1"
+  ],
+  "shot_manifests": [
+    "s1-maya.json",
+    "s2-maya.json",
+    "s2-theo.json",
+    "s3-maya.json",
+    "s3-theo.json",
+    "s4-maya.json",
+    "s4-theo.json",
+    "s5-insert.json",
+    "s6-maya.json",
+    "s6-theo.json",
+    "s7-maya.json",
+    "s7-theo.json"
+  ],
+  "world": "world/world.json",
+  "pose_track": {
+    "path": "motion/pose-track-maya-idle.json",
+    "frames": 60,
+    "joints": 14
+  },
+  "catalogue": "catalogue/catalogue.json",
+  "note": "ShotManifest is a binding/validation record; rendering is the vector-svg/FFmpeg path recorded in metadata, not Blender."
+}

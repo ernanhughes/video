@@ -1,0 +1,24 @@
+{
+  "path": "reports/director-proposal-stills.png",
+  "source": "director/proposal-raw.json",
+  "model": "opencode/seaglass-alpha-free",
+  "note": "bounded still comparison; full model-directed film not rendered. Deterministic film remains the delivered version.",
+  "beats": [
+    {
+      "shot": "s1",
+      "recipe": "attentive_listening"
+    },
+    {
+      "shot": "s3",
+      "recipe": "discovery"
+    },
+    {
+      "shot": "s6",
+      "recipe": "concern"
+    },
+    {
+      "shot": "s7",
+      "recipe": "concern"
+    }
+  ]
+}

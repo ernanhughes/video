@@ -1,0 +1,175 @@
+{
+  "schema_version": "vs-06-requirements/0.1",
+  "narrative_source": {
+    "path": "narrative/source-spec-v0.2.json",
+    "sha256": "ca5737bd414c184e037f4ac46b7f6cc924b11b7ccef95c075b23e5a085701fce",
+    "frozen": true,
+    "authority": "The Awakening benchmark narrative v0.2; Writer owns literary truth"
+  },
+  "requirements": [
+    {
+      "id": "RQ-01",
+      "requirement": "Maya is present in the laboratory at the terminal.",
+      "source_evidence": "source text: 'Maya is working late in the AI laboratory...'",
+      "capability": "persistent actor + idle/contact pose",
+      "assets": ["characters/maya.json", "assets/characters/maya-rig.svg"],
+      "execution_evidence": "shots/shot-1.mp4, trace.json",
+      "artifact_evidence": "reports/stills/shot-1-1.png",
+      "qualification": "PASS; standing-at-terminal adaptation replaces the seated posture"
+    },
+    {
+      "id": "RQ-02",
+      "requirement": "The terminal begins updating autonomously.",
+      "source_evidence": "source text: 'the terminal begins updating itself'",
+      "capability": "autonomous terminal state revision",
+      "assets": ["assets/terminal/terminal-idle.svg", "assets/terminal/terminal-self-updating.svg"],
+      "execution_evidence": "manifest terminal.change_1, trace frames",
+      "artifact_evidence": "shot 1 at 2.2s; reports/stills/shot-1-2.png",
+      "qualification": "PASS; not gated by Maya's hand contact"
+    },
+    {
+      "id": "RQ-03",
+      "requirement": "Theo enters through the east doorway carrying a service tablet.",
+      "source_evidence": "source text: 'Theo enters through the east doorway carrying a service tablet'",
+      "capability": "contact-constrained walk + persistent held prop",
+      "assets": ["characters/theo.json", "assets/props/service-tablet.svg"],
+      "execution_evidence": "shots/shot-2.mp4, motion.walk_s2, trace",
+      "artifact_evidence": "reports/stills/shot-2-1.png",
+      "qualification": "PASS; doorway is open and no door-slide animation is claimed"
+    },
+    {
+      "id": "RQ-04",
+      "requirement": "Theo crosses to the terminal.",
+      "source_evidence": "source text: 'crosses to the terminal'",
+      "capability": "contact-constrained walk from doorway to dialogue position",
+      "assets": ["motion/walk.json"],
+      "execution_evidence": "shots/shot-3.mp4, motion.walk_s3",
+      "artifact_evidence": "reports/stills/shot-3-2.png",
+      "qualification": "PASS; stops at x=396.5, not inside the terminal"
+    },
+    {
+      "id": "RQ-05",
+      "requirement": "Three dialogue lines are exchanged about the unscheduled activity.",
+      "source_evidence": "source dialogue lines 1-3",
+      "capability": "retained SAPI dialogue + speaker mouth envelope + captions",
+      "assets": ["assets/audio/s4-maya-0.wav", "assets/audio/s4-theo-1.wav", "assets/audio/s4-maya-2.wav"],
+      "execution_evidence": "manifest dialogue; audio-events.json; trace.speech",
+      "artifact_evidence": "shot-4, captions in project.json",
+      "qualification": "PASS; exact text, no invented lines"
+    },
+    {
+      "id": "RQ-06",
+      "requirement": "Speaker attribution is clear.",
+      "source_evidence": "source shots 4 and 6 dialogue speaker fields",
+      "capability": "Zira/David voices + captions + exclusive speaker mouth activity",
+      "assets": ["dialogue assets", "performance recipes"],
+      "execution_evidence": "trace.speech speaker field; tests",
+      "artifact_evidence": "shot-4 and shot-6 captions",
+      "qualification": "PASS for authored attribution; no independent listener study"
+    },
+    {
+      "id": "RQ-07",
+      "requirement": "The terminal display changes pattern twice.",
+      "source_evidence": "source text: 'The terminal display changes pattern twice'",
+      "capability": "bounded terminal revisions idle → self-updating → pattern-b",
+      "assets": ["assets/terminal/terminal-pattern-b.svg"],
+      "execution_evidence": "manifest terminal.change_2; trace terminal changes",
+      "artifact_evidence": "shots/shot-5.mp4; reports/stills/shot-5-1.png",
+      "qualification": "PASS; state labels are derived from the source states, not new dialogue"
+    },
+    {
+      "id": "RQ-08",
+      "requirement": "The display change is not a human-triggered press.",
+      "source_evidence": "source causality: terminal begins updating itself",
+      "capability": "autonomous state transition; non-causal visible contact",
+      "assets": ["terminal states", "Maya reach"],
+      "execution_evidence": "manifest.contact.causal=false; terminal changes autonomous",
+      "artifact_evidence": "shot 1 contact frames 29-38 vs change at frame 66",
+      "qualification": "PASS; the contact is visible but deliberately not the cause"
+    },
+    {
+      "id": "RQ-09",
+      "requirement": "Both engineers step back from the desk.",
+      "source_evidence": "source text: 'Both engineers step back from the desk'",
+      "capability": "bounded root retreat with braced legs",
+      "assets": ["characters", "motion/reaction.json"],
+      "execution_evidence": "trace actor x positions in shot 6",
+      "artifact_evidence": "reports/stills/shot-6-2.png",
+      "qualification": "PARTIAL; retreat is translation, not contact-constrained foot IK"
+    },
+    {
+      "id": "RQ-10",
+      "requirement": "Theo says 'Step back from the desk.'",
+      "source_evidence": "source shot 6 dialogue",
+      "capability": "retained dialogue + speaker mouth envelope",
+      "assets": ["assets/audio/s6-theo-3.wav"],
+      "execution_evidence": "manifest dialogue line-theo-4; trace.speech",
+      "artifact_evidence": "shot-6 caption",
+      "qualification": "PASS"
+    },
+    {
+      "id": "RQ-11",
+      "requirement": "Both characters respond differently.",
+      "source_evidence": "source text: 'Both engineers react' (emotional intent unspecified)",
+      "capability": "authored performance recipes concern vs concealed fear",
+      "assets": ["motion/pose-track-maya-idle.json", "recipes"],
+      "execution_evidence": "trace expressions/mouth; director/performance spec",
+      "artifact_evidence": "shot-6 and shot-7 stills",
+      "qualification": "AUTHORED-ONLY; perceived emotion NOT_EVALUATED"
+    },
+    {
+      "id": "RQ-12",
+      "requirement": "The camera moves closer to the screen at the end.",
+      "source_evidence": "source text: 'as the camera moves closer to the screen'",
+      "capability": "2D crop/scale push-in",
+      "assets": ["shot-7 frames"],
+      "execution_evidence": "camera zoom 1.0→1.2 in trace",
+      "artifact_evidence": "shot-7 at 26s vs 30s",
+      "qualification": "PASS as 2D crop, not 3D camera rotation"
+    },
+    {
+      "id": "RQ-13",
+      "requirement": "The final pattern holds.",
+      "source_evidence": "source: pattern hold / camera approaches",
+      "capability": "persistent pattern-b terminal state",
+      "assets": ["terminal-pattern-b"],
+      "execution_evidence": "trace terminal state last frame pattern-b",
+      "artifact_evidence": "reports/stills/shot-7-2.png",
+      "qualification": "PASS"
+    },
+    {
+      "id": "RQ-14",
+      "requirement": "Two distinguishable persistent actors, not a recolour.",
+      "source_evidence": "VS-06 actor gate; source characters Maya and Theo",
+      "capability": "Maya reuse + Theo derived face/glasses/hair/teal vest/tablet/voice/height",
+      "assets": ["characters/maya.json", "characters/theo.json"],
+      "execution_evidence": "character-comparison.png; rig validation",
+      "artifact_evidence": "reports/stills/shot-4-1.png",
+      "qualification": "PASS; Theo is a deterministic derivative, not new generation"
+    },
+    {
+      "id": "RQ-15",
+      "requirement": "Persistent laboratory with doorway, terminal and ground plane.",
+      "source_evidence": "source environment: east doorway, terminal desk, floor line",
+      "capability": "new deterministic 1280×720 vector lab",
+      "assets": ["assets/environment-lab.svg"],
+      "execution_evidence": "environment exists in every shot; world.json",
+      "artifact_evidence": "reports/contact-sheet.png",
+      "qualification": "PASS; no 3D collision or true doorway occlusion"
+    }
+  ],
+  "adaptations": [
+    {
+      "decision": "Maya is standing at the terminal rather than seated.",
+      "reason": "the accepted rig has no seated state; standing preserves work-at-terminal"
+    },
+    {
+      "decision": "Shot durations 3/4/4/8/3/4/4 replace the proposed 4/4/4/5/4/4/5.",
+      "reason": "the four retained dialogue lines total 8.14s; shrinking the exchange would clip speech"
+    },
+    {
+      "decision": "No human-caused terminal activation.",
+      "reason": "the frozen narrative makes the terminal autonomous"
+    }
+  ]
+}

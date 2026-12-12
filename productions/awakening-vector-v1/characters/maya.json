@@ -1,0 +1,38 @@
+{
+  "id": "CHAR-VS06-MAYA",
+  "version": "v1",
+  "kind": "vector-cutout-rig",
+  "skeleton": [
+    "actor-root",
+    "hips",
+    "torso-joint",
+    "head-joint",
+    "arm-left-upper",
+    "arm-left-fore",
+    "arm-right-upper",
+    "arm-right-fore",
+    "leg-left-thigh",
+    "leg-left-shin",
+    "foot-left",
+    "leg-right-thigh",
+    "leg-right-shin",
+    "foot-right"
+  ],
+  "costumes": [
+    "night-shift-uniform"
+  ],
+  "provenance": {
+    "license": "repo-generated / accepted benchmark artwork",
+    "authors": "Video Harness vector programme",
+    "created": "2026-12-12",
+    "source": "VS-05 accepted engineer rig",
+    "asset_hash": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5"
+  },
+  "paths": {
+    "rig": "assets/characters/maya-rig.svg",
+    "rig_json": "assets/characters/maya-rig.json",
+    "source": "assets/source/source-engineer.svg"
+  },
+  "voice": "Microsoft Zira Desktop",
+  "stage_scale": 0.82
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": "vs04-rig/0.1",
+  "actor_id": "CHAR-VS06-THEO",
+  "source_sha256": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52",
+  "joints": [
+    {
+      "id": "actor-root",
+      "parent": null,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "kind": "root",
+      "limits": null
+    },
+    {
+      "id": "hips",
+      "parent": "actor-root",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": null
+    },
+    {
+      "id": "leg-left-thigh",
+      "parent": "hips",
+      "pivot": [
+        232.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -32.0,
+        32.0
+      ]
+    },
+    {
+      "id": "leg-left-shin",
+      "parent": "leg-left-thigh",
+      "pivot": [
+        226.0,
+        380.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -55.0,
+        5.0
+      ]
+    },
+    {
+      "id": "foot-left",
+      "parent": "leg-left-shin",
+      "pivot": [
+        220.0,
+        456.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "id": "leg-right-thigh",
+      "parent": "hips",
+      "pivot": [
+        280.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -32.0,
+        32.0
+      ]
+    },
+    {
+      "id": "leg-right-shin",
+      "parent": "leg-right-thigh",
+      "pivot": [
+        286.0,
+        380.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -55.0,
+        5.0
+      ]
+    },
+    {
+      "id": "foot-right",
+      "parent": "leg-right-shin",
+      "pivot": [
+        292.0,
+        456.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "id": "torso-joint",
+      "parent": "hips",
+      "pivot": [
+        256.0,
+        300.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -12.0,
+        12.0
+      ]
+    },
+    {
+      "id": "arm-left-upper",
+      "parent": "torso-joint",
+      "pivot": [
+        196.0,
+        192.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -120.0,
+        95.0
+      ]
+    },
+    {
+      "id": "arm-left-fore",
+      "parent": "arm-left-upper",
+      "pivot": [
+        176.0,
+        256.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        0.0,
+        145.0
+      ]
+    },
+    {
+      "id": "arm-right-upper",
+      "parent": "torso-joint",
+      "pivot": [
+        316.0,
+        192.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -120.0,
+        95.0
+      ]
+    },
+    {
+      "id": "arm-right-fore",
+      "parent": "arm-right-upper",
+      "pivot": [
+        336.0,
+        256.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -145.0,
+        0.0
+      ]
+    },
+    {
+      "id": "head-joint",
+      "parent": "torso-joint",
+      "pivot": [
+        256.0,
+        165.0
+      ],
+      "kind": "rotate",
+      "limits": [
+        -22.0,
+        22.0
+      ]
+    }
+  ],
+  "mouth_line_id": "mouth",
+  "mouth_open_id": "mouth-open",
+  "mouth_smile_id": "mouth-smile",
+  "mouth_tense_id": "mouth-tense",
+  "eyebrow_left_id": "eyebrow-left",
+  "eyebrow_right_id": "eyebrow-right",
+  "emblem_id": "emblem",
+  "pupil_left_id": "pupil-left",
+  "pupil_right_id": "pupil-right"
+}

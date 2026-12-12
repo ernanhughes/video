@@ -1,0 +1,63 @@
+{
+  "version": "0.1",
+  "shot_groups": [
+    [
+      "beat-1"
+    ],
+    [
+      "beat-2"
+    ],
+    [
+      "beat-3"
+    ],
+    [
+      "beat-4"
+    ],
+    [
+      "beat-5"
+    ],
+    [
+      "beat-6"
+    ],
+    [
+      "beat-7"
+    ]
+  ],
+  "camera_by_beat": {
+    "beat-1": "static",
+    "beat-2": "static",
+    "beat-3": "static",
+    "beat-4": "static",
+    "beat-5": "static",
+    "beat-6": "static",
+    "beat-7": "push_in"
+  },
+  "motion_by_beat": {
+    "beat-1": "none",
+    "beat-2": "walk",
+    "beat-3": "walk",
+    "beat-4": "turn",
+    "beat-5": "look",
+    "beat-6": "reaction",
+    "beat-7": "none"
+  },
+  "pauses_s": {
+    "beat-4": 0.4,
+    "beat-5": 0.5,
+    "beat-6": 0.4,
+    "beat-7": 0.8
+  },
+  "reaction_beat_ids": [
+    "beat-6"
+  ],
+  "performance_by_beat": {
+    "beat-1": "attentive_listening",
+    "beat-2": "attentive_listening",
+    "beat-3": "discovery",
+    "beat-4": "concern",
+    "beat-5": "discovery",
+    "beat-6": "concern",
+    "beat-7": "concern"
+  },
+  "rationale": "Keep the frame steady through Maya and Theo's exchange, letting the terminal change independently with brief pauses; cue restrained concern and discovery, shift to reaction as both engineers step back in beat-6, then make one push-in on the terminal while its pattern holds."
+}

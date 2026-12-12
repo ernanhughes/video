@@ -1,0 +1,343 @@
+{
+  "id": "s6-theo",
+  "scene_id": "s6",
+  "duration": 4.0,
+  "character": {
+    "id": "CHAR-VS06-THEO",
+    "version": "v1",
+    "kind": "vector-cutout-rig-derived",
+    "skeleton": [
+      "actor-root",
+      "hips",
+      "torso-joint",
+      "head-joint",
+      "arm-left-upper",
+      "arm-left-fore",
+      "arm-right-upper",
+      "arm-right-fore",
+      "leg-left-thigh",
+      "leg-left-shin",
+      "foot-left",
+      "leg-right-thigh",
+      "leg-right-shin",
+      "foot-right"
+    ],
+    "costumes": [
+      "field-service-vest"
+    ],
+    "provenance": {
+      "source": "derived from accepted VS-05 engineer rig; new face/glasses/hair/teal costume/tablet",
+      "license": "repo-generated / accepted benchmark artwork",
+      "license_url": null,
+      "authors": "Video Harness vector programme",
+      "created": "2026-12-12",
+      "asset_hash": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52",
+      "notes": "voice=Microsoft David Desktop; stage_scale=0.78"
+    }
+  },
+  "motion": {
+    "id": "motion-reaction-recipe",
+    "version": "v1",
+    "kind": "procedural-recipe-overlay",
+    "duration": 4.0,
+    "fps": 30.0,
+    "source_skeleton": [],
+    "target_skeleton": [
+      "actor-root",
+      "hips",
+      "torso-joint",
+      "head-joint",
+      "arm-left-upper",
+      "arm-left-fore",
+      "arm-right-upper",
+      "arm-right-fore",
+      "leg-left-thigh",
+      "leg-left-shin",
+      "foot-left",
+      "leg-right-thigh",
+      "leg-right-shin",
+      "foot-right"
+    ],
+    "loop": false,
+    "root_motion": "in_place",
+    "provenance": {
+      "source": "VS-06 procedural vector motion",
+      "license": "repo-generated",
+      "license_url": null,
+      "authors": "Video Harness vector programme",
+      "created": "2026-12-12",
+      "asset_hash": "",
+      "notes": "2D cutout pose track; not extracted 3D motion"
+    }
+  },
+  "appearance": {
+    "character_ref": "CHAR-VS06-THEO@v1",
+    "costume": "field-service-vest",
+    "visible_accessories": [
+      "service-tablet"
+    ]
+  },
+  "camera": {
+    "id": "camera-s6",
+    "position": [
+      6.4,
+      0.0,
+      10.0
+    ],
+    "look_at": [
+      6.4,
+      0.0,
+      5.6
+    ],
+    "lens_mm": 50.0,
+    "movement": "static",
+    "movement_params": {
+      "zoom": 1.25,
+      "center": [
+        720,
+        350
+      ],
+      "projection_note": "2D crop/scale, not 3D rotation"
+    },
+    "projection": "orthographic",
+    "ortho_scale": 12.8
+  },
+  "lighting": {
+    "preset": "day-soft",
+    "sun_energy": 3.0,
+    "fill_energy": 120.0,
+    "world_color": [
+      0.62,
+      0.68,
+      0.78
+    ]
+  },
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 120,
+    "engine": "EEVEE",
+    "samples": 16,
+    "passes": [],
+    "flat": true
+  },
+  "environment_id": "awakening-lab@v1",
+  "metadata": {
+    "renderer": "vector-svg + FFmpeg",
+    "shot_name": "Contrasting reactions",
+    "composition": {
+      "zoom": 1.25,
+      "center": [
+        720,
+        350
+      ],
+      "note": "2D crop/scale"
+    },
+    "dialogue": [
+      "line-theo-4"
+    ],
+    "world_state": "world/world.json"
+  },
+  "world": {
+    "environment": {
+      "id": "awakening-lab",
+      "version": "v1",
+      "units": "meters",
+      "floor_z": 0.0,
+      "bounds": [
+        0.0,
+        0.0,
+        12.8,
+        7.2
+      ],
+      "instances": [
+        {
+          "instance_id": "terminal",
+          "prop_ref": "terminal@v1",
+          "position": [
+            9.7,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "doorway-east",
+          "prop_ref": "doorway-east@v1",
+          "position": [
+            1.6,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        },
+        {
+          "instance_id": "service-tablet",
+          "prop_ref": "service-tablet@v1",
+          "position": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "flat_color": null
+        }
+      ],
+      "lighting": {
+        "preset": "day-soft",
+        "sun_energy": 3.0,
+        "fill_energy": 120.0,
+        "world_color": [
+          0.62,
+          0.68,
+          0.78
+        ]
+      },
+      "provenance": {
+        "source": "VS-06 persistent Awakening laboratory",
+        "license": "repo-generated",
+        "license_url": null,
+        "authors": "Video Harness vector programme",
+        "created": "2026-12-12",
+        "asset_hash": "",
+        "notes": ""
+      }
+    },
+    "props": [
+      {
+        "id": "terminal",
+        "version": "v1",
+        "kind": "terminal",
+        "source_file": "assets/terminal/terminal-idle.svg",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "screen",
+            "kind": "surface",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "yaw": 0.0,
+            "extent": [
+              1.6,
+              0.9
+            ]
+          },
+          {
+            "id": "control",
+            "kind": "grasp",
+            "position": [
+              0.0,
+              0.1,
+              0.0
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "VS-06 persistent Awakening laboratory",
+          "license": "repo-generated",
+          "license_url": null,
+          "authors": "Video Harness vector programme",
+          "created": "2026-12-12",
+          "asset_hash": "",
+          "notes": ""
+        }
+      },
+      {
+        "id": "doorway-east",
+        "version": "v1",
+        "kind": "doorway",
+        "source_file": "assets/environment-lab.svg",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "hinge",
+            "kind": "hinge",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "VS-06 persistent Awakening laboratory",
+          "license": "repo-generated",
+          "license_url": null,
+          "authors": "Video Harness vector programme",
+          "created": "2026-12-12",
+          "asset_hash": "",
+          "notes": ""
+        }
+      },
+      {
+        "id": "service-tablet",
+        "version": "v1",
+        "kind": "tablet",
+        "source_file": "assets/props/service-tablet.svg",
+        "fixture": null,
+        "anchors": [
+          {
+            "id": "grip",
+            "kind": "grasp",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "yaw": 0.0,
+            "extent": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "VS-06 persistent Awakening laboratory",
+          "license": "repo-generated",
+          "license_url": null,
+          "authors": "Video Harness vector programme",
+          "created": "2026-12-12",
+          "asset_hash": "",
+          "notes": ""
+        }
+      }
+    ],
+    "state": {
+      "objects": {
+        "terminal": {
+          "state": "idle",
+          "surface": "desk",
+          "holder": null
+        },
+        "doorway-east": {
+          "state": "open"
+        },
+        "service-tablet": {
+          "holder": "theo",
+          "surface": null
+        }
+      }
+    },
+    "attachments": [],
+    "reach": null
+  }
+}

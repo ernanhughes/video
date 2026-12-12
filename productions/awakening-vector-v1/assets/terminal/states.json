@@ -1,0 +1,95 @@
+{
+  "states": {
+    "idle": {
+      "text": "IDLE",
+      "sha256": "e8dfcabbc0ea94453bc4be9b3ab3fb39908cbe74d6d25fd1c6610652a564d74b",
+      "estimated_text_width_px": 52.8,
+      "screen_width_px": 160
+    },
+    "self-updating": {
+      "text": "UPDATING",
+      "sha256": "ae3ff6b92373d1c42e97a8c250706def9da9f4f2a62212767e997af23101a55e",
+      "estimated_text_width_px": 105.6,
+      "screen_width_px": 160
+    },
+    "pattern-b": {
+      "text": "PATTERN B",
+      "sha256": "a55f436274f24cd8341f9f1509a8d11410c614dec6c9c3d27da035b44e2962e4",
+      "estimated_text_width_px": 118.8,
+      "screen_width_px": 160
+    }
+  },
+  "revisions": [
+    {
+      "op": "visibility",
+      "component": "background",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "lab-wall",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "wall-panel-a",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "wall-panel-b",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "wall-panel-c",
+      "visible": false
+    },
+    {
+      "op": "visibility",
+      "component": "floor-shadow",
+      "visible": false
+    },
+    {
+      "op": "set_text_layout",
+      "component": "screen-group",
+      "x": 256,
+      "y": 205,
+      "font_size": 22
+    },
+    {
+      "op": "recolour",
+      "component": "screen-group",
+      "attribute": "stroke",
+      "color": "#2DD4BF"
+    },
+    {
+      "op": "update_text",
+      "component": "screen-group",
+      "text": "IDLE"
+    },
+    {
+      "op": "recolour",
+      "component": "screen-group",
+      "attribute": "stroke",
+      "color": "#FBBF24"
+    },
+    {
+      "op": "update_text",
+      "component": "screen-group",
+      "text": "UPDATING"
+    },
+    {
+      "op": "recolour",
+      "component": "screen-group",
+      "attribute": "stroke",
+      "color": "#FB7185"
+    },
+    {
+      "op": "update_text",
+      "component": "screen-group",
+      "text": "PATTERN B"
+    }
+  ],
+  "source_sha256": "03935637c6cd79af82c4f8f98b660bc88ca1f1d534212b9226192b885bdd25c3"
+}

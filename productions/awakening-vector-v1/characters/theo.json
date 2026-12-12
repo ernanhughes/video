@@ -1,0 +1,47 @@
+{
+  "id": "CHAR-VS06-THEO",
+  "version": "v1",
+  "kind": "vector-cutout-rig-derived",
+  "skeleton": [
+    "actor-root",
+    "hips",
+    "torso-joint",
+    "head-joint",
+    "arm-left-upper",
+    "arm-left-fore",
+    "arm-right-upper",
+    "arm-right-fore",
+    "leg-left-thigh",
+    "leg-left-shin",
+    "foot-left",
+    "leg-right-thigh",
+    "leg-right-shin",
+    "foot-right"
+  ],
+  "costumes": [
+    "field-service-vest"
+  ],
+  "provenance": {
+    "license": "repo-generated / accepted benchmark artwork",
+    "authors": "Video Harness vector programme",
+    "created": "2026-12-12",
+    "source": "derived from accepted VS-05 engineer rig; new face/glasses/hair/teal costume/tablet",
+    "asset_hash": "585953d8ba3dd1a8318d2f7564a4739e58fcdd9bf8972494dc737cbc04d6ca52"
+  },
+  "paths": {
+    "rig": "assets/characters/theo-rig.svg",
+    "rig_json": "assets/characters/theo-rig.json",
+    "source": "assets/source/source-engineer.svg"
+  },
+  "voice": "Microsoft David Desktop",
+  "stage_scale": 0.78,
+  "distinctions": [
+    "glasses",
+    "brown swept hair",
+    "teal field vest",
+    "amber trim",
+    "service tablet",
+    "shorter staging",
+    "David voice"
+  ]
+}

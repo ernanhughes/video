@@ -108,3 +108,7 @@ frames/
 
 # Worker / ACPX local data
 data/
+
+# Retain the original Awakening baseline films for VS-06 comparisons.
+!productions/awakening-v1/level0/storyboard.mp4
+!productions/awakening-v1/v2/film-v2.mp4

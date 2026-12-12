@@ -19,16 +19,16 @@ for frame generation. Unknown values are marked unknown, not estimated.
 
 ## 2. Build timings
 
-### Clean-clone rebuild at `82e25e6`
+### Clean-clone rebuild at `1e3ed11`
 
 | Step | Wall time |
 |---|---|
-| Asset preparation (environment, terminal states, Theo rig, copies) | **1.98 s** |
-| Film build (900 frames, 2 actors, encode, audio, project) | **160.57 s** |
-| Canonical contracts (world, shots, pose track, catalogue) | **0.28 s** |
-| Reports (contact sheet, comparisons, HTML) | **3.66 s** |
-| Model-proposal stills (no model rerun) | **1.49 s** |
-| **Clean rebuild total** | **≈167.98 s** |
+| Asset preparation (environment, terminal states, Theo rig, copies) | **1.45 s** |
+| Film build (900 frames, 2 actors, encode, audio, project) | **183.12 s** |
+| Canonical contracts (world, shots, pose track, catalogue) | **0.48 s** |
+| Reports (contact sheet, comparisons, HTML) | **4.42 s** |
+| Model-proposal stills (no model rerun) | **1.52 s** |
+| **Clean rebuild total** | **≈190.99 s** |
 
 ### Working-tree measurements
 

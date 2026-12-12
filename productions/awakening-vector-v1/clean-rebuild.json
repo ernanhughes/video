@@ -1,33 +1,31 @@
 {
   "schema_version": "vs-06-clean-rebuild/0.1",
   "workspace": "fresh clone of the committed VS-06 revision",
-  "commit": "82e25e642317ed244814d8ad2634358f722ad521",
+  "commit": "1e3ed110eb7b4fc467089ad875cf770e51503efc",
   "clean_before_build": true,
   "dirty_after_build": [
-    "M productions/awakening-vector-v1/manifest.json",
-    " M productions/awakening-vector-v1/shot-manifests/s6-maya.json",
-    " M productions/awakening-vector-v1/shot-manifests/s6-theo.json"
+    "M productions/awakening-vector-v1/manifest.json"
   ],
   "steps": [
     {
       "script": "build_assets.py",
-      "wall_s": 1.98
+      "wall_s": 1.45
     },
     {
       "script": "build_film.py",
-      "wall_s": 160.57
+      "wall_s": 183.12
     },
     {
       "script": "build_contracts.py",
-      "wall_s": 0.28
+      "wall_s": 0.48
     },
     {
       "script": "build_reports.py",
-      "wall_s": 3.66
+      "wall_s": 4.42
     },
     {
       "script": "build_director_stills.py",
-      "wall_s": 1.49
+      "wall_s": 1.52
     }
   ],
   "checks": {
@@ -37,8 +35,8 @@
       "ok": true
     },
     "trace_sha256": {
-      "expected": "411c09db8c40728455c8a9c358cadbef80e8ecddba71c70caaeb7bdcdce42ebb",
-      "produced": "411c09db8c40728455c8a9c358cadbef80e8ecddba71c70caaeb7bdcdce42ebb",
+      "expected": "c0b922a7dcc1535b987e4d7830899dc2ab01f73707324cab3c7fc7664449581e",
+      "produced": "c0b922a7dcc1535b987e4d7830899dc2ab01f73707324cab3c7fc7664449581e",
       "ok": true
     },
     "project_sha256": {

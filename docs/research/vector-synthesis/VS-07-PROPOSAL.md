@@ -1,7 +1,26 @@
 # VS-07 — Proposal: hybrid visual production
 
 Status: **PROPOSED — NOT STARTED.** No VS-07 code, render or model execution was
-performed in the VS-06 branch. VS-06 does not auto-commence VS-07.
+performed in VS-06 or VS-06A. VS-06A does not auto-commence VS-07.
+
+## 0. What VS-06A changed in this proposal
+
+VS-06A produced six complete candidates and isolated their changes. Results:
+
+- V6 is now a complete model-directed film; the earlier five director warnings
+  were a typed-action representation gap, not a model failure (0 warnings,
+  5/5 actions resolved).
+- Direction produced the largest isolated visible delta (coverage/reaction
+  cuts); performance changes were trace-measurable but subtle at wide scale;
+  the art pass improved atmosphere but not cutout geometry.
+- The selected combined candidate V5 rebuilds byte-identically in a clean clone.
+- No independent observer was available; preference/quality remain
+  `NOT_EVALUATED`.
+
+Therefore VS-07 should prioritise **coverage, staging and native-resolution
+camera paths**, and use hybrid/generative synthesis for selected environment or
+detail assets—not for wholesale frame replacement. The pipeline order in this
+proposal remains valid, with this priority change.
 
 ## 1. Why this scope
 

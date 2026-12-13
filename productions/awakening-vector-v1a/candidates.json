@@ -2,7 +2,8 @@
   "schema_version": "vs-06a-candidates/0.1",
   "v1": {
     "path": "candidates/v1-accepted.mp4",
-    "sha256": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a"
+    "sha256": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+    "bytes": 1524895
   },
   "v2_direction": {
     "name": "v2-direction",

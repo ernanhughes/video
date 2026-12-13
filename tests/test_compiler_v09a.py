@@ -173,20 +173,27 @@ def test_vm01_direction_and_view_actions_are_explicit(tmp_path: Path) -> None:
          "summary": "Ada steps back",
          "action": {"kind": "step_back", "actor": "A", "distance": 0.05}},
         {"id": "m2", "kind": "action", "hold_s": 1.0,
-         "summary": "Ada steps laterally",
-         "action": {"kind": "step_lateral", "actor": "A", "distance": 0.03}},
+         "summary": "Cut-based restaging",
+         "action": {"kind": "restage_cut", "actor": "A",
+                    "position": [0.56, 0.0, 0.9]}},
         {"id": "m3", "kind": "action", "hold_s": 1.0,
          "summary": "Select Volker rear view",
          "action": {"kind": "set_view", "actor": "B", "view": "rear"}},
+        {"id": "m4", "kind": "action", "hold_s": 1.0,
+         "summary": "True lateral step is unsupported",
+         "action": {"kind": "step_lateral", "actor": "A",
+                    "distance": 0.03}},
     ]
     result = _compile(payload, tmp_path / "vm01")
     actions = {a["beat_id"]: a for a in result.manifest["staging"][0]["actions"]}
     assert actions["m1"]["status"] == "visible_2d_translation"
     assert "backward" in actions["m1"]["detail"]
-    assert actions["m2"]["status"] == "visible_2d_translation"
-    assert "lateral" in actions["m2"]["detail"]
+    assert actions["m2"]["status"] == "edit_restaging"
+    assert "cut-based" in actions["m2"]["detail"]
     assert actions["m3"]["status"] == "view_selection"
     assert actions["m3"]["detail"] == "view=rear"
+    assert actions["m4"]["status"] == "unsupported_approximation"
+    assert "use restage_cut" in actions["m4"]["detail"]
 
 
 def test_action_compilation_adds_strategy_layers_and_prop_motion(

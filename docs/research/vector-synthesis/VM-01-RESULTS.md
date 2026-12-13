@@ -19,8 +19,10 @@ The original VP-01 film remains unchanged:
 - A genuine rear-view over-the-shoulder composition using Julia's back in the
   foreground and Volker facing camera.
 - A direction-aware backward step in the existing gait solver.
-- A revised Awakening retreat: 33 px, zero planted-foot slide, zero
-  penetration.
+- A revised Awakening retreat: 33.024 px against a 34 px target, 0.976 px
+  endpoint error within a 1.0 px tolerance, zero planted-foot slide, and a
+  0.9 s main support interval. Awakening F-03 is closed within its geometric
+  scope; naturalness remains NOT_EVALUATED.
 - A cut-based restaged Corridor two-shot with a measured increase in
   body-edge separation.
 - Dual contact-shadow contributions that reduce support-switch jumps from
@@ -29,7 +31,8 @@ The original VP-01 film remains unchanged:
   mouth curve, plus three matched Julia performance clips.
 - A rejected shoulder-gusset experiment retained as evidence.
 - Director capability exposure for `set_view`, `step_back` and
-  `step_lateral`, with invalid combinations rejected.
+  `restage_cut`, with invalid combinations rejected. `step_lateral` is
+  explicitly unsupported and is not advertised as physical movement.
 - A revised complete Corridor film retaining the original.
 
 ## 2. Gate verdicts
@@ -44,8 +47,8 @@ The original VP-01 film remains unchanged:
 | **VM-01F Contact continuity** | **PASS with qualification** | max support-switch jump reduced; dual shadows are not light transport |
 | **VM-01G Facial performance** | **PASS with qualification** | reusable channels and 3 clips; perceived emotion NOT_EVALUATED |
 | **VM-01H Reuse** | **PASS** | two actors, two productions, generic action schema |
-| **VM-01I Protected information** | **PASS** | 14/14 checks |
-| **VM-01J Reliability** | **PASS** | selected clips and revised film rebuild byte-identically; 502 tests |
+| **VM-01I Protected information** | **PASS** | 18/18 checks |
+| **VM-01J Reliability** | **PASS** | selected clips and revised film rebuild byte-identically; retreat content-equivalent (SSIM 0.9984, source PNGs identical); 504 tests |
 | **VM-01K Artistic assessment** | **NOT_EVALUATED** | blind package retained |
 
 **Overall: PARTIAL / QUALIFIED PASS.** The reusable improvements are real, but
@@ -63,7 +66,9 @@ preference: NOT_EVALUATED.**
 - The dual contact shadow is an authored continuity aid, not physical light
   transport.
 - The shoulder-gusset variants fill the gap but introduce a rounded bulge;
-  both are rejected.
+  both are rejected. Awakening F-01 remains **OPEN**. Do not add another local
+  shoulder patch; revisit only with a different joint construction or
+  representation.
 - The Awakening retreat clip is content-equivalent on rebuild (SSIM 0.9984,
   identical PCM audio) but not byte-identical because of video encoding.
 - No human observer has scored character recognition, naturalness or emotional
@@ -75,9 +80,22 @@ preference: NOT_EVALUATED.**
 VI-01A was authored in a separate worktree/branch (`vi-01a-evaluation`, commit
 `15c5fdb`) against VP-01 at `749e1ac`. It contains 14 development cases and 12
 held-out cases, separate held-out labels, scoring rules and an independence
-record. No model comparison was executed. The VI-01A review gate is still open:
-human reviewer pending, access control for held-out labels required, and the
-scoring harness has not been run.
+record. No model comparison was executed.
+
+VI-01A-GATE-1 is now **CLOSED_WITH_LIMITATION** on branch
+`vi-01a-gate-closure` at `7f7ecd4` and tag `vi-01a-evaluation-v1.0.0`:
+
+- independent held-out qualification is **not established**;
+- no independent label custodian, execution owner, scoring owner or reviewer is
+  assigned;
+- held-out labels remain on the shared filesystem and are reachable by the
+  implementation agent;
+- prompts, model route, decoding settings, attempt policy and scoring-script
+  hash are not registered.
+
+The set may be used only as a **separate-author, non-blind operational
+comparison** if the owner explicitly accepts that limitation. Do not describe
+such a run as independent held-out qualification.
 
 ## 5. Recommendation
 

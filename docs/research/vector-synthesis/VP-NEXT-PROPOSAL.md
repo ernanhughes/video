@@ -16,7 +16,8 @@ VM-01 delivered qualified specialist improvements on the existing productions:
   230/259 px to 36/41 px;
 - reusable eye, eyebrow and mouth-curve channels with three matched Julia
   performance clips;
-- director exposure for `set_view`, `step_back` and `step_lateral`.
+- director exposure for `set_view`, `step_back` and `restage_cut`;
+  `step_lateral` remains explicitly unsupported.
 
 Selected revised film:
 `productions/vm-01/film-revised.mp4`, SHA-256
@@ -40,10 +41,11 @@ Original VP-01 and Awakening films remain unchanged.
 
 1. **Human review.** Execute the VM-01 blind package before another production.
    The main evidence gap is now perceived quality, not missing infrastructure.
-2. **VI-01B — independent qualification.** Review the separately authored
-   VI-01A manifest and scoring rules on branch `vi-01a-evaluation` at
-   `15c5fdb`, then run the held-out comparison. Do not let the implementation
-   agent tune against held-out labels.
+2. **VI-01B — independent qualification.** VI-01A-GATE-1 is
+   **CLOSED_WITH_LIMITATION** on branch `vi-01a-gate-closure` at `7f7ecd4`.
+   Do not run the held-out comparison as independent until a real custodian,
+   access-controlled labels, separate execution/scoring owner and reviewer are
+   established. A separate-author non-blind run is a different, weaker claim.
 3. **VM-02 — lateral/orientation extension.** Add a real hip-abduction or
    side-step channel, or explicitly retain the cut-based restaging limit.
 4. **VP-02 — next independent production.** Use the qualified rear-view and

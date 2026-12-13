@@ -77,7 +77,7 @@ class ActionDirective(BaseModel):
 
     kind: Literal["walk", "turn", "look", "reach", "pickup", "release",
                   "transfer", "reaction", "step_back", "step_lateral",
-                  "set_view"]
+                  "restage_cut", "set_view"]
     actor: str = Field(min_length=1)
     target_actor: str | None = None
     object_id: str | None = None
@@ -796,12 +796,20 @@ class FilmCompiler:
                         detail = ("direction-aware backward step; facing "
                                   "unchanged; no root slide")
                     elif kind == "step_lateral":
-                        positions[beat.action.actor] = _clamp(
-                            positions.get(beat.action.actor, 0.5) +
-                            beat.action.distance)
-                        status = "visible_2d_translation"
-                        detail = ("bounded lateral restaging; no hip-abduction "
-                                  "or true side-step claim")
+                        status = "unsupported_approximation"
+                        detail = ("true lateral stepping is unsupported; use "
+                                  "restage_cut for a cut-based reposition")
+                    elif kind == "restage_cut":
+                        if beat.action.position:
+                            positions[beat.action.actor] = _clamp(
+                                beat.action.position[0])
+                        else:
+                            positions[beat.action.actor] = _clamp(
+                                positions.get(beat.action.actor, 0.5) +
+                                beat.action.distance)
+                        status = "edit_restaging"
+                        detail = ("cut-based restaging; no physical lateral "
+                                  "movement or hip-abduction claim")
                     elif kind == "set_view":
                         status = "view_selection"
                         detail = f"view={beat.action.view or 'front'}"

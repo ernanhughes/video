@@ -21,8 +21,8 @@ does not start the next one automatically.
 | **H5** | Selective generative artistic synthesis | **OUTSTANDING** - route did not qualify a persistent asset |
 | **VP-01** | Independent 82 s production from *Techno Prophet* | **EXECUTED** - two new actors, new corridor, 11-shot model direction, 3 bounded corrections, 82 s film; 0 new general capabilities; artistic quality NOT_QUALIFIED |
 | **VM-01** | Multi-view actors and direction-aware performance | **EXECUTED** - 8 views, rear-view OTS, 33 px reverse retreat, restaged s8, dual shadows, facial channels; 502 tests; artistic assessment NOT_EVALUATED |
-| **VI-01A** | Independent evaluation preparation | **EXECUTED** - branch `vi-01a-evaluation` at `15c5fdb`; 14 development + 12 held-out cases, separate labels, scoring and independence record; no model comparison run |
-| **VI-01B** | Independent model and harness qualification | **PROPOSED** - run only after VI-01A review |
+| **VI-01A** | Independent evaluation preparation | **CLOSED_WITH_LIMITATION** - branch `vi-01a-evaluation` at `15c5fdb`, tag `vi-01a-evaluation-v1.0.0`; gate closure `vi-01a-gate-closure` at `7f7ecd4`; no independent custodian/access control |
+| **VI-01B** | Independent model and harness qualification | **BLOCKED** - genuine independent held-out run requires custodian, access-controlled labels, separate execution/scoring owner and reviewer |
 | **VP-02** | Next independent production | **PROPOSED** - after human review and VM-01 review |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |

@@ -196,8 +196,8 @@ introduce a visible rounded shoulder bulge; both are <strong>REJECTED</strong>
 and retained.</p>
 
 <h2>Director capabilities</h2>
-<p>Valid: set_view, step_back, step_lateral, over_shoulder. Invalid: profile
-view, rear view on Maya, true lateral hip abduction, reverse_walk. The
+<p>Valid: set_view, step_back, restage_cut, over_shoulder. Invalid: step_lateral
+as physical movement, profile view, rear view on Maya, reverse_walk. The
 director proposal with <code>view_by_beat</code> validates.</p>
 <p><a href="../director-capabilities.json">capability manifest</a></p>
 
@@ -212,11 +212,19 @@ director proposal with <code>view_by_beat</code> validates.</p>
 <tr><td>Generative model used</td><td>{protected['generative_model_used']}</td></tr>
 </table>
 <p><a href="../protected-checks.json">protected checks</a> ·
-<a href="../clean-rebuild.json">clean rebuild</a></p>
+<a href="../clean-rebuild.json">clean rebuild</a> ·
+<a href="../reproducibility.json">reproducibility classification</a></p>
 
 <h2>Blind review</h2>
 <p>Status <strong>{blind_pkg['status']}</strong>.
 <a href="../review/review.html">Open the blind package</a>.</p>
+
+<h2>VI-01A gate</h2>
+<p><strong>CLOSED_WITH_LIMITATION</strong> on branch
+<code>vi-01a-gate-closure</code> at <code>7f7ecd4</code>. Independent held-out
+qualification is not established: there is no independent label custodian,
+execution/scoring owner or reviewer, and the labels remain on the shared
+filesystem. No VI-01B comparison was executed.</p>
 
 <h2>Gate verdicts</h2>
 <table>
@@ -229,8 +237,8 @@ director proposal with <code>view_by_beat</code> validates.</p>
 <tr><td>VM-01F Contact continuity</td><td><strong>PASS with qualification</strong> — jump reduced 230→36 px / 259→41 px</td></tr>
 <tr><td>VM-01G Facial performance</td><td><strong>PASS with qualification</strong> — channels and 3 clips; perceived emotion NOT_EVALUATED</td></tr>
 <tr><td>VM-01H Reuse</td><td><strong>PASS</strong> — two actors, two productions, generic action schema</td></tr>
-<tr><td>VM-01I Protected information</td><td><strong>PASS</strong> — 14/14 checks</td></tr>
-<tr><td>VM-01J Reliability</td><td><strong>PASS</strong> — clean rebuild byte-identical; 502 passed</td></tr>
+<tr><td>VM-01I Protected information</td><td><strong>PASS</strong> — 18/18 checks</td></tr>
+<tr><td>VM-01J Reliability</td><td><strong>PASS</strong> - clean rebuild byte-identical; retreat content-equivalent; 504 passed</td></tr>
 <tr><td>VM-01K Artistic assessment</td><td><strong>NOT_EVALUATED</strong></td></tr>
 </table>
 <p><strong>Overall: PARTIAL / QUALIFIED PASS.</strong> The reusable

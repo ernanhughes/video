@@ -1,0 +1,35 @@
+{
+  "schema_version": "vm-01-retreat-closure/0.1",
+  "finding_id": "Awakening F-03",
+  "original_requirement": "34 px retreat with planted-foot support",
+  "target_retreat_px": 34.0,
+  "achieved_retreat_px": 33.024,
+  "absolute_endpoint_error_px": 0.976,
+  "endpoint_tolerance_px": 1.0,
+  "within_endpoint_tolerance": true,
+  "support_intervals": [
+    {
+      "side": "left",
+      "start_frame": 0,
+      "end_frame": 0,
+      "frames": 1,
+      "slide_max_px": 0.0,
+      "penetration_max_px": 0.000196,
+      "duration_s": 0.033
+    },
+    {
+      "side": "right",
+      "start_frame": 1,
+      "end_frame": 27,
+      "frames": 27,
+      "slide_max_px": 0.0,
+      "penetration_max_px": 0.00048,
+      "duration_s": 0.9
+    }
+  ],
+  "all_support_slide_within_0_1_px": true,
+  "all_support_penetration_within_0_1_px": true,
+  "lifecycle": "CLOSED_WITHIN_GEOMETRIC_SCOPE",
+  "naturalness": "NOT_EVALUATED",
+  "note": "The 1.0 px endpoint tolerance is explicitly recorded. The finding is closed only for geometric retreat and planted-foot support; backward-gait naturalness is not established."
+}

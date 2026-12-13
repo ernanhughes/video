@@ -14,7 +14,7 @@
 | Dual-shadow clip | 157.20 s | `contact-shadow.json` |
 | Selected-clip clean rebuild | 289.53 s | `clean-rebuild.json` |
 | Panel animatic rebuild | 15.51 s | compiler repair evidence |
-| Full canonical suite | 502 passed in 58.02 s | pytest |
+| Full canonical suite | 504 passed in 58.02 s | pytest |
 
 Total measured specialist work: approximately **1,307 s (21.8 min)**, excluding
 initial asset inspection, the joint-seam stills, report generation and the

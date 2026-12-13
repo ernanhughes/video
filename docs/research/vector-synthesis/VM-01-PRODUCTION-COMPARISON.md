@@ -45,12 +45,12 @@ Contact sheet: `reports/corridor-comparisons.png`.
 - The restaging is a cut, not a lateral step.
 - The revised film does not use the dual shadow; it is retained as an
   experiment.
-- The shoulder-gusset candidates are rejected.
+- The shoulder-gusset candidates are rejected; Awakening F-01 remains open.
 - No human observer has assessed the revised film.
 
 ## 5. Protected information
 
-`protected-checks.json` reports 14/14 checks: source digest, dialogue and
+`protected-checks.json` reports 18/18 checks: source digest, dialogue and
 speaker attribution, narrative order, runtime, view correspondence, director
 capabilities, retreat contact, shadow improvement, joint-seam rejection and no
 generative model.

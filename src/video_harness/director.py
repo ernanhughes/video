@@ -19,7 +19,7 @@ from video_harness.compiler import NarrativeExport
 DIRECTOR_VERSION = "0.1"
 SUPPORTED_CAMERAS = {"static", "push_in"}
 SUPPORTED_MOTIONS = {"none", "walk", "reach", "turn", "look", "reaction",
-                     "step_back", "step_lateral", "set_view"}
+                     "step_back", "restage_cut", "set_view"}
 SUPPORTED_VIEWS = {"front", "three-quarter", "rear-three-quarter", "rear"}
 
 

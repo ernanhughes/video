@@ -33,9 +33,24 @@ The Awakening retreat experiment was rebuilt separately:
 - PCM audio: **identical**;
 - status: **CONTENT_EQUIVALENT**.
 
-The difference is attributed to video encoding/container output, not to a
-different pose or timing. Both passes are retained in
+The source PNGs rendered at 0.2 s, 0.5 s, 0.9 s and 2.0 s are byte-identical
+across two renders (`retreat-diff.json`). The clip difference is therefore
+encoder/container output, not pose or timing. Both passes are retained in
 `candidates/retreat-pass1/` and `clips/`.
+
+## 3a. Reproducibility classification
+
+`reproducibility.json` keeps the verdicts separate:
+
+| Artifact | Verdict |
+|---|---|
+| `film-revised.mp4` | **BYTE_IDENTICAL** |
+| `clips/corridor-ots.mp4` | **BYTE_IDENTICAL** |
+| `clips/corridor-restaged-s8.mp4` | **BYTE_IDENTICAL** |
+| `clips/corridor-facial-growing_unease.mp4` | **BYTE_IDENTICAL** |
+| `clips/awakening-retreat-revised.mp4` | **CONTENT_EQUIVALENT** (SSIM 0.9984) |
+| VP-01 panel animatic | **BYTE_IDENTICAL** |
+| VP-01 and Awakening baselines | **UNCHANGED** |
 
 ## 4. Compiler panel rebuild
 

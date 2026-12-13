@@ -25,6 +25,22 @@ The revised clip is content-equivalent on rebuild (SSIM 0.9984, identical PCM
 audio) but not byte-identical because of video encoding. Both passes are
 retained; see `retreat.json`.
 
+### Closure
+
+`retreat-closure.json` records the geometric closure:
+
+- target: 34.0 px;
+- achieved: 33.024 px;
+- endpoint error: 0.976 px;
+- endpoint tolerance: 1.0 px;
+- within tolerance: yes;
+- main support interval: 27 frames / 0.9 s;
+- max slide: 0.0 px;
+- max penetration: 0.00048 px.
+
+The finding is **CLOSED_WITHIN_GEOMETRIC_SCOPE**. Naturalness of the backward
+gait is **NOT_EVALUATED**.
+
 ## 2. Corridor restaging
 
 The original s8 two-shot had actor centres 1500 / 1850 and a negative body-edge

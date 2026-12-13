@@ -2,7 +2,7 @@
   "schema_version": "vm-01-reports/0.1",
   "html": {
     "path": "reports/report.html",
-    "sha256": "fb5aa6de1524e0335492de4071fbc7db74be2c6fb5378d16a64bdb2f194805a6"
+    "sha256": "e671b5a2959af3673b442144fee46e1dcab5c2f86da51715b7b61affce96fdc9"
   },
   "facial_comparison": {
     "path": "reports/facial-performance-comparison.png",

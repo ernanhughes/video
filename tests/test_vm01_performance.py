@@ -125,7 +125,8 @@ def test_director_capabilities_accept_views_and_reject_unsupported() -> None:
     assert record["director_proposal"]["accepted"] is True
     valid = {item["instruction"]["kind"] for item in record["validation"]
              if item["accepted"]}
-    assert {"set_view", "step_back", "step_lateral"} <= valid
+    assert {"set_view", "step_back", "restage_cut"} <= valid
+    assert "step_lateral" not in valid
     invalid = [item for item in record["validation"] if not item["accepted"]]
     assert len(invalid) >= 2
 
@@ -151,12 +152,40 @@ def test_protected_information_and_clean_rebuild() -> None:
     assert all(row["same_sha256"] for row in rebuild["artifacts"])
 
 
-def test_joint_seam_candidates_are_rejected_and_retained() -> None:
+def test_joint_seam_candidates_are_rejected_and_finding_remains_open() -> None:
     record = _json(VM / "joint-seam" / "result.json")
     assert record["status"] == "REJECTED"
     assert (VM / record["comparison"]).exists()
     assert record["variants"]["a"]["radius"] == 22
     assert record["variants"]["b"]["radius"] == 14
+    lifecycle = _json(VM / "joint-seam" / "lifecycle.json")
+    assert lifecycle["status"] == "OPEN"
+    assert lifecycle["baseline_modified"] is False
+    assert lifecycle["local_patch_attempts"]["total"] == 3
+
+
+def test_retreat_closure_and_reproducibility_are_separate() -> None:
+    closure = _json(VM / "retreat-closure.json")
+    assert closure["lifecycle"] == "CLOSED_WITHIN_GEOMETRIC_SCOPE"
+    assert closure["absolute_endpoint_error_px"] <= \
+        closure["endpoint_tolerance_px"]
+    assert closure["all_support_slide_within_0_1_px"] is True
+    assert closure["all_support_penetration_within_0_1_px"] is True
+    repro = _json(VM / "reproducibility.json")
+    assert all(row["classification"] == "BYTE_IDENTICAL"
+               for row in repro["selected_clips"])
+    assert repro["retreat"]["classification"] == "CONTENT_EQUIVALENT"
+    assert repro["retreat"]["source_frames_identical"] is True
+    assert repro["compiler_panel"]["classification"] == "BYTE_IDENTICAL"
+
+
+def test_step_lateral_is_not_advertised_as_physical_motion() -> None:
+    from video_harness.director import SUPPORTED_MOTIONS
+    assert "step_lateral" not in SUPPORTED_MOTIONS
+    assert "restage_cut" in SUPPORTED_MOTIONS
+    record = _json(VM / "director-capabilities.json")
+    assert "step_lateral" in record["unsupported_action_kinds"]
+    assert "restage_cut" in record["action_kinds"]
 
 
 def test_permanent_baselines_unchanged() -> None:

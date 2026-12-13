@@ -49,7 +49,7 @@ A second render to `film-panel-rebuild.mp4` reproduced the same SHA-256 in
 - `tests/test_ffmpeg_filter_script.py` checks cut-only batching, manifest
   generation and concat assembly with a deterministic fake runner.
 - The actual panel render is retained as integration evidence.
-- Full canonical suite: **502 passed**.
+- Full canonical suite: **504 passed**.
 
 ## 6. Limits
 

@@ -575,7 +575,7 @@ def build_direction(name: str, source_film: Path, source_shots: Path,
     # Reuse the accepted audio track.
     process = subprocess.run(
         ["ffmpeg", "-y", "-i", str(video), "-i", str(source_film),
-         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
+         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "copy",
          "-shortest", str(output)], capture_output=True, text=True)
     if process.returncode != 0:
         raise SystemExit(process.stderr[-500:])
@@ -618,7 +618,7 @@ def build_art(source_film: Path, output: Path) -> dict:
                    check=True, capture_output=True)
     process = subprocess.run(
         ["ffmpeg", "-y", "-i", str(silent), "-i", str(source_film),
-         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
+         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "copy",
          "-shortest", str(output)], capture_output=True, text=True)
     if process.returncode != 0:
         raise SystemExit(process.stderr[-500:])

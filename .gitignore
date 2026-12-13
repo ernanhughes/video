@@ -101,6 +101,13 @@ examples/harness/vector-actor/v2/**/.compiler/
 !productions/awakening-vector-v1a/candidates/*/shots/*.mp4
 !productions/awakening-vector-v1a/review/*.mp4
 !productions/awakening-vector-v1a/reports/*.mp4
+# VS-07 hybrid production media and retained shot sources.
+!productions/awakening-hybrid-v1/film.mp4
+!productions/awakening-hybrid-v1/shots/*.mp4
+!productions/awakening-hybrid-v1/candidates/*/film.mp4
+!productions/awakening-hybrid-v1/reports/*.mp4
+!productions/awakening-hybrid-v1/review/*.mp4
+!productions/awakening-hybrid-v1/assets/blender/*.blend
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/
@@ -118,3 +125,7 @@ data/
 # Retain the original Awakening baseline films for VS-06 comparisons.
 !productions/awakening-v1/level0/storyboard.mp4
 !productions/awakening-v1/v2/film-v2.mp4
+
+# VS-07 Blender scene is retained production source.
+!productions/awakening-hybrid-v1/assets/blender/awakening-lab.blend
+

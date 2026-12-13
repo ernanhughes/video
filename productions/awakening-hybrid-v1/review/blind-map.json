@@ -1,0 +1,21 @@
+{
+  "note": "mapping retained separately",
+  "mapping": {
+    "Candidate A": {
+      "source": "V5 accepted",
+      "sha256": "81e626167f40a6bd39cf573da87f117125b70987d9b9ddd0f770e4c1cd1fb1dd"
+    },
+    "Candidate B": {
+      "source": "H4 hybrid",
+      "sha256": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c"
+    },
+    "Candidate C": {
+      "source": "V6 model-directed",
+      "sha256": "51129050d743633f922bfce318a99f302f836af5b31c4b741ace1d6fadb85ae4"
+    },
+    "Candidate D": {
+      "source": "H3 Blender shot",
+      "sha256": "59ed3b6436045a7509fd5aca87a86a8bce409c720a3e722110124b6a3d7052f0"
+    }
+  }
+}

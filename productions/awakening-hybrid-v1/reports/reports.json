@@ -1,0 +1,25 @@
+{
+  "schema_version": "vs-07-reports/0.1",
+  "contact_sheet": {
+    "path": "reports/contact-sheet.png",
+    "sha256": "68e1f896e5f76a5c8e2698f07503eebe2285588d4af5d62fa0effb92f2bd18da"
+  },
+  "comparison": {
+    "path": "reports/comparison-v5-vs-h4.mp4",
+    "sha256": "55aa2718e8f619cc42473825b7290905b67070529f8be72e07432e920bc5b642"
+  },
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "4c93ee67a3279cbd9a09bcae77892cc7912930af180d1ef27d471a68e8a172d9",
+    "status": "NOT_EVALUATED"
+  },
+  "native_metrics": {
+    "native_edge_variance": 371.59,
+    "raster_edge_variance": 190.28,
+    "note": "Laplacian/FIND_EDGES variance; describes detail, not quality"
+  },
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "ad1233d48f6716d7a018942917de9d233bd7c0a407fcd0d9571011f64959e144"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "vs-07-layers/0.1",
+  "coordinate_system": "1280x720 stage; native pipeline internally 2560x1440",
+  "ordering": [
+    "blender_background",
+    "contact_shadows",
+    "terminal",
+    "actors",
+    "foreground_door_mask",
+    "captions"
+  ],
+  "note": "ordering is authored 2D layering, not geometry-derived depth",
+  "layers": [
+    {
+      "id": "background",
+      "source": "assets/blender/lab-rgb-2560.png",
+      "kind": "blender-rgb",
+      "camera": "orthographic",
+      "provenance": "Blender 4.5.16 EEVEE, VS-07 scene"
+    },
+    {
+      "id": "depth",
+      "source": "assets/blender/lab-depth-2560.png",
+      "kind": "depth-pass",
+      "note": "Z pass mapped to 0\u20131"
+    },
+    {
+      "id": "foreground-door",
+      "source": "assets/blender/lab-foreground-mask-2560.png",
+      "kind": "object-mask",
+      "note": "door frame only; authored mask"
+    },
+    {
+      "id": "terminal",
+      "source": "assets/terminal/terminal-*.svg",
+      "kind": "vector-prop",
+      "state": "idle/self-updating/pattern-b"
+    },
+    {
+      "id": "actors",
+      "source": "assets/characters/*-rig.svg",
+      "kind": "vector-cutout"
+    },
+    {
+      "id": "shadows",
+      "source": "procedural",
+      "kind": "authored-shadow"
+    }
+  ]
+}

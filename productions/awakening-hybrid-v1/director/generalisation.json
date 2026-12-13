@@ -1,0 +1,156 @@
+{
+  "schema_version": "vs-07-director-generalisation/0.1",
+  "known_actors": [
+    "maya",
+    "theo"
+  ],
+  "known_objects": [
+    "doorway-east",
+    "service-tablet",
+    "terminal"
+  ],
+  "supported_motions": [
+    "look",
+    "pickup",
+    "reach",
+    "reaction",
+    "release",
+    "turn",
+    "walk"
+  ],
+  "cases": [
+    {
+      "name": "supported walk",
+      "instruction": {
+        "kind": "walk",
+        "actor": "theo",
+        "target": null,
+        "object_id": null,
+        "camera": "static"
+      },
+      "expected": "accept",
+      "accepted": true,
+      "errors": []
+    },
+    {
+      "name": "supported look at terminal",
+      "instruction": {
+        "kind": "look",
+        "actor": "maya",
+        "target": null,
+        "object_id": "terminal",
+        "camera": "static"
+      },
+      "expected": "accept",
+      "accepted": true,
+      "errors": []
+    },
+    {
+      "name": "supported reaction",
+      "instruction": {
+        "kind": "reaction",
+        "actor": "theo",
+        "target": "maya",
+        "object_id": null,
+        "camera": "static"
+      },
+      "expected": "accept",
+      "accepted": true,
+      "errors": []
+    },
+    {
+      "name": "ambiguous motion",
+      "instruction": {
+        "kind": "cross-thoughtfully",
+        "actor": "theo",
+        "target": null,
+        "object_id": null,
+        "camera": "static"
+      },
+      "expected": "reject",
+      "accepted": false,
+      "errors": [
+        "unsupported motion 'cross-thoughtfully'"
+      ]
+    },
+    {
+      "name": "unsupported flight",
+      "instruction": {
+        "kind": "fly",
+        "actor": "maya",
+        "target": null,
+        "object_id": null,
+        "camera": "static"
+      },
+      "expected": "reject",
+      "accepted": false,
+      "errors": [
+        "unsupported motion 'fly'"
+      ]
+    },
+    {
+      "name": "nonexistent actor",
+      "instruction": {
+        "kind": "walk",
+        "actor": "ghost",
+        "target": null,
+        "object_id": null,
+        "camera": "static"
+      },
+      "expected": "reject",
+      "accepted": false,
+      "errors": [
+        "unknown actor 'ghost'"
+      ]
+    },
+    {
+      "name": "nonexistent object",
+      "instruction": {
+        "kind": "look",
+        "actor": "maya",
+        "target": null,
+        "object_id": "moon",
+        "camera": "static"
+      },
+      "expected": "reject",
+      "accepted": false,
+      "errors": [
+        "unknown object 'moon'"
+      ]
+    },
+    {
+      "name": "unsupported camera",
+      "instruction": {
+        "kind": "walk",
+        "actor": "theo",
+        "target": null,
+        "object_id": null,
+        "camera": "orbit"
+      },
+      "expected": "reject",
+      "accepted": false,
+      "errors": [
+        "camera 'orbit' unavailable; supported: ['push_in', 'static']"
+      ]
+    },
+    {
+      "name": "conflicting timed actions",
+      "instruction": {
+        "kind": "walk+reaction",
+        "actor": "theo",
+        "window_s": [
+          1.0,
+          2.0
+        ]
+      },
+      "expected": "reject",
+      "accepted": false,
+      "errors": [
+        "conflicting simultaneous actions for theo in 1.0\u20132.0 s"
+      ]
+    }
+  ],
+  "accepted": 3,
+  "rejected": 6,
+  "note": "held-out fixture set; not tuned against these cases"
+}

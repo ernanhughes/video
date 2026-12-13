@@ -1,0 +1,106 @@
+{
+  "schema_version": "ffmpeg-batches/0.1",
+  "reason": "command line exceeded platform limit",
+  "scenes": [
+    {
+      "scene": "corridor-01",
+      "command_length": 2105,
+      "path": "scene-0001.mp4"
+    },
+    {
+      "scene": "corridor-02",
+      "command_length": 2207,
+      "path": "scene-0002.mp4"
+    },
+    {
+      "scene": "corridor-03",
+      "command_length": 2244,
+      "path": "scene-0003.mp4"
+    },
+    {
+      "scene": "corridor-04",
+      "command_length": 2181,
+      "path": "scene-0004.mp4"
+    },
+    {
+      "scene": "corridor-05",
+      "command_length": 2213,
+      "path": "scene-0005.mp4"
+    },
+    {
+      "scene": "corridor-06",
+      "command_length": 2171,
+      "path": "scene-0006.mp4"
+    },
+    {
+      "scene": "corridor-07",
+      "command_length": 2168,
+      "path": "scene-0007.mp4"
+    },
+    {
+      "scene": "corridor-08",
+      "command_length": 2324,
+      "path": "scene-0008.mp4"
+    },
+    {
+      "scene": "corridor-09",
+      "command_length": 2186,
+      "path": "scene-0009.mp4"
+    },
+    {
+      "scene": "corridor-10",
+      "command_length": 2216,
+      "path": "scene-0010.mp4"
+    },
+    {
+      "scene": "corridor-11",
+      "command_length": 2179,
+      "path": "scene-0011.mp4"
+    },
+    {
+      "scene": "corridor-12",
+      "command_length": 2178,
+      "path": "scene-0012.mp4"
+    },
+    {
+      "scene": "corridor-13",
+      "command_length": 2231,
+      "path": "scene-0013.mp4"
+    },
+    {
+      "scene": "corridor-14",
+      "command_length": 2173,
+      "path": "scene-0014.mp4"
+    },
+    {
+      "scene": "corridor-15",
+      "command_length": 2212,
+      "path": "scene-0015.mp4"
+    },
+    {
+      "scene": "corridor-16",
+      "command_length": 2211,
+      "path": "scene-0016.mp4"
+    },
+    {
+      "scene": "corridor-17",
+      "command_length": 2011,
+      "path": "scene-0017.mp4"
+    }
+  ],
+  "concat": [
+    "C:\\Users\\ernan\\AppData\\Local\\Microsoft\\WinGet\\Links\\ffmpeg.EXE",
+    "-y",
+    "-f",
+    "concat",
+    "-safe",
+    "0",
+    "-i",
+    "C:/Projects/video/productions/vp-01/compiled/.film-panel-rebuild.batches/concat.txt",
+    "-c",
+    "copy",
+    "-movflags",
+    "+faststart",
+    "C:/Projects/video/productions/vp-01/compiled/film-panel-rebuild.mp4"
+  ]
+}

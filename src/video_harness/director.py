@@ -18,7 +18,9 @@ from video_harness.compiler import NarrativeExport
 
 DIRECTOR_VERSION = "0.1"
 SUPPORTED_CAMERAS = {"static", "push_in"}
-SUPPORTED_MOTIONS = {"none", "walk", "reach", "turn", "look", "reaction"}
+SUPPORTED_MOTIONS = {"none", "walk", "reach", "turn", "look", "reaction",
+                     "step_back", "step_lateral", "set_view"}
+SUPPORTED_VIEWS = {"front", "three-quarter", "rear-three-quarter", "rear"}
 
 
 class DirectorProposal(BaseModel):
@@ -26,6 +28,7 @@ class DirectorProposal(BaseModel):
     shot_groups: list[list[str]] = Field(min_length=1)
     camera_by_beat: dict[str, str] = Field(default_factory=dict)
     motion_by_beat: dict[str, str] = Field(default_factory=dict)
+    view_by_beat: dict[str, str] = Field(default_factory=dict)
     pauses_s: dict[str, float] = Field(default_factory=dict)
     reaction_beat_ids: list[str] = Field(default_factory=list)
     rationale: str = ""
@@ -107,6 +110,23 @@ def validate_director_proposal(narrative: NarrativeExport,
                 severity="warning", code="motion_without_source_action",
                 detail=f"beat {beat_id!r} proposes {motion!r} but the source "
                        "beat carries no typed action; nothing would execute"))
+
+    for beat_id, view in proposal.view_by_beat.items():
+        if beat_id not in beats:
+            diagnostics.append(DirectorDiagnostic(
+                severity="error", code="unknown_view_beat",
+                detail=f"view assigned to unknown beat {beat_id!r}"))
+            continue
+        if view not in SUPPORTED_VIEWS:
+            diagnostics.append(DirectorDiagnostic(
+                severity="error", code="unsupported_view",
+                detail=f"view {view!r} unavailable; supported: "
+                       f"{sorted(SUPPORTED_VIEWS)}"))
+        if proposal.motion_by_beat.get(beat_id) != "set_view":
+            diagnostics.append(DirectorDiagnostic(
+                severity="error", code="view_without_set_view",
+                detail=f"view {view!r} on {beat_id!r} requires "
+                       "motion_by_beat='set_view'"))
 
     for beat_id, pause in proposal.pauses_s.items():
         if beat_id not in beats:

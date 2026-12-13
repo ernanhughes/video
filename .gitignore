@@ -149,3 +149,11 @@ data/
 !productions/vp-01/shots/**/*.mp4
 !productions/vp-01/review/*.mp4
 
+
+# VM-01 specialist clips and revised film.
+!productions/vm-01/film-revised.mp4
+!productions/vm-01/clips/*.mp4
+!productions/vm-01/candidates/**/*.mp4
+!productions/vm-01/review/*.mp4
+!productions/vp-01/compiled/film-panel*.mp4
+

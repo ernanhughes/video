@@ -51,6 +51,8 @@ class ActorRig(BaseModel):
     emblem_id: str = "emblem"
     pupil_left_id: str | None = None
     pupil_right_id: str | None = None
+    eye_left_id: str | None = "sclera-left"
+    eye_right_id: str | None = "sclera-right"
 
 
 class VectorPose(BaseModel):
@@ -60,6 +62,10 @@ class VectorPose(BaseModel):
     expression: Literal["neutral", "concerned", "surprised", "speaking",
                         "happy", "tense"] = "neutral"
     mouth_open: float = Field(default=0.0, ge=0.0, le=1.0)
+    mouth_curve: float = Field(default=0.0, ge=-1.0, le=1.0)
+    eye_open: float = Field(default=1.0, ge=0.0, le=1.25)
+    eyebrow_height: float = Field(default=0.0, ge=-8.0, le=8.0)
+    eyebrow_tilt: float = Field(default=0.0, ge=-20.0, le=20.0)
     emblem_visible: bool = True
     gaze: list[float] = Field(default_factory=lambda: [0.0, 0.0],
                               min_length=2, max_length=2)
@@ -144,12 +150,17 @@ def evaluate_pose(rig_svg: str, rig: ActorRig,
         mouth_open.set("ry", f"{2 + 7 * openness:.2f}")
     smile = _find(root, rig.mouth_smile_id) if rig.mouth_smile_id else None
     tense = _find(root, rig.mouth_tense_id) if rig.mouth_tense_id else None
+    curve = pose.mouth_curve
+    if pose.expression == "happy":
+        curve = max(curve, 0.6)
+    elif pose.expression == "tense":
+        curve = min(curve, -0.5)
     if smile is not None and tense is not None:
-        smile.set("display", "inline" if pose.expression == "happy"
+        smile.set("display", "inline" if curve > 0.15
                   and openness <= 0.05 else "none")
-        tense.set("display", "inline" if pose.expression == "tense"
+        tense.set("display", "inline" if curve < -0.15
                   and openness <= 0.05 else "none")
-        if pose.expression in ("happy", "tense"):
+        if (curve > 0.15 or curve < -0.15) and openness <= 0.05:
             if mouth is not None:
                 mouth.set("display", "none")
     for pupil_id in (rig.pupil_left_id, rig.pupil_right_id):
@@ -157,18 +168,35 @@ def evaluate_pose(rig_svg: str, rig: ActorRig,
         if pupil is not None:
             pupil.set("transform",
                       f"translate({pose.gaze[0]:.2f} {pose.gaze[1]:.2f})")
-    left = _find(root, rig.eyebrow_left_id)
-    right = _find(root, rig.eyebrow_right_id)
+            if pose.eye_open < 0.95:
+                pupil.set("r", f"{max(0.5, 2.8 * pose.eye_open):.2f}")
+    for eye_id in (rig.eye_left_id, rig.eye_right_id):
+        eye = _find(root, eye_id) if eye_id else None
+        if eye is not None:
+            eye.set("ry", f"{max(0.8, 5.5 * pose.eye_open):.2f}")
+    left = _find(root, rig.eyebrow_left_id) if rig.eyebrow_left_id else None
+    right = _find(root, rig.eyebrow_right_id) if rig.eyebrow_right_id else None
     if left is not None and right is not None:
-        for eyebrow in (left, right):
+        expression_transform = ""
+        if pose.expression == "concerned":
+            expression_transform = "rotate(9 233 106)"
+        elif pose.expression == "surprised":
+            expression_transform = "translate(0 -5)"
+        for eyebrow, center in ((left, (233, 106)), (right, (279, 106))):
             if "transform" in eyebrow.attrib:
                 del eyebrow.attrib["transform"]
-        if pose.expression == "concerned":
-            left.set("transform", "rotate(9 233 106)")
-            right.set("transform", "rotate(-9 279 106)")
-        elif pose.expression == "surprised":
-            left.set("transform", "translate(0 -5)")
-            right.set("transform", "translate(0 -5)")
+            pieces = []
+            if pose.eyebrow_height:
+                pieces.append(f"translate(0 {-pose.eyebrow_height:.2f})")
+            if pose.eyebrow_tilt:
+                sign = 1 if eyebrow is left else -1
+                pieces.append(
+                    f"rotate({sign * pose.eyebrow_tilt:.2f} "
+                    f"{center[0]} {center[1]})")
+            if expression_transform:
+                pieces.append(expression_transform)
+            if pieces:
+                eyebrow.set("transform", " ".join(pieces))
     result = ET.tostring(root, encoding="unicode")
     validation = validate_svg_text(result)
     if not validation.ok:

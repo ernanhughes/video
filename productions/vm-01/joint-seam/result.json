@@ -1,0 +1,27 @@
+{
+  "schema_version": "vm-01-joint-seam/0.1",
+  "experiment": "rotating shoulder gusset inserted inside upper-arm groups",
+  "original_svg_sha256": "c2525521bba709bcf8376d77fee66082e072f41ec6762a02407ae2add86634a5",
+  "variants": {
+    "a": {
+      "svg_sha256": "2f37b784e2693a6bb383784409a72d88e17344087ba91619637911f43e6f3809",
+      "rig_sha256": "7ece0109d66db008daf5faf8cb7a912e766a6208db7163cdd40d4a06c67b8ac2",
+      "radius": 22,
+      "fill": "#21406B"
+    },
+    "b": {
+      "svg_sha256": "29d954b8cf24d9b77209f4e7c2990457b101458817780372c9240382db0ae452",
+      "rig_sha256": "cf2b0cde6277cc61b0107d3613c81847488785874c51710090448fc954ab4561",
+      "radius": 14,
+      "fill": "#1D3557"
+    }
+  },
+  "original_rig_sha256": "406d02445ec9802bb0fe834942b2b9be79b88f216e9ad15a6ba313c9c005c4b2",
+  "original_still": "joint-seam/awakening-shoulder-original.png",
+  "candidate_a_still": "joint-seam/awakening-shoulder-a.png",
+  "candidate_b_still": "joint-seam/awakening-shoulder-b.png",
+  "comparison": "joint-seam/awakening-shoulder-comparison.png",
+  "comparison_sha256": "bf19af01dbe0fb49a8c18c6782921d4d52445931fcab1980cb99fe738ade7eef",
+  "status": "REJECTED",
+  "note": "both gussets fill the gap but introduce a visible rounded shoulder bulge; retained as rejected candidates, not promoted to the Awakening regression film"
+}

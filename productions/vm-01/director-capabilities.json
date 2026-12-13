@@ -1,0 +1,262 @@
+{
+  "schema_version": "vm-01-director-capabilities/0.1",
+  "actors": {
+    "volker": {
+      "views": [
+        "volker-front",
+        "volker-three-quarter",
+        "volker-rear-three-quarter",
+        "volker-rear"
+      ],
+      "expressions": [
+        "neutral",
+        "concerned",
+        "surprised",
+        "speaking",
+        "tense"
+      ],
+      "motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ]
+    },
+    "julia": {
+      "views": [
+        "julia-front",
+        "julia-three-quarter",
+        "julia-rear-three-quarter",
+        "julia-rear"
+      ],
+      "expressions": [
+        "neutral",
+        "concerned",
+        "surprised",
+        "speaking",
+        "tense"
+      ],
+      "motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ]
+    },
+    "maya": {
+      "views": [
+        "maya-front"
+      ],
+      "motions": [
+        "idle",
+        "walk",
+        "step_back"
+      ]
+    }
+  },
+  "compositions": {
+    "over_shoulder": {
+      "foreground_view": "julia-rear",
+      "background_view": "volker-front",
+      "status": "qualified",
+      "evidence": "clips/corridor-ots.mp4"
+    },
+    "wide_two_shot": {
+      "status": "qualified",
+      "evidence": "clips/corridor-restaged-s8.mp4",
+      "note": "cut-based restaging; no true lateral step"
+    }
+  },
+  "action_kinds": [
+    "walk",
+    "turn",
+    "look",
+    "reach",
+    "pickup",
+    "release",
+    "transfer",
+    "reaction",
+    "step_back",
+    "step_lateral",
+    "set_view"
+  ],
+  "views_supported": [
+    "front",
+    "rear",
+    "rear-three-quarter",
+    "three-quarter"
+  ],
+  "available_views": {
+    "volker": [
+      "volker-front",
+      "volker-three-quarter",
+      "volker-rear-three-quarter",
+      "volker-rear"
+    ],
+    "julia": [
+      "julia-front",
+      "julia-three-quarter",
+      "julia-rear-three-quarter",
+      "julia-rear"
+    ]
+  },
+  "unsupported": [
+    "continuous 3D rotation",
+    "true lateral hip abduction",
+    "profile view (not qualified)",
+    "face expression on rear views",
+    "physical collision"
+  ],
+  "valid_instructions": [
+    {
+      "kind": "set_view",
+      "actor": "julia",
+      "view": "rear",
+      "resolved": "julia-rear",
+      "execution": "corridor-ots foreground"
+    },
+    {
+      "kind": "set_view",
+      "actor": "volker",
+      "view": "front",
+      "resolved": "volker-front",
+      "execution": "corridor-ots background"
+    },
+    {
+      "kind": "step_back",
+      "actor": "maya",
+      "distance": 0.05,
+      "resolved": "simulate_walk(direction=-1)",
+      "execution": "retreat clip"
+    },
+    {
+      "kind": "step_lateral",
+      "actor": "julia",
+      "distance": 0.04,
+      "resolved": "cut-based restaging",
+      "execution": "restaged s8"
+    }
+  ],
+  "invalid_instructions": [
+    {
+      "kind": "set_view",
+      "actor": "julia",
+      "view": "profile",
+      "reason": "view not qualified"
+    },
+    {
+      "kind": "set_view",
+      "actor": "maya",
+      "view": "rear",
+      "reason": "actor has no rear view"
+    },
+    {
+      "kind": "step_lateral",
+      "actor": "julia",
+      "distance": 0.04,
+      "true_side_step": true,
+      "reason": "hip abduction is unavailable; use cut-based restaging"
+    },
+    {
+      "kind": "reverse_walk",
+      "actor": "julia",
+      "reason": "unsupported action kind; use step_back"
+    }
+  ],
+  "validation": [
+    {
+      "instruction": {
+        "kind": "set_view",
+        "actor": "julia",
+        "view": "rear",
+        "resolved": "julia-rear",
+        "execution": "corridor-ots foreground"
+      },
+      "accepted": true,
+      "reason": "resolved"
+    },
+    {
+      "instruction": {
+        "kind": "set_view",
+        "actor": "volker",
+        "view": "front",
+        "resolved": "volker-front",
+        "execution": "corridor-ots background"
+      },
+      "accepted": true,
+      "reason": "resolved"
+    },
+    {
+      "instruction": {
+        "kind": "step_back",
+        "actor": "maya",
+        "distance": 0.05,
+        "resolved": "simulate_walk(direction=-1)",
+        "execution": "retreat clip"
+      },
+      "accepted": true,
+      "reason": "resolved"
+    },
+    {
+      "instruction": {
+        "kind": "step_lateral",
+        "actor": "julia",
+        "distance": 0.04,
+        "resolved": "cut-based restaging",
+        "execution": "restaged s8"
+      },
+      "accepted": true,
+      "reason": "resolved"
+    },
+    {
+      "instruction": {
+        "kind": "set_view",
+        "actor": "julia",
+        "view": "profile",
+        "reason": "view not qualified"
+      },
+      "accepted": false,
+      "reason": "view 'profile' unavailable for julia"
+    },
+    {
+      "instruction": {
+        "kind": "set_view",
+        "actor": "maya",
+        "view": "rear",
+        "reason": "actor has no rear view"
+      },
+      "accepted": false,
+      "reason": "view 'rear' unavailable for maya"
+    },
+    {
+      "instruction": {
+        "kind": "step_lateral",
+        "actor": "julia",
+        "distance": 0.04,
+        "true_side_step": true,
+        "reason": "hip abduction is unavailable; use cut-based restaging"
+      },
+      "accepted": false,
+      "reason": "hip abduction / true side-step unavailable"
+    },
+    {
+      "instruction": {
+        "kind": "reverse_walk",
+        "actor": "julia",
+        "reason": "unsupported action kind; use step_back"
+      },
+      "accepted": false,
+      "reason": "schema: Input should be 'walk', 'turn', 'look', 'reach', 'pickup', 'release', 'transfer', 'reaction', 'step_back', 'step_lateral' or 'set_view'"
+    }
+  ],
+  "director_proposal": {
+    "accepted": true,
+    "coverage": 1.0,
+    "diagnostics": [],
+    "beat_to_group": {
+      "d1": 0,
+      "d2": 1
+    }
+  },
+  "status": "PASS"
+}

@@ -76,10 +76,21 @@ class WalkFrame:
     pose: VectorPose
     slide_px: float
     lift_px: float
+    direction: int = 1
 
 
 def simulate_walk(start_x: float, duration_s: float, *,
-                  cycle_s: float = 1.6, fps: int = FPS) -> dict:
+                  cycle_s: float = 1.6, fps: int = FPS,
+                  direction: int = 1) -> dict:
+    """Contact-constrained step in a signed horizontal direction.
+
+    ``direction=1`` walks forward; ``direction=-1`` walks backward while the
+    actor's artwork/facing remains unchanged.  The gait phase is reversed with
+    the movement direction so the planted foot still defines the support
+    interval.  This is a 2D sagittal step, not a 3D turn.
+    """
+    if direction not in (-1, 1):
+        raise ValueError("direction must be 1 or -1")
     x = start_x
     stance = None
     contact_x = None
@@ -92,9 +103,9 @@ def simulate_walk(start_x: float, duration_s: float, *,
     speeds: list[float] = []
     for index in range(int(round(duration_s * fps))):
         t = index / fps
-        phase = (t / cycle_s) % 1.0
+        phase = (direction * t / cycle_s) % 1.0
         side = "left" if phase < 0.5 else "right"
-        pose = gait_pose(t, cycle_s=cycle_s)
+        pose = gait_pose(direction * t, cycle_s=cycle_s)
         ankle = foot_ankle(side, pose.rotations)
         if side != stance:
             stance = side
@@ -123,7 +134,8 @@ def simulate_walk(start_x: float, duration_s: float, *,
             frame=index, time_s=round(t, 4), x=round(x, 3),
             root_y=round(root_y, 3), stance=stance,
             contact_x=round(contact_x, 3), pose=pose,
-            slide_px=round(slide, 6), lift_px=round(lift_local, 3)))
+            slide_px=round(slide, 6), lift_px=round(lift_local, 3),
+            direction=direction))
     final_x = frames[-1].x
     return {
         "frames": frames,
@@ -132,6 +144,7 @@ def simulate_walk(start_x: float, duration_s: float, *,
         "final_x": final_x,
         "cycle_s": cycle_s,
         "duration_s": duration_s,
+        "direction": direction,
         "slide_max_px": max(slides),
         "vertical_error_max_px": 0.0,
         "swing_lift_max_px": max(lifts),
@@ -169,4 +182,11 @@ def merge_pose(base: VectorPose, overlay: VectorPose,
               base.root[1] + overlay.root[1] * weight],
         rotations=rotations, expression=expression,
         mouth_open=max(0.0, min(1.0, mouth)),
+        mouth_curve=base.mouth_curve + (overlay.mouth_curve -
+                                        base.mouth_curve) * weight,
+        eye_open=base.eye_open + (overlay.eye_open - base.eye_open) * weight,
+        eyebrow_height=base.eyebrow_height + (
+            overlay.eyebrow_height - base.eyebrow_height) * weight,
+        eyebrow_tilt=base.eyebrow_tilt + (
+            overlay.eyebrow_tilt - base.eyebrow_tilt) * weight,
         emblem_visible=base.emblem_visible, gaze=gaze)

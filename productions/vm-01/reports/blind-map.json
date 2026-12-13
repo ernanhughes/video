@@ -1,0 +1,13 @@
+{
+  "mapping": {
+    "A": {
+      "source": "VM-01 revised",
+      "sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96"
+    },
+    "B": {
+      "source": "VP-01 original",
+      "sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95"
+    }
+  },
+  "note": "do not expose before scoring"
+}

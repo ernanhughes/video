@@ -1,0 +1,108 @@
+{
+  "schema_version": "vm-01-protected/0.1",
+  "source_digest_preserved": true,
+  "dialogue_text_and_speaker_preserved": true,
+  "dialogue_lines": 15,
+  "narrative_order_preserved": true,
+  "original_vp01_film_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "awakening_regression_sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+  "revised_film_sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+  "revised_runtime_s": 82.0,
+  "revised_runtime_in_range": true,
+  "revised_dialogue_source": "retained VP-01 dialogue WAVs and timeline",
+  "revised_shot_count": 11,
+  "revised_media_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ],
+    "format": {
+      "duration": "82.000000",
+      "size": "3633699"
+    }
+  },
+  "views": [
+    {
+      "view": "volker-front",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "joints": 14,
+      "digest": "99be88df2c7387bb9395ff40061333605b0c150be97200b4aa38aa998ac59f21"
+    },
+    {
+      "view": "volker-three-quarter",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "joints": 14,
+      "digest": "4214600c19e4fd6c372a6cb7c039d48845b09a71e8497542bc583210ffae3404"
+    },
+    {
+      "view": "volker-rear-three-quarter",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "joints": 14,
+      "digest": "6073ad5885472fd94a4b8ebf556b7313f1d566d88fd6d13af48c4947fa7f8de9"
+    },
+    {
+      "view": "volker-rear",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "joints": 14,
+      "digest": "b8b51280ffcfcf1bc2f31f8074ee0b1bdb0a73e3c6139ce21a0290d61758ac56"
+    },
+    {
+      "view": "julia-front",
+      "actor_id": "CHAR-VP01-JULIA",
+      "joints": 14,
+      "digest": "1c020bcd35326056b5f4cb80548b4915a2eba3e96a5329c73b99809988ee975f"
+    },
+    {
+      "view": "julia-three-quarter",
+      "actor_id": "CHAR-VP01-JULIA",
+      "joints": 14,
+      "digest": "b67d0ad9ae4c66f030cc01e652572ce5cbc4b7ca3cf8c794bf4c4c54ac0d1bb8"
+    },
+    {
+      "view": "julia-rear-three-quarter",
+      "actor_id": "CHAR-VP01-JULIA",
+      "joints": 14,
+      "digest": "58f4a192d98cc2e461a93c4dad1b9c1b77caabedec35a974f88b2c9918700781"
+    },
+    {
+      "view": "julia-rear",
+      "actor_id": "CHAR-VP01-JULIA",
+      "joints": 14,
+      "digest": "fd7b64bbd62c1edf8d63c18f869dd4f498b61d85b2d287544d9834496fc4da6d"
+    }
+  ],
+  "view_count": 8,
+  "view_correspondence": [
+    "PASS",
+    "PASS"
+  ],
+  "director_capabilities_status": "PASS",
+  "compiler_panel_film": "productions/vp-01/compiled/film-panel.mp4",
+  "compiler_panel_sha256": "bd379810f79424fe9dd45fcd9e24c58f67a600bff6e4b1202b1b2685d54efbe4",
+  "compiler_panel_rebuild_sha256": "bd379810f79424fe9dd45fcd9e24c58f67a600bff6e4b1202b1b2685d54efbe4",
+  "compiler_panel_rebuild_identical": true,
+  "compiler_panel_rebuild_wall_s": 15.51,
+  "compiler_batches_manifest": "productions/vp-01/compiled/film-panel.batches.json",
+  "retreat_px": -33.024,
+  "retreat_slide_max_px": 0.0,
+  "retreat_penetration_max_px": 0.0,
+  "shadow_julia_original_max_jump_px": 230.51,
+  "shadow_julia_dual_max_jump_px": 36.37,
+  "shadow_volker_original_max_jump_px": 259.33,
+  "shadow_volker_dual_max_jump_px": 40.92,
+  "joint_seam_status": "REJECTED",
+  "generative_model_used": false,
+  "jeveration_used": false,
+  "new_dialogue": false,
+  "status": "PASS"
+}

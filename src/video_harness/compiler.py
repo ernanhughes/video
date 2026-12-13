@@ -76,13 +76,15 @@ class ActionDirective(BaseModel):
     """
 
     kind: Literal["walk", "turn", "look", "reach", "pickup", "release",
-                  "transfer", "reaction"]
+                  "transfer", "reaction", "step_back", "step_lateral",
+                  "set_view"]
     actor: str = Field(min_length=1)
     target_actor: str | None = None
     object_id: str | None = None
     surface: str | None = None
     position: list[float] | None = None
     distance: float = 0.20
+    view: str | None = None
     label: str = ""
 
 
@@ -786,6 +788,23 @@ class FilmCompiler:
                             here + max(-0.05, min(0.05, target_x - here)))
                         status = "approximated_2d_offset"
                         detail = "reach approximated by a small stage offset"
+                    elif kind == "step_back":
+                        positions[beat.action.actor] = _clamp(
+                            positions.get(beat.action.actor, 0.5) -
+                            abs(beat.action.distance))
+                        status = "visible_2d_translation"
+                        detail = ("direction-aware backward step; facing "
+                                  "unchanged; no root slide")
+                    elif kind == "step_lateral":
+                        positions[beat.action.actor] = _clamp(
+                            positions.get(beat.action.actor, 0.5) +
+                            beat.action.distance)
+                        status = "visible_2d_translation"
+                        detail = ("bounded lateral restaging; no hip-abduction "
+                                  "or true side-step claim")
+                    elif kind == "set_view":
+                        status = "view_selection"
+                        detail = f"view={beat.action.view or 'front'}"
                     elif kind in ("turn", "look", "reaction"):
                         status = "approximated_static"
                         detail = "no articulated pose/facial performance; intent recorded"

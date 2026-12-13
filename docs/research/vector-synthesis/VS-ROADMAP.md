@@ -24,6 +24,7 @@ does not start the next one automatically.
 | **VI-01A** | Independent evaluation preparation | **CLOSED_WITH_LIMITATION** - branch `vi-01a-evaluation` at `15c5fdb`, tag `vi-01a-evaluation-v1.0.0`; gate closure `vi-01a-gate-closure` at `7f7ecd4`; no independent custodian/access control |
 | **VI-01B** | Independent model and harness qualification | **BLOCKED** - genuine independent held-out run requires custodian, access-controlled labels, separate execution/scoring owner and reviewer |
 | **VP-02** | Independent 74 s adaptation from *Latent* | **EXECUTED** - new actors/kitchen, visible pen/envelope interaction, rear-view OTS, compiler animatic, 2 corrections; 516 tests; accepted and merged at `619e253`; artistic quality NOT_QUALIFIED |
+| **PHASE-04** | Cinematic quality, specialist intelligence and production studio | **PLANNED** - VP-02R closed; baseline `1e66adf`; see `VIDEO-PHASE-04-PLAN.md` |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
 
@@ -40,11 +41,17 @@ does not start the next one automatically.
 
 ## Immediate next step after VP-02
 
-Review `VP-02-RESULTS.md` and its separate gate verdicts. The 74-second kitchen
-adaptation, visible object interaction, compiler animatic and two corrections
-are complete. Artistic quality is NOT_QUALIFIED and perceived emotion is
-NOT_EVALUATED.
+VP-02R is closed. Read `VP-02-ACCEPTANCE.md`, then the Phase 04 programme:
 
-Run the VP-02 and VM-01 blind packages before choosing VP-03, VM-02 or VI-01B.
-VI-01A remains closed with an independence limitation. No VP-03, VS-09, VS-10
+- `VIDEO-PHASE-04-PLAN.md`
+- `VIDEO-PHASE-04-BASELINE.md`
+- `VIDEO-PHASE-04-CAPABILITY-INVENTORY.json`
+- `VIDEO-PHASE-04-INTEGRATION-LEDGER.md`
+- `VIDEO-PHASE-04-QUALITY-BENCHMARK.md`
+- `VIDEO-PHASE-04-RESOURCE-POLICY.md`
+- `VP-03-PRODUCTION-PROPOSAL.md`
+
+Run the VP-02 and VM-01 blind packages. Dispatch the specialist workstreams
+explicitly; do not start them by opening a report. VI-01A remains closed with
+an independence limitation, and VI-01B remains blocked. No VP-03, VS-09, VS-10
 or VH-10 work has started. No later stage should auto-commence.

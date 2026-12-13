@@ -570,7 +570,8 @@ def build_direction(name: str, source_film: Path, source_shots: Path,
     video = BUILD / f"{name}-direction-silent.mp4"
     subprocess.run(["ffmpeg", "-y", "-framerate", str(FPS), "-i",
                     str(out_frames / "frame_%04d.png"), "-c:v", "libx264",
-                    "-pix_fmt", "yuv420p", "-crf", "18", str(video)],
+                    "-threads", "1", "-pix_fmt", "yuv420p", "-crf", "18",
+                    str(video)],
                    check=True, capture_output=True)
     # Reuse the accepted audio track.
     process = subprocess.run(
@@ -614,7 +615,8 @@ def build_art(source_film: Path, output: Path) -> dict:
     silent = BUILD / "v4-art-silent.mp4"
     subprocess.run(["ffmpeg", "-y", "-framerate", str(FPS), "-i",
                     str(frames / "frame_%04d.png"), "-c:v", "libx264",
-                    "-pix_fmt", "yuv420p", "-crf", "18", str(silent)],
+                    "-threads", "1", "-pix_fmt", "yuv420p", "-crf", "18",
+                    str(silent)],
                    check=True, capture_output=True)
     process = subprocess.run(
         ["ffmpeg", "-y", "-i", str(silent), "-i", str(source_film),

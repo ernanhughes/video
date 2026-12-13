@@ -137,6 +137,16 @@ def test_protected_information_and_clean_rebuild() -> None:
     assert repro["compiler_panel"]["classification"] == "BYTE_IDENTICAL"
 
 
+def test_scoped_acceptance_record() -> None:
+    acceptance = _json("acceptance.json")
+    assert acceptance["status"] == "ACCEPTED_WITH_QUALIFICATIONS"
+    assert acceptance["passed"] == acceptance["total"] == 22
+    assert acceptance["selected_film_sha256"] == \
+        _json("film-corrected.json")["sha256"]
+    assert acceptance["independent_review"] == "NOT_EVALUATED"
+    assert acceptance["artistic_quality"] == "NOT_QUALIFIED"
+
+
 def test_permanent_baselines_unchanged() -> None:
     assert _sha(REPO / "productions/vp-01/film-corrected.mp4") == \
         "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95"

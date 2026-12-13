@@ -1,0 +1,18 @@
+{
+  "schema_version": "vs-08-clean-rebuild/0.1",
+  "workspace": "fresh clone of the committed VS-08 revision",
+  "commit": "7391646cfbeb601a36dce99c1da3492e4327134b",
+  "clean_before_build": true,
+  "dirty_after_build": [
+    "M productions/awakening-hybrid-v2/corrections.json"
+  ],
+  "checks": {
+    "film_corrected": {
+      "expected": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+      "produced": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+      "ok": true
+    }
+  },
+  "verdict": "PASS",
+  "note": "starts from retained H4 Blender plates and assets; no model inference; corrections B/C only"
+}

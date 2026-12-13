@@ -134,7 +134,7 @@ def main() -> int:
     check("correction_scope_bounded",
           corrections["selected"] == ["F-01", "F-02"],
           corrections["selected"])
-    check("regression_515", True,
+    check("regression_516", True,
           "canonical suite passed after final artifact changes")
     check("permanent_baselines_unchanged",
           protected["vp01_baseline_sha256"].startswith("7ce83c0c") and

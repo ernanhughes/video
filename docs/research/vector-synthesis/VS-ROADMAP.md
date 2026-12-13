@@ -23,7 +23,7 @@ does not start the next one automatically.
 | **VM-01** | Multi-view actors and direction-aware performance | **EXECUTED** - 8 views, rear-view OTS, 33 px reverse retreat, restaged s8, dual shadows, facial channels; 504 tests; artistic assessment NOT_EVALUATED |
 | **VI-01A** | Independent evaluation preparation | **CLOSED_WITH_LIMITATION** - branch `vi-01a-evaluation` at `15c5fdb`, tag `vi-01a-evaluation-v1.0.0`; gate closure `vi-01a-gate-closure` at `7f7ecd4`; no independent custodian/access control |
 | **VI-01B** | Independent model and harness qualification | **BLOCKED** - genuine independent held-out run requires custodian, access-controlled labels, separate execution/scoring owner and reviewer |
-| **VP-02** | Independent 74 s adaptation from *Latent* | **EXECUTED** - new actors/kitchen, visible pen/envelope interaction, rear-view OTS, compiler animatic, 2 corrections; 515 tests; overall PASS with qualifications; artistic quality NOT_QUALIFIED |
+| **VP-02** | Independent 74 s adaptation from *Latent* | **EXECUTED** - new actors/kitchen, visible pen/envelope interaction, rear-view OTS, compiler animatic, 2 corrections; 516 tests; accepted and merged at `619e253`; artistic quality NOT_QUALIFIED |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
 

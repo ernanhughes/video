@@ -2,7 +2,7 @@
   "schema_version": "vp-02-reports/0.1",
   "html": {
     "path": "reports/report.html",
-    "sha256": "7e3dce186d90e7852b476f90ba8811a3dfd3a3aaf9da7bafdac74245624a2a9b"
+    "sha256": "41e5527e317efd75175aa14eda2e94d669ec640a0b4fb63b153ca3c1a84273ee"
   },
   "contact_sheet": {
     "path": "reports/contact-sheet.png",

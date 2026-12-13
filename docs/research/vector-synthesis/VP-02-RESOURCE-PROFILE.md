@@ -9,9 +9,9 @@
 | s11/s12 corrected shot rerender + film | 104.13 s | `film-corrected.json` |
 | Compiler panel rebuild | 19.11 s | `compiled/compiler.json` |
 | Clean rebuild / recomposition | 98.13 s | `clean-rebuild.json` |
-| Full canonical suite | 515 passed in 73.09 s | pytest |
+| Full canonical suite | 516 passed in 70.34 s | pytest |
 
-Total measured specialist work: approximately **1,190 s (19.8 min)**, excluding
+Total measured specialist work: approximately **1,260 s (21.0 min)**, excluding
 initial asset inspection and report authoring.
 
 ## 2. Media

@@ -1,8 +1,8 @@
 # VP-02 — One Good Day
 
 Recorded 2026-12-13. Branch `vp-02-third-production`. Independent 74-second
-adaptation from *LATENT* by Ernan Hughes. Canonical regression: **515 passed**
-(504 at VM-01 merge; 11 new VP-02/renderer tests).
+adaptation from *LATENT* by Ernan Hughes. Canonical regression: **516 passed**
+(504 at VM-01 merge; 12 new VP-02/renderer tests).
 
 **Selected corrected film:** `productions/vp-02/film-corrected.mp4`  
 SHA-256 `4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5`

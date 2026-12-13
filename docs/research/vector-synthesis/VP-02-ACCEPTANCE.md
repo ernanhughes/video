@@ -34,7 +34,7 @@ Independent artistic and audience assessment: **NOT_EVALUATED**.
 | Recomposition | BYTE_IDENTICAL to selected film |
 | Selected shot rerenders | CONTENT_IDENTICAL, SSIM 1.0, source PNGs identical |
 | Compiler rebuild | BYTE_IDENTICAL |
-| Regression | 515 passed (504 at VM-01; 11 new VP-02/renderer tests) |
+| Regression | 516 passed (504 at VM-01; 12 new VP-02/renderer tests) |
 | Permanent baselines | VP-01 `7ce83c0c…` and Awakening `424654a4…` unchanged |
 
 Machine-readable evidence: `productions/vp-02/acceptance.json`.
@@ -64,7 +64,7 @@ modified.
 | VP-02H Complete film | **PASS** | 74.0 s, 1280×720, 24 fps, audio |
 | VP-02I Capability transfer | **PASS with limits** | 0 new general capabilities; 2 scene-specific implementations |
 | VP-02J Bounded diagnosis/correction | **PASS** | 2 findings corrected; initial retained |
-| VP-02K Permanent regression | **PASS** | VP-01 and Awakening unchanged; 515 tests |
+| VP-02K Permanent regression | **PASS** | VP-01 and Awakening unchanged; 516 tests |
 | VP-02L Clean reconstruction | **PASS with qualification** | Recomposition byte-identical; selected rerenders content-identical |
 | VP-02M Artistic assessment | **NOT_EVALUATED** | No human observer; blind package retained |
 

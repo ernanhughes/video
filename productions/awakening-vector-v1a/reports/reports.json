@@ -1,0 +1,40 @@
+{
+  "schema_version": "vs-06a-reports/0.1",
+  "contact_sheet": {
+    "path": "reports/candidate-contact-sheet.png",
+    "sha256": "117229d95ec01a33512c7d406dc309b0d96436fbfb408f85aac4b1d1fa576235",
+    "stills": 24
+  },
+  "comparisons": {
+    "v2-direction": {
+      "path": "reports/comparison-v2-direction.mp4",
+      "sha256": "4a196a54eef5010e17c8c32ccb9fb0a69a65b129fa01f92464534a289a6c8626"
+    },
+    "v3-performance": {
+      "path": "reports/comparison-v3-performance.mp4",
+      "sha256": "098171bee42bf61fd2f21ee502ebcb9e32aee67f7fdff76b6643b10c49305399"
+    },
+    "v4-art": {
+      "path": "reports/comparison-v4-art.mp4",
+      "sha256": "70d7dd6fd999fa2d8be4126846ae37dee0c508104a59e5e09b9f2c7a1ea21889"
+    },
+    "v5-combined": {
+      "path": "reports/comparison-v5-combined.mp4",
+      "sha256": "614575b2c7a9327ca08d4651fc829980012deeb5733d297501a1cd38f328554f"
+    },
+    "v6-model-directed": {
+      "path": "reports/comparison-v6-model-directed.mp4",
+      "sha256": "d095796ea4c6366bcdc0f3b22089babdda2bb99e566281e42b33e8c667c015de"
+    }
+  },
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "89e147dacc8483a548a4965d3a06f6b54a08ea9d2b4ebfa97f10bf7b3bf9c14f",
+    "candidates": 6,
+    "status": "NOT_EVALUATED"
+  },
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "c6f8b803bdcea89763f3febbe2301ec5ba515668b50332c1af1b00eda5fc7bc7"
+  }
+}

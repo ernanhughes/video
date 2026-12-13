@@ -1,0 +1,159 @@
+{
+  "schema_version": "0.2",
+  "production_id": "awakening-vs06a",
+  "title": "The Awakening",
+  "characters": [
+    {
+      "id": "CHAR-VS06-MAYA",
+      "name": "Maya",
+      "voice": null,
+      "rate": 0,
+      "color": null,
+      "stage": "ground"
+    },
+    {
+      "id": "CHAR-VS06-THEO",
+      "name": "Theo",
+      "voice": null,
+      "rate": 0,
+      "color": null,
+      "stage": "ground"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "lab",
+      "location": "AI laboratory",
+      "time_of_day": "night",
+      "mood": "",
+      "props": [],
+      "beats": [
+        {
+          "id": "beat-1",
+          "kind": "action",
+          "summary": "Establish laboratory and Maya at the terminal.",
+          "dialogue": null,
+          "action": null,
+          "camera": "static",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        },
+        {
+          "id": "beat-2",
+          "kind": "action",
+          "summary": "Theo enters through the east doorway.",
+          "dialogue": null,
+          "action": {
+            "kind": "walk",
+            "actor": "theo",
+            "target_actor": null,
+            "object_id": null,
+            "surface": null,
+            "position": null,
+            "distance": 0.2,
+            "label": "model-directed walk"
+          },
+          "camera": "static",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        },
+        {
+          "id": "beat-3",
+          "kind": "action",
+          "summary": "Theo approaches the terminal.",
+          "dialogue": null,
+          "action": {
+            "kind": "walk",
+            "actor": "theo",
+            "target_actor": null,
+            "object_id": null,
+            "surface": null,
+            "position": null,
+            "distance": 0.2,
+            "label": "model-directed walk"
+          },
+          "camera": "static",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        },
+        {
+          "id": "beat-4",
+          "kind": "dialogue",
+          "summary": "Maya and Theo exchange dialogue.",
+          "dialogue": {
+            "speaker": "maya",
+            "text": "The terminal started updating itself.",
+            "voice": null,
+            "rate": null
+          },
+          "action": {
+            "kind": "turn",
+            "actor": "maya",
+            "target_actor": "theo",
+            "object_id": null,
+            "surface": null,
+            "position": null,
+            "distance": 0.2,
+            "label": "model-directed turn"
+          },
+          "camera": "static",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        },
+        {
+          "id": "beat-5",
+          "kind": "action",
+          "summary": "The terminal changes pattern autonomously.",
+          "dialogue": null,
+          "action": {
+            "kind": "look",
+            "actor": "maya",
+            "target_actor": null,
+            "object_id": "terminal",
+            "surface": null,
+            "position": null,
+            "distance": 0.2,
+            "label": "model-directed look"
+          },
+          "camera": "static",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        },
+        {
+          "id": "beat-6",
+          "kind": "dialogue",
+          "summary": "Both react; Theo steps back.",
+          "dialogue": {
+            "speaker": "theo",
+            "text": "Step back from the desk.",
+            "voice": null,
+            "rate": null
+          },
+          "action": {
+            "kind": "reaction",
+            "actor": "theo",
+            "target_actor": "maya",
+            "object_id": null,
+            "surface": null,
+            "position": null,
+            "distance": 0.2,
+            "label": "model-directed reaction"
+          },
+          "camera": "static",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        },
+        {
+          "id": "beat-7",
+          "kind": "action",
+          "summary": "The camera approaches the terminal.",
+          "dialogue": null,
+          "action": null,
+          "camera": "push_in",
+          "hold_s": 2.0,
+          "emotional_intent": ""
+        }
+      ]
+    }
+  ]
+}

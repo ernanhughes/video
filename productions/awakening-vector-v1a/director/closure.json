@@ -1,0 +1,112 @@
+{
+  "model": "opencode/seaglass-alpha-free",
+  "proposal": "director/proposal-raw.json",
+  "validation": {
+    "accepted": true,
+    "coverage": 1.0,
+    "diagnostics": [],
+    "beat_to_group": {
+      "beat-1": 0,
+      "beat-2": 1,
+      "beat-3": 2,
+      "beat-4": 3,
+      "beat-5": 4,
+      "beat-6": 5,
+      "beat-7": 6
+    }
+  },
+  "typed_actions": [
+    {
+      "beat": "beat-2",
+      "kind": "walk",
+      "actor": "theo",
+      "resolved": true,
+      "implementation": "contact-constrained vector_motion trajectory",
+      "source": "retained model proposal"
+    },
+    {
+      "beat": "beat-3",
+      "kind": "walk",
+      "actor": "theo",
+      "resolved": true,
+      "implementation": "contact-constrained vector_motion trajectory",
+      "source": "retained model proposal"
+    },
+    {
+      "beat": "beat-4",
+      "kind": "turn",
+      "actor": "maya",
+      "resolved": true,
+      "implementation": "head/torso/gaze overlay in dialogue",
+      "source": "retained model proposal"
+    },
+    {
+      "beat": "beat-5",
+      "kind": "look",
+      "actor": "maya",
+      "resolved": true,
+      "implementation": "Maya glance at terminal in the s5 head",
+      "source": "retained model proposal"
+    },
+    {
+      "beat": "beat-6",
+      "kind": "reaction",
+      "actor": "theo",
+      "resolved": true,
+      "implementation": "concealed-fear/concern overlay + retreat",
+      "source": "retained model proposal"
+    }
+  ],
+  "typed_action_coverage": {
+    "beats": 7,
+    "actions": 5,
+    "resolved": 5,
+    "unsupported": []
+  },
+  "execution": {
+    "cameras": {
+      "beat-1": "static",
+      "beat-2": "static",
+      "beat-3": "static",
+      "beat-4": "static",
+      "beat-5": "static",
+      "beat-6": "static",
+      "beat-7": "push_in"
+    },
+    "recipes": {
+      "beat-1": "attentive_listening",
+      "beat-2": "attentive_listening",
+      "beat-3": "discovery",
+      "beat-4": "concern",
+      "beat-5": "discovery",
+      "beat-6": "concern",
+      "beat-7": "concern"
+    },
+    "pauses_s": {
+      "beat-4": 0.4,
+      "beat-5": 0.5,
+      "beat-6": 0.4,
+      "beat-7": 0.8
+    },
+    "pauses_applied": {
+      "beat-4": "Maya line 0.5\u21920.9 s; Theo 3.2\u21923.6 s; Maya 6.15\u21926.55 s",
+      "beat-5": "self-updating hold to 1.3 s before pattern B",
+      "beat-6": "Theo line 0.7\u21921.1 s",
+      "beat-7": "push-in starts at 0.8 s"
+    },
+    "contact": "removed from the model cut; model chose attentive beat 1",
+    "model_originated_decisions_executed": {
+      "shot_groups": 7,
+      "cameras": 7,
+      "motion_actions": 5,
+      "performance_recipes": 7,
+      "pauses": 4
+    },
+    "authored_substitutions": [
+      "typed ActionDirective records and walk trajectories are software implementation, not model-authored data",
+      "dialogue and narrative facts remain frozen/retained"
+    ]
+  },
+  "status": "ACCEPTED",
+  "warnings": []
+}

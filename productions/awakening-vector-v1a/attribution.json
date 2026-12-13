@@ -1,0 +1,57 @@
+{
+  "schema_version": "vs-06a-attribution/0.1",
+  "technical_metrics": {
+    "v2_direction": {
+      "composition": "12 sub-shots inside s4/s6; original had 1 each",
+      "same_audio": true,
+      "mean_abs_pixel_delta": 9.498,
+      "samples": 10
+    },
+    "v3_performance": {
+      "acting_channels": {
+        "common_frames": 810,
+        "expression_frames_changed": 178,
+        "gaze_frames_changed": 720,
+        "mouth_frames_changed": 9,
+        "contact_frames_changed": 0
+      },
+      "mean_abs_pixel_delta": 1.207,
+      "samples": 10
+    },
+    "v4_art": {
+      "change": "grade + bloom + vignette + glow overlay; same framing",
+      "mean_abs_pixel_delta": 5.911,
+      "samples": 10
+    },
+    "v5_combined": {
+      "change": "performance render + direction re-coverage + art grade",
+      "mean_abs_pixel_delta": 13.724,
+      "samples": 10
+    },
+    "v6_model_directed": {
+      "typed_action_coverage": {
+        "beats": 7,
+        "actions": 5,
+        "resolved": 5,
+        "unsupported": []
+      },
+      "warnings": 0,
+      "cameras": 7,
+      "recipes": 7,
+      "pauses": 4,
+      "common_frames": 810,
+      "expression_frames_changed": 685,
+      "gaze_frames_changed": 720,
+      "mouth_frames_changed": 222,
+      "contact_frames_changed": 0,
+      "mean_abs_pixel_delta": 1.991,
+      "samples": 10
+    }
+  },
+  "perceptual": {
+    "status": "NOT_EVALUATED",
+    "reason": "no independent observer was available"
+  },
+  "artistic_quality": "NOT_QUALIFIED",
+  "note": "technical deltas do not establish preference or quality"
+}

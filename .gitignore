@@ -142,3 +142,10 @@ data/
 !productions/awakening-synthesis-v1/reports/*.mp4
 !productions/awakening-synthesis-v1/review/*.mp4
 
+
+# VP-01 independent production media.
+!productions/vp-01/film-*.mp4
+!productions/vp-01/candidates/**/*.mp4
+!productions/vp-01/shots/**/*.mp4
+!productions/vp-01/review/*.mp4
+

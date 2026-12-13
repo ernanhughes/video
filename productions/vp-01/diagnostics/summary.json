@@ -1,0 +1,10 @@
+{
+  "schema_version": "vp-01-diagnostics/0.1",
+  "findings": 3,
+  "corrected": 3,
+  "open": 0,
+  "speaker_mouth_checks": 15,
+  "speaker_mouth_correct": 15,
+  "protected_ok": true,
+  "benchmark_fixtures": 10
+}

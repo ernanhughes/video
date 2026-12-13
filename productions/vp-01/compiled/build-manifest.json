@@ -1,0 +1,1202 @@
+{
+  "schema_version": "0.2",
+  "compiler": {
+    "name": "vh09a",
+    "version": "vh09a-0.2"
+  },
+  "production_id": "vp-01-corridor",
+  "title": "The Corridor",
+  "narrative_fingerprint": "2992dbada0f762ba94e6beaca445408c53dfa0c813a47495021699c5b12d9ae3",
+  "narrative_schema": "0.2",
+  "options": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_dialogue_s": 2.0,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "actions_per_shot": 2,
+    "dialogue_turns_per_shot": 1,
+    "pause_between_turns_s": null,
+    "reaction_hold_s": null,
+    "caption_font_size": 46,
+    "max_caption_chars": 220,
+    "panel_zoom": 1.03,
+    "timing_policy": "dramatic",
+    "target_duration_s": 82.0,
+    "staging": true
+  },
+  "timing": {
+    "policy": "dramatic",
+    "target_duration_s": 82.0,
+    "resolved": {
+      "lead_s": 0.5,
+      "tail_s": 0.7,
+      "min_dialogue_s": 2.5,
+      "pause_s": 0.6,
+      "reaction_s": 0.9
+    },
+    "diagnostics": [
+      {
+        "kind": "timing_target_met",
+        "target_s": 82.0,
+        "actual_s": 82.0,
+        "added_hold_s": 0.35,
+        "detail": "target achieved by adding non-speech hold; no dialogue was clipped"
+      }
+    ],
+    "actual_duration_s": 82.0
+  },
+  "speech_provider": "fixture",
+  "panel_provider": "template",
+  "voices": {
+    "julia": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1
+    },
+    "volker": {
+      "voice": "Microsoft David Desktop",
+      "rate": 0
+    }
+  },
+  "shots": [
+    {
+      "id": "corridor-01",
+      "scene_id": "corridor",
+      "kind": "action",
+      "start_s": 0.0,
+      "duration_s": 7.421,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "a01",
+        "a02"
+      ],
+      "actions": [
+        {
+          "beat_id": "a01",
+          "kind": "walk",
+          "actor": "volker",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a02",
+          "kind": "turn",
+          "actor": "volker",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "professional composure after public performance",
+        "the room is no longer public"
+      ]
+    },
+    {
+      "id": "corridor-02",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 7.421,
+      "duration_s": 5.071,
+      "speech_duration_s": 2.95,
+      "speech_asset": "assets/corridor-02-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "If he is right, what is the limiting factor?",
+          "measured_s": 2.95,
+          "asset": "assets/corridor-02-line1.wav",
+          "caption": "Victor Volker: If he is right, what is the limiting factor?"
+        }
+      ],
+      "caption": "Victor Volker: If he is right, what is the limiting factor?",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d01"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-03",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 12.492,
+      "duration_s": 6.571,
+      "speech_duration_s": 4.45,
+      "speech_asset": "assets/corridor-03-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.",
+          "measured_s": 4.45,
+          "asset": "assets/corridor-03-line1.wav",
+          "caption": "Julia Chen: To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment."
+        }
+      ],
+      "caption": "Julia Chen: To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d02"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-04",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 19.063,
+      "duration_s": 3.571,
+      "speech_duration_s": 1.45,
+      "speech_asset": "assets/corridor-04-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "To make it matter?",
+          "measured_s": 1.45,
+          "asset": "assets/corridor-04-line1.wav",
+          "caption": "Victor Volker: To make it matter?"
+        }
+      ],
+      "caption": "Victor Volker: To make it matter?",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d03"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-05",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 22.634,
+      "duration_s": 5.071,
+      "speech_duration_s": 2.95,
+      "speech_asset": "assets/corridor-05-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "Compute helps. But compute is not the dangerous part.",
+          "measured_s": 2.95,
+          "asset": "assets/corridor-05-line1.wav",
+          "caption": "Julia Chen: Compute helps. But compute is not the dangerous part."
+        }
+      ],
+      "caption": "Julia Chen: Compute helps. But compute is not the dangerous part.",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d04"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-06",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 27.705,
+      "duration_s": 2.971,
+      "speech_duration_s": 0.85,
+      "speech_asset": "assets/corridor-06-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "What is?",
+          "measured_s": 0.85,
+          "asset": "assets/corridor-06-line1.wav",
+          "caption": "Victor Volker: What is?"
+        }
+      ],
+      "caption": "Victor Volker: What is?",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d05"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-07",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 30.676,
+      "duration_s": 2.671,
+      "speech_duration_s": 0.55,
+      "speech_asset": "assets/corridor-07-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "Contact.",
+          "measured_s": 0.55,
+          "asset": "assets/corridor-07-line1.wav",
+          "caption": "Julia Chen: Contact."
+        }
+      ],
+      "caption": "Julia Chen: Contact.",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d06"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-08",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 33.347,
+      "duration_s": 10.171,
+      "speech_duration_s": 8.05,
+      "speech_asset": "assets/corridor-08-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.",
+          "measured_s": 8.05,
+          "asset": "assets/corridor-08-line1.wav",
+          "caption": "Julia Chen: Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world."
+        }
+      ],
+      "caption": "Julia Chen: Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d07"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-09",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 43.518,
+      "duration_s": 4.171,
+      "speech_duration_s": 2.05,
+      "speech_asset": "assets/corridor-09-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "It has to touch the world.",
+          "measured_s": 2.05,
+          "asset": "assets/corridor-09-line1.wav",
+          "caption": "Julia Chen: It has to touch the world."
+        }
+      ],
+      "caption": "Julia Chen: It has to touch the world.",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d08"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-10",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 47.689,
+      "duration_s": 5.371,
+      "speech_duration_s": 3.25,
+      "speech_asset": "assets/corridor-10-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "Sultan is not the threat. He is a transmission point.",
+          "measured_s": 3.25,
+          "asset": "assets/corridor-10-line1.wav",
+          "caption": "Victor Volker: Sultan is not the threat. He is a transmission point."
+        }
+      ],
+      "caption": "Victor Volker: Sultan is not the threat. He is a transmission point.",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d09"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-11",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 53.06,
+      "duration_s": 3.271,
+      "speech_duration_s": 1.15,
+      "speech_asset": "assets/corridor-11-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "We deny contact.",
+          "measured_s": 1.15,
+          "asset": "assets/corridor-11-line1.wav",
+          "caption": "Victor Volker: We deny contact."
+        }
+      ],
+      "caption": "Victor Volker: We deny contact.",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d10"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-12",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 56.331,
+      "duration_s": 3.271,
+      "speech_duration_s": 1.15,
+      "speech_asset": "assets/corridor-12-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "What about Sultan?",
+          "measured_s": 1.15,
+          "asset": "assets/corridor-12-line1.wav",
+          "caption": "Julia Chen: What about Sultan?"
+        }
+      ],
+      "caption": "Julia Chen: What about Sultan?",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d11"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-13",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 59.602,
+      "duration_s": 6.271,
+      "speech_duration_s": 4.15,
+      "speech_asset": "assets/corridor-13-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "Do not touch the man directly. Make the work unsafe to stand beside.",
+          "measured_s": 4.15,
+          "asset": "assets/corridor-13-line1.wav",
+          "caption": "Victor Volker: Do not touch the man directly. Make the work unsafe to stand beside."
+        }
+      ],
+      "caption": "Victor Volker: Do not touch the man directly. Make the work unsafe to stand beside.",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d12"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-14",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 65.873,
+      "duration_s": 2.971,
+      "speech_duration_s": 0.85,
+      "speech_asset": "assets/corridor-14-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "julia",
+          "speaker_name": "Julia Chen",
+          "text": "His students?",
+          "measured_s": 0.85,
+          "asset": "assets/corridor-14-line1.wav",
+          "caption": "Julia Chen: His students?"
+        }
+      ],
+      "caption": "Julia Chen: His students?",
+      "speaker": "julia",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d13"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-15",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 68.844,
+      "duration_s": 4.471,
+      "speech_duration_s": 2.35,
+      "speech_asset": "assets/corridor-15-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "They will learn what serious institutions reward.",
+          "measured_s": 2.35,
+          "asset": "assets/corridor-15-line1.wav",
+          "caption": "Victor Volker: They will learn what serious institutions reward."
+        }
+      ],
+      "caption": "Victor Volker: They will learn what serious institutions reward.",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d14"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-16",
+      "scene_id": "corridor",
+      "kind": "dialogue",
+      "start_s": 73.315,
+      "duration_s": 4.771,
+      "speech_duration_s": 2.65,
+      "speech_asset": "assets/corridor-16-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "volker",
+          "speaker_name": "Victor Volker",
+          "text": "Your role is not advocacy. It is interpretation.",
+          "measured_s": 2.65,
+          "asset": "assets/corridor-16-line1.wav",
+          "caption": "Victor Volker: Your role is not advocacy. It is interpretation."
+        }
+      ],
+      "caption": "Victor Volker: Your role is not advocacy. It is interpretation.",
+      "speaker": "volker",
+      "extra_hold_s": 0.021,
+      "beats": [
+        "d15"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded exchange"
+      ]
+    },
+    {
+      "id": "corridor-17",
+      "scene_id": "corridor",
+      "kind": "action",
+      "start_s": 78.086,
+      "duration_s": 3.914,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.014,
+      "beats": [
+        "a03"
+      ],
+      "actions": [
+        {
+          "beat_id": "a03",
+          "kind": "reaction",
+          "actor": "julia",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "complicity understood too late"
+      ]
+    }
+  ],
+  "staging": [
+    {
+      "scene_id": "corridor",
+      "enabled": true,
+      "characters": [
+        "julia",
+        "volker"
+      ],
+      "props": [
+        "notebook"
+      ],
+      "initial_state": {
+        "objects": {
+          "notebook": {
+            "holder": "julia",
+            "surface": null,
+            "position": null,
+            "env_ref": "corridor"
+          }
+        }
+      },
+      "final_state": {
+        "objects": {
+          "notebook": {
+            "holder": "julia",
+            "surface": null,
+            "position": null,
+            "env_ref": "corridor"
+          }
+        }
+      },
+      "transitions": [
+        {
+          "shot_id": "corridor-01",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-02",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-03",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-04",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-05",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-06",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-07",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-08",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-09",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-10",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-11",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-12",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-13",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-14",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-15",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-16",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "corridor-17",
+          "before": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "beat_id": "a01",
+          "kind": "walk",
+          "actor": "volker",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a02",
+          "kind": "turn",
+          "actor": "volker",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a03",
+          "kind": "reaction",
+          "actor": "julia",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "notebook": {
+                "holder": "julia",
+                "surface": null,
+                "position": null,
+                "env_ref": "corridor"
+              }
+            }
+          }
+        }
+      ],
+      "prop_screen_x": {
+        "notebook": 384.0
+      }
+    }
+  ],
+  "action_coverage": [
+    {
+      "beat_id": "a01",
+      "kind": "walk",
+      "actor": "volker",
+      "target_actor": null,
+      "object_id": null,
+      "status": "visible_2d_translation",
+      "detail": "2D stage translation; no articulated rig",
+      "state_after": {
+        "objects": {
+          "notebook": {
+            "holder": "julia",
+            "surface": null,
+            "position": null,
+            "env_ref": "corridor"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a02",
+      "kind": "turn",
+      "actor": "volker",
+      "target_actor": null,
+      "object_id": null,
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "notebook": {
+            "holder": "julia",
+            "surface": null,
+            "position": null,
+            "env_ref": "corridor"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a03",
+      "kind": "reaction",
+      "actor": "julia",
+      "target_actor": null,
+      "object_id": null,
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "notebook": {
+            "holder": "julia",
+            "surface": null,
+            "position": null,
+            "env_ref": "corridor"
+          }
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "walk": "visible_2d_translation",
+    "reach": "approximated_2d_offset",
+    "turn/look/reaction": "approximated_static",
+    "pickup/release/transfer": "world_state_plus_visible_2d_attachment",
+    "articulated_rig": "existing Blender puppet (single character); not integrated in this compiler",
+    "facial_performance": "unsupported",
+    "director_model": "not_evaluated"
+  },
+  "total_duration_s": 82.0,
+  "project_sha256": "5a65eb063b494a0001a1ea994dd50ccddd8ee19984339cee93870be0a3bc080f",
+  "assets": {
+    "char-julia.png": "6d3b2c07aafafc382a08c97a71d758bb255c0a263c94886351c57d3206b6ff7e",
+    "char-volker.png": "1f8530f22586a39314df0594371a86a21c64c778d11d924c1ca35aff6a21b261",
+    "corridor-01-panel.png": "693657e281eef9ebf30beeda2068ac348af805207703a7603e9f83862004b95e",
+    "corridor-02-line1.wav": "00ea0bf340163ad3c1c8fafa79063d4ad8254b384bbddaf377ef3e9e0d8752c3",
+    "corridor-02-panel.png": "87f44b4f0fd78645fcfcf4c74456986ad9defa844e83c51f4d70b966d7817bb2",
+    "corridor-03-line1.wav": "004bd9d20d8b4954d16cff7f6312a25d8280a8c02d9007552e5d4b60c5fc55e0",
+    "corridor-03-panel.png": "fac22d9502c6d2a05258a7fd13f2478875f72a5755c844d6222ffe0a9a6f489b",
+    "corridor-04-line1.wav": "6ab767ea00717b09be6819ade128b18a26551360c6fbc0acdf3d5b499e6d5d62",
+    "corridor-04-panel.png": "53918d0a310973d15e25b52df7fddda840faeb76ff16f22f6a147dd328a7f8db",
+    "corridor-05-line1.wav": "00ea0bf340163ad3c1c8fafa79063d4ad8254b384bbddaf377ef3e9e0d8752c3",
+    "corridor-05-panel.png": "2ad8234d9041131091c914e4ffbf866f65234a195612e8c36e2df2b1711129dc",
+    "corridor-06-line1.wav": "56810e82c09c5709063643ef5c795fc77674b83ff89ef040c803b2e0868bdfe2",
+    "corridor-06-panel.png": "a99b7501db9b385d0297412cb8235dfd2911281712ba7f35f041a28202ef51ad",
+    "corridor-07-line1.wav": "757a732ec51a70a50f1e10e843c1774b8ee36c3d6c627ac1f80be3d1024989a6",
+    "corridor-07-panel.png": "44badf266695fe9c3b402ad07c1ea2071577092aeff969bf1425ac27555996f8",
+    "corridor-08-line1.wav": "121cfae683b6cc123a035183b59ba92c883cec6a98e61fd3424cbf85f52be7e3",
+    "corridor-08-panel.png": "67595c2e08d0283b3498fdbee06d5054229c14489567d91acd4a1beba6ae3285",
+    "corridor-09-line1.wav": "e66f0973d04bb95bfb87efed8fcf7cd747ca47d11b91499045431197c0797869",
+    "corridor-09-panel.png": "4d7034cf41f709895e56bb29a753ff851bdee72acfaed152c730378264a8c150",
+    "corridor-10-line1.wav": "fc699cc3f1201b9a6a7d38736a382e16db6d37ccc422743b4d640b0647bbf05a",
+    "corridor-10-panel.png": "dc60b0af36983d380ad29712e0929a3a1c542b05b2f2c7159dd091b0fea4e70b",
+    "corridor-11-line1.wav": "73a0f61b5cceb371f33b065c96f7bc4e554c74657bda468377ebc021cbcfec63",
+    "corridor-11-panel.png": "bd7c42a08db9ae12acfa4bde80c8af89a23d9cf2a9b3a84d72077021220c5e95",
+    "corridor-12-line1.wav": "73a0f61b5cceb371f33b065c96f7bc4e554c74657bda468377ebc021cbcfec63",
+    "corridor-12-panel.png": "90338ac2546501312eaae8fd3902cda5bfec4987f8d785cea81a3707022caf2b",
+    "corridor-13-line1.wav": "ff4fea7eb62bca588d4d7c2f33764a05137a9fe4458e90c4294b2c7758d35cfe",
+    "corridor-13-panel.png": "7ee8a9c3fb3a13b54f57dd2deb6a3758e225d0ec28aff2761a6692f21c6a5a22",
+    "corridor-14-line1.wav": "56810e82c09c5709063643ef5c795fc77674b83ff89ef040c803b2e0868bdfe2",
+    "corridor-14-panel.png": "f56c259e3cb659c289e6eab2aaba4eaa87cdf273ebc3606e850185fa2c50e50b",
+    "corridor-15-line1.wav": "73782ef874b799e6a5a7686090f95bb77f54447f28bef832297ef48a22c9803d",
+    "corridor-15-panel.png": "849ac4bd0e7440d2edab46e4cd6691066320a7da77c00b2a4380bf3bc4e33a2c",
+    "corridor-16-line1.wav": "f92426d4685eb54ccb3d24a0b3a5c2c04ca884a87047c0db2c80369d58c7b0ab",
+    "corridor-16-panel.png": "3cf72dd4646ef0bc2c1c394081a75cb4094f65d2e191ef4bd1eff4cce794eedd",
+    "corridor-17-panel.png": "971851fae27ac86abfbdb3bfbed7f731b5891ce3e3f2f02b966c1166733f7126",
+    "prop-notebook.png": "5494f34634f09293500ff8cde154c3b357b61a43facaa7b2d695af78628d2ea1"
+  },
+  "reproducibility": {
+    "replay": true,
+    "rebuild": true,
+    "regenerate": false
+  }
+}

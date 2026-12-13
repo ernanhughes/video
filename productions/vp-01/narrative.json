@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.2",
+  "production_id": "vp-01-corridor",
+  "title": "The Corridor",
+  "characters": [
+    {
+      "id": "julia",
+      "name": "Julia Chen",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "color": "#8c5a4a"
+    },
+    {
+      "id": "volker",
+      "name": "Victor Volker",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "color": "#4d5866"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "corridor",
+      "location": "University corridor outside the lecture hall",
+      "time_of_day": "late afternoon",
+      "mood": "controlled unease",
+      "props": [
+        {
+          "id": "notebook",
+          "label": "Julia's notebook",
+          "color": "#b89a6a",
+          "initial_holder": "julia"
+        }
+      ],
+      "beats": [
+        {
+          "id": "a01",
+          "kind": "action",
+          "hold_s": 4.0,
+          "summary": "Volker and Julia enter the corridor and cross toward the window",
+          "emotional_intent": "professional composure after public performance",
+          "action": {
+            "kind": "walk",
+            "actor": "volker",
+            "distance": 0.24,
+            "label": "crosses the corridor"
+          }
+        },
+        {
+          "id": "a02",
+          "kind": "action",
+          "hold_s": 2.5,
+          "summary": "Volker stops at the window; Julia stops a half-step behind",
+          "emotional_intent": "the room is no longer public",
+          "action": {
+            "kind": "turn",
+            "actor": "volker",
+            "label": "turns from the lecture hall"
+          }
+        },
+        {
+          "id": "d01",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "If he is right, what is the limiting factor?"
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d02",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d03",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "To make it matter?"
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d04",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "Compute helps. But compute is not the dangerous part."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d05",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "What is?"
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d06",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "Contact."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d07",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d08",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "It has to touch the world."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d09",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "Sultan is not the threat. He is a transmission point."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d10",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "We deny contact."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d11",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "What about Sultan?"
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d12",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "Do not touch the man directly. Make the work unsafe to stand beside."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d13",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "julia",
+            "text": "His students?"
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d14",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "They will learn what serious institutions reward."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "d15",
+          "kind": "dialogue",
+          "dialogue": {
+            "speaker": "volker",
+            "text": "Your role is not advocacy. It is interpretation."
+          },
+          "emotional_intent": "source-grounded exchange"
+        },
+        {
+          "id": "a03",
+          "kind": "action",
+          "hold_s": 3.0,
+          "summary": "Julia remains at the window as Volker walks away",
+          "emotional_intent": "complicity understood too late",
+          "action": {
+            "kind": "reaction",
+            "actor": "julia",
+            "label": "does not follow"
+          }
+        }
+      ]
+    }
+  ]
+}

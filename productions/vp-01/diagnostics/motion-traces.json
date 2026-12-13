@@ -1,0 +1,31 @@
+{
+  "schema_version": "vp-01-motion/0.1",
+  "s1_julia": {
+    "start_x": 838.4000000000001,
+    "final_x": 1062.058,
+    "slide_max_px": 0.0,
+    "vertical_error_max_px": 0.0,
+    "swing_lift_max_px": 10.890337848243291,
+    "penetration_max_px": 0.07434649691896311,
+    "root_speed_mean_px_s": 79.87785714285711
+  },
+  "s1_volker": {
+    "start_x": 1137.2,
+    "final_x": 1360.858,
+    "slide_max_px": 2.2737367544323206e-13,
+    "vertical_error_max_px": 0.0,
+    "swing_lift_max_px": 10.890337848243291,
+    "penetration_max_px": 0.07434649691896311,
+    "root_speed_mean_px_s": 79.87785714285711
+  },
+  "s11_volker": {
+    "start_x": 1739.2,
+    "final_x": 2293.486,
+    "slide_max_px": 4.547473508864641e-13,
+    "vertical_error_max_px": 0.0,
+    "swing_lift_max_px": 10.942209052172245,
+    "penetration_max_px": 0.0,
+    "root_speed_mean_px_s": 173.21437499999993
+  },
+  "note": "contact-constrained forward walk only; no reverse stepping"
+}

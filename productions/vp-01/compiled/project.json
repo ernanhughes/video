@@ -1,0 +1,2081 @@
+{
+  "schema_version": "0.3",
+  "title": "The Corridor",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "corridor-01",
+      "duration": 7.421,
+      "layers": [
+        {
+          "id": "corridor-01-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.421,
+          "source": "assets/corridor-01-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 7.421,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-01-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.421,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-01-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.421,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 1126.4,
+              "start": 0.0,
+              "duration": 7.421,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "corridor-01-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.421,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-02",
+      "duration": 5.071,
+      "layers": [
+        {
+          "id": "corridor-02-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/corridor-02-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 5.071,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-02-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-02-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-02-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-02-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 2.95,
+          "source": "assets/corridor-02-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-02-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.95,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: If he is right, what is the limiting factor?",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-03",
+      "duration": 6.571,
+      "layers": [
+        {
+          "id": "corridor-03-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.571,
+          "source": "assets/corridor-03-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 6.571,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-03-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.571,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-03-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.571,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-03-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.571,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-03-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 4.45,
+          "source": "assets/corridor-03-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-03-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 4.45,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-04",
+      "duration": 3.571,
+      "layers": [
+        {
+          "id": "corridor-04-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.571,
+          "source": "assets/corridor-04-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.571,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-04-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.571,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-04-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.571,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-04-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.571,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-04-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 1.45,
+          "source": "assets/corridor-04-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-04-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 1.45,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: To make it matter?",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-05",
+      "duration": 5.071,
+      "layers": [
+        {
+          "id": "corridor-05-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/corridor-05-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 5.071,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-05-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-05-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-05-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.071,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-05-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 2.95,
+          "source": "assets/corridor-05-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-05-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.95,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: Compute helps. But compute is not the dangerous part.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-06",
+      "duration": 2.971,
+      "layers": [
+        {
+          "id": "corridor-06-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/corridor-06-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.971,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-06-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-06-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-06-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-06-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 0.85,
+          "source": "assets/corridor-06-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-06-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 0.85,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: What is?",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-07",
+      "duration": 2.671,
+      "layers": [
+        {
+          "id": "corridor-07-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.671,
+          "source": "assets/corridor-07-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.671,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-07-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.671,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-07-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.671,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-07-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.671,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-07-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 0.55,
+          "source": "assets/corridor-07-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-07-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 0.55,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: Contact.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-08",
+      "duration": 10.171,
+      "layers": [
+        {
+          "id": "corridor-08-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.171,
+          "source": "assets/corridor-08-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 10.171,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-08-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.171,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-08-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.171,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-08-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.171,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-08-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 8.05,
+          "source": "assets/corridor-08-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-08-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 8.05,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-09",
+      "duration": 4.171,
+      "layers": [
+        {
+          "id": "corridor-09-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.171,
+          "source": "assets/corridor-09-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.171,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-09-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.171,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-09-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.171,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-09-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.171,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-09-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 2.05,
+          "source": "assets/corridor-09-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-09-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.05,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: It has to touch the world.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-10",
+      "duration": 5.371,
+      "layers": [
+        {
+          "id": "corridor-10-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.371,
+          "source": "assets/corridor-10-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 5.371,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-10-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.371,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-10-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.371,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-10-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.371,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-10-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 3.25,
+          "source": "assets/corridor-10-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-10-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 3.25,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: Sultan is not the threat. He is a transmission point.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-11",
+      "duration": 3.271,
+      "layers": [
+        {
+          "id": "corridor-11-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/corridor-11-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.271,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-11-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-11-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-11-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-11-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 1.15,
+          "source": "assets/corridor-11-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-11-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 1.15,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: We deny contact.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-12",
+      "duration": 3.271,
+      "layers": [
+        {
+          "id": "corridor-12-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/corridor-12-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.271,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-12-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-12-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-12-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.271,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-12-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 1.15,
+          "source": "assets/corridor-12-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-12-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 1.15,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: What about Sultan?",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-13",
+      "duration": 6.271,
+      "layers": [
+        {
+          "id": "corridor-13-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.271,
+          "source": "assets/corridor-13-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 6.271,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-13-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.271,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-13-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.271,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-13-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.271,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-13-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 4.15,
+          "source": "assets/corridor-13-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-13-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 4.15,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: Do not touch the man directly. Make the work unsafe to stand beside.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-14",
+      "duration": 2.971,
+      "layers": [
+        {
+          "id": "corridor-14-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/corridor-14-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.971,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-14-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-14-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-14-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.971,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-14-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 0.85,
+          "source": "assets/corridor-14-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-14-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 0.85,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Julia Chen: His students?",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-15",
+      "duration": 4.471,
+      "layers": [
+        {
+          "id": "corridor-15-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.471,
+          "source": "assets/corridor-15-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.471,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-15-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.471,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-15-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.471,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-15-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.471,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-15-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 2.35,
+          "source": "assets/corridor-15-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-15-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.35,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: They will learn what serious institutions reward.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-16",
+      "duration": 4.771,
+      "layers": [
+        {
+          "id": "corridor-16-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.771,
+          "source": "assets/corridor-16-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 4.771,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-16-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.771,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-16-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.771,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-16-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 4.771,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-16-voice-1",
+          "kind": "audio",
+          "start": 0.5,
+          "duration": 2.65,
+          "source": "assets/corridor-16-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "corridor-16-cap-1",
+          "kind": "text",
+          "start": 0.5,
+          "duration": 2.65,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Victor Volker: Your role is not advocacy. It is interpretation.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "corridor-17",
+      "duration": 3.914,
+      "layers": [
+        {
+          "id": "corridor-17-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.914,
+          "source": "assets/corridor-17-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.914,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "corridor-17-char-julia",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.914,
+          "source": "assets/char-julia.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-17-char-volker",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.914,
+          "source": "assets/char-volker.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.4,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "corridor-17-prop-notebook",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.914,
+          "source": "assets/prop-notebook.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "compiler": "vh09a-0.2",
+    "production_id": "vp-01-corridor"
+  }
+}

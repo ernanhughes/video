@@ -1,0 +1,126 @@
+{
+  "schema_version": "vp-01-findings/0.1",
+  "production": "vp-01-corridor",
+  "initial_film_sha256": "f7efd1ada1528de985e24c36c5abb45fd329788ab86e0243f483f6b23c9f2e80",
+  "corrected_film_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "findings": [
+    {
+      "id": "F-01",
+      "shot": "s4, s10",
+      "region": "close-up frame edge",
+      "symptom": "Julia's face/body intrudes at the left edge of Volker's close-up, splitting attention and weakening the cut.",
+      "expected": "Volker's close-up excludes the listener's face.",
+      "detection": "deterministic crop-bound vs actor-extent comparison; visual inspection of retained stills",
+      "measured": {
+        "julia_hair_right_stage_px": 1589.6,
+        "initial_crop_left_stage_px": 1573.3,
+        "initial_intrusion_px": 16.3,
+        "corrected_crop_left_stage_px": 1603.3,
+        "corrected_intrusion_px": 0.0
+      },
+      "component": "camera/compositing",
+      "alternatives": [
+        "staging",
+        "actor scale"
+      ],
+      "certainty": "confirmed",
+      "severity": "medium",
+      "lifecycle": "corrected",
+      "correction": "tighten close-up crop and shift centre right",
+      "evidence": [
+        "diagnostics/evidence/s4-close.png",
+        "diagnostics/evidence/s4-corrected.png",
+        "diagnostics/evidence/s10-close.png",
+        "diagnostics/evidence/s10-corrected.png"
+      ]
+    },
+    {
+      "id": "F-02",
+      "shot": "s1, s11",
+      "region": "walking contact shadow",
+      "symptom": "The shadow is centred between both ankles while one foot is planted; it slides away from the support foot during contact-constrained walking.",
+      "expected": "The contact shadow follows the planted support foot.",
+      "detection": "deterministic support-foot vs shadow-centre measurement",
+      "measured": {
+        "before": {
+          "s1_julia": {
+            "max_px": 117.41,
+            "mean_px": 62.31,
+            "samples": 84
+          },
+          "s1_volker": {
+            "max_px": 132.09,
+            "mean_px": 70.1,
+            "samples": 84
+          },
+          "s11_volker": {
+            "max_px": 130.64,
+            "mean_px": 64.57,
+            "samples": 90
+          }
+        },
+        "after": {
+          "s1_julia": {
+            "max_px": 0.0,
+            "mean_px": 0.0,
+            "method": "planted support foot centre"
+          },
+          "s1_volker": {
+            "max_px": 0.0,
+            "mean_px": 0.0,
+            "method": "planted support foot centre"
+          },
+          "s11_volker": {
+            "max_px": 0.0,
+            "mean_px": 0.0,
+            "method": "planted support foot centre"
+          }
+        },
+        "threshold_px": 8.0
+      },
+      "component": "compositing",
+      "alternatives": [
+        "light direction",
+        "ground line",
+        "actor root"
+      ],
+      "certainty": "confirmed",
+      "severity": "medium",
+      "lifecycle": "corrected",
+      "correction": "use the stance-foot ankle for the shadow centre",
+      "evidence": [
+        "diagnostics/evidence/s1-walk.png",
+        "diagnostics/evidence/s1-corrected.png"
+      ]
+    },
+    {
+      "id": "F-03",
+      "shot": "s11",
+      "region": "final exit",
+      "symptom": "The wide shot cuts to Julia before Volker has cleared the frame, so the promised walk-out is truncated.",
+      "expected": "Volker clears the frame before the closing cut.",
+      "detection": "deterministic walk endpoint vs frame width; visual inspection at 78 s and 81 s",
+      "measured": {
+        "initial_cut_s": 3.0,
+        "initial_visible_width_px": 258.5,
+        "corrected_cut_s": 3.2,
+        "corrected_visible_width_px": 0.0
+      },
+      "component": "motion/editing",
+      "alternatives": [
+        "camera crop",
+        "actor start position"
+      ],
+      "certainty": "confirmed",
+      "severity": "low",
+      "lifecycle": "corrected",
+      "correction": "faster contact walk and cut 0.2 s later",
+      "evidence": [
+        "diagnostics/evidence/s11-exit.png",
+        "diagnostics/evidence/s11-corrected-78.png",
+        "diagnostics/evidence/s11-corrected-81.png"
+      ]
+    }
+  ],
+  "note": "findings are production-specific; they are not preselected detector fixtures"
+}

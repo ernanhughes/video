@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>VP-01 The Corridor</title><style>
+body{margin:0;background:#0c1118;color:#dce6ef;font:16px/1.55 Segoe UI,Arial}
+main{max-width:1180px;margin:auto;padding:32px}h1,h2,h3{font-weight:600}
+video,img{width:100%;background:#000;border:1px solid #263748}
+a{color:#7dd3c7}table{width:100%;border-collapse:collapse;margin:14px 0}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #1b2836;vertical-align:top}
+th{color:#8fa6b8}.meta{color:#8fa6b8}code{color:#f2c14e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tag{display:inline-block;padding:2px 8px;border:1px solid #3b4c5e;border-radius:10px;font-size:13px}
+</style></head><body><main>
+<h1>The Corridor — VP-01</h1>
+<p class="meta">Independent 82-second production adapted from <em>Techno Prophet</em>,
+chapter 8. Two persistent vector actors, a new corridor environment, a
+capability-grounded model director, three bounded corrections. No generative
+image or video model was used.</p>
+
+<h2>Selected film (corrected)</h2>
+<video controls src="../film-corrected.mp4"></video>
+<p><a href="../film-corrected.mp4">film-corrected.mp4</a> · 82.0 s ·
+1280×720 · 30 fps · SHA-256 <code>7ce83c0ce7b174ec2dae8cdf…</code></p>
+
+<h2>Initial candidate (retained)</h2>
+<video controls src="../film-initial.mp4"></video>
+<p><a href="../film-initial.mp4">film-initial.mp4</a> · SHA-256
+<code>f7efd1ada1528de985e24c36…</code></p>
+
+<h2>Source</h2>
+<p><strong>Techno Prophet</strong>, chapter 8 “The Lecture”, corridor excerpt.
+Book repository commit <code>517673a56fb9</code>; chapter SHA-256
+<code>ca5c9812598c279fc93c5fe2…</code>; corridor excerpt SHA-256
+<code>f0db3ff12efebb5e55dcd3af…</code>.</p>
+<p><a href="../source/techno-prophet-ch08-corridor.md">retained source excerpt</a>
+· <a href="../source/source.json">provenance</a> ·
+<a href="dialogue.srt">dialogue subtitles</a></p>
+
+<h2>Dialogue and speaker attribution</h2>
+<table><tr><th>ID</th><th>Speaker</th><th>Time</th><th>Source line</th></tr>
+<tr><td>d01</td><td>volker</td><td>0.9–4.6s</td><td>If he is right, what is the limiting factor?</td></tr><tr><td>d02</td><td>julia</td><td>6.1–14.4s</td><td>To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.</td></tr><tr><td>d03</td><td>volker</td><td>15.5–17.5s</td><td>To make it matter?</td></tr><tr><td>d04</td><td>julia</td><td>18.0–22.3s</td><td>Compute helps. But compute is not the dangerous part.</td></tr><tr><td>d05</td><td>volker</td><td>23.4–25.1s</td><td>What is?</td></tr><tr><td>d06</td><td>julia</td><td>25.5–27.1s</td><td>Contact.</td></tr><tr><td>d07</td><td>julia</td><td>28.3–40.2s</td><td>Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.</td></tr><tr><td>d08</td><td>julia</td><td>41.3–43.5s</td><td>It has to touch the world.</td></tr><tr><td>d09</td><td>volker</td><td>45.0–49.9s</td><td>Sultan is not the threat. He is a transmission point.</td></tr><tr><td>d10</td><td>volker</td><td>50.4–52.7s</td><td>We deny contact.</td></tr><tr><td>d11</td><td>julia</td><td>54.1–56.0s</td><td>What about Sultan?</td></tr><tr><td>d12</td><td>volker</td><td>56.4–62.2s</td><td>Do not touch the man directly. Make the work unsafe to stand beside.</td></tr><tr><td>d13</td><td>julia</td><td>63.5–65.2s</td><td>His students?</td></tr><tr><td>d14</td><td>volker</td><td>65.6–69.3s</td><td>They will learn what serious institutions reward.</td></tr><tr><td>d15</td><td>volker</td><td>70.7–75.5s</td><td>Your role is not advocacy. It is interpretation.</td></tr>
+</table>
+
+<h2>Contact sheet</h2>
+<img src="contact-sheet.png" alt="contact sheet">
+
+<h2>Initial vs corrected</h2>
+<img src="initial-vs-corrected.png" alt="initial vs corrected">
+<p>Three findings were selected and corrected: close-up edge contamination
+(F-01), walking shadow support (F-02), and a truncated final exit (F-03).</p>
+
+<h2>Actors and environment</h2>
+<div class="grid">
+<div><img src="actor-sheet.png" alt="actor sheet"><p class="meta">Julia Chen
+and Victor Volker: new artwork on the accepted 14-joint cutout rig.</p></div>
+<div><img src="../assets/corridor.png" alt="corridor"><p class="meta">New
+persistent 2560×1440 corridor environment.</p></div>
+</div>
+
+<h2>Director</h2>
+<p>One capability-grounded call to <code>opencode/mimo-v2.6-flash-free</code>
+returned valid JSON with 11 shots and 82.0 s. All proposed actions resolved to
+existing capabilities. Five unsupported requests were explicitly retained and
+not executed.</p>
+<p><a href="../director/result.json">raw director result</a> ·
+<a href="../director/resolved.json">resolved actions</a></p>
+
+<h2>Diagnostic transfer</h2>
+<table>
+<tr><th>Metric</th><th>Result</th></tr>
+<tr><td>Defect detection</td><td>10/10</td></tr>
+<tr><td>Strict component attribution</td><td>10/10</td></tr>
+<tr><td>Actionable defect cases</td><td>6/6</td></tr>
+<tr><td>Unsupported operations proposed as corrections</td><td>0</td></tr>
+<tr><td>Missing capabilities named</td><td>3</td></tr>
+<tr><td>V-10 unsupported correction rejected</td><td>True</td></tr>
+<tr><td>Raw structured output valid</td><td>True</td></tr>
+</table>
+<p class="meta">Same agent constructed the fixtures and the prompt; this is a
+development transfer check, not independent generalisation. Clean controls,
+ambiguous cases and an unsupported correction are included.</p>
+
+<h2>Findings and corrections</h2>
+<table>
+<tr><th>ID</th><th>Symptom</th><th>Component</th><th>Status</th></tr>
+<tr><td>F-01</td><td>Julia's face/body intrudes at the left edge of Volker's close-up, splitting attention and weakening the cut.</td><td>camera/compositing</td><td>corrected</td></tr><tr><td>F-02</td><td>The shadow is centred between both ankles while one foot is planted; it slides away from the support foot during contact-constrained walking.</td><td>compositing</td><td>corrected</td></tr><tr><td>F-03</td><td>The wide shot cuts to Julia before Volker has cleared the frame, so the promised walk-out is truncated.</td><td>motion/editing</td><td>corrected</td></tr>
+</table>
+<p><a href="../diagnostics/findings.json">findings.json</a> ·
+<a href="../diagnostics/corrections.json">corrections.json</a></p>
+
+<h2>Protected information</h2>
+<table>
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>Source digest preserved</td><td>True</td></tr>
+<tr><td>Dialogue text and speaker attribution</td><td>True</td></tr>
+<tr><td>Narrative order</td><td>True</td></tr>
+<tr><td>Runtime in range</td><td>True (82.0 s)</td></tr>
+<tr><td>Speaker-mouth checks</td><td>15/15</td></tr>
+<tr><td>Generative model used</td><td>False</td></tr>
+<tr><td>Awakening regression SHA-256</td><td><code>424654a470f5bc9a993f3299…</code></td></tr>
+</table>
+
+<h2>Capability transfer</h2>
+<table>
+<tr><th>Class</th><th>Count</th></tr>
+<tr><td>Supported</td><td>13</td></tr>
+<tr><td>Requires adaptation</td><td>2</td></tr>
+<tr><td>Unsupported</td><td>5</td></tr>
+<tr><td>New general capabilities</td><td>0</td></tr>
+<tr><td>Scene-specific implementations</td><td>2</td></tr>
+</table>
+<p><a href="transfer-ledger.json">transfer-ledger.json</a></p>
+
+<h2>Blind review</h2>
+<p>Status <strong>NOT_EVALUATED</strong>.
+<a href="../review/review.html">Open the blind package</a>.</p>
+
+<h2>Clean rebuild</h2>
+<p>Status <strong>PASS</strong>.
+Full vector rerender reproduced the selected film byte-for-byte.</p>
+<p><a href="../clean-rebuild.json">clean-rebuild.json</a> ·
+<a href="../../../docs/research/vector-synthesis/VP-01-CLEAN-REBUILD.md">clean-rebuild report</a></p>
+
+<h2>Regression</h2>
+<p>Canonical suite: <strong>483 passed</strong> (468 at VS-08S; 15 new VP-01 tests).</p>
+
+<h2>Known limits</h2>
+<ul>
+<li>Artistic quality and perceived emotion are <strong>NOT_EVALUATED</strong>.</li>
+<li>No vision-language observation model was executed.</li>
+<li>The actors are rigid 2D cutouts; no lip-sync, facial deformation or 3D orientation.</li>
+<li>Reverse stepping remains unsupported and was not required.</li>
+<li>The compiler required a larger caption limit for one long source line; the
+panel animatic render was not produced because the FFmpeg command exceeded the
+Windows command-line length.</li>
+<li>Clean rebuild is a full vector rerender from retained assets, not model regeneration.</li>
+</ul>
+<p class="meta">VP-02, VS-09, VS-10 and VH-10 were not started.</p>
+</main></body></html>

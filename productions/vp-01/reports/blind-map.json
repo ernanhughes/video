@@ -1,0 +1,15 @@
+{
+  "mapping": {
+    "A": {
+      "source": "corrected",
+      "sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+      "duration_s": 82.0
+    },
+    "B": {
+      "source": "initial",
+      "sha256": "f7efd1ada1528de985e24c36c5abb45fd329788ab86e0243f483f6b23c9f2e80",
+      "duration_s": 82.0
+    }
+  },
+  "note": "do not expose to the observer before scoring"
+}

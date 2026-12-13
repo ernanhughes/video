@@ -1,0 +1,177 @@
+{
+  "schema_version": "vp-01-director-resolved/0.1",
+  "model": "opencode/mimo-v2.6-flash-free",
+  "work_request_id": "wrq_0e6f7db4be1eb73ed0d677391622b3d1",
+  "raw_valid_json": true,
+  "proposed_shots": 11,
+  "proposed_total_s": 82.0,
+  "resolved": [
+    {
+      "id": "s1",
+      "proposal_action": "stop",
+      "resolved_capability": "idle + settle",
+      "camera": "wide",
+      "focus": "volker",
+      "dialogue_ids": [
+        "d01"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s1.mp4"
+    },
+    {
+      "id": "s2",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "camera": "medium",
+      "focus": "julia",
+      "dialogue_ids": [
+        "d02"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s2.mp4"
+    },
+    {
+      "id": "s3",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "camera": "two-shot",
+      "focus": "both",
+      "dialogue_ids": [
+        "d03",
+        "d04"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s3.mp4"
+    },
+    {
+      "id": "s4",
+      "proposal_action": "reaction",
+      "resolved_capability": "performance recipe overlay",
+      "camera": "close",
+      "focus": "volker",
+      "dialogue_ids": [
+        "d05",
+        "d06"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s4.mp4"
+    },
+    {
+      "id": "s5",
+      "proposal_action": "none",
+      "resolved_capability": "no action",
+      "camera": "medium",
+      "focus": "julia",
+      "dialogue_ids": [
+        "d07"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s5.mp4"
+    },
+    {
+      "id": "s6",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "camera": "close",
+      "focus": "julia",
+      "dialogue_ids": [
+        "d08"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s6.mp4"
+    },
+    {
+      "id": "s7",
+      "proposal_action": "turn",
+      "resolved_capability": "head/torso/foot pivot approximation",
+      "camera": "medium",
+      "focus": "volker",
+      "dialogue_ids": [
+        "d09",
+        "d10"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s7.mp4"
+    },
+    {
+      "id": "s8",
+      "proposal_action": "reaction",
+      "resolved_capability": "performance recipe overlay",
+      "camera": "two-shot",
+      "focus": "both",
+      "dialogue_ids": [
+        "d11",
+        "d12"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s8.mp4"
+    },
+    {
+      "id": "s9",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "camera": "medium",
+      "focus": "volker",
+      "dialogue_ids": [
+        "d13",
+        "d14"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s9.mp4"
+    },
+    {
+      "id": "s10",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "camera": "close",
+      "focus": "volker",
+      "dialogue_ids": [
+        "d15"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s10.mp4"
+    },
+    {
+      "id": "s11",
+      "proposal_action": "walk",
+      "resolved_capability": "contact-constrained forward walk",
+      "camera": "wide",
+      "focus": "both",
+      "dialogue_ids": [],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s11.mp4"
+    }
+  ],
+  "unsupported_requests": [
+    "Ambient lecture-hall murmur or any audio other than the fixed SAPI dialogue lines (audio capability is dialogue-only).",
+    "Fabric, hair, or suit movement during Volker's walk (no deformable clothing or hair simulation; cutouts are rigid).",
+    "Offscreen students or any visible background crowd; students must remain out of frame per the scene.",
+    "True depth separation for Julia's 'half-step behind' staging; approximated by 2D scale and overlap only, with no physical collision or occlusion resolution.",
+    "Volker 'owning the room' as a literal spatial effect; expressed only through posture, gaze and timing."
+  ],
+  "authored_substitutions": [
+    {
+      "shot": "s4",
+      "substitution": "micro-cut from Volker close to Julia close for d06; speaker attribution preserved"
+    },
+    {
+      "shot": "s11",
+      "substitution": "cut to Julia after the walk; no back-view actor art"
+    },
+    {
+      "shot": "s9",
+      "substitution": "no true over-shoulder back view; use medium Volker with Julia at frame edge"
+    }
+  ]
+}

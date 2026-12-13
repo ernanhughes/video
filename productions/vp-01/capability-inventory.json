@@ -1,0 +1,108 @@
+{
+  "schema_version": "vp-01-capability-inventory/0.1",
+  "frozen_at": "2026-12-13",
+  "reused": [
+    {
+      "id": "C-01",
+      "capability": "NarrativeExport v0.2 + FilmCompiler",
+      "source": "src/video_harness/compiler.py",
+      "evidence": "compiled/unseen-narrative"
+    },
+    {
+      "id": "C-02",
+      "capability": "14-joint 2D cutout ActorRig and VectorPose",
+      "source": "src/video_harness/vector_actor.py",
+      "evidence": "characters/*-rig.json"
+    },
+    {
+      "id": "C-03",
+      "capability": "contact-constrained walk and idle",
+      "source": "src/video_harness/vector_motion.py",
+      "evidence": "motion/traces.json"
+    },
+    {
+      "id": "C-04",
+      "capability": "performance recipes (gaze, posture, expression)",
+      "source": "src/video_harness/performance_recipes.py",
+      "evidence": "performance/plan.json"
+    },
+    {
+      "id": "C-05",
+      "capability": "native-resolution SVG rendering",
+      "source": "src/video_harness/vector.py",
+      "evidence": "assets/corridor.png"
+    },
+    {
+      "id": "C-06",
+      "capability": "hybrid vector/raster compositing and foot shadows",
+      "source": "tools/vs07/build_hybrid.py",
+      "evidence": "film.mp4"
+    },
+    {
+      "id": "C-07",
+      "capability": "offline SAPI dialogue and amplitude mouth",
+      "source": "src/video_harness/vector_performance.py",
+      "evidence": "audio/*.wav"
+    },
+    {
+      "id": "C-08",
+      "capability": "deterministic findings and bounded corrections",
+      "source": "tools/vs08",
+      "evidence": "diagnostics/"
+    },
+    {
+      "id": "C-09",
+      "capability": "Worker capability-grounded model direction",
+      "source": "C:/Projects/worker",
+      "evidence": "director/"
+    },
+    {
+      "id": "C-10",
+      "capability": "transactional project publication and media probe",
+      "source": "src/video_runtime",
+      "evidence": "project.json, media-probe.json"
+    }
+  ],
+  "new_configuration": [
+    {
+      "id": "N-01",
+      "capability": "new actor artwork on accepted rig",
+      "note": "no new joint mechanism"
+    },
+    {
+      "id": "N-02",
+      "capability": "new corridor SVG environment",
+      "note": "same SVG renderer, new artwork"
+    },
+    {
+      "id": "N-03",
+      "capability": "new 15-line narrative export",
+      "note": "same compiler schema"
+    },
+    {
+      "id": "N-04",
+      "capability": "new shot coverage and timeline",
+      "note": "same compositor, new edit decision list"
+    }
+  ],
+  "scene_specific": [
+    {
+      "id": "S-01",
+      "capability": "corridor blocking coordinates",
+      "note": "production configuration, not a new renderer"
+    },
+    {
+      "id": "S-02",
+      "capability": "Julia notebook accessory placement",
+      "note": "rigid SVG accessory, no new interaction system"
+    }
+  ],
+  "unsupported": [
+    "reverse contact stepping",
+    "true lip-sync",
+    "deformable facial rig",
+    "physical collision",
+    "full 3D orientation",
+    "complete-frame generative synthesis"
+  ]
+}

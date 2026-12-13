@@ -19,7 +19,10 @@ does not start the next one automatically.
 | **VS-08** | Evidence-grounded diagnosis and bounded correction | **EXECUTED** - findings, synthetic benchmark, corrections B/C, model diagnosis, corrected film, clean rebuild; 461 tests. Artistic quality NOT_QUALIFIED |
 | **VS-08S** | Selective Jeveration synthesis + capability-grounded diagnosis | **EXECUTED** - two actual generations rejected; grounded diagnosis 3/3 after JSON repair; deterministic fallback; 468 tests |
 | **H5** | Selective generative artistic synthesis | **OUTSTANDING** - route did not qualify a persistent asset |
-| **VP-01** | Second independent narrative production | **PROPOSED** - test reuse beyond The Awakening |
+| **VP-01** | Independent 82 s production from *Techno Prophet* | **EXECUTED** - two new actors, new corridor, 11-shot model direction, 3 bounded corrections, 82 s film; 0 new general capabilities; artistic quality NOT_QUALIFIED |
+| **VP-02** | Next independent production | **PROPOSED** - different source, setting and interaction |
+| **VM-01** | Production-driven motion and orientation | **PROPOSED** - reverse stepping, back view, stronger facial channels |
+| **VI-01** | Independent director/diagnostic qualification | **PROPOSED** - separate case construction and scoring |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
 
@@ -34,12 +37,12 @@ does not start the next one automatically.
 - SVG never replaces `VideoProject`. It is an asset source and optional
   rendering representation.
 
-## Immediate next step after VS-08S
+## Immediate next step after VP-01
 
-Review `VS-08-RESULTS.md` and its separate gate verdicts. The corrected film
-and diagnostic benchmark are complete; reverse contact stepping remains a
-precise limitation, model diagnosis was partial, and human preference is
+Review `VP-01-RESULTS.md` and its separate gate verdicts. The independent
+82-second film, model direction, diagnostic transfer and bounded corrections
+are complete. Artistic quality is NOT_QUALIFIED and perceived emotion is
 NOT_EVALUATED.
 
-`VS-NEXT-PROPOSAL.md` records the next-stage options. No VS-09, VS-10 or VH-10
-work has started. No later stage should auto-commence.
+`VP-NEXT-PROPOSAL.md` records the next-stage options. No VP-02, VM-01, VI-01,
+VS-09, VS-10 or VH-10 work has started. No later stage should auto-commence.

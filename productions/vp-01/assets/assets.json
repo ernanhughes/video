@@ -1,0 +1,195 @@
+{
+  "schema_version": "vp-01-assets/0.1",
+  "actors": [
+    {
+      "id": "julia",
+      "name": "Julia Chen",
+      "scale": 0.8,
+      "rig": "characters/julia-rig.json",
+      "svg": "characters/julia-rig.svg",
+      "sha256": "047bf24e32b0382969cba3d6ced7583428308e807bd1ad7efa1a4629c857612f",
+      "distinction": "shorter; black bob; plum blazer; brass scarf; notebook"
+    },
+    {
+      "id": "volker",
+      "name": "Victor Volker",
+      "scale": 0.9,
+      "rig": "characters/volker-rig.json",
+      "svg": "characters/volker-rig.svg",
+      "sha256": "3bb539a619dbd7eed77593b7c50ab86bdcd29a8dd982d12a74835eb722dd181a",
+      "distinction": "taller; silver swept hair; charcoal suit; tie; lapel pin"
+    }
+  ],
+  "environment": {
+    "svg": "assets/corridor.svg",
+    "png": "assets/corridor.png",
+    "sha256": "d9bb441009d3a326219679e2d9de2184d80f1d5c322d45ae2a50ea04e78e944f",
+    "png_sha256": "747d96aafd38e25105d4ef51b892d40f8ac4a5563e2bc35f8caf7e153066182e",
+    "resolution": [
+      2560,
+      1440
+    ],
+    "ground_y": 1124.0
+  },
+  "audio": {
+    "lines": [
+      {
+        "id": "d01",
+        "speaker": "volker",
+        "text": "If he is right, what is the limiting factor?",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 3.714,
+        "wav": "audio/d01.wav",
+        "sha256": "7345fbe8d943a1a114689bee4d06857c05b8e385d96c6f85bea5e0d9f6854447"
+      },
+      {
+        "id": "d02",
+        "speaker": "julia",
+        "text": "To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 8.318,
+        "wav": "audio/d02.wav",
+        "sha256": "646c5270a46121701000930e72e53c7435b34d02b5d97ff87976ec7d5df92550"
+      },
+      {
+        "id": "d03",
+        "speaker": "volker",
+        "text": "To make it matter?",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.029,
+        "wav": "audio/d03.wav",
+        "sha256": "74907c9c97aa13225f26007401416885cbdcec4bfaea9ec3fa32f0517b4ee32f"
+      },
+      {
+        "id": "d04",
+        "speaker": "julia",
+        "text": "Compute helps. But compute is not the dangerous part.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 4.329,
+        "wav": "audio/d04.wav",
+        "sha256": "861bc65b863ee559e189bb10bc1eafffbfafc7555fd84c017ea6668ff9ed0b4a"
+      },
+      {
+        "id": "d05",
+        "speaker": "volker",
+        "text": "What is?",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 1.719,
+        "wav": "audio/d05.wav",
+        "sha256": "7c57882746ebf2959c5ed3f6a0ec5263df8aa35d3ff408dac6e1c7aa0e7a7437"
+      },
+      {
+        "id": "d06",
+        "speaker": "julia",
+        "text": "Contact.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.654,
+        "wav": "audio/d06.wav",
+        "sha256": "54fba4935252d61416dff7dcef25ce857e7f244f5b5c014bcbeeaa44461a96b6"
+      },
+      {
+        "id": "d07",
+        "speaker": "julia",
+        "text": "Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 11.873,
+        "wav": "audio/d07.wav",
+        "sha256": "3aab99c2abd7d44b1cbf50e62b595d50befa391f2c844f05b4c8f4df08681b48"
+      },
+      {
+        "id": "d08",
+        "speaker": "julia",
+        "text": "It has to touch the world.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 2.214,
+        "wav": "audio/d08.wav",
+        "sha256": "019e201b9b1ff6859dbaf83781460939c411f937d17e67758567a1510e0040c5"
+      },
+      {
+        "id": "d09",
+        "speaker": "volker",
+        "text": "Sultan is not the threat. He is a transmission point.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 4.889,
+        "wav": "audio/d09.wav",
+        "sha256": "cc3fbecf8142068d59641ba489c0a4724b5c9eb55c479c7e12e89ebdcfd8ab48"
+      },
+      {
+        "id": "d10",
+        "speaker": "volker",
+        "text": "We deny contact.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.284,
+        "wav": "audio/d10.wav",
+        "sha256": "c3a0c712f8ad7b6688996894256e689dd07e4310c6937069981832ed9fd78ddf"
+      },
+      {
+        "id": "d11",
+        "speaker": "julia",
+        "text": "What about Sultan?",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.934,
+        "wav": "audio/d11.wav",
+        "sha256": "70da23e82dc586cc5b1b3fea7364fca052431e117de95eb181e587c7938d2e4b"
+      },
+      {
+        "id": "d12",
+        "speaker": "volker",
+        "text": "Do not touch the man directly. Make the work unsafe to stand beside.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 5.729,
+        "wav": "audio/d12.wav",
+        "sha256": "22952d2495afdb286ee590a15fe56c5694a023c7d2e66919f4b2bdc70d05fd99"
+      },
+      {
+        "id": "d13",
+        "speaker": "julia",
+        "text": "His students?",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.729,
+        "wav": "audio/d13.wav",
+        "sha256": "41d1bf50090b1c2c8c89fbc7dbcda317595f0e4604600e78172dbae35cb04e8f"
+      },
+      {
+        "id": "d14",
+        "speaker": "volker",
+        "text": "They will learn what serious institutions reward.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 3.684,
+        "wav": "audio/d14.wav",
+        "sha256": "29da32ae7e745653a96652f2eb08bf579ae7d143752e3826d138440b60d3c016"
+      },
+      {
+        "id": "d15",
+        "speaker": "volker",
+        "text": "Your role is not advocacy. It is interpretation.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 4.794,
+        "wav": "audio/d15.wav",
+        "sha256": "026838b406f6a0488aea890a1c5ee64f97cb4b3f5478a6b1b6a7afe8a1f648a5"
+      }
+    ],
+    "total_speech_s": 60.893
+  },
+  "actor_sheet": {
+    "path": "reports/actor-sheet.png",
+    "sha256": "b222fcb5ca74ed1eca838e58e04c7cacc0fa4fe6095fc0e7baf349fd735ff870"
+  },
+  "rig_contract": "vs04-rig/0.1 (accepted 2D cutout rig)",
+  "note": "artwork and palette are new; joint pivots and rig contract are reused; no mesh, UV, skinning or normal map"
+}

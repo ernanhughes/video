@@ -1,0 +1,219 @@
+{
+  "schema_version": "vp-01-director/0.1",
+  "model_requested": "opencode/mimo-v2.6-flash-free",
+  "worker_exit": 0,
+  "elapsed_s": 90.27,
+  "status": "ACCEPTED",
+  "work_request_id": "wrq_0e6f7db4be1eb73ed0d677391622b3d1",
+  "model_execution": {
+    "backend": "opencode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "engine": "acpx"
+  },
+  "raw_output": "{\"title\":\"The Corridor\",\"shots\":[{\"id\":\"s1\",\"duration_s\":5.5,\"camera\":\"wide\",\"focus\":\"volker\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d01\"],\"action\":\"stop\",\"composition\":\"Late-afternoon wide of the corridor; Volker halted at the large window, eucalyptus and lawn beyond, Julia a half-step behind his shoulder, foreground pillar framing left.\",\"performance_note\":\"Volker stands still at the window, chin slightly raised toward the glass; Julia settles from a step into a still stance, notebook held flat against her forearm.\"},{\"id\":\"s2\",\"duration_s\":9.5,\"camera\":\"medium\",\"focus\":\"julia\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d02\"],\"action\":\"look\",\"composition\":\"Medium on Julia in profile-three-quarter, Volker's shoulder and silver hair occupying soft foreground edge; window light across her face.\",\"performance_note\":\"Julia answers evenly, gaze level on Volker; small precise head punctuates 'A laptop. A small model. A toy environment'; brows neutral, mouth amplitude low and controlled.\"},{\"id\":\"s3\",\"duration_s\":8.0,\"camera\":\"two-shot\",\"focus\":\"both\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d03\",\"d04\"],\"action\":\"look\",\"composition\":\"Balanced two-shot at the window; Volker turned a few degrees from the glass toward Julia, Julia facing him, lawn visible between their silhouettes.\",\"performance_note\":\"Volker's question lands with a slight head tilt and steady gaze; Julia answers after a measured beat, one small hand lift on 'compute' then a still, level finish on 'not the dangerous part.'\"},{\"id\":\"s4\",\"duration_s\":5.0,\"camera\":\"close\",\"focus\":\"volker\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d05\",\"d06\"],\"action\":\"reaction\",\"composition\":\"Close on Volker, window light rimming his silver hair; cut-in feel of held breath before Julia's single word.\",\"performance_note\":\"Volker's eyebrows lift a fraction in inquiry, mouth barely opening for 'What is?'; on the cut back, Julia delivers 'Contact.' with total stillness and a fixed gaze, no gesture.\"},{\"id\":\"s5\",\"duration_s\":12.5,\"camera\":\"medium\",\"focus\":\"julia\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d07\"],\"action\":\"none\",\"composition\":\"Slow 2D push-in on Julia against the window; eucalyptus leaves static behind her, Volker reduced to an out-of-focus edge shape.\",\"performance_note\":\"Julia enumerates 'Real failures. Real consequences.' with one small counted finger motion each, then goes still; brows shift to concerned on 'a loop on a board', gaze lifting on 'adapt to the world.'\"},{\"id\":\"s6\",\"duration_s\":4.0,\"camera\":\"close\",\"focus\":\"julia\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d08\"],\"action\":\"look\",\"composition\":\"Tight close on Julia's face, window light from camera-left, her gaze directed off-frame toward Volker.\",\"performance_note\":\"She delivers 'It has to touch the world.' as a quiet conclusion: a single slow blink, chin level, mouth amplitude minimal, then held eye contact.\"},{\"id\":\"s7\",\"duration_s\":9.0,\"camera\":\"medium\",\"focus\":\"volker\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d09\",\"d10\"],\"action\":\"turn\",\"composition\":\"Medium on Volker turning fully from the window to face Julia, corridor depth falling away behind him toward the lecture-hall doors.\",\"performance_note\":\"Volker turns in place with small controlled steps, hands at his sides; his delivery is flat and unhurried, gaze locked on Julia for 'We deny contact.', brows neutral.\"},{\"id\":\"s8\",\"duration_s\":9.5,\"camera\":\"two-shot\",\"focus\":\"both\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d11\",\"d12\"],\"action\":\"reaction\",\"composition\":\"Two-shot, Julia left and Volker right, bench visible behind them; distance between them slightly wider than before.\",\"performance_note\":\"Julia's question carries a tense brow and a small forward lean; Volker answers without moving his feet, voice level, a slight downward chin angle on 'Make the work unsafe to stand beside.'\"},{\"id\":\"s9\",\"duration_s\":7.0,\"camera\":\"medium\",\"focus\":\"volker\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d13\",\"d14\"],\"action\":\"look\",\"composition\":\"Over-Julia's-shoulder medium on Volker, door frame and corridor perspective behind him.\",\"performance_note\":\"Julia's 'His students?' is quick and low; Volker pauses half a beat, then answers with a slow, deliberate cadence, a single small head emphasis on 'serious institutions reward.'\"},{\"id\":\"s10\",\"duration_s\":6.5,\"camera\":\"close\",\"focus\":\"volker\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[\"d15\"],\"action\":\"look\",\"composition\":\"Close on Volker, window light flattening his features, background corridor reduced to soft vector shapes.\",\"performance_note\":\"He delivers the final line as instruction, not argument: steady gaze, brows neutral-to-tense, no gesture, mouth amplitude controlled and even, then a held silent beat.\"},{\"id\":\"s11\",\"duration_s\":5.5,\"camera\":\"wide\",\"focus\":\"both\",\"actors\":[\"julia\",\"volker\"],\"dialogue_ids\":[],\"action\":\"walk\",\"composition\":\"Return to the opening wide; Volker walks forward along the corridor out of frame right past the foreground pillar, Julia remaining alone beside the window.\",\"performance_note\":\"Volker performs a contact-constrained forward walk with a clean stop at frame edge; Julia stays in place, a slow turn of the head following him, notebook still at her forearm, brows concerned.\"}],\"performance_notes\":[\"Volker's stillness is his baseline: he rarely moves while speaking, and when he does it is a single turn or a slow walk, which makes the final exit read as decisive.\",\"Julia's precision shows as small, counted gestures and very low mouth amplitude; she never steps forward into Volker's space, holding the half-step distance throughout.\",\"Both actors maintain gaze offset toward each other in two-shots; gaze lifts off only for Julia's reflective line d07 and Volker's turn in s7.\",\"Eyebrow states stay neutral for Volker except a brief inquiry lift at d05; Julia shifts neutral -> concerned across d07-d08 and tense at d11.\",\"Mouth activity is amplitude-driven only: quiet lines (d06, d08, d15) use minimal amplitude, enumeration lines (d02, d07) use moderate rhythmic pulses.\",\"Camera is a 2D crop on a static 2560x1440 stage: the only moves are cuts and one push-in during d07; foreground pillar is used as a fixed depth cue for framing changes.\",\"Lighting is implied by vector shading only: window-side key on both actors, no animated light changes.\"],\"unsupported_requests\":[\"Ambient lecture-hall murmur or any audio other than the fixed SAPI dialogue lines (audio capability is dialogue-only).\",\"Fabric, hair, or suit movement during Volker's walk (no deformable clothing or hair simulation; cutouts are rigid).\",\"Offscreen students or any visible background crowd; students must remain out of frame per the scene.\",\"True depth separation for Julia's 'half-step behind' staging; approximated by 2D scale and overlap only, with no physical collision or occlusion resolution.\",\"Volker 'owning the room' as a literal spatial effect; expressed only through posture, gaze and timing.\"]}",
+  "repair_steps": [],
+  "proposal": {
+    "title": "The Corridor",
+    "shots": [
+      {
+        "id": "s1",
+        "duration_s": 5.5,
+        "camera": "wide",
+        "focus": "volker",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d01"
+        ],
+        "action": "stop",
+        "composition": "Late-afternoon wide of the corridor; Volker halted at the large window, eucalyptus and lawn beyond, Julia a half-step behind his shoulder, foreground pillar framing left.",
+        "performance_note": "Volker stands still at the window, chin slightly raised toward the glass; Julia settles from a step into a still stance, notebook held flat against her forearm."
+      },
+      {
+        "id": "s2",
+        "duration_s": 9.5,
+        "camera": "medium",
+        "focus": "julia",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d02"
+        ],
+        "action": "look",
+        "composition": "Medium on Julia in profile-three-quarter, Volker's shoulder and silver hair occupying soft foreground edge; window light across her face.",
+        "performance_note": "Julia answers evenly, gaze level on Volker; small precise head punctuates 'A laptop. A small model. A toy environment'; brows neutral, mouth amplitude low and controlled."
+      },
+      {
+        "id": "s3",
+        "duration_s": 8.0,
+        "camera": "two-shot",
+        "focus": "both",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d03",
+          "d04"
+        ],
+        "action": "look",
+        "composition": "Balanced two-shot at the window; Volker turned a few degrees from the glass toward Julia, Julia facing him, lawn visible between their silhouettes.",
+        "performance_note": "Volker's question lands with a slight head tilt and steady gaze; Julia answers after a measured beat, one small hand lift on 'compute' then a still, level finish on 'not the dangerous part.'"
+      },
+      {
+        "id": "s4",
+        "duration_s": 5.0,
+        "camera": "close",
+        "focus": "volker",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d05",
+          "d06"
+        ],
+        "action": "reaction",
+        "composition": "Close on Volker, window light rimming his silver hair; cut-in feel of held breath before Julia's single word.",
+        "performance_note": "Volker's eyebrows lift a fraction in inquiry, mouth barely opening for 'What is?'; on the cut back, Julia delivers 'Contact.' with total stillness and a fixed gaze, no gesture."
+      },
+      {
+        "id": "s5",
+        "duration_s": 12.5,
+        "camera": "medium",
+        "focus": "julia",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d07"
+        ],
+        "action": "none",
+        "composition": "Slow 2D push-in on Julia against the window; eucalyptus leaves static behind her, Volker reduced to an out-of-focus edge shape.",
+        "performance_note": "Julia enumerates 'Real failures. Real consequences.' with one small counted finger motion each, then goes still; brows shift to concerned on 'a loop on a board', gaze lifting on 'adapt to the world.'"
+      },
+      {
+        "id": "s6",
+        "duration_s": 4.0,
+        "camera": "close",
+        "focus": "julia",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d08"
+        ],
+        "action": "look",
+        "composition": "Tight close on Julia's face, window light from camera-left, her gaze directed off-frame toward Volker.",
+        "performance_note": "She delivers 'It has to touch the world.' as a quiet conclusion: a single slow blink, chin level, mouth amplitude minimal, then held eye contact."
+      },
+      {
+        "id": "s7",
+        "duration_s": 9.0,
+        "camera": "medium",
+        "focus": "volker",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d09",
+          "d10"
+        ],
+        "action": "turn",
+        "composition": "Medium on Volker turning fully from the window to face Julia, corridor depth falling away behind him toward the lecture-hall doors.",
+        "performance_note": "Volker turns in place with small controlled steps, hands at his sides; his delivery is flat and unhurried, gaze locked on Julia for 'We deny contact.', brows neutral."
+      },
+      {
+        "id": "s8",
+        "duration_s": 9.5,
+        "camera": "two-shot",
+        "focus": "both",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d11",
+          "d12"
+        ],
+        "action": "reaction",
+        "composition": "Two-shot, Julia left and Volker right, bench visible behind them; distance between them slightly wider than before.",
+        "performance_note": "Julia's question carries a tense brow and a small forward lean; Volker answers without moving his feet, voice level, a slight downward chin angle on 'Make the work unsafe to stand beside.'"
+      },
+      {
+        "id": "s9",
+        "duration_s": 7.0,
+        "camera": "medium",
+        "focus": "volker",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d13",
+          "d14"
+        ],
+        "action": "look",
+        "composition": "Over-Julia's-shoulder medium on Volker, door frame and corridor perspective behind him.",
+        "performance_note": "Julia's 'His students?' is quick and low; Volker pauses half a beat, then answers with a slow, deliberate cadence, a single small head emphasis on 'serious institutions reward.'"
+      },
+      {
+        "id": "s10",
+        "duration_s": 6.5,
+        "camera": "close",
+        "focus": "volker",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [
+          "d15"
+        ],
+        "action": "look",
+        "composition": "Close on Volker, window light flattening his features, background corridor reduced to soft vector shapes.",
+        "performance_note": "He delivers the final line as instruction, not argument: steady gaze, brows neutral-to-tense, no gesture, mouth amplitude controlled and even, then a held silent beat."
+      },
+      {
+        "id": "s11",
+        "duration_s": 5.5,
+        "camera": "wide",
+        "focus": "both",
+        "actors": [
+          "julia",
+          "volker"
+        ],
+        "dialogue_ids": [],
+        "action": "walk",
+        "composition": "Return to the opening wide; Volker walks forward along the corridor out of frame right past the foreground pillar, Julia remaining alone beside the window.",
+        "performance_note": "Volker performs a contact-constrained forward walk with a clean stop at frame edge; Julia stays in place, a slow turn of the head following him, notebook still at her forearm, brows concerned."
+      }
+    ],
+    "performance_notes": [
+      "Volker's stillness is his baseline: he rarely moves while speaking, and when he does it is a single turn or a slow walk, which makes the final exit read as decisive.",
+      "Julia's precision shows as small, counted gestures and very low mouth amplitude; she never steps forward into Volker's space, holding the half-step distance throughout.",
+      "Both actors maintain gaze offset toward each other in two-shots; gaze lifts off only for Julia's reflective line d07 and Volker's turn in s7.",
+      "Eyebrow states stay neutral for Volker except a brief inquiry lift at d05; Julia shifts neutral -> concerned across d07-d08 and tense at d11.",
+      "Mouth activity is amplitude-driven only: quiet lines (d06, d08, d15) use minimal amplitude, enumeration lines (d02, d07) use moderate rhythmic pulses.",
+      "Camera is a 2D crop on a static 2560x1440 stage: the only moves are cuts and one push-in during d07; foreground pillar is used as a fixed depth cue for framing changes.",
+      "Lighting is implied by vector shading only: window-side key on both actors, no animated light changes."
+    ],
+    "unsupported_requests": [
+      "Ambient lecture-hall murmur or any audio other than the fixed SAPI dialogue lines (audio capability is dialogue-only).",
+      "Fabric, hair, or suit movement during Volker's walk (no deformable clothing or hair simulation; cutouts are rigid).",
+      "Offscreen students or any visible background crowd; students must remain out of frame per the scene.",
+      "True depth separation for Julia's 'half-step behind' staging; approximated by 2D scale and overlap only, with no physical collision or occlusion resolution.",
+      "Volker 'owning the room' as a literal spatial effect; expressed only through posture, gaze and timing."
+    ]
+  },
+  "raw_valid_json": true,
+  "shot_count": 11,
+  "proposed_total_s": 82.0,
+  "unsupported_actions": []
+}

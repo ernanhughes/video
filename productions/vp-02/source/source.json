@@ -1,0 +1,97 @@
+{
+  "schema_version": "vp-02-source/0.1",
+  "book": "LATENT",
+  "author": "Ernan Hughes",
+  "source_repository": "https://github.com/ernanhughes/latent.git",
+  "commit": "aadc5ff59d3d7f28f671a98e4f936c39536a6a6d",
+  "book_sha256": "1a6b9f30ba10be0f66ad62b12453d77a2c0c573c2f575b3c3c6b9e3cc42774ef",
+  "excerpt_sha256": "f642e773a67414c61c76a78043cd47c2c0c8138bace78e919d9b0905734c9736",
+  "passage": "kitchen / 'One Good Day' scene",
+  "selected_lines": [
+    {
+      "id": "d01",
+      "speaker": "sheila",
+      "source_text": "You\u2019re up early.",
+      "performance_text": "You're up early."
+    },
+    {
+      "id": "d02",
+      "speaker": "patrick",
+      "source_text": "I didn\u2019t sleep.",
+      "performance_text": "I didn't sleep."
+    },
+    {
+      "id": "d03",
+      "speaker": "sheila",
+      "source_text": "You never sleep.",
+      "performance_text": "You never sleep."
+    },
+    {
+      "id": "d04",
+      "speaker": "patrick",
+      "source_text": "Less than usual.",
+      "performance_text": "Less than usual."
+    },
+    {
+      "id": "d05",
+      "speaker": "sheila",
+      "source_text": "That sentence is trying too hard to be normal.",
+      "performance_text": "That sentence is trying too hard to be normal."
+    },
+    {
+      "id": "d06",
+      "speaker": "sheila",
+      "source_text": "What are you doing?",
+      "performance_text": "What are you doing?"
+    },
+    {
+      "id": "d07",
+      "speaker": "patrick",
+      "source_text": "I want one day.",
+      "performance_text": "I want one day."
+    },
+    {
+      "id": "d08",
+      "speaker": "patrick",
+      "source_text": "You, me, the dogs. Food. Rain. Bad coffee. Something stupid.",
+      "performance_text": "You, me, the dogs. Food. Rain. Bad coffee. Something stupid."
+    },
+    {
+      "id": "d09",
+      "speaker": "patrick",
+      "source_text": "One day where I stay in the day.",
+      "performance_text": "One day where I stay in the day."
+    },
+    {
+      "id": "d10",
+      "speaker": "patrick",
+      "source_text": "I\u2019m not promising tomorrow. I can\u2019t. I\u2019m asking for today.",
+      "performance_text": "I'm not promising tomorrow. I can't. I'm asking for today."
+    },
+    {
+      "id": "d11",
+      "speaker": "patrick",
+      "source_text": "That seems unfair.",
+      "performance_text": "That seems unfair."
+    },
+    {
+      "id": "d12",
+      "speaker": "sheila",
+      "source_text": "It\u2019s my envelope.",
+      "performance_text": "It's my envelope."
+    },
+    {
+      "id": "d13",
+      "speaker": "sheila",
+      "source_text": "Wash. You\u2019re not having your one good day smelling like a haunted router.",
+      "performance_text": "Wash. You're not having your one good day smelling like a haunted router."
+    }
+  ],
+  "omitted": [
+    "Patrick's interior monologue about the cold mark",
+    "dog business and detailed room inventory",
+    "walk along the canal after the kitchen scene",
+    "later argument and Northstar plot"
+  ],
+  "adaptation": "selected dialogue retained; performance spelling normalised for SAPI; interior monologue omitted; the pen handoff is a cinematic adaptation of Sheila writing and fixing the envelope to the fridge"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "vp-02-protected/0.1",
+  "source_digest_preserved": true,
+  "dialogue_text_and_speaker_preserved": true,
+  "dialogue_lines": 13,
+  "narrative_order_preserved": true,
+  "runtime_s": 74.0,
+  "runtime_in_range": true,
+  "film_sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5",
+  "film_media_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "74.000000",
+      "size": "2147785"
+    }
+  },
+  "views": [
+    {
+      "view": "patrick-front",
+      "actor_id": "CHAR-VP02-PATRICK",
+      "valid": true
+    },
+    {
+      "view": "patrick-rear-three-quarter",
+      "actor_id": "CHAR-VP02-PATRICK",
+      "valid": true
+    },
+    {
+      "view": "patrick-rear",
+      "actor_id": "CHAR-VP02-PATRICK",
+      "valid": true
+    },
+    {
+      "view": "sheila-front",
+      "actor_id": "CHAR-VP02-SHEILA",
+      "valid": true
+    },
+    {
+      "view": "sheila-rear-three-quarter",
+      "actor_id": "CHAR-VP02-SHEILA",
+      "valid": true
+    },
+    {
+      "view": "sheila-rear",
+      "actor_id": "CHAR-VP02-SHEILA",
+      "valid": true
+    }
+  ],
+  "views_valid": true,
+  "view_count": 6,
+  "interaction_transitions": 5,
+  "envelope_final_surface": "fridge",
+  "pen_final_holder": "sheila",
+  "interaction_visible_clip": "shots/corrected/s11.mp4",
+  "rear_view_clips": [
+    "shots/corrected/s3.mp4",
+    "shots/corrected/s12.mp4"
+  ],
+  "compiler_panel_film": "compiled/film-panel.mp4",
+  "compiler_panel_sha256": "d83c6af6e34606caac8fc2049074eaf1e4ebf42f296a73012f48211889e39572",
+  "compiler_panel_audio": true,
+  "compiler_shots": 18,
+  "vp01_baseline_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "awakening_baseline_sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+  "generative_model_used": false,
+  "jeveration_used": false,
+  "status": "PASS"
+}

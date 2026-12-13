@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+    <rect id="fg-table" x="240" y="880" width="800" height="560" rx="10" fill="#6B4A32" stroke="#2E1E12" stroke-width="8"/>
+    <rect id="fg-chair-left" x="180" y="740" width="200" height="700" rx="12" fill="#4A3828" stroke="#241A12" stroke-width="6"/>
+    <rect id="fg-chair-right" x="880" y="740" width="200" height="700" rx="12" fill="#4A3828" stroke="#241A12" stroke-width="6"/>
+    </svg>

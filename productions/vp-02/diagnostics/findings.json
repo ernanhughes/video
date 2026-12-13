@@ -1,0 +1,63 @@
+{
+  "schema_version": "vp-02-findings/0.1",
+  "production": "vp-02-one-good-day",
+  "initial_film_sha256": "8d13ca2df9ba1cc6335ece120058193ee7113174c323804c51dbb25af648ae39",
+  "corrected_film_sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5",
+  "findings": [
+    {
+      "id": "F-01",
+      "shot": "s11",
+      "region": "pen/envelope insert",
+      "symptom": "The pen reads as a long line crossing the envelope; the hands are small and the handoff is hard to read.",
+      "expected": "Two distinct hands and a short held pen, with a visible Sheila \u2192 Patrick \u2192 Sheila handoff.",
+      "measured": {
+        "hand_palm_width_before_px": 76,
+        "hand_palm_width_after_px": 99,
+        "pen_length_before_px": 140,
+        "pen_length_after_px": 100,
+        "handoff_separation_before_px": 540,
+        "handoff_separation_after_px": 240
+      },
+      "component": "prop/compositing",
+      "alternatives": [
+        "camera crop",
+        "prop scale"
+      ],
+      "certainty": "confirmed",
+      "severity": "medium",
+      "lifecycle": "corrected",
+      "correction": "larger stylized hands, shorter diagonal pen, closer handoff positions",
+      "evidence": [
+        "reports/initial-s11.png",
+        "reports/corrected-s11.png"
+      ]
+    },
+    {
+      "id": "F-02",
+      "shot": "s12",
+      "region": "fridge over-shoulder",
+      "symptom": "Patrick's rear foreground occupies half the frame and Sheila is comparatively small; the fridge action is visually subordinate.",
+      "expected": "Foreground reads as a shoulder while Sheila and the fridge envelope remain the subject.",
+      "measured": {
+        "foreground_scale_before": 1.7,
+        "foreground_scale_after": 1.35,
+        "camera_zoom_before": 1.7,
+        "camera_zoom_after": 1.55
+      },
+      "component": "camera/compositing",
+      "alternatives": [
+        "foreground art",
+        "actor scale"
+      ],
+      "certainty": "confirmed",
+      "severity": "medium",
+      "lifecycle": "corrected",
+      "correction": "reduce foreground scale and widen the camera",
+      "evidence": [
+        "reports/initial-s12.png",
+        "reports/corrected-s12.png"
+      ]
+    }
+  ],
+  "note": "findings are scene-specific; world-state ownership is not treated as visual proof of interaction"
+}

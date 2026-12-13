@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>VP-02 One Good Day</title><style>
+body{margin:0;background:#0c1118;color:#dce6ef;font:16px/1.55 Segoe UI,Arial}
+main{max-width:1180px;margin:auto;padding:32px}h1,h2,h3{font-weight:600}
+video,img{width:100%;background:#000;border:1px solid #263748}
+a{color:#7dd3c7}table{width:100%;border-collapse:collapse;margin:14px 0}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #1b2836;vertical-align:top}
+th{color:#8fa6b8}.meta{color:#8fa6b8}code{color:#f2c14e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+</style></head><body><main>
+<h1>One Good Day — VP-02</h1>
+<p class="meta">Independent 74-second adaptation from <em>LATENT</em> by Ernan
+Hughes. Two new actors, a kitchen environment, a visible pen/envelope
+interaction, rear-view compositions, direction-aware movement and two bounded
+corrections. No generative video.</p>
+
+<h2>Selected corrected film</h2>
+<video controls src="../film-corrected.mp4"></video>
+<p><a href="../film-corrected.mp4">film-corrected.mp4</a> · 74.0 s ·
+1280×720 · 24 fps · SHA-256 <code>4a7853003c07e629fed4702b…</code></p>
+
+<h2>Initial candidate (retained)</h2>
+<video controls src="../film-initial.mp4"></video>
+<p><a href="../film-initial.mp4">film-initial.mp4</a> · SHA-256
+<code>8d13ca2df9ba1cc6335ece12…</code></p>
+
+<h2>Source</h2>
+<p><em>LATENT</em>, kitchen “One Good Day” scene. Commit
+<code>aadc5ff59d3d</code>; excerpt SHA-256
+<code>f642e773a67414c61c76a780…</code>.</p>
+<p><a href="../source/latent-kitchen.md">retained excerpt</a> ·
+<a href="../source/source.json">provenance</a></p>
+
+<h2>Contact sheet</h2>
+<img src="contact-sheet.png" alt="contact sheet">
+
+<h2>Initial vs corrected</h2>
+<img src="initial-vs-corrected.png" alt="initial vs corrected">
+<p>F-01 clarifies the pen/hand insert; F-02 rebalances the rear-view fridge
+composition.</p>
+
+<h2>Actors and environment</h2>
+<div class="grid">
+<div><img src="../characters/view-contact.png" alt="actor views"><p
+class="meta">Patrick and Sheila: front, rear-three-quarter, rear.</p></div>
+<div><img src="../assets/kitchen.png" alt="kitchen"><p class="meta">New
+persistent 2560×1440 kitchen.</p></div>
+</div>
+
+<h2>Compiler animatic</h2>
+<video controls src="../compiled/film-panel.mp4"></video>
+<p>Generic compiler: 18 shots, 81.647 s,
+actual retained dialogue audio, scene-batched rendering. Not the selected
+film.</p>
+
+<h2>Director</h2>
+<p>One capability-grounded call to
+<code>opencode/mimo-v2.6-flash-free</code> returned valid
+JSON: 12 shots, 74.0 s.
+All proposed actions resolved; four authored substitutions are recorded.</p>
+<p><a href="../director/result.json">raw result</a> ·
+<a href="../director/resolved.json">resolved</a></p>
+
+<h2>Object interaction</h2>
+<p>World-state transitions: 5. Final envelope:
+<code>fridge</code>. Final
+pen holder: <code>sheila</code>.</p>
+<p><a href="../interaction.json">interaction.json</a> ·
+<a href="../shots/corrected/s11.mp4">s11 visible insert</a></p>
+
+<h2>Findings and corrections</h2>
+<table><tr><th>ID</th><th>Symptom</th><th>Status</th></tr>
+<tr><td>F-01</td><td>The pen reads as a long line crossing the envelope; the hands are small and the handoff is hard to read.</td><td>corrected</td></tr><tr><td>F-02</td><td>Patrick's rear foreground occupies half the frame and Sheila is comparatively small; the fridge action is visually subordinate.</td><td>corrected</td></tr>
+</table>
+<p><a href="../diagnostics/findings.json">findings.json</a> ·
+<a href="../diagnostics/corrections.json">corrections.json</a></p>
+
+<h2>Protected information and reproducibility</h2>
+<table>
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>Dialogue and speaker attribution</td><td>True</td></tr>
+<tr><td>Narrative order</td><td>True</td></tr>
+<tr><td>Runtime</td><td>74.0 s</td></tr>
+<tr><td>Views valid</td><td>True</td></tr>
+<tr><td>Interaction transitions</td><td>5</td></tr>
+<tr><td>Envelope final surface</td><td>fridge</td></tr>
+<tr><td>Recomposition</td><td>BYTE_IDENTICAL</td></tr>
+<tr><td>Selected clip rerenders</td><td>CONTENT_IDENTICAL, CONTENT_IDENTICAL</td></tr>
+<tr><td>Compiler panel</td><td>BYTE_IDENTICAL</td></tr>
+</table>
+<p><a href="../protected-checks.json">protected checks</a> ·
+<a href="../clean-rebuild.json">clean rebuild</a> ·
+<a href="../reproducibility.json">reproducibility</a></p>
+
+<h2>Blind review</h2>
+<p>Status <strong>NOT_EVALUATED</strong>.
+<a href="../review/review.html">Open the blind package</a>.</p>
+
+<h2>Gates</h2>
+<table>
+<tr><th>Gate</th><th>Verdict</th></tr>
+<tr><td>A Independent literary source</td><td><strong>PASS</strong> — LATENT, pinned commit</td></tr>
+<tr><td>B Narrative fidelity</td><td><strong>PASS</strong> — 13 lines, speaker order, omissions recorded</td></tr>
+<tr><td>C New actors and views</td><td><strong>PASS</strong> — 2 actors, 6 views, rigs valid</td></tr>
+<tr><td>D New environment</td><td><strong>PASS</strong> — 2560×1440 kitchen + foreground mask</td></tr>
+<tr><td>E Generic compiler animatic</td><td><strong>PASS</strong> — 18 shots, 81.647 s, audio</td></tr>
+<tr><td>F Expanded cinematic direction</td><td><strong>PASS</strong> — rear-view OTS, close-ups, insert</td></tr>
+<tr><td>G Different meaningful interaction</td><td><strong>PASS with qualification</strong> — visible pen/envelope insert, not full-body hand IK</td></tr>
+<tr><td>H Complete film</td><td><strong>PASS</strong> — 74.0 s, 1280×720, 24 fps, audio</td></tr>
+<tr><td>I Capability transfer</td><td><strong>PASS with limits</strong> — 0 new general capabilities, 2 scene-specific</td></tr>
+<tr><td>J Bounded diagnosis/correction</td><td><strong>PASS</strong> — 2 findings corrected</td></tr>
+<tr><td>K Permanent regression</td><td><strong>PASS</strong> — VP-01 and Awakening unchanged</td></tr>
+<tr><td>L Clean reconstruction</td><td><strong>PASS with qualification</strong> — recomposition byte-identical; selected clip rerenders content-identical</td></tr>
+<tr><td>M Artistic assessment</td><td><strong>NOT_EVALUATED</strong></td></tr>
+</table>
+<p><strong>Overall: PASS with qualifications.</strong> Actual film and
+interaction are delivered; full-body contact, natural acting and audience
+response are not established.</p>
+
+<h2>Regression</h2>
+<p>Canonical suite: <strong>515 passed</strong> (504 at VM-01 merge; 11 new VP-02/renderer tests).</p>
+
+<h2>Known limits</h2>
+<ul>
+<li>No human has assessed the film. Artistic quality NOT_QUALIFIED; perceived
+emotion NOT_EVALUATED.</li>
+<li>The pen insert uses stylized hands, not full-body hand IK.</li>
+<li>Alternate views are 2D; no 3D rotation or profile view.</li>
+<li>True lateral stepping unsupported; s10 is cut-based.</li>
+<li>No lip-sync, deformable face, cloth/hair simulation or physical collision.</li>
+<li>Selected clip rerenders are SSIM 1.0 but not byte-identical.</li>
+<li>VP-03, VS-09, VS-10 and VH-10 were not started.</li>
+</ul>
+</main></body></html>

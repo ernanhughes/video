@@ -1,0 +1,13 @@
+{
+  "mapping": {
+    "A": {
+      "source": "corrected",
+      "sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5"
+    },
+    "B": {
+      "source": "initial",
+      "sha256": "8d13ca2df9ba1cc6335ece120058193ee7113174c323804c51dbb25af648ae39"
+    }
+  },
+  "note": "do not expose before scoring"
+}

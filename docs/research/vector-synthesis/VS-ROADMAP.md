@@ -20,10 +20,10 @@ does not start the next one automatically.
 | **VS-08S** | Selective Jeveration synthesis + capability-grounded diagnosis | **EXECUTED** - two actual generations rejected; grounded diagnosis 3/3 after JSON repair; deterministic fallback; 468 tests |
 | **H5** | Selective generative artistic synthesis | **OUTSTANDING** - route did not qualify a persistent asset |
 | **VP-01** | Independent 82 s production from *Techno Prophet* | **EXECUTED** - two new actors, new corridor, 11-shot model direction, 3 bounded corrections, 82 s film; 0 new general capabilities; artistic quality NOT_QUALIFIED |
-| **VM-01** | Multi-view actors and direction-aware performance | **EXECUTED** - 8 views, rear-view OTS, 33 px reverse retreat, restaged s8, dual shadows, facial channels; 502 tests; artistic assessment NOT_EVALUATED |
+| **VM-01** | Multi-view actors and direction-aware performance | **EXECUTED** - 8 views, rear-view OTS, 33 px reverse retreat, restaged s8, dual shadows, facial channels; 504 tests; artistic assessment NOT_EVALUATED |
 | **VI-01A** | Independent evaluation preparation | **CLOSED_WITH_LIMITATION** - branch `vi-01a-evaluation` at `15c5fdb`, tag `vi-01a-evaluation-v1.0.0`; gate closure `vi-01a-gate-closure` at `7f7ecd4`; no independent custodian/access control |
 | **VI-01B** | Independent model and harness qualification | **BLOCKED** - genuine independent held-out run requires custodian, access-controlled labels, separate execution/scoring owner and reviewer |
-| **VP-02** | Next independent production | **PROPOSED** - after human review and VM-01 review |
+| **VP-02** | Independent 74 s adaptation from *Latent* | **EXECUTED** - new actors/kitchen, visible pen/envelope interaction, rear-view OTS, compiler animatic, 2 corrections; 515 tests; overall PASS with qualifications; artistic quality NOT_QUALIFIED |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
 
@@ -38,14 +38,13 @@ does not start the next one automatically.
 - SVG never replaces `VideoProject`. It is an asset source and optional
   rendering representation.
 
-## Immediate next step after VM-01
+## Immediate next step after VP-02
 
-Review `VM-01-RESULTS.md` and its separate gate verdicts. The multi-view
-orientation, direction-aware retreat, restaged two-shot, dual shadows, facial
-channels and compiler repair are complete. Artistic quality is NOT_QUALIFIED
-and perceived emotion is NOT_EVALUATED.
+Review `VP-02-RESULTS.md` and its separate gate verdicts. The 74-second kitchen
+adaptation, visible object interaction, compiler animatic and two corrections
+are complete. Artistic quality is NOT_QUALIFIED and perceived emotion is
+NOT_EVALUATED.
 
-The independently authored VI-01A package is prepared but not executed. Review
-`VP-NEXT-PROPOSAL.md` and run the VM-01 blind package before choosing VP-02 or
-VI-01B. No VP-02, VS-09, VS-10 or VH-10 work has started. No later stage should
-auto-commence.
+Run the VP-02 and VM-01 blind packages before choosing VP-03, VM-02 or VI-01B.
+VI-01A remains closed with an independence limitation. No VP-03, VS-09, VS-10
+or VH-10 work has started. No later stage should auto-commence.

@@ -1,0 +1,135 @@
+{
+  "lines": [
+    {
+      "id": "d01",
+      "speaker": "sheila",
+      "text": "You're up early.",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "duration_s": 1.809,
+      "wav": "audio/d01.wav",
+      "sha256": "a61279d17b651b138103795ef8bb238cf5f6cc6e2b46193fa96f11f9935c2159"
+    },
+    {
+      "id": "d02",
+      "speaker": "patrick",
+      "text": "I didn't sleep.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 2.039,
+      "wav": "audio/d02.wav",
+      "sha256": "573567b9062a8956074e942e43f5dd2d3569271841c506bdd1719f85acdad79d"
+    },
+    {
+      "id": "d03",
+      "speaker": "sheila",
+      "text": "You never sleep.",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "duration_s": 1.869,
+      "wav": "audio/d03.wav",
+      "sha256": "0ef91602d1ec7e49b1ed0fed487e58f6e47e7bda8850f114414284b0af98b308"
+    },
+    {
+      "id": "d04",
+      "speaker": "patrick",
+      "text": "Less than usual.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 2.124,
+      "wav": "audio/d04.wav",
+      "sha256": "0fbe1d5c807dc6691f00427eac898fdd0d6454634685825da3ec5760dbd13cf6"
+    },
+    {
+      "id": "d05",
+      "speaker": "sheila",
+      "text": "That sentence is trying too hard to be normal.",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "duration_s": 3.124,
+      "wav": "audio/d05.wav",
+      "sha256": "78fda05645d2424599812d48658e705b67197b42906f7d30cc5671b7189f95bd"
+    },
+    {
+      "id": "d06",
+      "speaker": "sheila",
+      "text": "What are you doing?",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "duration_s": 1.814,
+      "wav": "audio/d06.wav",
+      "sha256": "01f9172d9e2b3c4aff51c5d05354aa81c40f7c3e836f5c8004d696b3aed5033e"
+    },
+    {
+      "id": "d07",
+      "speaker": "patrick",
+      "text": "I want one day.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 2.059,
+      "wav": "audio/d07.wav",
+      "sha256": "885d750453c9cb2ddd4ab1829ec35fe0909c6a577d11eaf5ce535d09c248d84d"
+    },
+    {
+      "id": "d08",
+      "speaker": "patrick",
+      "text": "You, me, the dogs. Food. Rain. Bad coffee. Something stupid.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 9.224,
+      "wav": "audio/d08.wav",
+      "sha256": "692f9bf05ae1cef0162a2f7faf717c12ba08b39f86e17a3412004cb7dff5a195"
+    },
+    {
+      "id": "d09",
+      "speaker": "patrick",
+      "text": "One day where I stay in the day.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 2.774,
+      "wav": "audio/d09.wav",
+      "sha256": "193fb18c59382215042dd3fab4e9c36061feee22ec0482c89438fe1f24b64c37"
+    },
+    {
+      "id": "d10",
+      "speaker": "patrick",
+      "text": "I'm not promising tomorrow. I can't. I'm asking for today.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 6.119,
+      "wav": "audio/d10.wav",
+      "sha256": "81356e5e2c4289d145c35d27d144f89ff4fb0d738045e11f3bd2ba5181e4599b"
+    },
+    {
+      "id": "d11",
+      "speaker": "patrick",
+      "text": "That seems unfair.",
+      "voice": "Microsoft David Desktop",
+      "rate": 0,
+      "duration_s": 2.259,
+      "wav": "audio/d11.wav",
+      "sha256": "9cddbebe933c3b408de64fe586dc6b230b9556de2e8a986270bc4347e29dd5b4"
+    },
+    {
+      "id": "d12",
+      "speaker": "sheila",
+      "text": "It's my envelope.",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "duration_s": 1.964,
+      "wav": "audio/d12.wav",
+      "sha256": "41b1a2e5e6284ae74e4930324e0180485e44742b0c60034bc237581d0859dd7d"
+    },
+    {
+      "id": "d13",
+      "speaker": "sheila",
+      "text": "Wash. You're not having your one good day smelling like a haunted router.",
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1,
+      "duration_s": 5.069,
+      "wav": "audio/d13.wav",
+      "sha256": "11557e2d3f64fcaf029b0d258f4e797e7e1a180ee03340276df3318cc1e27918"
+    }
+  ],
+  "total_speech_s": 42.247
+}

@@ -1,0 +1,2851 @@
+{
+  "schema_version": "0.3",
+  "title": "One Good Day",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0
+  },
+  "scenes": [
+    {
+      "id": "kitchen-01",
+      "duration": 9.0,
+      "layers": [
+        {
+          "id": "kitchen-01-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "assets/kitchen-01-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 9.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-01-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-01-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 1126.3999999999999,
+              "start": 0.0,
+              "duration": 9.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-01-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-01-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 1126.3999999999999,
+              "start": 0.0,
+              "duration": 9.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-01-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 896.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 896.0,
+              "to_value": 1126.3999999999999,
+              "start": 0.0,
+              "duration": 9.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-02",
+      "duration": 2.609,
+      "layers": [
+        {
+          "id": "kitchen-02-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.609,
+          "source": "assets/kitchen-02-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.609,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-02-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.609,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-02-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.609,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-02-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.609,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-02-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.609,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-02-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.609,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-02-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.809,
+          "source": "assets/kitchen-02-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-02-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.809,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Sheila Murphy: You're up early.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-03",
+      "duration": 2.839,
+      "layers": [
+        {
+          "id": "kitchen-03-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.839,
+          "source": "assets/kitchen-03-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.839,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-03-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.839,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-03-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.839,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-03-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.839,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-03-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.839,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-03-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.839,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-03-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.039,
+          "source": "assets/kitchen-03-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-03-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.039,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: I didn't sleep.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-04",
+      "duration": 2.669,
+      "layers": [
+        {
+          "id": "kitchen-04-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.669,
+          "source": "assets/kitchen-04-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.669,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-04-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.669,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-04-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.669,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-04-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.669,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-04-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.669,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-04-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.669,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-04-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.869,
+          "source": "assets/kitchen-04-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-04-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.869,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Sheila Murphy: You never sleep.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-05",
+      "duration": 2.924,
+      "layers": [
+        {
+          "id": "kitchen-05-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.924,
+          "source": "assets/kitchen-05-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.924,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-05-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.924,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-05-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.924,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-05-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.924,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-05-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.924,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-05-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.924,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-05-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.124,
+          "source": "assets/kitchen-05-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-05-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.124,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: Less than usual.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-06",
+      "duration": 3.924,
+      "layers": [
+        {
+          "id": "kitchen-06-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.924,
+          "source": "assets/kitchen-06-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.924,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-06-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.924,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-06-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.924,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-06-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.924,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-06-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.924,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-06-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.924,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-06-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 3.124,
+          "source": "assets/kitchen-06-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-06-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 3.124,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Sheila Murphy: That sentence is trying too hard to be normal.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-07",
+      "duration": 3.0,
+      "layers": [
+        {
+          "id": "kitchen-07-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/kitchen-07-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-07-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-07-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-07-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-07-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-07-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.0,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 1126.3999999999999,
+              "to_value": 844.8000000000001,
+              "start": 0.0,
+              "duration": 3.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-08",
+      "duration": 2.614,
+      "layers": [
+        {
+          "id": "kitchen-08-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.614,
+          "source": "assets/kitchen-08-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.614,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-08-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.614,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-08-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.614,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-08-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.614,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-08-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.614,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-08-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.614,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-08-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.814,
+          "source": "assets/kitchen-08-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-08-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.814,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Sheila Murphy: What are you doing?",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-09",
+      "duration": 2.859,
+      "layers": [
+        {
+          "id": "kitchen-09-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.859,
+          "source": "assets/kitchen-09-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.859,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-09-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.859,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-09-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.859,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-09-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.859,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-09-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.859,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-09-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.859,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-09-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.059,
+          "source": "assets/kitchen-09-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-09-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.059,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: I want one day.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-10",
+      "duration": 10.024,
+      "layers": [
+        {
+          "id": "kitchen-10-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.024,
+          "source": "assets/kitchen-10-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 10.024,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-10-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.024,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-10-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.024,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-10-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.024,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-10-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.024,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-10-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 10.024,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-10-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 9.224,
+          "source": "assets/kitchen-10-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-10-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 9.224,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: You, me, the dogs. Food. Rain. Bad coffee. Something stupid.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-11",
+      "duration": 3.574,
+      "layers": [
+        {
+          "id": "kitchen-11-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.574,
+          "source": "assets/kitchen-11-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.574,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-11-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.574,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-11-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.574,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-11-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.574,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-11-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.574,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-11-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.574,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-11-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.774,
+          "source": "assets/kitchen-11-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-11-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.774,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: One day where I stay in the day.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-12",
+      "duration": 6.919,
+      "layers": [
+        {
+          "id": "kitchen-12-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.919,
+          "source": "assets/kitchen-12-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 6.919,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-12-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.919,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-12-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.919,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-12-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.919,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-12-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.919,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-12-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 6.919,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-12-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 6.119,
+          "source": "assets/kitchen-12-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-12-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 6.119,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: I'm not promising tomorrow. I can't. I'm asking for today.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-13",
+      "duration": 5.0,
+      "layers": [
+        {
+          "id": "kitchen-13-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/kitchen-13-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 5.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-13-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-13-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-13-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 640.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 640.0,
+              "to_value": 1126.3999999999999,
+              "start": 0.0,
+              "duration": 5.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-13-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 1126.3999999999999,
+              "to_value": 384.0,
+              "start": 0.0,
+              "duration": 5.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-13-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-14",
+      "duration": 5.0,
+      "layers": [
+        {
+          "id": "kitchen-14-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/kitchen-14-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 5.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-14-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-14-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-14-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 1126.3999999999999,
+              "to_value": 998.4000000000001,
+              "start": 0.0,
+              "duration": 5.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-14-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": [
+            {
+              "property": "x",
+              "from_value": 384.0,
+              "to_value": 1126.3999999999999,
+              "start": 0.0,
+              "duration": 5.0,
+              "easing": "ease_in_out"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-14-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-15",
+      "duration": 3.059,
+      "layers": [
+        {
+          "id": "kitchen-15-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.059,
+          "source": "assets/kitchen-15-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 3.059,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-15-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.059,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-15-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.059,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-15-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.059,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 998.4000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-15-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.059,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-15-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 3.059,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-15-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 2.259,
+          "source": "assets/kitchen-15-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-15-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 2.259,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Patrick Callaghan: That seems unfair.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-16",
+      "duration": 2.764,
+      "layers": [
+        {
+          "id": "kitchen-16-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/kitchen-16-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 2.764,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-16-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-16-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-16-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 998.4000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-16-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-16-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 2.764,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-16-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 1.964,
+          "source": "assets/kitchen-16-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-16-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 1.964,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Sheila Murphy: It's my envelope.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-17",
+      "duration": 5.869,
+      "layers": [
+        {
+          "id": "kitchen-17-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.869,
+          "source": "assets/kitchen-17-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 5.869,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-17-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.869,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-17-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.869,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-17-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.869,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 998.4000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-17-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.869,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-17-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 5.869,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-17-voice-1",
+          "kind": "audio",
+          "start": 0.35,
+          "duration": 5.069,
+          "source": "assets/kitchen-17-line1.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        },
+        {
+          "id": "kitchen-17-cap-1",
+          "kind": "text",
+          "start": 0.35,
+          "duration": 5.069,
+          "source": null,
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": "Sheila Murphy: Wash. You're not having your one good day smelling like a haunted router.",
+          "properties": {
+            "x": 640,
+            "y": 619,
+            "align": "center",
+            "font_size": 46,
+            "color": "white"
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    },
+    {
+      "id": "kitchen-18",
+      "duration": 7.0,
+      "layers": [
+        {
+          "id": "kitchen-18-panel",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "assets/kitchen-18-panel.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": [
+            {
+              "property": "scale",
+              "from_value": 1.0,
+              "to_value": 1.03,
+              "start": 0.0,
+              "duration": 7.0,
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "kitchen-18-char-patrick",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "assets/char-patrick.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 384.0,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-18-char-sheila",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "assets/char-sheila.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 460.8,
+            "width": 180,
+            "height": 320
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-18-prop-envelope",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "assets/prop-envelope.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 998.4000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-18-prop-pen",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "assets/prop-pen.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 1126.3999999999999,
+            "y": 396.00000000000006,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        },
+        {
+          "id": "kitchen-18-prop-paper-bag",
+          "kind": "image",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "assets/prop-paper-bag.png",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "x": 844.8000000000001,
+            "y": 503.99999999999994,
+            "width": 90,
+            "height": 66
+          },
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {}
+    }
+  ],
+  "metadata": {
+    "compiler": "vh09a-0.2",
+    "production_id": "vp-02-one-good-day"
+  }
+}

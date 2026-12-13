@@ -1,0 +1,35 @@
+{
+  "schema_version": "vp-02-corrections/0.1",
+  "selected": [
+    "F-01",
+    "F-02"
+  ],
+  "corrections": [
+    {
+      "id": "F-01",
+      "scope": "s11 insert",
+      "rerendered": [
+        "s11"
+      ],
+      "reused": [
+        "s1-s10",
+        "s12"
+      ]
+    },
+    {
+      "id": "F-02",
+      "scope": "s12 camera/foreground",
+      "rerendered": [
+        "s12"
+      ],
+      "reused": [
+        "s1-s11"
+      ]
+    }
+  ],
+  "retained_candidates": [
+    "film-initial.mp4",
+    "film-corrected.mp4"
+  ],
+  "protected": "dialogue, speaker attribution, object state, actor identity and world state unchanged"
+}

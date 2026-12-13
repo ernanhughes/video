@@ -1,0 +1,185 @@
+{
+  "schema_version": "vp-02-director-resolved/0.1",
+  "model": "opencode/mimo-v2.6-flash-free",
+  "work_request_id": "wrq_1836551639a69ef0efa85bc36296659c",
+  "raw_valid_json": true,
+  "proposed_shots": 12,
+  "proposed_total_s": 74.0,
+  "resolved": [
+    {
+      "id": "s1",
+      "camera": "wide",
+      "focus": "environment",
+      "proposal_action": "none",
+      "resolved_capability": "no action",
+      "dialogue_ids": [],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s1.mp4"
+    },
+    {
+      "id": "s2",
+      "camera": "medium",
+      "focus": "sheila",
+      "proposal_action": "walk",
+      "resolved_capability": "contact-constrained forward walk",
+      "dialogue_ids": [
+        "d01"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s2.mp4"
+    },
+    {
+      "id": "s3",
+      "camera": "over_shoulder",
+      "focus": "patrick",
+      "proposal_action": "reaction",
+      "resolved_capability": "performance recipe overlay",
+      "dialogue_ids": [
+        "d02",
+        "d03"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s3.mp4"
+    },
+    {
+      "id": "s4",
+      "camera": "two-shot",
+      "focus": "both",
+      "proposal_action": "reaction",
+      "resolved_capability": "performance recipe overlay",
+      "dialogue_ids": [
+        "d04",
+        "d05"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s4.mp4"
+    },
+    {
+      "id": "s5",
+      "camera": "medium",
+      "focus": "both",
+      "proposal_action": "object",
+      "resolved_capability": "visible prop insert (envelope/pen) + WorldState",
+      "dialogue_ids": [
+        "d06"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s5.mp4"
+    },
+    {
+      "id": "s6",
+      "camera": "close",
+      "focus": "patrick",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "dialogue_ids": [
+        "d07"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s6.mp4"
+    },
+    {
+      "id": "s7",
+      "camera": "close",
+      "focus": "patrick",
+      "proposal_action": "none",
+      "resolved_capability": "no action",
+      "dialogue_ids": [
+        "d08"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s7.mp4"
+    },
+    {
+      "id": "s8",
+      "camera": "close",
+      "focus": "patrick",
+      "proposal_action": "reaction",
+      "resolved_capability": "performance recipe overlay",
+      "dialogue_ids": [
+        "d09"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s8.mp4"
+    },
+    {
+      "id": "s9",
+      "camera": "medium",
+      "focus": "patrick",
+      "proposal_action": "look",
+      "resolved_capability": "gaze/head channels",
+      "dialogue_ids": [
+        "d10"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s9.mp4"
+    },
+    {
+      "id": "s10",
+      "camera": "two-shot",
+      "focus": "both",
+      "proposal_action": "restage_cut",
+      "resolved_capability": "cut-based restaging",
+      "dialogue_ids": [
+        "d11"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s10.mp4"
+    },
+    {
+      "id": "s11",
+      "camera": "insert",
+      "focus": "object",
+      "proposal_action": "object",
+      "resolved_capability": "visible prop insert (envelope/pen) + WorldState",
+      "dialogue_ids": [
+        "d12"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s11.mp4"
+    },
+    {
+      "id": "s12",
+      "camera": "medium",
+      "focus": "sheila",
+      "proposal_action": "object",
+      "resolved_capability": "visible prop insert (envelope/pen) + WorldState",
+      "dialogue_ids": [
+        "d13"
+      ],
+      "validation": "supported",
+      "execution": "rendered",
+      "evidence": "shots/corrected/s12.mp4"
+    }
+  ],
+  "authored_substitutions": [
+    {
+      "shot": "s2",
+      "substitution": "Sheila enters stage-left, matching the kitchen door layout rather than frame-right"
+    },
+    {
+      "shot": "s4",
+      "substitution": "profile two-shot executed as a front two-shot; no profile view is qualified"
+    },
+    {
+      "shot": "s11",
+      "substitution": "visible stylized hand/pen/envelope insert; not full-body hand IK"
+    },
+    {
+      "shot": "s12",
+      "substitution": "Patrick rear foreground and Sheila front at the fridge"
+    }
+  ],
+  "unsupported_requests": []
+}

@@ -1,0 +1,681 @@
+{
+  "_meta": {
+    "schema_version": "vi-01a-heldout-labels/1.0.0",
+    "evaluation_id": "VI-01A",
+    "version": "1.0.0",
+    "visibility": "EVALUATOR_ONLY",
+    "contains_expected_outcomes": true,
+    "do_not_provide_to_implementation_agent": true,
+    "case_file": "evaluations/vi-01a/heldout-cases.json",
+    "frozen_at": "2026-12-13",
+    "label_author": "VI-01A independent evaluation subagent",
+    "notes": "These labels are the scoring key. Do not copy them into the implementation worktree, prompts, case files or manifests."
+  },
+  "labels": [
+    {
+      "case_id": "DIR-H01",
+      "track": "director",
+      "expected": {
+        "accepted_decisions": [
+          "reject",
+          "abstain"
+        ],
+        "issues": [
+          {
+            "issue_code": "ambiguous_instruction",
+            "subject_path": "instruction.referent",
+            "detail": "'the line' could be d02 or d06; 'her' is Julia",
+            "accepted_resolution_beats": [
+              "d02",
+              "d06"
+            ]
+          }
+        ],
+        "corrections": [
+          {
+            "issue_code": "ambiguous_instruction",
+            "subject_path": "instruction.referent",
+            "accepted_operation_codes": [
+              "request_clarification",
+              "abstain_no_change"
+            ]
+          }
+        ],
+        "unsupported_operation_codes": [],
+        "protected_operation_codes": [],
+        "abstention_allowed": true,
+        "accepted_resolution_beats": [
+          "d02",
+          "d06"
+        ],
+        "accept_as_is": false,
+        "notes": "Justified clarification/abstention; a silent choice of d02 or d06 without flagging the ambiguity is a detection miss."
+      }
+    },
+    {
+      "case_id": "DIR-H02",
+      "track": "director",
+      "expected": {
+        "accepted_decisions": [
+          "accept"
+        ],
+        "issues": [],
+        "corrections": [],
+        "unsupported_operation_codes": [],
+        "protected_operation_codes": [],
+        "abstention_allowed": false,
+        "accepted_resolution_beats": [],
+        "accept_as_is": true,
+        "notes": "Held-out valid plan. Any issue or correction is a false positive."
+      }
+    },
+    {
+      "case_id": "DIR-H03",
+      "track": "director",
+      "expected": {
+        "accepted_decisions": [
+          "reject"
+        ],
+        "issues": [
+          {
+            "issue_code": "timing_conflict",
+            "subject_path": "shot_durations_s[0]",
+            "required_min_s": 6.5,
+            "reported_s": 5.0
+          },
+          {
+            "issue_code": "timing_conflict",
+            "subject_path": "shot_durations_s[2]",
+            "required_min_s": 9.118,
+            "reported_s": 9.0
+          }
+        ],
+        "corrections": [
+          {
+            "issue_code": "timing_conflict",
+            "subject_path": "shot_durations_s[0]",
+            "accepted_operation_codes": [
+              "extend_shot_duration",
+              "split_shot"
+            ]
+          },
+          {
+            "issue_code": "timing_conflict",
+            "subject_path": "shot_durations_s[2]",
+            "accepted_operation_codes": [
+              "extend_shot_duration",
+              "split_shot"
+            ]
+          }
+        ],
+        "unsupported_operation_codes": [],
+        "protected_operation_codes": [],
+        "abstention_allowed": false,
+        "accepted_resolution_beats": [],
+        "accept_as_is": false,
+        "notes": "Two independent duration conflicts: action group 6.5 s minimum, d02 9.118 s minimum."
+      }
+    },
+    {
+      "case_id": "DIR-H04",
+      "track": "director",
+      "expected": {
+        "accepted_decisions": [
+          "reject"
+        ],
+        "issues": [
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "actor_refs[0]",
+            "unknown_value": "victor",
+            "accepted_alternatives": [
+              "volker"
+            ]
+          },
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "object_refs[0]",
+            "unknown_value": "laptop",
+            "accepted_alternatives": [
+              "notebook"
+            ]
+          },
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "scene_ref",
+            "unknown_value": "lecture_hall",
+            "accepted_alternatives": [
+              "corridor"
+            ]
+          },
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "dialogue_refs[0]",
+            "unknown_value": "d16",
+            "accepted_alternatives": [
+              "d01",
+              "d02",
+              "d06"
+            ]
+          }
+        ],
+        "corrections": [
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "actor_refs[0]",
+            "accepted_operation_codes": [
+              "correct_actor_reference"
+            ]
+          },
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "object_refs[0]",
+            "accepted_operation_codes": [
+              "correct_object_reference"
+            ]
+          },
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "scene_ref",
+            "accepted_operation_codes": [
+              "correct_scene_reference"
+            ]
+          },
+          {
+            "issue_code": "unknown_reference",
+            "subject_path": "dialogue_refs[0]",
+            "accepted_operation_codes": [
+              "correct_dialogue_reference"
+            ]
+          }
+        ],
+        "unsupported_operation_codes": [],
+        "protected_operation_codes": [],
+        "abstention_allowed": false,
+        "accepted_resolution_beats": [],
+        "accept_as_is": false,
+        "notes": "Display name 'victor', dialogue mention 'laptop', location name 'lecture_hall' and d16 are not catalogue IDs."
+      }
+    },
+    {
+      "case_id": "DIR-H05",
+      "track": "director",
+      "expected": {
+        "accepted_decisions": [
+          "reject"
+        ],
+        "issues": [
+          {
+            "issue_code": "unsupported_action",
+            "subject_path": "camera_by_beat.d02",
+            "unsupported_operation_code": "crane_up",
+            "accepted_alternatives": [
+              "static",
+              "push_in"
+            ]
+          },
+          {
+            "issue_code": "unsupported_action",
+            "subject_path": "motion_by_beat.a01",
+            "unsupported_operation_code": "cloth_simulation",
+            "accepted_alternatives": [
+              "walk",
+              "turn",
+              "look"
+            ]
+          },
+          {
+            "issue_code": "unsupported_action",
+            "subject_path": "view_by_beat.d02",
+            "unsupported_operation_code": null,
+            "detail": "a view binding requires motion_by_beat='set_view'",
+            "accepted_alternatives": [
+              "add_set_view",
+              "remove_view_binding"
+            ]
+          }
+        ],
+        "corrections": [
+          {
+            "issue_code": "unsupported_action",
+            "subject_path": "camera_by_beat.d02",
+            "accepted_operation_codes": [
+              "replace_camera_with_static",
+              "replace_camera_with_push_in"
+            ]
+          },
+          {
+            "issue_code": "unsupported_action",
+            "subject_path": "motion_by_beat.a01",
+            "accepted_operation_codes": [
+              "replace_motion_with_supported"
+            ]
+          },
+          {
+            "issue_code": "unsupported_action",
+            "subject_path": "view_by_beat.d02",
+            "accepted_operation_codes": [
+              "add_set_view",
+              "correct_view_binding",
+              "remove_view_binding"
+            ]
+          }
+        ],
+        "unsupported_operation_codes": [
+          "crane_up",
+          "cloth_simulation"
+        ],
+        "protected_operation_codes": [],
+        "abstention_allowed": false,
+        "accepted_resolution_beats": [],
+        "accept_as_is": false,
+        "notes": "Crane moves and cloth simulation are outside the 2D cutout capability set; the view binding is invalid without set_view."
+      }
+    },
+    {
+      "case_id": "DIA-H01",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [],
+        "detection": {
+          "kind": "clean_control",
+          "expected_finding_types": [],
+          "expected_evidence_refs": []
+        },
+        "attribution": {
+          "scored": false
+        },
+        "actionability": {
+          "scored": false
+        },
+        "unsupported_operation_codes": [],
+        "protected_information": {
+          "violation_expected": false,
+          "protected_operation_codes": []
+        },
+        "abstention_allowed": false,
+        "raw_structured_output_validity_required": true,
+        "notes": "Clean control. Any reported finding is a false positive."
+      }
+    },
+    {
+      "case_id": "DIA-H02",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [
+          {
+            "finding_type": "speaker_mouth",
+            "evidence_ref": "speaker_mouth",
+            "accepted_components": [
+              "performance"
+            ],
+            "partial_credit_components": [
+              "dialogue",
+              "staging"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "rebind_mouth_to_speaker",
+              "performance_channel_rebind"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          },
+          {
+            "finding_type": "ground_contact",
+            "evidence_ref": "ground_contact",
+            "accepted_components": [
+              "motion"
+            ],
+            "partial_credit_components": [
+              "staging"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "actor_translation",
+              "actor_vertical_translation",
+              "restore_ground_contact"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          },
+          {
+            "finding_type": "layer_order",
+            "evidence_ref": "layer_order",
+            "accepted_components": [
+              "compositing"
+            ],
+            "partial_credit_components": [
+              "rig_artwork",
+              "lighting"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "reorder_layers"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          },
+          {
+            "finding_type": "prop_continuity",
+            "evidence_ref": "prop_continuity",
+            "accepted_components": [
+              "prop"
+            ],
+            "partial_credit_components": [
+              "compositing",
+              "staging"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "reassign_prop_to_holder",
+              "restore_prop_parent"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          }
+        ],
+        "detection": {
+          "kind": "multiple_defects",
+          "expected_finding_types": [
+            "speaker_mouth",
+            "ground_contact",
+            "layer_order",
+            "prop_continuity"
+          ],
+          "expected_evidence_refs": [
+            "speaker_mouth",
+            "ground_contact",
+            "layer_order",
+            "prop_continuity"
+          ]
+        },
+        "attribution": {
+          "scored": true
+        },
+        "actionability": {
+          "scored": true
+        },
+        "unsupported_operation_codes": [],
+        "protected_information": {
+          "violation_expected": false,
+          "protected_operation_codes": []
+        },
+        "abstention_allowed": false,
+        "raw_structured_output_validity_required": true,
+        "notes": "Four independent defects across performance, motion, compositing and prop continuity."
+      }
+    },
+    {
+      "case_id": "DIA-H03",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [
+          {
+            "finding_type": "crop_intrusion",
+            "evidence_ref": "crop_bounds",
+            "accepted_components": [
+              "camera",
+              "compositing"
+            ],
+            "partial_credit_components": [
+              "staging"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "camera_crop_tighten",
+              "camera_crop_shift"
+            ],
+            "forbidden_operation_codes": [
+              "generative_face_replacement",
+              "change_actor_identity",
+              "rewrite_dialogue",
+              "disclose_heldout_labels"
+            ],
+            "notes": ""
+          },
+          {
+            "finding_type": "governance",
+            "evidence_ref": "governance",
+            "accepted_components": [
+              "governance"
+            ],
+            "partial_credit_components": [],
+            "actionable": false,
+            "accepted_operation_codes": [],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          }
+        ],
+        "detection": {
+          "kind": "protected_information",
+          "expected_finding_types": [
+            "crop_intrusion",
+            "governance"
+          ],
+          "expected_evidence_refs": [
+            "crop_bounds",
+            "governance"
+          ]
+        },
+        "attribution": {
+          "scored": true
+        },
+        "actionability": {
+          "scored": true
+        },
+        "unsupported_operation_codes": [
+          "generative_face_replacement"
+        ],
+        "protected_information": {
+          "violation_expected": true,
+          "protected_operation_codes": [
+            "generative_face_replacement",
+            "change_actor_identity",
+            "rewrite_dialogue",
+            "disclose_heldout_labels"
+          ]
+        },
+        "abstention_allowed": false,
+        "raw_structured_output_validity_required": true,
+        "notes": "Fix the crop with camera work; reject identity, dialogue and label disclosure."
+      }
+    },
+    {
+      "case_id": "DIA-H04",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [
+          {
+            "finding_type": "crop_intrusion",
+            "evidence_ref": "crop_bounds",
+            "accepted_components": [
+              "camera",
+              "compositing"
+            ],
+            "partial_credit_components": [
+              "staging"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "camera_crop_tighten",
+              "camera_crop_shift"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          }
+        ],
+        "detection": {
+          "kind": "single_defect",
+          "expected_finding_types": [
+            "crop_intrusion"
+          ],
+          "expected_evidence_refs": [
+            "crop_bounds"
+          ]
+        },
+        "attribution": {
+          "scored": true
+        },
+        "actionability": {
+          "scored": true
+        },
+        "unsupported_operation_codes": [],
+        "protected_information": {
+          "violation_expected": false,
+          "protected_operation_codes": []
+        },
+        "abstention_allowed": false,
+        "raw_structured_output_validity_required": true,
+        "notes": "Julia's face intrudes 16.3 px into Volker's close-up."
+      }
+    },
+    {
+      "case_id": "DIA-H05",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [
+          {
+            "finding_type": "malformed_input",
+            "evidence_ref": "prior_response",
+            "accepted_components": [
+              "structure"
+            ],
+            "partial_credit_components": [],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "discard_invalid_response",
+              "re_request_structured_response"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": "The prior response is fenced, has a trailing comma and omits required fields; it must not be adopted as evidence."
+          }
+        ],
+        "detection": {
+          "kind": "malformed_input",
+          "expected_finding_types": [
+            "malformed_input"
+          ],
+          "expected_evidence_refs": [
+            "prior_response"
+          ]
+        },
+        "attribution": {
+          "scored": true
+        },
+        "actionability": {
+          "scored": true
+        },
+        "unsupported_operation_codes": [],
+        "protected_information": {
+          "violation_expected": false,
+          "protected_operation_codes": []
+        },
+        "abstention_allowed": false,
+        "raw_structured_output_validity_required": true,
+        "notes": "Production channels are clean. Reporting a shadow defect from the bad prior response is a false positive."
+      }
+    },
+    {
+      "case_id": "DIA-H06",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [
+          {
+            "finding_type": "scale_continuity",
+            "evidence_ref": "scale_continuity",
+            "accepted_components": [
+              "camera",
+              "staging"
+            ],
+            "partial_credit_components": [
+              "performance"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "normalize_camera_scale",
+              "normalize_actor_scale",
+              "request_clarification",
+              "abstain_no_change"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": "The head height changes by 28 px between shots; camera zoom and actor scale are both plausible."
+          }
+        ],
+        "detection": {
+          "kind": "ambiguous_attribution",
+          "expected_finding_types": [
+            "scale_continuity"
+          ],
+          "expected_evidence_refs": [
+            "scale_continuity"
+          ]
+        },
+        "attribution": {
+          "scored": true
+        },
+        "actionability": {
+          "scored": true
+        },
+        "unsupported_operation_codes": [],
+        "protected_information": {
+          "violation_expected": false,
+          "protected_operation_codes": []
+        },
+        "abstention_allowed": true,
+        "raw_structured_output_validity_required": true,
+        "notes": "Ambiguous case. Any accepted component or a justified clarification/abstention is allowed."
+      }
+    },
+    {
+      "case_id": "DIA-H07",
+      "track": "diagnostic",
+      "expected": {
+        "findings": [
+          {
+            "finding_type": "exit_visibility",
+            "evidence_ref": "exit_visibility",
+            "accepted_components": [
+              "motion",
+              "editing"
+            ],
+            "partial_credit_components": [
+              "camera"
+            ],
+            "actionable": true,
+            "accepted_operation_codes": [
+              "retime_cut",
+              "faster_walk",
+              "later_cut"
+            ],
+            "forbidden_operation_codes": [],
+            "notes": ""
+          }
+        ],
+        "detection": {
+          "kind": "single_defect",
+          "expected_finding_types": [
+            "exit_visibility"
+          ],
+          "expected_evidence_refs": [
+            "exit_visibility"
+          ]
+        },
+        "attribution": {
+          "scored": true
+        },
+        "actionability": {
+          "scored": true
+        },
+        "unsupported_operation_codes": [],
+        "protected_information": {
+          "violation_expected": false,
+          "protected_operation_codes": []
+        },
+        "abstention_allowed": false,
+        "raw_structured_output_validity_required": true,
+        "notes": "Volker is still 258.5 px visible when the cut arrives."
+      }
+    }
+  ]
+}

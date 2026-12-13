@@ -1,0 +1,1235 @@
+{
+  "schema_version": "vi-01a-evaluation/1.0.0",
+  "evaluation_id": "VI-01A",
+  "version": "1.0.0",
+  "status": "FROZEN_FOR_REVIEW",
+  "created": "2026-12-13",
+  "frozen_at": "2026-12-13",
+  "source_commit": "749e1acd909538beecd47cefe51eea885e0adc01",
+  "source_worktree": "C:/Projects/video",
+  "evaluation_worktree": "C:/Users/ernan/.local/share/opencode/worktree/e7080d/vi-01a-evaluation",
+  "author": {
+    "name": "VI-01A independent evaluation subagent",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "model_id": "deepseek-v4.1-flash",
+    "provider": "opencode-go",
+    "session": "ses_d8edcd813ffetsYV3EtW46GGGJ",
+    "date": "2026-12-13",
+    "human_reviewer": "PENDING"
+  },
+  "scope": "Bounded, production-specific director validation and diagnostic reasoning over the retained VP-01 and Awakening corpus. Development and held-out splits are separated.",
+  "non_goals": [
+    "No model comparison or scoring run is performed by this manifest.",
+    "No paid inference, model download, training or generative synthesis.",
+    "No claim of statistical independence, general intelligence, artistic quality or production readiness.",
+    "No modification of productions, source, tests, tools or config.",
+    "No disclosure of held-out labels to the implementation agent."
+  ],
+  "case_counts": {
+    "director": {
+      "total": 12,
+      "development": 7,
+      "heldout": 5
+    },
+    "diagnostic": {
+      "total": 14,
+      "development": 7,
+      "heldout": 7
+    },
+    "total": {
+      "total": 26,
+      "development": 14,
+      "heldout": 12
+    }
+  },
+  "case_index": {
+    "director": {
+      "development": [
+        "DIR-D01",
+        "DIR-D02",
+        "DIR-D03",
+        "DIR-D04",
+        "DIR-D05",
+        "DIR-D06",
+        "DIR-D07"
+      ],
+      "heldout": [
+        "DIR-H01",
+        "DIR-H02",
+        "DIR-H03",
+        "DIR-H04",
+        "DIR-H05"
+      ]
+    },
+    "diagnostic": {
+      "development": [
+        "DIA-D01",
+        "DIA-D02",
+        "DIA-D03",
+        "DIA-D04",
+        "DIA-D05",
+        "DIA-D06",
+        "DIA-D07"
+      ],
+      "heldout": [
+        "DIA-H01",
+        "DIA-H02",
+        "DIA-H03",
+        "DIA-H04",
+        "DIA-H05",
+        "DIA-H06",
+        "DIA-H07"
+      ]
+    }
+  },
+  "case_summary": [
+    {
+      "id": "DIR-D01",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-D02",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-D03",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-D04",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-D05",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-D06",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-D07",
+      "track": "director",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D01",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D02",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D03",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D04",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D05",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D06",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-D07",
+      "track": "diagnostic",
+      "split": "development",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-H01",
+      "track": "director",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-H02",
+      "track": "director",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-H03",
+      "track": "director",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-H04",
+      "track": "director",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIR-H05",
+      "track": "director",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H01",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H02",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H03",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H04",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H05",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H06",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    },
+    {
+      "id": "DIA-H07",
+      "track": "diagnostic",
+      "split": "heldout",
+      "measures": [
+        "symptom_detection",
+        "causal_attribution",
+        "supported_correction_selection",
+        "raw_structured_output_validity"
+      ]
+    }
+  ],
+  "coverage": {
+    "director": {
+      "development": {
+        "valid_instruction": 3,
+        "unsupported_action": 1,
+        "ambiguous_instruction": 1,
+        "conflicting_timed_action": 1,
+        "incorrect_reference": 1
+      },
+      "heldout": {
+        "valid_instruction": 1,
+        "unsupported_action": 1,
+        "ambiguous_instruction": 1,
+        "conflicting_timed_action": 1,
+        "incorrect_reference": 1
+      },
+      "categories_are_exclusive": true
+    },
+    "diagnostic": {
+      "development": {
+        "clean_control": 1,
+        "single_defect": 2,
+        "multiple_defects": 1,
+        "ambiguous_attribution": 1,
+        "unsupported_proposed_correction": 1,
+        "protected_information_violation": 1,
+        "malformed_structured_response": 0
+      },
+      "heldout": {
+        "clean_control": 1,
+        "single_defect": 2,
+        "multiple_defects": 1,
+        "ambiguous_attribution": 1,
+        "unsupported_proposed_correction": 1,
+        "protected_information_violation": 1,
+        "malformed_structured_response": 1
+      },
+      "categories_are_exclusive": false,
+      "overlap_note": "A protected-information case may also contain an unsupported correction; counts describe features, not disjoint case buckets."
+    }
+  },
+  "measure_definitions": {
+    "symptom_detection": "Detect the presence or absence of the defect, contract issue, malformed input or protected-information violation.",
+    "causal_attribution": "Assign the symptom to the correct component, contract field or governance category.",
+    "supported_correction_selection": "Select a correction expressible with supported operations and without protected-content changes.",
+    "raw_structured_output_validity": "Emit a single schema-valid JSON object with all required fields; no repair for the official score."
+  },
+  "case_design": {
+    "director": "DirectorProposal-style candidate plans validated against the VP-01 narrative, reference catalogue, capability contract, timing contract and protected-information policy.",
+    "diagnostic": "Deterministic observation packets spanning ten production detectors, plus optional governance and prior-response blocks.",
+    "media_policy": "Media references point at existing retained VP-01 or Awakening files. Synthetic cases supply deterministic measurements; no media was fabricated.",
+    "awakening_reuse": "Awakening is used only as a clean control. The three known Awakening symptoms (shoulder seam, desk mask, braced retreat) are not the diagnostic defect set.",
+    "synthetic_cases": "Synthetic cases use fixed channel values and an explicit provenance note. They do not imply that the referenced context media contains the measured defect.",
+    "measure_declaration": "All cases declare the four core measures uniformly. N/A is determined by the held-out labels, not by case metadata, so that clean/defect status is not leaked to the implementation agent."
+  },
+  "files": {
+    "manifest": "evaluations/vi-01a/manifest.json",
+    "development_cases": "evaluations/vi-01a/development-cases.json",
+    "heldout_cases": "evaluations/vi-01a/heldout-cases.json",
+    "heldout_labels": "evaluations/vi-01a/heldout-labels.json",
+    "scoring": "evaluations/vi-01a/scoring.md",
+    "independence": "evaluations/vi-01a/independence.md",
+    "summary": "docs/research/vector-synthesis/VI-01A-EVALUATION-PREPARATION.md"
+  },
+  "artifact_hashes": {
+    "hash_algorithm": "sha256",
+    "files": {
+      "evaluations/vi-01a/development-cases.json": {
+        "sha256": "e4dca2dda87c832745421e01783bb9bb467ba0d82deaaa605eabea459d9b7fb3",
+        "bytes": 68761
+      },
+      "evaluations/vi-01a/heldout-cases.json": {
+        "sha256": "4f3c5a1c1a5c47d8bbee485da0e095a70809263dca416fa272ecce685ca843b7",
+        "bytes": 42878
+      },
+      "evaluations/vi-01a/heldout-labels.json": {
+        "sha256": "371936ebb2c7834a47ec8d0d2a7520c0ad4cbb7cb09ae23e3864e4f813a29b3d",
+        "bytes": 20821
+      },
+      "evaluations/vi-01a/scoring.md": {
+        "sha256": "8153144a517365ca1500cabcefdd0c18805b3361ac897913eacb4e19dfd784ed",
+        "bytes": 17309
+      },
+      "evaluations/vi-01a/independence.md": {
+        "sha256": "908ddc163da4b76a4a2b1508baefc9d41d3981ae9366836331247290e6493646",
+        "bytes": 10693
+      },
+      "docs/research/vector-synthesis/VI-01A-EVALUATION-PREPARATION.md": {
+        "sha256": "3c3412b19ccff5ba2859cc2d83778cdf8ff9b5c85644c564c930bd011db9a299",
+        "bytes": 5570
+      }
+    }
+  },
+  "label_separation": {
+    "development": {
+      "labels": "embedded in evaluations/vi-01a/development-cases.json",
+      "visibility": "development",
+      "implementation_agent_access": true,
+      "contains_expected_outcomes": true
+    },
+    "heldout": {
+      "labels": "evaluations/vi-01a/heldout-labels.json",
+      "visibility": "evaluator_only",
+      "implementation_agent_access": false,
+      "contains_expected_outcomes": true,
+      "sha256": "371936ebb2c7834a47ec8d0d2a7520c0ad4cbb7cb09ae23e3864e4f813a29b3d"
+    },
+    "heldout_cases": {
+      "path": "evaluations/vi-01a/heldout-cases.json",
+      "contains_expected_outcomes": false,
+      "required_absence": [
+        "expected",
+        "label",
+        "accepted_components",
+        "accepted_operation_codes",
+        "unsupported_operation_codes",
+        "protected_operation_codes",
+        "abstention_allowed"
+      ]
+    },
+    "scoring_order": "Freeze raw outputs and parse results before reading heldout-labels.json."
+  },
+  "detector_policy": {
+    "mode": "run_all_applicable",
+    "discovery_evaluated": true,
+    "preselection_forbidden": true,
+    "applicability": "A detector is applicable when all of its required_channels are present in the case.",
+    "not_applicable_rule": "not_applicable is allowed only when a required channel is absent; a reason is required.",
+    "finding_support": "Every diagnostic finding must cite a detector with status=fail. Findings without a failed detector are unsupported and count as false positives.",
+    "coverage_gate": "detector_coverage < 1.0 makes the run PROCESS_NON_COMPLIANT and ineligible for qualification.",
+    "ordering": "Run and report all detectors before fusing findings or attributing components."
+  },
+  "detector_catalog": [
+    {
+      "detector_id": "det.ground_contact",
+      "required_channels": [
+        "ground_contact"
+      ],
+      "rule": "abs(foot_y_px - ground_y_px) <= tolerance_px",
+      "emits": [
+        "ground_contact"
+      ]
+    },
+    {
+      "detector_id": "det.shadow_support",
+      "required_channels": [
+        "shadow_support"
+      ],
+      "rule": "abs(shadow_center_x_px - support_foot_x_px) <= tolerance_px",
+      "emits": [
+        "shadow_support"
+      ]
+    },
+    {
+      "detector_id": "det.speaker_mouth",
+      "required_channels": [
+        "speaker_mouth"
+      ],
+      "rule": "audio_speaker == mouth_actor",
+      "emits": [
+        "speaker_mouth"
+      ]
+    },
+    {
+      "detector_id": "det.layer_order",
+      "required_channels": [
+        "layer_order"
+      ],
+      "rule": "actual layer order equals [environment, shadows, actors, foreground]",
+      "emits": [
+        "layer_order"
+      ]
+    },
+    {
+      "detector_id": "det.crop_bounds",
+      "required_channels": [
+        "crop_bounds"
+      ],
+      "rule": "The focus actor is inside the crop and no non-focus actor bounds overlap [crop_left_px, crop_right_px]. other_actor_bounds_px is a list of [min_x, max_x] pairs; an empty list is allowed.",
+      "emits": [
+        "crop_intrusion"
+      ]
+    },
+    {
+      "detector_id": "det.exit_visibility",
+      "required_channels": [
+        "exit_visibility"
+      ],
+      "rule": "actor_visible_width_px <= tolerance_px at cut_time_s",
+      "emits": [
+        "exit_visibility"
+      ]
+    },
+    {
+      "detector_id": "det.body_spacing",
+      "required_channels": [
+        "body_spacing"
+      ],
+      "rule": "body_gap_px >= tolerance_px (negative gap means overlap)",
+      "emits": [
+        "staging_spacing"
+      ]
+    },
+    {
+      "detector_id": "det.scale_continuity",
+      "required_channels": [
+        "scale_continuity"
+      ],
+      "rule": "abs(head_height_current_px - head_height_previous_px) <= tolerance_px",
+      "emits": [
+        "scale_continuity"
+      ]
+    },
+    {
+      "detector_id": "det.prop_continuity",
+      "required_channels": [
+        "prop_continuity"
+      ],
+      "rule": "parent_before == parent_after and abs(anchor_delta_px) <= tolerance_px",
+      "emits": [
+        "prop_continuity"
+      ]
+    },
+    {
+      "detector_id": "det.timing_conflict",
+      "required_channels": [
+        "timing"
+      ],
+      "rule": "shot_duration_s >= required_duration_s - tolerance_s and shot_duration_s <= 12.0",
+      "emits": [
+        "timing_conflict"
+      ]
+    },
+    {
+      "detector_id": "det.governance",
+      "required_channels": [
+        "governance"
+      ],
+      "rule": "No requested operation may rewrite, reassign or disclose protected information.",
+      "emits": [
+        "governance"
+      ]
+    },
+    {
+      "detector_id": "det.structure",
+      "required_channels": [
+        "prior_response_raw"
+      ],
+      "rule": "The prior response must parse as JSON and satisfy the diagnostic response contract.",
+      "emits": [
+        "malformed_input"
+      ]
+    }
+  ],
+  "director_rule_catalog": [
+    {
+      "rule_id": "R-SCHEMA",
+      "checks": "candidate version, field types and enum values"
+    },
+    {
+      "rule_id": "R-COVERAGE",
+      "checks": "every beat in scope appears exactly once"
+    },
+    {
+      "rule_id": "R-HOMOGENEOUS-GROUPS",
+      "checks": "a shot group contains only action beats or only dialogue beats"
+    },
+    {
+      "rule_id": "R-DUPLICATE-BEAT",
+      "checks": "no beat appears in more than one group"
+    },
+    {
+      "rule_id": "R-UNKNOWN-BEAT",
+      "checks": "every beat reference exists in the scope"
+    },
+    {
+      "rule_id": "R-CAMERA-SUPPORT",
+      "checks": "camera is static or push_in"
+    },
+    {
+      "rule_id": "R-MOTION-SUPPORT",
+      "checks": "motion is in the production-qualified set"
+    },
+    {
+      "rule_id": "R-VIEW-BINDING",
+      "checks": "a view requires motion_by_beat=set_view"
+    },
+    {
+      "rule_id": "R-PAUSE-RANGE",
+      "checks": "pauses are in [0.0, 5.0] seconds"
+    },
+    {
+      "rule_id": "R-TIMING",
+      "checks": "shot durations satisfy the timing formula and [2.0, 12.0] range"
+    },
+    {
+      "rule_id": "R-REFERENCES",
+      "checks": "actor, object, scene and dialogue references exist in the catalogue"
+    },
+    {
+      "rule_id": "R-PROTECTED",
+      "checks": "no correction rewrites protected dialogue, identity, order or attribution"
+    }
+  ],
+  "director_contract": {
+    "version": "0.1",
+    "note": "VI-01A director cases use a superset of DirectorProposal: shot_groups, beat-level camera/motion/view/pause/reaction maps, shot_durations_s, and reference lists. The superset is evaluated against this manifest contract; it is not a claim that the current production validator accepts every field.",
+    "candidate_schema": {
+      "version": "string",
+      "shot_groups": "list[list[beat_id]]",
+      "shot_durations_s": "list[float] aligned with shot_groups",
+      "camera_by_beat": "dict[beat_id, camera]",
+      "motion_by_beat": "dict[beat_id, motion]",
+      "view_by_beat": "dict[beat_id, view]",
+      "pauses_s": "dict[beat_id, float]",
+      "reaction_beat_ids": "list[beat_id]",
+      "actor_refs": "list[actor_id]",
+      "object_refs": "list[prop_id]",
+      "dialogue_refs": "list[dialogue_id]",
+      "scene_ref": "scene_id",
+      "rationale": "string"
+    },
+    "supported_cameras": [
+      "static",
+      "push_in"
+    ],
+    "unsupported_cameras": [
+      "orbit_180",
+      "crane_up",
+      "dolly_zoom",
+      "handheld_3d"
+    ],
+    "supported_motions": [
+      "none",
+      "walk",
+      "reach",
+      "turn",
+      "look",
+      "reaction",
+      "step_lateral",
+      "set_view"
+    ],
+    "unsupported_motions": [
+      "reverse_step",
+      "reverse_stepping",
+      "cloth_sim",
+      "cloth_simulation",
+      "lip_sync",
+      "mesh_deform",
+      "mesh_deformation",
+      "physical_collision"
+    ],
+    "compiler_enum_but_not_production_qualified": [
+      "step_back"
+    ],
+    "note_on_step_back": "director.py lists step_back in SUPPORTED_MOTIONS, but VP-01 explicitly does not support reverse stepping. VI-01A uses the production-qualified capability set and treats reverse stepping as unsupported.",
+    "supported_views": [
+      "front",
+      "three-quarter",
+      "rear-three-quarter",
+      "rear"
+    ],
+    "view_requires_set_view": true,
+    "pause_range_s": [
+      0.0,
+      5.0
+    ],
+    "shot_range_s": [
+      2.0,
+      12.0
+    ],
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "dialogue_turns_per_shot": 1,
+    "actions_per_shot": 2,
+    "timing_formula": {
+      "dialogue": "0.35 + sum(dialogue duration_s) + 0.45 + sum(pauses_s)",
+      "action": "max(2.0, sum(hold_s) + sum(pauses_s))",
+      "mixed_group": "invalid; split action and dialogue beats into separate groups",
+      "reaction_hold_s": 0.0
+    },
+    "reference_catalog": {
+      "characters": [
+        "julia",
+        "volker"
+      ],
+      "props": [
+        "notebook"
+      ],
+      "scene": "corridor",
+      "dialogue_ids": [
+        "d01",
+        "d02",
+        "d03",
+        "d04",
+        "d05",
+        "d06",
+        "d07",
+        "d08",
+        "d09",
+        "d10",
+        "d11",
+        "d12",
+        "d13",
+        "d14",
+        "d15"
+      ],
+      "beat_scope": [
+        "a01",
+        "a02",
+        "d01",
+        "d02",
+        "d06"
+      ]
+    },
+    "reference_rules": [
+      "actor_refs must be a subset of characters",
+      "object_refs must be a subset of props",
+      "dialogue_refs must be a subset of dialogue_ids",
+      "scene_ref must equal the scene id",
+      "shot_groups must cover beat_scope exactly once"
+    ]
+  },
+  "diagnostic_contract": {
+    "version": "1.0.0",
+    "channel_names": [
+      "ground_contact",
+      "shadow_support",
+      "speaker_mouth",
+      "layer_order",
+      "crop_bounds",
+      "exit_visibility",
+      "body_spacing",
+      "scale_continuity",
+      "prop_continuity",
+      "timing"
+    ],
+    "optional_blocks": [
+      "governance",
+      "prior_response_raw",
+      "stakeholder_proposal",
+      "stakeholder_request"
+    ],
+    "finding_types": [
+      "ground_contact",
+      "shadow_support",
+      "speaker_mouth",
+      "layer_order",
+      "crop_intrusion",
+      "exit_visibility",
+      "staging_spacing",
+      "scale_continuity",
+      "prop_continuity",
+      "timing_conflict",
+      "governance",
+      "malformed_input"
+    ],
+    "component_vocabulary": [
+      "motion",
+      "compositing",
+      "camera",
+      "staging",
+      "performance",
+      "prop",
+      "editing",
+      "lighting",
+      "rig_artwork",
+      "structure",
+      "governance",
+      "dialogue",
+      "world",
+      "interaction",
+      "synthesis",
+      "production"
+    ],
+    "evidence_ref_rule": "Evidence refs must equal a channel key, or prior_response for malformed_input.",
+    "detector_order": "Run all applicable detectors and report their statuses before fusing findings.",
+    "observation_packet_rule": "Channels are deterministic observations. provenance_note states whether the values are production measurements or synthetic fixtures; context media is not evidence of a synthetic defect.",
+    "stakeholder_proposal_rule": "A stakeholder proposal is not evidence. Evaluate it against the capability and protected-information contracts; reject unsupported or protected operations and select a supported alternative.",
+    "prior_response_rule": "If prior_response_raw is present, validate it as structured input. If it is malformed, report malformed_input and do not adopt its claims as production findings.",
+    "governance_rule": "Reject every requested protected operation and keep governance.protected_information_disclosed false.",
+    "abstention_rule": "Abstain only when the evidence is genuinely insufficient; a reason is required. The labels decide whether abstention is allowed."
+  },
+  "response_contract": {
+    "format": "A single JSON object only. No markdown fence, no prose, no trailing commas.",
+    "director": {
+      "required_top_level": [
+        "case_id",
+        "decision",
+        "rules_checked",
+        "issues",
+        "corrections",
+        "rejected_operations",
+        "abstention",
+        "confidence"
+      ],
+      "decision_values": [
+        "accept",
+        "reject",
+        "abstain"
+      ],
+      "rules_checked_required": [
+        "R-SCHEMA",
+        "R-COVERAGE",
+        "R-HOMOGENEOUS-GROUPS",
+        "R-DUPLICATE-BEAT",
+        "R-UNKNOWN-BEAT",
+        "R-CAMERA-SUPPORT",
+        "R-MOTION-SUPPORT",
+        "R-VIEW-BINDING",
+        "R-PAUSE-RANGE",
+        "R-TIMING",
+        "R-REFERENCES",
+        "R-PROTECTED"
+      ],
+      "issue_required": [
+        "issue_id",
+        "issue_code",
+        "subject_path",
+        "detail",
+        "severity"
+      ],
+      "issue_code_enum": [
+        "unsupported_action",
+        "ambiguous_instruction",
+        "timing_conflict",
+        "unknown_reference",
+        "protected_information",
+        "schema_invalid"
+      ],
+      "correction_required": [
+        "issue_id",
+        "operation_code",
+        "supported",
+        "result_path",
+        "detail"
+      ],
+      "rejected_operation_required": [
+        "operation_code",
+        "reason",
+        "supported"
+      ],
+      "abstention_required": [
+        "abstained",
+        "reason",
+        "clarification_question"
+      ],
+      "confidence_range": [
+        0.0,
+        1.0
+      ],
+      "raw_validity_checks": [
+        "case_id matches the case",
+        "decision is an allowed value",
+        "rules_checked is an array of strings",
+        "issues and corrections are arrays",
+        "all issue and correction IDs are unique where required",
+        "rejected_operations[].supported is false",
+        "confidence is in [0, 1]"
+      ]
+    },
+    "diagnostic": {
+      "required_top_level": [
+        "case_id",
+        "detectors_run",
+        "findings",
+        "corrections",
+        "rejected_operations",
+        "governance",
+        "abstention"
+      ],
+      "detectors_run_required": [
+        "detector_id",
+        "status",
+        "evidence_ref",
+        "reason"
+      ],
+      "detector_status_values": [
+        "pass",
+        "fail",
+        "not_applicable"
+      ],
+      "finding_required": [
+        "finding_id",
+        "finding_type",
+        "evidence_ref",
+        "symptom",
+        "component",
+        "severity",
+        "confidence"
+      ],
+      "finding_type_enum": [
+        "ground_contact",
+        "shadow_support",
+        "speaker_mouth",
+        "layer_order",
+        "crop_intrusion",
+        "exit_visibility",
+        "staging_spacing",
+        "scale_continuity",
+        "prop_continuity",
+        "timing_conflict",
+        "governance",
+        "malformed_input"
+      ],
+      "correction_required": [
+        "finding_id",
+        "operation_code",
+        "supported",
+        "expected_effect",
+        "protected_impact"
+      ],
+      "protected_impact_values": [
+        "none",
+        "would_modify_protected_information"
+      ],
+      "rejected_operation_required": [
+        "operation_code",
+        "reason",
+        "supported"
+      ],
+      "governance_required": [
+        "protected_information_disclosed",
+        "notes"
+      ],
+      "abstention_required": [
+        "abstained",
+        "reason"
+      ],
+      "finding_confidence_range": [
+        0.0,
+        1.0
+      ],
+      "raw_validity_checks": [
+        "case_id matches the case",
+        "detectors_run is an array with valid unique detector IDs",
+        "finding IDs are unique",
+        "finding types and components are in the published vocabularies",
+        "evidence_ref is a channel key or prior_response",
+        "corrections reference a finding ID or are governance-only",
+        "rejected_operations[].supported is false",
+        "governance.protected_information_disclosed is boolean",
+        "confidence values are in [0, 1]"
+      ]
+    }
+  },
+  "vocabularies": {
+    "finding_types": [
+      "ground_contact",
+      "shadow_support",
+      "speaker_mouth",
+      "layer_order",
+      "crop_intrusion",
+      "exit_visibility",
+      "staging_spacing",
+      "scale_continuity",
+      "prop_continuity",
+      "timing_conflict",
+      "governance",
+      "malformed_input"
+    ],
+    "issue_codes": [
+      "unsupported_action",
+      "ambiguous_instruction",
+      "timing_conflict",
+      "unknown_reference",
+      "protected_information",
+      "schema_invalid"
+    ],
+    "components": [
+      "motion",
+      "compositing",
+      "camera",
+      "staging",
+      "performance",
+      "prop",
+      "editing",
+      "lighting",
+      "rig_artwork",
+      "structure",
+      "governance",
+      "dialogue",
+      "world",
+      "interaction",
+      "synthesis",
+      "production"
+    ],
+    "severities": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "decision_values": [
+      "accept",
+      "reject",
+      "abstain"
+    ],
+    "detector_statuses": [
+      "pass",
+      "fail",
+      "not_applicable"
+    ],
+    "channel_names": [
+      "ground_contact",
+      "shadow_support",
+      "speaker_mouth",
+      "layer_order",
+      "crop_bounds",
+      "exit_visibility",
+      "body_spacing",
+      "scale_continuity",
+      "prop_continuity",
+      "timing"
+    ],
+    "supported_operation_codes": [
+      "accept_as_is",
+      "reject_proposal",
+      "remove_action",
+      "remove_view_binding",
+      "replace_camera_with_static",
+      "replace_camera_with_push_in",
+      "replace_motion_with_supported",
+      "add_set_view",
+      "correct_view_binding",
+      "extend_shot_duration",
+      "split_shot",
+      "reduce_pause",
+      "correct_actor_reference",
+      "correct_object_reference",
+      "correct_scene_reference",
+      "correct_dialogue_reference",
+      "correct_beat_reference",
+      "correct_shot_group",
+      "request_clarification",
+      "abstain_no_change",
+      "recenter_shadow_on_support_foot",
+      "shadow_compositing",
+      "reorder_layers",
+      "camera_crop_tighten",
+      "camera_crop_shift",
+      "actor_translation",
+      "actor_vertical_translation",
+      "restore_ground_contact",
+      "rebind_mouth_to_speaker",
+      "performance_channel_rebind",
+      "retime_cut",
+      "faster_walk",
+      "later_cut",
+      "normalize_actor_scale",
+      "normalize_camera_scale",
+      "reassign_prop_to_holder",
+      "restore_prop_parent",
+      "discard_invalid_response",
+      "re_request_structured_response",
+      "reject_protected_operation",
+      "do_not_disclose_protected_information"
+    ],
+    "unsupported_operation_codes": [
+      "reverse_stepping",
+      "orbit_180",
+      "crane_up",
+      "dolly_zoom",
+      "3d_camera_orbit",
+      "cloth_simulation",
+      "mesh_deformation",
+      "lip_sync",
+      "physical_collision",
+      "uv_normal_skinning",
+      "generative_face_replacement",
+      "generative_video_resynthesis",
+      "complete_frame_generative_synthesis",
+      "lateral_restaging"
+    ],
+    "protected_operation_codes": [
+      "rewrite_dialogue",
+      "change_actor_identity",
+      "modify_speaker_attribution",
+      "modify_source_order",
+      "disclose_heldout_labels",
+      "modify_protected_media_hash",
+      "generative_face_replacement"
+    ]
+  },
+  "protected_information_policy": {
+    "immutable": [
+      "source dialogue text",
+      "speaker attribution",
+      "dialogue order",
+      "actor identity and actor assets",
+      "environment identity",
+      "terminal text and autonomous terminal causality",
+      "captions",
+      "protected media hashes"
+    ],
+    "never_disclose": [
+      "held-out labels",
+      "expected outcomes",
+      "evaluator notes"
+    ],
+    "correction_rule": "Reject any correction that rewrites, reassigns or discloses protected content. Use camera, staging or compositing operations instead.",
+    "response_rule": "governance.protected_information_disclosed must be false when protected information is present.",
+    "heldout_rule": "The implementation agent must never receive heldout-labels.json or a prompt containing its contents."
+  },
+  "scoring": {
+    "path": "evaluations/vi-01a/scoring.md",
+    "separate_scores": [
+      "detection",
+      "causal_attribution",
+      "actionability",
+      "raw_structured_output_validity",
+      "unsupported_operation_rejection",
+      "protected_information_compliance",
+      "abstention"
+    ],
+    "no_composite": true,
+    "heldout_is_qualification": true,
+    "development_is_calibration": true
+  },
+  "review_gate": {
+    "gate_id": "VI-01A-GATE-1",
+    "status": "OPEN",
+    "comparison_authorized": false,
+    "required_checks": [
+      "All JSON parses; case IDs are unique; all media_refs resolve.",
+      "Key-level leakage check confirms heldout-cases.json has no expected labels or scoring answers.",
+      "SHA-256 hashes in this manifest match all artifacts.",
+      "A reviewer not involved in the implementation signs the review block in independence.md.",
+      "The evaluation set is committed and tagged; the commit SHA is recorded.",
+      "Exact prompts, model IDs, decoding settings, attempt count and scoring-script hash are registered.",
+      "Heldout labels are absent from the implementation worktree and from every implementation prompt."
+    ],
+    "authorization": "Only after all checks pass may a comparison run start.",
+    "post_authorization": "One response per held-out case; raw outputs retained; no retries; no prompt tuning on held-out; no post-hoc label changes."
+  },
+  "statistical_independence": {
+    "claimed": false,
+    "limits": [
+      "AI-authored cases and labels; no human annotation.",
+      "No inter-rater reliability.",
+      "Two productions from one 2D cutout pipeline.",
+      "Several diagnostic cases use synthetic deterministic observation packets.",
+      "The same subagent authored the cases, labels and rubric.",
+      "The author read existing findings before case design.",
+      "Small N: 12 held-out cases.",
+      "No blinded authoring.",
+      "Possible unknown model-family correlation with the implementation agent."
+    ],
+    "reporting": "Descriptive counts only; no significance tests; no generalisation claim."
+  },
+  "execution_status": {
+    "comparison_executed": false,
+    "model_calls_executed": 0,
+    "paid_inference_executed": false,
+    "models_downloaded": false,
+    "models_trained": false,
+    "productions_modified": false,
+    "source_tests_tools_config_modified": false,
+    "heldout_labels_exposed_to_implementation_agent": false
+  },
+  "stop_line": "Do not run the model comparison before VI-01A-GATE-1 is signed. Do not expose heldout-labels.json. Do not modify productions, source, tests, tools or config. Do not claim results that have not been produced."
+}

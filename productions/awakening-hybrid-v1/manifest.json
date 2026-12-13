@@ -1,0 +1,44 @@
+{
+  "schema_version": "vs-07-hybrid/0.1",
+  "h0": {
+    "film": "../awakening-vector-v1a/candidates/v5-combined/film.mp4",
+    "sha256": "81e626167f40a6bd39cf573da87f117125b70987d9b9ddd0f770e4c1cd1fb1dd"
+  },
+  "h1_native": {
+    "native": "reports/native-s4.png",
+    "raster": "reports/raster-s4.png",
+    "pair": "reports/native-vs-crop.png",
+    "note": "same pose/actor/terminal; native stage 2560\u00d71440"
+  },
+  "h2_raster": {
+    "film": "candidates/h2-raster-shot/film.mp4",
+    "sha256": "a4702e913dec19df9071a5d9dbc61edadf3bbcdd5684f65657f6008e127decce",
+    "bytes": 110808
+  },
+  "h3_blender": {
+    "film": "candidates/h3-blender-shot/film.mp4",
+    "sha256": "59ed3b6436045a7509fd5aca87a86a8bce409c720a3e722110124b6a3d7052f0",
+    "bytes": 273790
+  },
+  "h4_complete": {
+    "film": "film.mp4",
+    "sha256": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c",
+    "bytes": 1969106,
+    "wall_s": 907.72,
+    "wall_breakdown_s": {
+      "initial_full_build": 645.06,
+      "closeup_rebuild_and_project": 262.66,
+      "total": 907.72
+    }
+  },
+  "h5_synthesis": {
+    "status": "NOT_EVALUATED",
+    "reason": "no authorised new inference was required and no protected-information test was run"
+  },
+  "blender": {
+    "rgb": "assets/blender/lab-rgb-2560.png",
+    "depth": "assets/blender/lab-depth-2560.png",
+    "foreground_mask": "assets/blender/lab-foreground-mask-2560.png",
+    "scene": "assets/blender/awakening-lab.blend"
+  }
+}

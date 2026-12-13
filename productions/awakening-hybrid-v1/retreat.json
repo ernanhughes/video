@@ -1,0 +1,13 @@
+{
+  "schema_version": "vs-07-retreat/0.1",
+  "shot": "s6",
+  "previous": "VS-06/VS-06A braced root translation",
+  "current": "VS-07 H4 uses the same braced 34 px root retreat; no reverse contact gait",
+  "root_displacement_px": 34,
+  "duration_s": 1.0,
+  "planted_foot_constraint": false,
+  "ground_penetration_measured": false,
+  "foot_slide_measured": false,
+  "explicit_limitation": "The rig/pipeline still has no reverse contact-constrained stepping. The braced step is an authored visual improvement, not foot IK. No natural-gait claim is made.",
+  "status": "PARTIAL"
+}

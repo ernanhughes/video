@@ -1,0 +1,22 @@
+{
+  "schema_version": "vs-07-clean-rebuild/0.1",
+  "workspace": "fresh clone of the committed VS-07 revision",
+  "commit": "ec6d4254111b2bcccec1c4ebb8610748eabdee68",
+  "clean_before_build": true,
+  "dirty_after_build": [],
+  "h4_wall_s": 542.11,
+  "checks": {
+    "h4_complete": {
+      "expected": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c",
+      "produced": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c",
+      "ok": true
+    },
+    "blender_rgb": {
+      "expected": "bd133f28087cfc3cf723b334b05066905c9c87dd9eaac7f3956c9b84807138bd",
+      "produced": "bd133f28087cfc3cf723b334b05066905c9c87dd9eaac7f3956c9b84807138bd",
+      "ok": true
+    }
+  },
+  "verdict": "PASS",
+  "note": "Blender RGB/depth/mask and the .blend are retained inputs; H4 is recomposed and rendered from them. No model inference."
+}

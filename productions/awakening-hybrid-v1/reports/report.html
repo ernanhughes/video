@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>The Awakening — VS-07 hybrid production</title><style>
+body{margin:0;background:#0c1118;color:#dce6ef;font:16px/1.55 Segoe UI,Arial}
+main{max-width:1180px;margin:auto;padding:32px}h1,h2{font-weight:600}
+video,img{width:100%;background:#000;border:1px solid #263748}
+a{color:#7dd3c7}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #1b2836;vertical-align:top}
+th{color:#8fa6b8}.meta{color:#8fa6b8}section{margin:26px 0}
+code{color:#f2c14e}
+</style></head><body><main>
+<h1>The Awakening — VS-07 hybrid production</h1>
+<p class="meta">Vector actors over a Blender laboratory, native-resolution
+close-ups, authored shadows and foreground doorway occlusion. The full frozen
+narrative and exact dialogue are retained.</p>
+<h2>Complete hybrid film H4</h2>
+<video controls src="../film.mp4"></video>
+<p><a href="../film.mp4">film.mp4</a> · 1969106 bytes ·
+SHA-256 <code>2941998158e298148dbf56c1…</code></p>
+<h2>Matched native vs raster close-up</h2>
+<img src="native-vs-crop.png" alt="native vs raster">
+<p>Edge variance: native <strong>371.59</strong>
+vs raster <strong>190.28</strong>. This is a
+detail measure, not a quality score.</p>
+<h2>Hybrid experiments</h2>
+<p><strong>H2 vector + retained raster environment (3 s):</strong>
+<a href="../candidates/h2-raster-shot/film.mp4">film</a></p>
+<p><strong>H3 vector + Blender laboratory (4 s):</strong>
+<a href="../candidates/h3-blender-shot/film.mp4">film</a></p>
+<p><strong>V5 accepted reference:</strong>
+<a href="../../awakening-vector-v1a/candidates/v5-combined/film.mp4">film</a></p>
+<h2>Comparison</h2>
+<video controls src="comparison-v5-vs-h4.mp4"></video>
+<p><a href="comparison-v5-vs-h4.mp4">V5 vs H4</a></p>
+<h2>Contact sheet and Blender passes</h2>
+<img src="contact-sheet.png" alt="contact sheet">
+<p><a href="../layers.json">layer manifest</a> ·
+<a href="../camera.json">camera manifest</a> ·
+<a href="../assets/blender/lab-rgb-2560.png">Blender RGB</a> ·
+<a href="../assets/blender/lab-depth-2560.png">Blender depth</a> ·
+<a href="../assets/blender/lab-foreground-mask-2560.png">foreground mask</a> ·
+<a href="../assets/blender/awakening-lab.blend">Blender scene</a></p>
+<h2>Director generalisation</h2>
+<p><a href="../director/generalisation.json">generalisation.json</a> —
+held-out support/rejection results; see VS-07-DIRECTOR-GENERALISATION.</p>
+<h2>Blind package</h2>
+<p>Status <strong>NOT_EVALUATED</strong>:
+<a href="../review/review.html">review/review.html</a>. No human responses are
+fabricated.</p>
+<h2>Known limits</h2>
+<ul>
+<li>Vector actors remain 2D cutouts; no true 3D orientation or fingers.</li>
+<li>Blender depth/mask passes are generated, but no normals or shadow pass is
+claimed.</li>
+<li>Foreground occlusion is the authored door-frame mask, not full collision.</li>
+<li>Ground shadows are authored ellipses, not physically accurate lighting.</li>
+<li>H5 Jeveration synthesis was not run; no new inference was authorised.</li>
+<li>Human preference and artistic quality are NOT_EVALUATED.</li>
+</ul>
+<p class="meta">VS-08 and VH-10 were not started.</p>
+</main></body></html>

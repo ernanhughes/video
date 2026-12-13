@@ -1,0 +1,36 @@
+{
+  "schema_version": "vs-07-metrics/0.1",
+  "native_camera": {
+    "native_edge_variance": 371.59,
+    "raster_edge_variance": 190.28,
+    "note": "Laplacian/FIND_EDGES variance; describes detail, not quality"
+  },
+  "h2": {
+    "film": "candidates/h2-raster-shot/film.mp4",
+    "sha256": "a4702e913dec19df9071a5d9dbc61edadf3bbcdd5684f65657f6008e127decce",
+    "bytes": 110808
+  },
+  "h3": {
+    "film": "candidates/h3-blender-shot/film.mp4",
+    "sha256": "59ed3b6436045a7509fd5aca87a86a8bce409c720a3e722110124b6a3d7052f0",
+    "bytes": 273790
+  },
+  "h4": {
+    "film": "film.mp4",
+    "sha256": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c",
+    "bytes": 1969106,
+    "wall_s": 262.66
+  },
+  "layers": "layers.json",
+  "camera": "camera.json",
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "4c93ee67a3279cbd9a09bcae77892cc7912930af180d1ef27d471a68e8a172d9",
+    "status": "NOT_EVALUATED"
+  },
+  "director_generalisation": "director/generalisation.json",
+  "synthesis": {
+    "status": "NOT_EVALUATED",
+    "reason": "no authorised new inference was required and no protected-information test was run"
+  }
+}

@@ -31,9 +31,9 @@
   "v5_combined": {
     "name": "v5-combined",
     "film": "candidates\\v5-combined\\film.mp4",
-    "sha256": "a2b9fc712dab278a85255575110bff23ee3ae6a7c65e95f9fd50979aaeeeca55",
-    "bytes": 2934006,
-    "wall_s": 127.24,
+    "sha256": "81e626167f40a6bd39cf573da87f117125b70987d9b9ddd0f770e4c1cd1fb1dd",
+    "bytes": 2965400,
+    "wall_s": 179.76,
     "grade": true
   },
   "v6_model": {

@@ -522,15 +522,16 @@ def build_direction(name: str, source_film: Path, source_shots: Path,
     """2D re-coverage of an existing 30 s candidate using the same audio."""
     started = time.time()
     src = BUILD / f"{name}-source"
+    if src.exists():
+        shutil.rmtree(src)
     src.mkdir(parents=True, exist_ok=True)
-    if not any(src.iterdir()):
-        for index in range(7):
-            d = src / f"s{index + 1}"
-            d.mkdir(parents=True, exist_ok=True)
-            subprocess.run(["ffmpeg", "-y", "-i",
-                            str(source_shots / f"shot-{index + 1}.mp4"),
-                            str(d / "frame_%04d.png"), "-loglevel", "error"],
-                           check=True)
+    for index in range(7):
+        d = src / f"s{index + 1}"
+        d.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["ffmpeg", "-y", "-i",
+                        str(source_shots / f"shot-{index + 1}.mp4"),
+                        str(d / "frame_%04d.png"), "-loglevel", "error"],
+                       check=True)
     out_frames = BUILD / f"{name}-direction"
     out_frames.mkdir(parents=True, exist_ok=True)
     overlay = Image.open(build_overlay()).convert("RGBA") if grade else None
@@ -590,15 +591,16 @@ def build_art(source_film: Path, output: Path) -> dict:
     """Art-direction pass only: same framing and audio, new grade/overlay."""
     started = time.time()
     src = BUILD / "v4-art-source"
+    if src.exists():
+        shutil.rmtree(src)
     src.mkdir(parents=True, exist_ok=True)
-    if not any(src.iterdir()):
-        for index in range(7):
-            d = src / f"s{index + 1}"
-            d.mkdir(parents=True, exist_ok=True)
-            subprocess.run(["ffmpeg", "-y", "-i",
-                            str(VS06 / "shots" / f"shot-{index + 1}.mp4"),
-                            str(d / "frame_%04d.png"), "-loglevel", "error"],
-                           check=True)
+    for index in range(7):
+        d = src / f"s{index + 1}"
+        d.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["ffmpeg", "-y", "-i",
+                        str(VS06 / "shots" / f"shot-{index + 1}.mp4"),
+                        str(d / "frame_%04d.png"), "-loglevel", "error"],
+                       check=True)
     frames = BUILD / "v4-art-frames"
     frames.mkdir(parents=True, exist_ok=True)
     overlay = Image.open(build_overlay()).convert("RGBA")

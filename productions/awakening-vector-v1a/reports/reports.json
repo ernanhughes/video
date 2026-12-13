@@ -2,7 +2,7 @@
   "schema_version": "vs-06a-reports/0.1",
   "contact_sheet": {
     "path": "reports/candidate-contact-sheet.png",
-    "sha256": "b4bd8afa75a2744bfc3277954f6ff1bb08ad214db2949a983e94f15b2e9ffbd8",
+    "sha256": "7919c8037b7938f00f9789b20b2d5a239462aa6999f6bc0d9f92bf18fa84cfe0",
     "stills": 24
   },
   "comparisons": {
@@ -20,7 +20,7 @@
     },
     "v5-combined": {
       "path": "reports/comparison-v5-combined.mp4",
-      "sha256": "7f332e91c00f4386ab0acf79dce4372ddb1b29024dc412f0e2485d29a7b4619a"
+      "sha256": "400c031574e0aaa978a86b31557e534e6735d42564de11d669cb8cbdfedc03c3"
     },
     "v6-model-directed": {
       "path": "reports/comparison-v6-model-directed.mp4",
@@ -35,6 +35,6 @@
   },
   "html": {
     "path": "reports/report.html",
-    "sha256": "427e3381d9cd669550fb9df54836bfbd59e7884530c4d8d939a55cd78be7e63a"
+    "sha256": "14c944712c4ecf4e93be1efdabf889f49430c6303988682dae5424237317910e"
   }
 }

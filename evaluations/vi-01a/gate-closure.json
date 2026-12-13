@@ -1,0 +1,96 @@
+{
+  "schema_version": "vi-01a-gate-closure/1.0.0",
+  "evaluation_id": "VI-01A",
+  "gate": "VI-01A-GATE-1",
+  "status": "CLOSED_WITH_LIMITATION",
+  "independent_heldout_qualification": false,
+  "comparison_executed": false,
+  "model_calls_executed": 0,
+  "roles": {
+    "evaluation_author": {
+      "name": "VI-01A independent evaluation subagent",
+      "session": "ses_d8edcd813ffetsYV3EtW46GGGJ",
+      "status": "assigned"
+    },
+    "implementation_owner": {
+      "name": "VM-01 implementation agent",
+      "status": "assigned"
+    },
+    "heldout_label_custodian": {
+      "name": null,
+      "status": "NOT_ASSIGNED"
+    },
+    "execution_owner": {
+      "name": null,
+      "status": "NOT_ASSIGNED"
+    },
+    "scoring_owner": {
+      "name": null,
+      "status": "NOT_ASSIGNED"
+    },
+    "reviewer": {
+      "name": null,
+      "status": "PENDING"
+    }
+  },
+  "access_isolation": {
+    "labels_path": "evaluations/vi-01a/heldout-labels.json",
+    "labels_on_shared_filesystem": true,
+    "implementation_agent_has_filesystem_access": true,
+    "labels_present_in_git_branch": true,
+    "os_acl_isolation": false,
+    "operational_separation_only": true,
+    "status": "FAILED",
+    "blocker": "No independent custodian, no access-controlled label store, and the implementation agent shares the filesystem and Git object store. Separate filenames are not access control."
+  },
+  "gate_checks": {
+    "json_artifacts_parse": true,
+    "heldout_inputs_have_no_expected_keys": true,
+    "artifact_hashes_match_manifest": true,
+    "human_reviewer_signed": false,
+    "evaluation_committed_and_tagged": true,
+    "commit_sha": "15c5fdb",
+    "prompts_registered": false,
+    "model_route_registered": false,
+    "decoding_settings_registered": false,
+    "attempt_policy_registered": false,
+    "scoring_harness_hash_registered": false,
+    "evaluation_tag": "vi-01a-evaluation-v1.0.0"
+  },
+  "decision": "Do not execute VI-01B as an independently sealed held-out benchmark. The prepared set may be used only as a separate-author, non-blind operational comparison if the owner explicitly accepts that limitation. Genuine independent qualification requires the blockers to be resolved.",
+  "required_before_independent_run": [
+    "Assign a human or otherwise access-isolated held-out custodian.",
+    "Move heldout-labels.json out of the implementation filesystem/Git history or enforce OS-level access control.",
+    "Assign an execution owner and scoring owner distinct from the implementation agent.",
+    "Obtain reviewer sign-off in independence.md.",
+    "Register exact prompts, model route, decoding settings, attempt policy, budgets and scoring-script hash.",
+    "Confirm heldout labels are absent from every prompt and implementation worktree."
+  ],
+  "artifacts": {
+    "development-cases.json": {
+      "sha256": "e4dca2dda87c832745421e01783bb9bb467ba0d82deaaa605eabea459d9b7fb3",
+      "bytes": 68761
+    },
+    "heldout-cases.json": {
+      "sha256": "4f3c5a1c1a5c47d8bbee485da0e095a70809263dca416fa272ecce685ca843b7",
+      "bytes": 42878
+    },
+    "heldout-labels.json": {
+      "sha256": "371936ebb2c7834a47ec8d0d2a7520c0ad4cbb7cb09ae23e3864e4f813a29b3d",
+      "bytes": 20821
+    },
+    "independence.md": {
+      "sha256": "908ddc163da4b76a4a2b1508baefc9d41d3981ae9366836331247290e6493646",
+      "bytes": 10693
+    },
+    "manifest.json": {
+      "sha256": "8587a380c0add90a92c95101894a6128dd8588055dbd299913d64d80501f9ba6",
+      "bytes": 37553
+    },
+    "scoring.md": {
+      "sha256": "8153144a517365ca1500cabcefdd0c18805b3361ac897913eacb4e19dfd784ed",
+      "bytes": 17309
+    }
+  },
+  "note": "No labels were read or used to tune the implementation during this closure."
+}

@@ -1,6 +1,8 @@
 # VP-NEXT — Proposal after VP-02
 
-Status: **PROPOSED — NOT STARTED.**
+Status: **SUPERSEDED for programme sequencing by `VIDEO-PHASE-04-PLAN.md`.**
+VP-02 has been accepted with qualifications and merged. Retained here as the
+VP-02 closure proposal.
 
 ## 1. What VP-02 established
 

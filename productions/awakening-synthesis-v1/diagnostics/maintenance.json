@@ -1,0 +1,47 @@
+{
+  "schema_version": "vs-08s-maintenance/0.1",
+  "finding_lifecycle": {
+    "F-01": "open; correction rejected; revisit when artwork/rig deformation improves",
+    "F-02": "resolved; correction applied",
+    "F-03": "open; capability blocked; reverse stepping unavailable",
+    "F-04": "resolved; correction applied"
+  },
+  "shadow_coordinates": {
+    "findings_measured": {
+      "foot_center_x": 943.544,
+      "shadow_center_x": 930.742,
+      "offset_px": 12.802
+    },
+    "model_request_prompt_values": {
+      "root_x": 910.9,
+      "foot_x": 923.7
+    },
+    "offset_px": 12.8,
+    "finding_offset_px": 12.802,
+    "explanation": "different sampling/context values; the 12.8 px offset is unchanged. The original model response is retained and not rewritten. The request prompt used a prior manual sample, not the final findings value."
+  },
+  "shot_reference": {
+    "finding": "F-01 is s4",
+    "model_verification": "model asked for an s6 close-up",
+    "explanation": "model shot-reference error; prompt supplied no shot id. Retained as a model error."
+  },
+  "multi_finding_benchmark": {
+    "fixture": "H-09",
+    "expected": [
+      "motion: ground",
+      "compositing: shadow"
+    ],
+    "detected": [
+      "motion: ground",
+      "compositing: shadow"
+    ],
+    "result": "PASS",
+    "note": "the original single-detector H-09 result is retained; this is an additional multi-detector evaluation"
+  },
+  "original_model_result": {
+    "status": "PARTIAL",
+    "strict_accuracy": "1/3",
+    "retained": true
+  },
+  "request_prompt_excerpt": "You are a production defect diagnostician. Return ONLY JSON.\nYou see measurements and a component inventory, not the images.\n\nCOMPONENTS: artwork, rig, motion, interaction, camera, world, compositing,\ndialogue, performance, director, synthesis, production.\n\nSYMPTOMS:\nS1: In shot s6 at 22.5 s, the authored ground shadow is centred on the actor\nroot at x=910.9, while the visible foot centre is x=923.7. Offset 12.8 px.\nS2: In a native 2560x1440 close-up, the actor's shoulder/upper-arm join shows a\n"
+}

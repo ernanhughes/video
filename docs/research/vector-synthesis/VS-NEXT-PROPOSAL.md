@@ -1,43 +1,48 @@
-# VS-NEXT — Proposal after VS-08
+# VS-NEXT — Proposal after VS-08S
 
 Status: **PROPOSED — NOT STARTED.**
 
-## 1. What VS-08 established
+## 1. Synthesis result
 
-- deterministic defect detection on a small controlled benchmark;
-- actual findings with component attribution and alternatives;
-- two compositing corrections applied; one motion correction and one shoulder
-  correction rejected;
-- protected-information checks;
-- a corrected 30 s film;
-- a partial model diagnosis (1/3 strict primary) and no visual-model result.
+Two actual Jeveration attempts were rejected:
 
-## 2. Priorities
+- S2 depth-conditioned lab: closed doorway, generic terminal, 512 softness,
+  no depth correspondence;
+- S4 anime keyframe: identity/actor/text/composition damage.
 
-1. **Reverse contact stepping** — implement or formally bound; the current
-   retreat remains a limitation.
-2. **Art-directed persistent environment** — replace primitive Blender set
-   detail before generative synthesis.
-3. **Native actor-ground integration** — foot-relative shadows already improved;
-   next is mask/depth-aware occlusion.
-4. **Human review** — run the blind package with independent observers.
-5. **H5 synthesis** — only after protected-region and temporal protocols are
-   qualified.
+The deterministic corrected film remains selected. The model can produce
+attractive 512 images but not a persistent production asset under the current
+route.
 
-## 3. Candidate next stages
+## 2. Grounded diagnosis
 
-| Option | Scope |
-|---|---|
-| VS-08A | motion/support-phase repair and actor-ground integration |
-| VS-09 | Qwen-SVG native integration (release dependent) |
-| H5 | selective Jeveration environment/prop experiment |
-| New narrative | a second 60–90 s scene to test reusability |
+Capability grounding improved strict primary attribution from **1/3 to 3/3** on
+the three development symptoms, eliminated unsupported UV/normal/skin proposals,
+and fixed coordinates/shot references. The raw grounded response was invalid
+JSON and required delimiter repair; this is a reliability defect.
 
-Recommendation: do not begin generative synthesis until reverse stepping and
-human review are addressed. The Awakening has served as the regression
-production; the next narrative should test reusability rather than extending
-this scene indefinitely.
+## 3. Recommended next priorities
 
-## 4. Stop line
+1. **Second narrative production (VP-01)** — 60–90 s, different environment,
+   characters and interaction; test reuse rather than extend The Awakening.
+2. **Reverse contact stepping** — still an open motion capability.
+3. **Art-directed persistent environment** — better deterministic set detail
+   before another synthesis attempt.
+4. **Protected-region synthesis route** — only if a model/route demonstrates
+   higher resolution and masked/depth-conditioned editing.
+5. **Human review** — execute the retained blind packages.
 
-No VS-09, VS-10, H5 or VH-10 work starts automatically.
+## 4. H5 conditions
+
+Before retrying generative synthesis:
+
+- demonstrated output resolution/conditioning that can support the shot;
+- explicit protected-region mask/depth protocol;
+- no full-frame regeneration across the film;
+- persistent asset reuse and temporal correspondence;
+- mandatory identity/text/anchor checks;
+- actual human assessment.
+
+## 5. Stop line
+
+Do not start VS-09, VS-10, H5 or VH-10 automatically.

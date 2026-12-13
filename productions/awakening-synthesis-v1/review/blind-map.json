@@ -1,0 +1,13 @@
+{
+  "mapping": {
+    "Candidate A": {
+      "source": "S0 corrected deterministic",
+      "sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b"
+    },
+    "Candidate B": {
+      "source": "S2 generated environment shot",
+      "sha256": "63dd68ad2cc25d1f6634e6531a8ae18a96139f44e3d1feda04890adf028fd51b"
+    }
+  },
+  "note": "do not read before scoring"
+}

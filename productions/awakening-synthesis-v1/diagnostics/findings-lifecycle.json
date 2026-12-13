@@ -1,0 +1,125 @@
+{
+  "schema_version": "vs-08-findings/0.1",
+  "production": "awakening-hybrid-v1",
+  "film_sha256": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c",
+  "findings": [
+    {
+      "id": "F-01",
+      "production": "awakening-hybrid-v1",
+      "shot": "s4",
+      "frames": "13.0\u201313.4 s",
+      "coordinate_space": "1280 stage",
+      "region": "Maya shoulder / upper arm",
+      "symptom": "Native close-up exposes a hard shoulder seam and flat arm/torso join.",
+      "expected": "Shoulder and sleeve read as one garment; no dark gap.",
+      "evidence": [
+        "diagnostics/evidence/F-01-shoulder.png"
+      ],
+      "detection": "visual inspection at native close-up",
+      "severity": "medium",
+      "certainty": "confirmed",
+      "component": "rig/artwork",
+      "alternatives": [
+        "lighting",
+        "arm draw order",
+        "camera crop"
+      ],
+      "verification": "shoulder-cap revision attempted; rejected as a new visible artifact; original retained",
+      "lifecycle": "open",
+      "correction": "shoulder-cap attempt rejected",
+      "correction_state": "rejected",
+      "revisit_when": "vector deformation or artwork revision"
+    },
+    {
+      "id": "F-02",
+      "production": "awakening-hybrid-v1",
+      "shot": "s6",
+      "frames": "22.5 s",
+      "coordinate_space": "1280 stage",
+      "region": "Maya ground shadow",
+      "symptom": "Shadow is centred on the actor root while the braced feet have shifted; the contact cue is displaced.",
+      "expected": "Shadow follows the visible foot support area.",
+      "evidence": [
+        "diagnostics/evidence/F-02-shadow.png"
+      ],
+      "detection": "deterministic foot-center vs shadow-center measurement",
+      "measured": {
+        "foot_center_x": 943.544,
+        "shadow_center_x": 930.742,
+        "offset_px": 12.802
+      },
+      "severity": "medium",
+      "certainty": "confirmed",
+      "component": "compositing",
+      "alternatives": [
+        "light direction",
+        "ground line",
+        "actor root"
+      ],
+      "verification": "foot-relative shadow revision; measure alignment",
+      "lifecycle": "resolved",
+      "correction": "B",
+      "correction_state": "applied"
+    },
+    {
+      "id": "F-04",
+      "production": "awakening-hybrid-v1",
+      "shot": "s6",
+      "frames": "22.1\u201323.0 s",
+      "coordinate_space": "1280 stage",
+      "region": "desk front / Maya lower body",
+      "symptom": "The desk-front foreground object was deliberately excluded from the H4 mask; Maya's lower body does not occlude behind it.",
+      "expected": "Foreground desk edge occludes the actor where it should, without hiding the terminal hand.",
+      "evidence": [
+        "diagnostics/evidence/F-04-desk.png"
+      ],
+      "detection": "layer/mask inspection",
+      "measured": {
+        "desk_front_mask": "excluded in H4"
+      },
+      "severity": "low",
+      "certainty": "confirmed",
+      "component": "compositing",
+      "alternatives": [
+        "actor position",
+        "camera crop"
+      ],
+      "verification": "Blender desk-front mask; hand remains visible",
+      "lifecycle": "resolved",
+      "correction": "C",
+      "correction_state": "applied"
+    },
+    {
+      "id": "F-03",
+      "production": "awakening-hybrid-v1",
+      "shot": "s6",
+      "frames": "22.1\u201323.0 s",
+      "coordinate_space": "1280 stage",
+      "region": "retreat",
+      "symptom": "Retreat is a 34 px root translation with braced legs; feet are not contact-constrained.",
+      "expected": "Planted-foot support phases during the step back.",
+      "evidence": [
+        "diagnostics/evidence/F-03-retreat.png"
+      ],
+      "detection": "motion specification / trace",
+      "measured": {
+        "root_displacement_px": 34,
+        "duration_s": 1.0,
+        "planted_foot_constraint": false
+      },
+      "severity": "high",
+      "certainty": "confirmed",
+      "component": "motion",
+      "alternatives": [
+        "camera cut",
+        "actor scale"
+      ],
+      "verification": "reverse contact-step attempt or explicit limitation",
+      "lifecycle": "open",
+      "correction": "A",
+      "correction_state": "rejected",
+      "revisit_when": "reverse contact stepping capability"
+    }
+  ],
+  "note": "symptom and diagnosis are separate fields; alternatives and certainty are retained"
+}

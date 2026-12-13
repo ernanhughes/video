@@ -1,0 +1,56 @@
+{
+  "run_id": "R-20261213T163433-534fce",
+  "request_id": "gen-1d79175e",
+  "request_fingerprint": "f03a7553054b75b9",
+  "model_id": "jeveration-local",
+  "adapter": "jeveration",
+  "adapter_version": "0.1",
+  "checkpoint_repo": "linlinlinlinsdada/Jeveration",
+  "checkpoint_revision": "48c66dceebe76fbfa588072547d5360f8029ee29",
+  "checkpoint_digests": {
+    "jeveration.pt": "93ed4b40ac245922bb59159e8643f5444f8b028473e671227ded848eba27b694",
+    "decoder512.pt": "362f6d6f27febacf55cfa28d4d09e0d0fe481117c2f120dc274ddc0a6f3d11d4",
+    "source_decoder512.pt": "881c0919dfbb2a454d601ef7b2b253b13e97a50d0aa1e6209aa34d76bd76ffb3"
+  },
+  "capability": "image.depth",
+  "input_digests": {},
+  "prompt": "A sophisticated stylized science-fiction laboratory interior, teal and amber lighting, large equipment racks, a doorway on the left, a computer console on the right, clean geometric surfaces, cinematic atmosphere.",
+  "conditioning": {
+    "jeveration_task": "depth",
+    "from_photo": false
+  },
+  "seed": 7,
+  "requested_dimensions": [
+    512,
+    512
+  ],
+  "execution_environment": {
+    "mode": "isolated_process",
+    "device": "cuda",
+    "python": "C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe",
+    "installation": "C:\\tools\\Jeveration"
+  },
+  "authorized_by": "VIDEO_ALLOW_GENERATIVE=1 + allow_inference=True",
+  "started_at": "2026-12-13T16:34:33+00:00",
+  "ended_at": "2026-12-13T16:38:53+00:00",
+  "load_time_s": null,
+  "inference_time_s": null,
+  "wall_s": 258.34885025024414,
+  "peak_gpu_mem_mb": null,
+  "peak_total_gpu_mem_mb": 11966.0,
+  "baseline_total_gpu_mem_mb": 3219.0,
+  "peak_host_mem_mb": null,
+  "measurement_notes": "per-PID accounting unavailable on this driver (WDDM reports [N/A]); total-GPU sampling every 1.0s (229 samples, baseline 3219.0 MiB). Totals include all system GPU users, not this process alone.; load/inference split not observable via CLI (single forward pass per image)",
+  "exit_status": "succeeded",
+  "exit_code": 0,
+  "output_paths": [
+    "C:\\Projects\\video\\runs\\R-20261213T163433-534fce\\outputs\\output.png"
+  ],
+  "output_digests": {
+    "output.png": "e65aa46911e8888bf658a7718b81f01bcc4683db014727a6ea69ef54f7d91947"
+  },
+  "error": "",
+  "evidence_kind": "real",
+  "cleanup_verified": true,
+  "cleanup_note": "process reaped; total GPU 1085 MiB within 512 MiB of pre-run baseline 3219 MiB"
+}

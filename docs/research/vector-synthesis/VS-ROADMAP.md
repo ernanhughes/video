@@ -17,7 +17,9 @@ does not start the next one automatically.
 | **VS-06A** | Isolated direction/performance/art candidates and full model-directed film | **EXECUTED** - six 30 s candidates, V6 model-directed, 0 director warnings, clean V5 rebuild, 445 tests; human preference/artistic quality NOT_EVALUATED |
 | **VS-07** | Hybrid visual production: native camera, Blender lab, coverage | **EXECUTED** - 30 s hybrid H4, native 2× close-ups, Blender RGB/depth/mask, door occlusion, held-out director resolution; 453 tests; clean H4 rebuild. H5 synthesis NOT_EVALUATED; artistic quality NOT_QUALIFIED |
 | **VS-08** | Evidence-grounded diagnosis and bounded correction | **EXECUTED** - findings, synthetic benchmark, corrections B/C, model diagnosis, corrected film, clean rebuild; 461 tests. Artistic quality NOT_QUALIFIED |
-| **H5** | Selective generative artistic synthesis | **OUTSTANDING** - not executed in VS-08 |
+| **VS-08S** | Selective Jeveration synthesis + capability-grounded diagnosis | **EXECUTED** - two actual generations rejected; grounded diagnosis 3/3 after JSON repair; deterministic fallback; 468 tests |
+| **H5** | Selective generative artistic synthesis | **OUTSTANDING** - route did not qualify a persistent asset |
+| **VP-01** | Second independent narrative production | **PROPOSED** - test reuse beyond The Awakening |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
 
@@ -32,7 +34,7 @@ does not start the next one automatically.
 - SVG never replaces `VideoProject`. It is an asset source and optional
   rendering representation.
 
-## Immediate next step after VS-08
+## Immediate next step after VS-08S
 
 Review `VS-08-RESULTS.md` and its separate gate verdicts. The corrected film
 and diagnostic benchmark are complete; reverse contact stepping remains a

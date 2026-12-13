@@ -136,3 +136,9 @@ data/
 !productions/awakening-hybrid-v2/reports/*.mp4
 !productions/awakening-hybrid-v2/review/*.mp4
 
+
+# VS-08S synthesis experiment media.
+!productions/awakening-synthesis-v1/candidates/*/film.mp4
+!productions/awakening-synthesis-v1/reports/*.mp4
+!productions/awakening-synthesis-v1/review/*.mp4
+

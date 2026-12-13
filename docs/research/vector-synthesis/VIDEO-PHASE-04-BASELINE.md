@@ -9,9 +9,10 @@ Established 2026-12-13 after VP-02R closure.
 | Repository | `C:\Projects\video` |
 | Branch | `main` |
 | Executable baseline | `1e66adf` (VP-02 merged at `619e253`, counts updated at `1e66adf`) |
+| Phase 04 programme merge | `d08fcba` (documentation and contract tests only) |
 | Production canonical suite | **516 passed**, 2 warnings, 70.34 s |
 | Phase 04 document-contract tests | **8 tests** added on `phase-04-programme` |
-| Combined suite after programme merge | **524 passed**, 2 warnings, 93.48 s |
+| Combined suite after programme merge | **524 passed**, 2 warnings, 86.67 s |
 | Python | 3.13.15 in `venv` |
 | Test command | `$env:PYTHONPATH="src"; .\venv\Scripts\python.exe -m pytest -o addopts="" -q -p no:cacheprovider` |
 | Working tree | clean except test-generated `runs/receipts.jsonl`, restored before commit |

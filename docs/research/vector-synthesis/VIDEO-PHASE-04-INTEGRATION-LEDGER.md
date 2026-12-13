@@ -9,7 +9,7 @@ suite of 524; these do not change production capability.
 | ID | Workstream | Status | Branch / worktree | Gate | Owner role |
 |---|---|---|---|---|---|
 | VP-02R | Third production closure | **CLOSED** — accepted with qualifications | `vp-02-third-production` merged at `619e253` | 22/22 checks; 516 tests | Programme manager |
-| P04-PLAN | Phase 04 programme documents | **IN PROGRESS** — this branch | `phase-04-programme` | Documents complete and reviewed | Programme manager |
+| P04-PLAN | Phase 04 programme documents | **CLOSED** — merged at `d08fcba` | `phase-04-programme` → `main` | Documents and 8 contract tests; 524 passed | Programme manager |
 | VM-02 | Advanced actor representation | **NOT STARTED** — ready to dispatch | `vm-02-advanced-actors` (planned) | Matched actor comparison | Actor specialist |
 | VA-01 | Voice and speech intelligence | **NOT STARTED** — inventory ready to dispatch | `va-01-speech-intelligence` (planned) | Speech benchmark and alignment | Audio specialist |
 | VH-10A | Video Studio workbench | **NOT STARTED** — architecture ready to dispatch | `vh-10a-video-studio` (planned) | Usable local workbench | Application engineer |

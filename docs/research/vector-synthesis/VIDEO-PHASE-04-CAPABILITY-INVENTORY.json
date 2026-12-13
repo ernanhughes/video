@@ -5,6 +5,7 @@
     "repository": "C:\\Projects\\video",
     "branch": "main",
     "commit": "1e66adf",
+    "programme_merge_commit": "d08fcba",
     "canonical_tests": 516,
     "programme_contract_tests": 8,
     "combined_tests_after_programme_merge": 524,

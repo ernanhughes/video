@@ -33,6 +33,7 @@ def test_programme_documents_exist_and_are_substantive() -> None:
 def test_capability_inventory_contract() -> None:
     inventory = _json(INVENTORY)
     assert inventory["baseline"]["commit"] == "1e66adf"
+    assert inventory["baseline"]["programme_merge_commit"] == "d08fcba"
     assert inventory["baseline"]["canonical_tests"] == 516
     assert inventory["baseline"]["programme_contract_tests"] == 8
     assert inventory["baseline"]["combined_tests_after_programme_merge"] == 524

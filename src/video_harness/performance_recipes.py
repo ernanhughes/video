@@ -11,7 +11,7 @@ from dataclasses import dataclass, field
 
 from video_harness.vector_actor import VectorPose
 
-RECIPE_VERSION = "vs06-recipes/0.1"
+RECIPE_VERSION = "vs06-recipes/0.2"
 
 
 @dataclass(frozen=True)
@@ -22,6 +22,10 @@ class Recipe:
     rotations: dict[str, float]
     expression: str
     mouth_open: float = 0.0
+    mouth_curve: float = 0.0
+    eye_open: float = 1.0
+    eyebrow_height: float = 0.0
+    eyebrow_tilt: float = 0.0
     gaze: tuple[float, float] | None = None
     root: tuple[float, float] = (0.0, 0.0)
     observable: tuple[str, ...] = field(default_factory=tuple)
@@ -82,6 +86,49 @@ RECIPES: dict[str, Recipe] = {
         expression="happy", gaze=(0.0, 0.0),
         observable=("smile", "small head nod"),
         limitations="no dialogue change or breathing cadence"),
+    "analytical_composure": Recipe(
+        id="analytical_composure", capability="facial_performance",
+        intended_emotion="controlled analytical focus",
+        rotations={"head-joint": 1.5, "torso-joint": 0.5},
+        expression="neutral", eye_open=0.86, eyebrow_height=0.0,
+        eyebrow_tilt=0.0, mouth_curve=0.0, gaze=(2.0, 0.4),
+        observable=("level gaze", "steady brows", "still mouth"),
+        limitations="no cognitive-load or breathing model"),
+    "growing_unease": Recipe(
+        id="growing_unease", capability="facial_performance",
+        intended_emotion="unease held under professional control",
+        rotations={"head-joint": 3.0, "torso-joint": -1.0},
+        expression="concerned", eye_open=1.08, eyebrow_height=2.0,
+        eyebrow_tilt=6.0, mouth_curve=-0.18, gaze=(1.0, 0.8),
+        observable=("raised inner brows", "slightly widened eyes",
+                    "downturned mouth", "gaze drift"),
+        limitations="no micro-expression timing or physiological stress"),
+    "concealed_disagreement": Recipe(
+        id="concealed_disagreement", capability="facial_performance",
+        intended_emotion="disagreement withheld",
+        rotations={"head-joint": -2.0, "torso-joint": -1.5},
+        expression="tense", eye_open=0.72, eyebrow_height=-1.0,
+        eyebrow_tilt=-8.0, mouth_curve=-0.45, gaze=(-1.5, 0.5),
+        observable=("lowered brows", "narrowed eyes", "tense mouth",
+                    "gaze aversion"),
+        limitations="no jaw or lip articulation"),
+    "controlled_tension": Recipe(
+        id="controlled_tension", capability="facial_performance",
+        intended_emotion="tension without overt display",
+        rotations={"head-joint": 2.0, "torso-joint": 0.0},
+        expression="tense", eye_open=0.80, eyebrow_height=1.0,
+        eyebrow_tilt=4.0, mouth_curve=-0.30, gaze=(1.5, 0.5),
+        observable=("narrowed eyes", "flat tense mouth", "held head"),
+        limitations="no tremor or breath channel"),
+    "discomfort": Recipe(
+        id="discomfort", capability="facial_performance",
+        intended_emotion="discomfort",
+        rotations={"head-joint": 4.5, "torso-joint": -2.0},
+        expression="concerned", eye_open=0.92, eyebrow_height=3.0,
+        eyebrow_tilt=10.0, mouth_curve=-0.40, gaze=(-1.0, 0.9),
+        observable=("raised inner brows", "downturned mouth",
+                    "head pull-back"),
+        limitations="no blush, swallow or other physiological channel"),
 }
 
 
@@ -106,6 +153,13 @@ def apply_recipe(base: VectorPose, recipe_id: str, *,
         rotations=rotations,
         expression=recipe.expression if weight >= 0.5 else base.expression,
         mouth_open=max(0.0, min(1.0, mouth)),
+        mouth_curve=base.mouth_curve + (
+            recipe.mouth_curve - base.mouth_curve) * weight,
+        eye_open=base.eye_open + (recipe.eye_open - base.eye_open) * weight,
+        eyebrow_height=base.eyebrow_height + (
+            recipe.eyebrow_height - base.eyebrow_height) * weight,
+        eyebrow_tilt=base.eyebrow_tilt + (
+            recipe.eyebrow_tilt - base.eyebrow_tilt) * weight,
         emblem_visible=base.emblem_visible,
         gaze=blended_gaze,
     )
@@ -120,6 +174,10 @@ def recipe_manifest() -> dict:
              "channels": {"rotations": recipe.rotations,
                           "expression": recipe.expression,
                           "mouth_open": recipe.mouth_open,
+                          "mouth_curve": recipe.mouth_curve,
+                          "eye_open": recipe.eye_open,
+                          "eyebrow_height": recipe.eyebrow_height,
+                          "eyebrow_tilt": recipe.eyebrow_tilt,
                           "gaze": recipe.gaze},
              "observable": list(recipe.observable),
              "limitations": recipe.limitations}

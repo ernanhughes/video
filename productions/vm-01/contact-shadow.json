@@ -1,0 +1,34 @@
+{
+  "schema_version": "vm-01-contact-shadow/0.1",
+  "shot": "s1",
+  "original_clip": "clips/corridor-shadow-original.mp4",
+  "dual_clip": "clips/corridor-shadow-dual.mp4",
+  "original_sha256": "bfa4f7f2b87433187ac750cdaacfbc4e2bce693af82e8bf542b0ecb7cf633015",
+  "dual_sha256": "f9d535d04eee96d8424b0e4aa682c1ccad0e242d840985f0f35b9fb9ebf29036",
+  "julia": {
+    "original_max_jump_px": 230.51,
+    "dual_max_jump_px": 36.37,
+    "original_mean_jump_px": 7.2,
+    "dual_mean_jump_px": 3.45,
+    "support_switch_frames": [
+      27,
+      54,
+      81
+    ]
+  },
+  "volker": {
+    "original_max_jump_px": 259.33,
+    "dual_max_jump_px": 40.92,
+    "original_mean_jump_px": 8.43,
+    "dual_mean_jump_px": 3.81,
+    "support_switch_frames": [
+      27,
+      54,
+      81
+    ]
+  },
+  "comparison": "reports/contact-shadow-comparison.png",
+  "comparison_sha256": "faae6ad3626ee4bfbe7f3b567874e34a9023cce9fe9f2c304c4319d1043de1ac",
+  "wall_s": 157.2,
+  "note": "dual contributions reduce the support-switch jump; they are not physical light transport and the original correction is retained"
+}

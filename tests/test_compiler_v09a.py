@@ -166,6 +166,29 @@ def test_action_world_state_transitions(tmp_path: Path) -> None:
     assert actions["a5"]["status"] == "visible_2d_attachment"
 
 
+def test_vm01_direction_and_view_actions_are_explicit(tmp_path: Path) -> None:
+    payload = _action_narrative()
+    payload["scenes"][0]["beats"] = [
+        {"id": "m1", "kind": "action", "hold_s": 1.0,
+         "summary": "Ada steps back",
+         "action": {"kind": "step_back", "actor": "A", "distance": 0.05}},
+        {"id": "m2", "kind": "action", "hold_s": 1.0,
+         "summary": "Ada steps laterally",
+         "action": {"kind": "step_lateral", "actor": "A", "distance": 0.03}},
+        {"id": "m3", "kind": "action", "hold_s": 1.0,
+         "summary": "Select Volker rear view",
+         "action": {"kind": "set_view", "actor": "B", "view": "rear"}},
+    ]
+    result = _compile(payload, tmp_path / "vm01")
+    actions = {a["beat_id"]: a for a in result.manifest["staging"][0]["actions"]}
+    assert actions["m1"]["status"] == "visible_2d_translation"
+    assert "backward" in actions["m1"]["detail"]
+    assert actions["m2"]["status"] == "visible_2d_translation"
+    assert "lateral" in actions["m2"]["detail"]
+    assert actions["m3"]["status"] == "view_selection"
+    assert actions["m3"]["detail"] == "view=rear"
+
+
 def test_action_compilation_adds_strategy_layers_and_prop_motion(
         tmp_path: Path) -> None:
     result = _compile(_action_narrative(), tmp_path / "a")
@@ -262,6 +285,31 @@ def test_director_rejects_unsupported_camera_and_motion() -> None:
         narrative, _proposal(motion_by_beat={"d1": "fly"}))
     assert motion.accepted is False
     assert any(d.code == "unsupported_motion" for d in motion.diagnostics)
+
+
+def test_director_accepts_vm01_view_selection() -> None:
+    narrative = NarrativeExport.model_validate(_base_narrative())
+    validation = validate_director_proposal(
+        narrative,
+        _proposal(motion_by_beat={"d1": "set_view"},
+                  view_by_beat={"d1": "rear"}))
+    assert validation.accepted is True
+
+
+def test_director_rejects_unknown_view_and_view_without_set_view() -> None:
+    narrative = NarrativeExport.model_validate(_base_narrative())
+    unknown = validate_director_proposal(
+        narrative,
+        _proposal(motion_by_beat={"d1": "set_view"},
+                  view_by_beat={"d1": "profile"}))
+    assert unknown.accepted is False
+    assert any(d.code == "unsupported_view" for d in unknown.diagnostics)
+    mismatch = validate_director_proposal(
+        narrative,
+        _proposal(motion_by_beat={"d1": "look"},
+                  view_by_beat={"d1": "rear"}))
+    assert mismatch.accepted is False
+    assert any(d.code == "view_without_set_view" for d in mismatch.diagnostics)
 
 
 def test_director_warns_when_motion_has_no_source_action() -> None:

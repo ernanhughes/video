@@ -20,9 +20,10 @@ does not start the next one automatically.
 | **VS-08S** | Selective Jeveration synthesis + capability-grounded diagnosis | **EXECUTED** - two actual generations rejected; grounded diagnosis 3/3 after JSON repair; deterministic fallback; 468 tests |
 | **H5** | Selective generative artistic synthesis | **OUTSTANDING** - route did not qualify a persistent asset |
 | **VP-01** | Independent 82 s production from *Techno Prophet* | **EXECUTED** - two new actors, new corridor, 11-shot model direction, 3 bounded corrections, 82 s film; 0 new general capabilities; artistic quality NOT_QUALIFIED |
-| **VP-02** | Next independent production | **PROPOSED** - different source, setting and interaction |
-| **VM-01** | Production-driven motion and orientation | **PROPOSED** - reverse stepping, back view, stronger facial channels |
-| **VI-01** | Independent director/diagnostic qualification | **PROPOSED** - separate case construction and scoring |
+| **VM-01** | Multi-view actors and direction-aware performance | **EXECUTED** - 8 views, rear-view OTS, 33 px reverse retreat, restaged s8, dual shadows, facial channels; 502 tests; artistic assessment NOT_EVALUATED |
+| **VI-01A** | Independent evaluation preparation | **EXECUTED** - separately authored manifest, scoring and held-out labels; no model comparison run |
+| **VI-01B** | Independent model and harness qualification | **PROPOSED** - run only after VI-01A review |
+| **VP-02** | Next independent production | **PROPOSED** - after human review and VM-01 review |
 | VS-09 | Qwen-SVG native model integration | Release dependent - do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |
 
@@ -37,12 +38,14 @@ does not start the next one automatically.
 - SVG never replaces `VideoProject`. It is an asset source and optional
   rendering representation.
 
-## Immediate next step after VP-01
+## Immediate next step after VM-01
 
-Review `VP-01-RESULTS.md` and its separate gate verdicts. The independent
-82-second film, model direction, diagnostic transfer and bounded corrections
-are complete. Artistic quality is NOT_QUALIFIED and perceived emotion is
-NOT_EVALUATED.
+Review `VM-01-RESULTS.md` and its separate gate verdicts. The multi-view
+orientation, direction-aware retreat, restaged two-shot, dual shadows, facial
+channels and compiler repair are complete. Artistic quality is NOT_QUALIFIED
+and perceived emotion is NOT_EVALUATED.
 
-`VP-NEXT-PROPOSAL.md` records the next-stage options. No VP-02, VM-01, VI-01,
-VS-09, VS-10 or VH-10 work has started. No later stage should auto-commence.
+The independently authored VI-01A package is prepared but not executed. Review
+`VP-NEXT-PROPOSAL.md` and run the VM-01 blind package before choosing VP-02 or
+VI-01B. No VP-02, VS-09, VS-10 or VH-10 work has started. No later stage should
+auto-commence.

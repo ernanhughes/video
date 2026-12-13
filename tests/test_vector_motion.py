@@ -17,6 +17,15 @@ def test_contact_walk_keeps_planted_foot_endpoint() -> None:
     assert walk["contacts"]
 
 
+def test_backward_walk_keeps_planted_foot_endpoint() -> None:
+    walk = simulate_walk(100.0, 1.0, cycle_s=3.2, direction=-1)
+    assert walk["direction"] == -1
+    assert walk["final_x"] < walk["start_x"]
+    assert walk["slide_max_px"] < 1e-9
+    assert walk["penetration_max_px"] < 0.2
+    assert walk["contacts"]
+
+
 def test_gait_pose_has_foot_counter_rotation() -> None:
     pose = gait_pose(0.2, cycle_s=2.4)
     for side in ("left", "right"):

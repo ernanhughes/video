@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import subprocess
+import wave
 from pathlib import Path
 
 from .models import (
@@ -118,6 +120,15 @@ class FFmpegRenderer:
             executable=executable,
             source_root=source_root,
         )
+        if len(subprocess.list2cmdline(command)) > self._command_limit():
+            if not self._can_batch(project):
+                raise RenderError(
+                    "ffmpeg command exceeds the platform command-line limit "
+                    "and the project has non-cut transitions; scene batching "
+                    "is only qualified for cut-only projects")
+            return self._render_batched(
+                project, output_path, executable=executable,
+                source_root=source_root)
         completed = subprocess.run(command, capture_output=True, text=True, check=False)
         if completed.returncode != 0:
             diagnostic = completed.stderr.strip().splitlines()
@@ -270,6 +281,117 @@ class FFmpegRenderer:
             ]
         )
         return command
+
+    @staticmethod
+    def _command_limit() -> int:
+        return 28_000 if os.name == "nt" else 120_000
+
+    @staticmethod
+    def _can_batch(project: VideoProject) -> bool:
+        return all(scene.transition_out.kind == TransitionKind.CUT
+                   for scene in project.scenes)
+
+    @staticmethod
+    def _write_silence(path: Path, duration_s: float) -> None:
+        """Write a mono 44.1 kHz silence track for scenes without audio."""
+        frames = int(round(duration_s * 44100))
+        with wave.open(str(path), "wb") as handle:
+            handle.setnchannels(1)
+            handle.setsampwidth(2)
+            handle.setframerate(44100)
+            chunk = b"\x00\x00" * 44100
+            remaining = frames
+            while remaining > 0:
+                count = min(remaining, 44100)
+                handle.writeframes(chunk[:count * 2])
+                remaining -= count
+
+    def _render_batched(
+        self,
+        project: VideoProject,
+        output_path: Path,
+        *,
+        executable: str,
+        source_root: Path,
+    ) -> RenderResult:
+        """Render cut-only scenes separately and concat the intermediates.
+
+        This is the smallest compatible repair for the Windows command-line
+        limit: each scene has a short filtergraph, and the canonical
+        VideoProject semantics (one scene, one local timeline) are preserved.
+        """
+        output_path = output_path.resolve()
+        batch_dir = output_path.parent / f".{output_path.stem}.batches"
+        batch_dir.mkdir(parents=True, exist_ok=True)
+        silent_path: Path | None = None
+        if any(not any(layer.kind == LayerKind.AUDIO for layer in scene.layers)
+               for scene in project.scenes):
+            silent_path = batch_dir / "silence.wav"
+            self._write_silence(
+                silent_path, max(scene.duration for scene in project.scenes) + 1.0)
+        scene_paths: list[Path] = []
+        scene_commands: list[dict] = []
+        for index, scene in enumerate(project.scenes):
+            if silent_path is not None and not any(
+                    layer.kind == LayerKind.AUDIO for layer in scene.layers):
+                scene = scene.model_copy(update={"layers": [
+                    *scene.layers,
+                    Layer(id=f"{scene.id}-silence", kind=LayerKind.AUDIO,
+                          duration=scene.duration,
+                          source=silent_path.as_posix(),
+                          fit=MediaFit.CONTAIN),
+                ]})
+            subproject = VideoProject(
+                title=f"{project.title} / scene {index + 1}",
+                canvas=project.canvas,
+                scenes=[scene],
+                metadata={**project.metadata, "batch_parent": project.title},
+            )
+            scene_path = batch_dir / f"scene-{index + 1:04d}.mp4"
+            command = self.build_command(
+                subproject, scene_path, executable=executable,
+                source_root=source_root)
+            command_length = len(subprocess.list2cmdline(command))
+            if command_length > self._command_limit():
+                raise RenderError(
+                    f"scene {scene.id} still exceeds the command-line limit "
+                    f"({command_length} chars)")
+            completed = subprocess.run(command, capture_output=True, text=True,
+                                       check=False)
+            if completed.returncode != 0:
+                diagnostic = completed.stderr.strip().splitlines()
+                raise RenderError(
+                    f"batched scene {scene.id} failed ({completed.returncode})\n"
+                    + "\n".join(diagnostic[-12:]))
+            scene_paths.append(scene_path)
+            scene_commands.append({"scene": scene.id,
+                                   "command_length": command_length,
+                                   "path": scene_path.name})
+        concat_list = batch_dir / "concat.txt"
+        concat_list.write_text(
+            "\n".join(f"file '{path.as_posix()}'" for path in scene_paths) +
+            "\n", encoding="utf-8", newline="\n")
+        concat_command = [
+            executable, "-y", "-f", "concat", "-safe", "0",
+            "-i", concat_list.as_posix(), "-c", "copy",
+            "-movflags", "+faststart", output_path.as_posix(),
+        ]
+        completed = subprocess.run(concat_command, capture_output=True,
+                                   text=True, check=False)
+        if completed.returncode != 0:
+            diagnostic = completed.stderr.strip().splitlines()
+            raise RenderError(
+                f"batched concat failed ({completed.returncode})\n"
+                + "\n".join(diagnostic[-12:]))
+        (output_path.parent / f"{output_path.stem}.batches.json").write_text(
+            json.dumps(
+                {"schema_version": "ffmpeg-batches/0.1",
+                 "reason": "command line exceeded platform limit",
+                 "scenes": scene_commands,
+                 "concat": concat_command},
+                indent=2) + "\n", encoding="utf-8")
+        return RenderResult(output_path=output_path, renderer=self.name,
+                            duration=project.duration)
 
     def _compose_scenes(
         self,

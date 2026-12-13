@@ -1,0 +1,64 @@
+{
+  "schema_version": "vm-01-view-correspondence/0.1",
+  "rows": [
+    {
+      "actor": "volker",
+      "front_view": "volker-front",
+      "rear_view": "volker-rear",
+      "same_actor_id": true,
+      "same_joint_count": true,
+      "same_joint_pivots": true,
+      "same_ground_anchor": true,
+      "same_costume_palette": true,
+      "same_hair_identity": true,
+      "same_accessory": true,
+      "expected_occlusions": [
+        "face",
+        "tie/front badge",
+        "front pockets",
+        "lapel details"
+      ],
+      "view_specific_additions": [
+        "rear hair",
+        "back seam",
+        "rear collar"
+      ],
+      "status": "PASS",
+      "note": "identity is carried by silhouette, palette, hair, costume and accessory; face is hidden by rear orientation and is not an identity loss"
+    },
+    {
+      "actor": "julia",
+      "front_view": "julia-front",
+      "rear_view": "julia-rear",
+      "same_actor_id": true,
+      "same_joint_count": true,
+      "same_joint_pivots": true,
+      "same_ground_anchor": true,
+      "same_costume_palette": true,
+      "same_hair_identity": true,
+      "same_accessory": true,
+      "expected_occlusions": [
+        "face",
+        "tie/front badge",
+        "front pockets",
+        "lapel details"
+      ],
+      "view_specific_additions": [
+        "rear hair",
+        "back seam",
+        "rear collar"
+      ],
+      "status": "PASS",
+      "note": "identity is carried by silhouette, palette, hair, costume and accessory; face is hidden by rear orientation and is not an identity loss"
+    }
+  ],
+  "contact_sheet": {
+    "path": "reports/multi-view-sheet.png",
+    "sha256": "d14aeffba0387d880b2eb2c26ea54c86d6231b0d93ae3a2bc18c9d5bdebfdb7c"
+  },
+  "limitations": [
+    "front/rear correspondence is 2D artwork correspondence, not a 3D reconstruction",
+    "three-quarter views are 2D approximations, not continuous rotation",
+    "rear views have no facial expression channels"
+  ]
+}

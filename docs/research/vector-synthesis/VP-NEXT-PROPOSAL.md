@@ -1,76 +1,67 @@
-# VP-NEXT — Proposal after VP-01
+# VP-NEXT — Proposal after VM-01
 
 Status: **PROPOSED — NOT STARTED.**
 
-## 1. What VP-01 established
+## 1. What VM-01 established
 
-VP-01 produced an actual 82-second independent film from *Techno Prophet*,
-chapter 8, with two new persistent actors, a new corridor environment, a
-capability-grounded model director and three bounded corrections. The selected
-film is:
+VM-01 delivered qualified specialist improvements on the existing productions:
 
-`productions/vp-01/film-corrected.mp4`  
-SHA-256 `7ce83c0c…b67b95`, 82.0 s, 1280×720.
+- scene-batched FFmpeg rendering; the previously blocked 17-scene VP-01 panel
+  animatic now renders with audio;
+- eight persistent 2D actor views for Volker and Julia;
+- a genuine rear-view over-the-shoulder Corridor composition;
+- direction-aware backward stepping: 33 px retreat, zero planted-foot slide;
+- a cut-based restaged Corridor two-shot;
+- dual contact-shadow contributions reducing support-switch jumps from
+  230/259 px to 36/41 px;
+- reusable eye, eyebrow and mouth-curve channels with three matched Julia
+  performance clips;
+- director exposure for `set_view`, `step_back` and `step_lateral`.
 
-The production added **0 new general-purpose capabilities** and **2
-scene-specific configurations** (corridor blocking and Julia’s rigid notebook).
-The accepted rig, walk, performance recipes, SVG renderer, compositor, SAPI
-audio, findings and VideoProject publication were reused.
+Selected revised film:
+`productions/vm-01/film-revised.mp4`, SHA-256
+`94a5805d…0eeb96`, 82.0 s.
+
+Original VP-01 and Awakening films remain unchanged.
 
 ## 2. What remains weak
 
-- The actors are rigid cutouts with no lip-sync or facial deformation.
-- The two-shot spacing is tight; true lateral restaging is not supported.
-- There is no back-view actor art; over-shoulder coverage becomes a medium.
-- The environment is a single persistent scene, not yet a reusable modular kit.
-- The panel animatic from the generic compiler could not be rendered because
-  the FFmpeg command exceeded the Windows command-line limit.
-- No human observer has assessed the film. Artistic quality is
-  **NOT_QUALIFIED**; perceived emotion is **NOT_EVALUATED**.
+- The alternate views are discrete 2D substitutions, not continuous 3D.
+- Rear views have no facial expression channels.
+- True lateral stepping / hip abduction is still unsupported; restaging is
+  cut-based.
+- The dual shadow is an authored continuity aid, not light transport.
+- The shoulder-gusset candidates were rejected.
+- No human observer has assessed the revised film.
+- Perceived emotion and artistic quality remain **NOT_EVALUATED** /
+  **NOT_QUALIFIED**.
 
 ## 3. Recommended next work
 
-1. **VP-02 — second independent production.** Different book, setting,
-   characters and interaction. Prefer a scene that requires a different
-   physical interaction and a different movement pattern. Measure reuse again.
-2. **VM-01 — performance and orientation.** Prioritise:
-   - lateral/backward stepping with planted-foot support;
-   - a back-view or three-quarter actor variant;
-   - stronger facial channels and a repeatable expression sheet;
-   - true lip-sync only if a real speech model and timing source justify it.
-3. **VI-01 — independent director/diagnostic qualification.** Use a separate
-   agent to construct evaluation cases and score director proposals. The VP-01
-   transfer was same-agent and therefore development evidence.
-4. **Environment kit.** Turn the corridor construction patterns into a small
-   reusable library of doors, windows, benches, wall sections, lights and
-   foreground masks. Do not build a general asset-management application.
-5. **Compiler tooling.** Add a filter-complex script path or scene batching so
-   long panel projects can render on Windows.
+1. **Human review.** Execute the VM-01 blind package before another production.
+   The main evidence gap is now perceived quality, not missing infrastructure.
+2. **VI-01B — independent qualification.** Review the separately authored
+   VI-01A manifest and scoring rules, then run the held-out comparison. Do not
+   let the implementation agent tune against held-out labels.
+3. **VM-02 — lateral/orientation extension.** Add a real hip-abduction or
+   side-step channel, or explicitly retain the cut-based restaging limit.
+4. **VP-02 — next independent production.** Use the qualified rear-view and
+   backward-step capabilities, but do not force them into every scene.
+5. **Environment kit.** Reusable doors, windows, benches, wall sections and
+   foreground masks remain incremental work.
+6. **Speech quality.** If human review finds voices more distracting than
+   orientation, prioritise speech before further motion work.
 
 ## 4. What not to do
 
-- Do not retry wholesale Jeveration synthesis under the same conditions.
-- Do not start VS-09, VS-10 or VH-10 automatically.
-- Do not add a new animation framework for one scene.
-- Do not claim artistic quality without an observer.
-- Do not treat the same-agent diagnostic transfer as independent
+- Do not start VP-02, VS-09, VS-10 or VH-10 automatically.
+- Do not claim 3D actor capability from alternate 2D views.
+- Do not claim natural gait, genuine lip-sync or physical light transport.
+- Do not retry wholesale Jeveration synthesis.
+- Do not treat same-agent development diagnostics as independent
   generalisation.
 
-## 5. Acceptance direction for VP-02
+## 5. Stop line
 
-VP-02 should demonstrate:
-
-- a genuinely different source and environment;
-- two or three persistent actors with distinct identities;
-- a different physical interaction;
-- a complete 60–90-second film;
-- measured reuse and no new general-purpose subsystem unless justified;
-- retained initial and corrected candidates;
-- protected-information checks;
-- a blind review package or an explicit NOT_EVALUATED.
-
-## 6. Stop line
-
-Do not commence VP-02 automatically. Review VP-01 and decide whether the next
-priority is another production (VP-02), performance/orientation work (VM-01) or
-independent intelligence qualification (VI-01).
+Review VM-01, execute the blind review, and inspect the independently authored
+VI-01A package before choosing VP-02 or another specialist upgrade.

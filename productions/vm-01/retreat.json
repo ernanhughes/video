@@ -1,0 +1,27 @@
+{
+  "schema_version": "vm-01-retreat/0.1",
+  "original_clip": "clips/awakening-retreat-original.mp4",
+  "revised_clip": "clips/awakening-retreat-revised.mp4",
+  "original_sha256": "1f6f782088ecd3d55776d1c2dcacce9efb78100a9791d516b387ccb1a362db4d",
+  "revised_sha256": "effe5f0c783d5dd33001e71befde3aa375031b8705521d800b1dd2a7a2ea1a5b",
+  "duration_s": 4.0,
+  "retreat_px": -33.024,
+  "cycle_s": 4.0,
+  "slide_max_px": 0.0,
+  "penetration_max_px": 0.0,
+  "swing_lift_max_px": 5.605456744990647,
+  "root_speed_mean_px_s": -34.7621052631579,
+  "comparison": "reports/awakening-retreat-comparison.png",
+  "comparison_sha256": "71773fe5e6d474b85b13cb9afbde9c0a77aafd76407febb40a06ee798c23a877",
+  "note": "direction-aware backward step; facing artwork unchanged; no reverse root slide",
+  "rebuild": {
+    "pass1": "candidates/retreat-pass1/revised.mp4",
+    "wall_s": 58.29,
+    "same_sha256": false,
+    "ssim_all": 0.998401,
+    "audio_pcm_identical": true,
+    "status": "CONTENT_EQUIVALENT",
+    "note": "x264/container difference; decoded frames SSIM 0.9984 and PCM audio identical"
+  },
+  "status": "CONTENT_EQUIVALENT"
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "vm-01-clean-rebuild/0.1",
+  "scope": "full vector rerender of selected new clips from retained assets; revised film recomposed from retained shots; no model regeneration",
+  "status": "PASS",
+  "wall_s": 289.53,
+  "artifacts": [
+    {
+      "artifact": "corridor-ots.mp4",
+      "before": {
+        "sha256": "1cb7efd6c88c2298b74e23f5629ca91f4cacbc256d653e3fef6a876f40e7435d",
+        "bytes": 140957
+      },
+      "after": {
+        "sha256": "1cb7efd6c88c2298b74e23f5629ca91f4cacbc256d653e3fef6a876f40e7435d",
+        "bytes": 140957
+      },
+      "same_sha256": true,
+      "same_bytes": true
+    },
+    {
+      "artifact": "corridor-restaged-s8.mp4",
+      "before": {
+        "sha256": "667a29b5de7c8a2ba6fa4342b5fe9c05788db849b1cf57a63e10a49a0b8e6311",
+        "bytes": 246657
+      },
+      "after": {
+        "sha256": "667a29b5de7c8a2ba6fa4342b5fe9c05788db849b1cf57a63e10a49a0b8e6311",
+        "bytes": 246657
+      },
+      "same_sha256": true,
+      "same_bytes": true
+    },
+    {
+      "artifact": "corridor-facial-growing_unease.mp4",
+      "before": {
+        "sha256": "d99ea169707a9308e9f1c7b5d0ad71aa745a30b93eeb48e8b641ab61d2393b27",
+        "bytes": 199917
+      },
+      "after": {
+        "sha256": "d99ea169707a9308e9f1c7b5d0ad71aa745a30b93eeb48e8b641ab61d2393b27",
+        "bytes": 199917
+      },
+      "same_sha256": true,
+      "same_bytes": true
+    },
+    {
+      "artifact": "film-revised.mp4",
+      "before": {
+        "sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+        "bytes": 3633699
+      },
+      "after": {
+        "sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+        "bytes": 3633699
+      },
+      "same_sha256": true,
+      "same_bytes": true
+    }
+  ],
+  "ots": {
+    "clip": "clips/corridor-ots.mp4",
+    "sha256": "1cb7efd6c88c2298b74e23f5629ca91f4cacbc256d653e3fef6a876f40e7435d",
+    "duration_s": 7.0,
+    "wall_s": 108.39,
+    "foreground_view": "julia-rear",
+    "background_view": "volker-front",
+    "dialogue": [
+      "d13",
+      "d14"
+    ],
+    "note": "genuine rear-view foreground; not a frontal crop"
+  },
+  "restaged_s8": {
+    "clip": "clips/corridor-restaged-s8.mp4",
+    "sha256": "667a29b5de7c8a2ba6fa4342b5fe9c05788db849b1cf57a63e10a49a0b8e6311",
+    "duration_s": 9.5,
+    "wall_s": 112.27,
+    "centres_before": [
+      1500.0,
+      1850.0
+    ],
+    "centres_after": [
+      1450.0,
+      1950.0
+    ],
+    "body_edge_gap_before_px": -3.6,
+    "body_edge_gap_after_px": 146.4,
+    "method": "cut-based restaging; no lateral foot-slide claim"
+  },
+  "facial": {
+    "clip": "clips/corridor-facial-growing_unease.mp4",
+    "sha256": "d99ea169707a9308e9f1c7b5d0ad71aa745a30b93eeb48e8b641ab61d2393b27",
+    "duration_s": 9.5,
+    "wall_s": 60.15,
+    "recipe": "growing_unease",
+    "dialogue": "d02"
+  },
+  "revised_film": {
+    "film": "film-revised.mp4",
+    "sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+    "bytes": 3633699,
+    "duration_s": 82.0,
+    "media_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "82.000000",
+        "size": "3633699"
+      }
+    }
+  },
+  "note": "PASS means all selected new clips and the revised film reproduced byte-for-byte from retained assets."
+}

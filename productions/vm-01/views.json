@@ -1,0 +1,394 @@
+{
+  "schema_version": "vm-01-views/0.1",
+  "actors": {
+    "volker": {
+      "primary": true,
+      "views": [
+        "volker-front",
+        "volker-three-quarter",
+        "volker-rear-three-quarter",
+        "volker-rear"
+      ]
+    },
+    "julia": {
+      "primary": false,
+      "views": [
+        "julia-front",
+        "julia-three-quarter",
+        "julia-rear-three-quarter",
+        "julia-rear"
+      ]
+    }
+  },
+  "views": [
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "appearance_version": "v1",
+      "view_id": "volker-front",
+      "orientation": "front",
+      "orientation_deg": 0,
+      "svg": "characters/volker-front.svg",
+      "rig": "characters/volker-front-rig.json",
+      "source_digest": "99be88df2c7387bb9395ff40061333605b0c150be97200b4aa38aa998ac59f21",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "tie",
+        "lapel-pin"
+      ],
+      "supported_expressions": [
+        "neutral",
+        "concerned",
+        "surprised",
+        "speaking",
+        "tense"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "2D three-quarter approximation, not 3D rotation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "appearance_version": "v1",
+      "view_id": "volker-three-quarter",
+      "orientation": "three-quarter",
+      "orientation_deg": 35,
+      "svg": "characters/volker-three-quarter.svg",
+      "rig": "characters/volker-three-quarter-rig.json",
+      "source_digest": "4214600c19e4fd6c372a6cb7c039d48845b09a71e8497542bc583210ffae3404",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "tie",
+        "lapel-pin"
+      ],
+      "supported_expressions": [
+        "neutral",
+        "concerned",
+        "surprised",
+        "speaking",
+        "tense"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "2D three-quarter approximation, not 3D rotation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "appearance_version": "v1",
+      "view_id": "volker-rear-three-quarter",
+      "orientation": "rear-three-quarter",
+      "orientation_deg": 145,
+      "svg": "characters/volker-rear-three-quarter.svg",
+      "rig": "characters/volker-rear-three-quarter-rig.json",
+      "source_digest": "6073ad5885472fd94a4b8ebf556b7313f1d566d88fd6d13af48c4947fa7f8de9",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "tie",
+        "lapel-pin"
+      ],
+      "supported_expressions": [
+        "none"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "face hidden by orientation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-VOLKER",
+      "appearance_version": "v1",
+      "view_id": "volker-rear",
+      "orientation": "rear",
+      "orientation_deg": 180,
+      "svg": "characters/volker-rear.svg",
+      "rig": "characters/volker-rear-rig.json",
+      "source_digest": "b8b51280ffcfcf1bc2f31f8074ee0b1bdb0a73e3c6139ce21a0290d61758ac56",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "tie",
+        "lapel-pin"
+      ],
+      "supported_expressions": [
+        "none"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "face hidden by orientation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-JULIA",
+      "appearance_version": "v1",
+      "view_id": "julia-front",
+      "orientation": "front",
+      "orientation_deg": 0,
+      "svg": "characters/julia-front.svg",
+      "rig": "characters/julia-front-rig.json",
+      "source_digest": "1c020bcd35326056b5f4cb80548b4915a2eba3e96a5329c73b99809988ee975f",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "notebook"
+      ],
+      "supported_expressions": [
+        "neutral",
+        "concerned",
+        "surprised",
+        "speaking",
+        "tense"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "2D three-quarter approximation, not 3D rotation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-JULIA",
+      "appearance_version": "v1",
+      "view_id": "julia-three-quarter",
+      "orientation": "three-quarter",
+      "orientation_deg": 35,
+      "svg": "characters/julia-three-quarter.svg",
+      "rig": "characters/julia-three-quarter-rig.json",
+      "source_digest": "b67d0ad9ae4c66f030cc01e652572ce5cbc4b7ca3cf8c794bf4c4c54ac0d1bb8",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "notebook"
+      ],
+      "supported_expressions": [
+        "neutral",
+        "concerned",
+        "surprised",
+        "speaking",
+        "tense"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "2D three-quarter approximation, not 3D rotation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-JULIA",
+      "appearance_version": "v1",
+      "view_id": "julia-rear-three-quarter",
+      "orientation": "rear-three-quarter",
+      "orientation_deg": 145,
+      "svg": "characters/julia-rear-three-quarter.svg",
+      "rig": "characters/julia-rear-three-quarter-rig.json",
+      "source_digest": "58f4a192d98cc2e461a93c4dad1b9c1b77caabedec35a974f88b2c9918700781",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "notebook"
+      ],
+      "supported_expressions": [
+        "none"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "face hidden by orientation"
+      ]
+    },
+    {
+      "schema_version": "vm-01-actor-view/0.1",
+      "actor_id": "CHAR-VP01-JULIA",
+      "appearance_version": "v1",
+      "view_id": "julia-rear",
+      "orientation": "rear",
+      "orientation_deg": 180,
+      "svg": "characters/julia-rear.svg",
+      "rig": "characters/julia-rear-rig.json",
+      "source_digest": "fd7b64bbd62c1edf8d63c18f869dd4f498b61d85b2d287544d9834496fc4da6d",
+      "rig_compatibility": "reuses the accepted 14-joint hierarchy; pivots unchanged for this 2D derivation",
+      "local_coordinate_system": "512x512 actor-local, y down",
+      "rest_pose": "neutral",
+      "ground_anchor": [
+        256,
+        470
+      ],
+      "hand_anchors": {
+        "left": [
+          164,
+          322
+        ],
+        "right": [
+          348,
+          322
+        ]
+      },
+      "costume_attachments": [
+        "notebook"
+      ],
+      "supported_expressions": [
+        "none"
+      ],
+      "supported_motions": [
+        "idle",
+        "walk",
+        "step_back",
+        "turn"
+      ],
+      "limitations": [
+        "face hidden by orientation"
+      ]
+    }
+  ],
+  "contact_sheet": {
+    "path": "reports/multi-view-sheet.png",
+    "sha256": "d14aeffba0387d880b2eb2c26ea54c86d6231b0d93ae3a2bc18c9d5bdebfdb7c"
+  },
+  "note": "2D view substitution, not continuous 3D rotation; rear views remove face-specific components and are not expression-capable"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "vm-01-reports/0.1",
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "fb5aa6de1524e0335492de4071fbc7db74be2c6fb5378d16a64bdb2f194805a6"
+  },
+  "facial_comparison": {
+    "path": "reports/facial-performance-comparison.png",
+    "sha256": "3a56adf5bf3a4ed59055c2da1f7ac03e9353979b45198f4a1e1200e9de95c332"
+  },
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "dc290d5003d737ca0ce335c89de800d603b57107923322e8880f6fa4befd1aa7",
+    "status": "NOT_EVALUATED",
+    "map": "reports/blind-map.json"
+  },
+  "selected_film": "film-revised.mp4",
+  "selected_sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+  "artistic_quality": "NOT_QUALIFIED",
+  "human_preference": "NOT_EVALUATED"
+}

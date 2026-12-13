@@ -1,0 +1,56 @@
+{
+  "run_id": "R-20261213T163922-ebf034",
+  "request_id": "gen-07636dad",
+  "request_fingerprint": "f6afb73f12c2035d",
+  "model_id": "jeveration-local",
+  "adapter": "jeveration",
+  "adapter_version": "0.1",
+  "checkpoint_repo": "linlinlinlinsdada/Jeveration",
+  "checkpoint_revision": "48c66dceebe76fbfa588072547d5360f8029ee29",
+  "checkpoint_digests": {
+    "jeveration.pt": "93ed4b40ac245922bb59159e8643f5444f8b028473e671227ded848eba27b694",
+    "decoder512.pt": "362f6d6f27febacf55cfa28d4d09e0d0fe481117c2f120dc274ddc0a6f3d11d4",
+    "source_decoder512.pt": "881c0919dfbb2a454d601ef7b2b253b13e97a50d0aa1e6209aa34d76bd76ffb3"
+  },
+  "capability": "image.style(anime)",
+  "input_digests": {},
+  "prompt": "Stylized cinematic science-fiction laboratory, preserve composition, characters, terminal and text.",
+  "conditioning": {
+    "jeveration_task": "anime",
+    "from_photo": false
+  },
+  "seed": 11,
+  "requested_dimensions": [
+    512,
+    512
+  ],
+  "execution_environment": {
+    "mode": "isolated_process",
+    "device": "cuda",
+    "python": "C:\\tools\\Jeveration\\.venv\\Scripts\\python.exe",
+    "installation": "C:\\tools\\Jeveration"
+  },
+  "authorized_by": "VIDEO_ALLOW_GENERATIVE=1 + allow_inference=True",
+  "started_at": "2026-12-13T16:39:22+00:00",
+  "ended_at": "2026-12-13T16:41:23+00:00",
+  "load_time_s": null,
+  "inference_time_s": null,
+  "wall_s": 119.87432193756104,
+  "peak_gpu_mem_mb": null,
+  "peak_total_gpu_mem_mb": 11979.0,
+  "baseline_total_gpu_mem_mb": 1315.0,
+  "peak_host_mem_mb": null,
+  "measurement_notes": "per-PID accounting unavailable on this driver (WDDM reports [N/A]); total-GPU sampling every 1.0s (111 samples, baseline 1315.0 MiB). Totals include all system GPU users, not this process alone.; load/inference split not observable via CLI (single forward pass per image)",
+  "exit_status": "succeeded",
+  "exit_code": 0,
+  "output_paths": [
+    "C:\\Projects\\video\\runs\\R-20261213T163922-ebf034\\outputs\\output.png"
+  ],
+  "output_digests": {
+    "output.png": "edd2b9b4edb258026a090f661afc904b3c5e05cb4a188196c7cb5047e997c461"
+  },
+  "error": "",
+  "evidence_kind": "real",
+  "cleanup_verified": true,
+  "cleanup_note": "process reaped; total GPU 1240 MiB within 512 MiB of pre-run baseline 1315 MiB"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "You are a production defect diagnostician. Return ONLY JSON.\nYou see measurements and the ACTUAL implementation inventory, not the images.\n\nACTUAL REPRESENTATION:\n- actors: 2D SVG cutout groups with rigid group transforms and fixed pivots.\n- no UV maps, no normal maps, no mesh skinning, no texture padding.\n- terminal: vector SVG with text and bounded layout/recolour revisions.\n- scene: Blender RGB/depth/foreground mask + 2D compositing layers.\n- supported operations: component transform, recolour, visibility, layer\n  reorder, joint-pivot revision, bounded path revision, shadow/mask compositing.\n- unsupported: UV editing, normal maps, skin weights, texture padding, new\n  reverse-step controller, arbitrary generated code.\n\nSYMPTOMS:\nS1: s6 22.5 s, shadow centre x=930.742, foot centre x=943.544, offset 12.8 px.\nS2: native 2560x1440 s4 close-up, hard shoulder/upper-arm seam; 2D cutout arms\nare drawn behind the torso and meet at a fixed shoulder pivot.\nS3: s6 retreat is a 34 px root translation over 1.0 s; planted_foot_constraint\n=false.\n\nFor each symptom return:\n{\"id\":\"S1\",\"observed_symptom\":\"...\",\"likely_component\":\"...\",\n \"alternatives\":[\"...\"],\"evidence\":\"...\",\"verification\":\"...\",\n \"supported_correction\":\"...\",\"missing_capability\":\"...\",\n \"uncertainty\":\"low|medium|high\"}\nReturn {\"diagnoses\":[...]} with exactly three entries. Do not propose UV,\nnormal-map, skin-weight or texture-padding operations.\n",
+  "workspace": {
+    "root": "C:\\Users\\ernan\\AppData\\Local\\Temp\\vs08s-diagnosis-1bagngcz"
+  },
+  "execution": {
+    "model": "opencode/mimo-v2.6-flash-free"
+  }
+}

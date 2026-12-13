@@ -1,0 +1,46 @@
+{
+  "schema_version": "vs-08s-synthesis/0.1",
+  "s0": {
+    "path": "../awakening-hybrid-v2/film-corrected.mp4",
+    "sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b"
+  },
+  "s2": {
+    "raw": "assets/generated/s2-depth-lab.png",
+    "raw_sha256": "e65aa46911e8888bf658a7718b81f01bcc4683db014727a6ea69ef54f7d91947",
+    "resolution": [
+      512,
+      512
+    ],
+    "conditioning": "Blender depth 512 + caption",
+    "integrated_shot": "candidates/s2-generated-s1/film.mp4",
+    "integrated_sha256": "63dd68ad2cc25d1f6634e6531a8ae18a96139f44e3d1feda04890adf028fd51b",
+    "status": "REJECTED",
+    "reasons": [
+      "doorway is closed; Theo entrance correspondence lost",
+      "terminal geometry is generic; no text/anchors",
+      "512 source is soft at 1280 and cannot support native close-ups",
+      "no geometry-backed depth for the altered image"
+    ]
+  },
+  "s4": {
+    "raw": "assets/generated/s4-anime-keyframe.png",
+    "raw_sha256": "edd2b9b4edb258026a090f661afc904b3c5e05cb4a188196c7cb5047e997c461",
+    "resolution": [
+      512,
+      512
+    ],
+    "status": "REJECTED",
+    "reasons": [
+      "Maya identity/hair/face changed",
+      "Theo is cropped/missing; actor count not preserved",
+      "terminal text destroyed",
+      "composition and native framing not preserved",
+      "not temporally reused; keyframe probe only"
+    ]
+  },
+  "receipts": [
+    "receipts\\R-20261213T163433-534fce.json",
+    "receipts\\R-20261213T163922-ebf034.json"
+  ],
+  "selected_production": "S0 deterministic corrected film; no synthesized asset qualified"
+}

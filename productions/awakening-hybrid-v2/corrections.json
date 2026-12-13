@@ -1,0 +1,49 @@
+{
+  "schema_version": "vs-08-corrections/0.1",
+  "corrections": {
+    "A": {
+      "finding": "F-03",
+      "status": "REJECTED",
+      "reason": "no reverse contact stepping; original braced root translation retained"
+    },
+    "B": {
+      "finding": "F-02",
+      "status": "APPLIED",
+      "operation": "foot-relative contact shadows"
+    },
+    "C": {
+      "finding": "F-04",
+      "status": "APPLIED",
+      "operation": "Blender desk-front foreground occlusion",
+      "assets": {
+        "rejected": "shoulder-cap attempt not applied"
+      }
+    }
+  },
+  "film": {
+    "path": "film-corrected.mp4",
+    "sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+    "bytes": 1971439,
+    "wall_s": 407.93
+  },
+  "protected": {
+    "character_ids": [
+      "CHAR-VS06-MAYA",
+      "CHAR-VS06-THEO"
+    ],
+    "dialogue": "retained exact audio/captions",
+    "terminal_text": "retained state labels",
+    "emblem": "retained in Maya rig",
+    "causality": "autonomous terminal transitions unchanged",
+    "rig_joints": "14/14 unchanged"
+  },
+  "rejected_attempts": [
+    {
+      "finding": "F-01",
+      "operation": "shoulder seam caps",
+      "status": "REJECTED",
+      "reason": "new visible circular/panel artifacts; original retained",
+      "evidence": "diagnostics/evidence/rejected-shoulder-cap.png"
+    }
+  ]
+}

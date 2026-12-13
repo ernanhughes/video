@@ -129,3 +129,10 @@ data/
 # VS-07 Blender scene is retained production source.
 !productions/awakening-hybrid-v1/assets/blender/awakening-lab.blend
 
+
+# VS-08 corrected production media.
+!productions/awakening-hybrid-v2/film-corrected.mp4
+!productions/awakening-hybrid-v2/shots/*.mp4
+!productions/awakening-hybrid-v2/reports/*.mp4
+!productions/awakening-hybrid-v2/review/*.mp4
+

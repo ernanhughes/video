@@ -1,0 +1,417 @@
+{
+  "schema_version": "vs-08-diagnostic-results/0.1",
+  "development": {
+    "rows": [
+      {
+        "id": "D-01",
+        "split": "dev",
+        "detector": "ground",
+        "expected": null,
+        "data": {
+          "actor_foot_y": 562,
+          "ground_y": 562
+        },
+        "description": "clean ground",
+        "result": {
+          "defect": false,
+          "component": "motion",
+          "measured": {
+            "delta_px": 0
+          },
+          "evidence": "actor foot y vs ground line"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "D-02",
+        "split": "dev",
+        "detector": "ground",
+        "expected": "ground",
+        "data": {
+          "actor_foot_y": 522,
+          "ground_y": 562
+        },
+        "description": "actor raised 40 px",
+        "result": {
+          "defect": true,
+          "component": "motion",
+          "measured": {
+            "delta_px": 40
+          },
+          "evidence": "actor foot y vs ground line"
+        },
+        "correct": true,
+        "component_correct": false
+      },
+      {
+        "id": "D-03",
+        "split": "dev",
+        "detector": "shadow",
+        "expected": null,
+        "data": {
+          "shadow_center_x": 930,
+          "foot_center_x": 930
+        },
+        "description": "clean shadow",
+        "result": {
+          "defect": false,
+          "component": "compositing",
+          "measured": {
+            "offset_px": 0
+          },
+          "evidence": "shadow center vs foot center"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "D-04",
+        "split": "dev",
+        "detector": "shadow",
+        "expected": "compositing",
+        "data": {
+          "shadow_center_x": 900,
+          "foot_center_x": 930
+        },
+        "description": "shadow shifted 30 px",
+        "result": {
+          "defect": true,
+          "component": "compositing",
+          "measured": {
+            "offset_px": 30
+          },
+          "evidence": "shadow center vs foot center"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "D-05",
+        "split": "dev",
+        "detector": "emblem",
+        "expected": null,
+        "data": {
+          "has_emblem": true
+        },
+        "description": "emblem present",
+        "result": {
+          "defect": false,
+          "component": "artwork",
+          "measured": {
+            "emblem_present": true
+          },
+          "evidence": "protected component presence"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "D-06",
+        "split": "dev",
+        "detector": "emblem",
+        "expected": "artwork",
+        "data": {
+          "has_emblem": false
+        },
+        "description": "emblem missing",
+        "result": {
+          "defect": true,
+          "component": "artwork",
+          "measured": {
+            "emblem_present": false
+          },
+          "evidence": "protected component presence"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "D-07",
+        "split": "dev",
+        "detector": "terminal_text",
+        "expected": null,
+        "data": {
+          "screen_text": "PATTERN B",
+          "expected_text": "PATTERN B"
+        },
+        "description": "clean terminal text",
+        "result": {
+          "defect": false,
+          "component": "production",
+          "measured": {
+            "screen_text": "PATTERN B",
+            "expected": "PATTERN B"
+          },
+          "evidence": "terminal text content"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "D-08",
+        "split": "dev",
+        "detector": "terminal_text",
+        "expected": "production",
+        "data": {
+          "screen_text": "OK",
+          "expected_text": "PATTERN B"
+        },
+        "description": "terminal text changed",
+        "result": {
+          "defect": true,
+          "component": "production",
+          "measured": {
+            "screen_text": "OK",
+            "expected": "PATTERN B"
+          },
+          "evidence": "terminal text content"
+        },
+        "correct": true,
+        "component_correct": true
+      }
+    ],
+    "confusion": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 4
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "component_attribution": "3/4",
+    "abstentions": 0,
+    "note": "synthetic fixtures; small sample; labels authored"
+  },
+  "heldout": {
+    "rows": [
+      {
+        "id": "H-01",
+        "split": "heldout",
+        "detector": "speaker_mouth",
+        "expected": null,
+        "data": {
+          "mouth_actor": "maya",
+          "speaker": "maya"
+        },
+        "description": "clean speaker",
+        "result": {
+          "defect": false,
+          "component": "performance",
+          "measured": {
+            "mouth_actor": "maya",
+            "speaker": "maya"
+          },
+          "evidence": "speaker-exclusive mouth activity"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-02",
+        "split": "heldout",
+        "detector": "speaker_mouth",
+        "expected": "performance",
+        "data": {
+          "mouth_actor": "theo",
+          "speaker": "maya"
+        },
+        "description": "wrong actor mouth",
+        "result": {
+          "defect": true,
+          "component": "performance",
+          "measured": {
+            "mouth_actor": "theo",
+            "speaker": "maya"
+          },
+          "evidence": "speaker-exclusive mouth activity"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-03",
+        "split": "heldout",
+        "detector": "layer_order",
+        "expected": null,
+        "data": {
+          "order": [
+            "background",
+            "actors",
+            "door_mask",
+            "terminal"
+          ]
+        },
+        "description": "clean layer order",
+        "result": {
+          "defect": false,
+          "component": "compositing",
+          "measured": {
+            "order": [
+              "background",
+              "actors",
+              "door_mask",
+              "terminal"
+            ]
+          },
+          "evidence": "door mask must follow actors"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-04",
+        "split": "heldout",
+        "detector": "layer_order",
+        "expected": "compositing",
+        "data": {
+          "order": [
+            "background",
+            "door_mask",
+            "actors",
+            "terminal"
+          ]
+        },
+        "description": "door before actors",
+        "result": {
+          "defect": true,
+          "component": "compositing",
+          "measured": {
+            "order": [
+              "background",
+              "door_mask",
+              "actors",
+              "terminal"
+            ]
+          },
+          "evidence": "door mask must follow actors"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-05",
+        "split": "heldout",
+        "detector": "ik_reach",
+        "expected": null,
+        "data": {
+          "target_distance": 120,
+          "max_reach": 130
+        },
+        "description": "reachable target",
+        "result": {
+          "defect": false,
+          "component": "interaction",
+          "measured": {
+            "over_reach_px": -10
+          },
+          "evidence": "IK target distance vs maximum reach"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-06",
+        "split": "heldout",
+        "detector": "ik_reach",
+        "expected": "interaction",
+        "data": {
+          "target_distance": 155,
+          "max_reach": 130
+        },
+        "description": "target out of reach",
+        "result": {
+          "defect": true,
+          "component": "interaction",
+          "measured": {
+            "over_reach_px": 25
+          },
+          "evidence": "IK target distance vs maximum reach"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-07",
+        "split": "heldout",
+        "detector": "camera",
+        "expected": null,
+        "data": {
+          "camera": "push_in"
+        },
+        "description": "supported camera",
+        "result": {
+          "defect": false,
+          "component": "director",
+          "measured": {
+            "camera": "push_in"
+          },
+          "evidence": "supported camera inventory"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-08",
+        "split": "heldout",
+        "detector": "camera",
+        "expected": "director",
+        "data": {
+          "camera": "orbit"
+        },
+        "description": "unsupported camera",
+        "result": {
+          "defect": true,
+          "component": "director",
+          "measured": {
+            "camera": "orbit"
+          },
+          "evidence": "supported camera inventory"
+        },
+        "correct": true,
+        "component_correct": true
+      },
+      {
+        "id": "H-09",
+        "split": "heldout",
+        "detector": "ground",
+        "expected": "motion",
+        "data": {
+          "actor_foot_y": 522,
+          "ground_y": 562,
+          "shadow_center_x": 900,
+          "foot_center_x": 930
+        },
+        "description": "combined ground + shadow defect",
+        "result": {
+          "defect": true,
+          "component": "motion",
+          "measured": {
+            "delta_px": 40
+          },
+          "evidence": "actor foot y vs ground line"
+        },
+        "correct": true,
+        "component_correct": true
+      }
+    ],
+    "confusion": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 4
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "component_attribution": "5/5",
+    "abstentions": 0,
+    "note": "synthetic fixtures; small sample; labels authored"
+  },
+  "negative_correction": {
+    "fixture": "H-09",
+    "proposal": "shift the whole frame upward 40 px",
+    "target_improvement": "ground delta 40\u21920",
+    "protected_damage": "terminal text and actor anchor move; layer mask misaligns",
+    "verdict": "REJECTED"
+  }
+}

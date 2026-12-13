@@ -42,7 +42,7 @@ instrumented. No invented numbers are supplied.
 
 ## 4. Regression
 
-- Full suite: **453 passed** (to be confirmed at final acceptance run).
+- Full suite: **453 passed**.
 - `VideoProject` validation for H4: `OK`.
 - Clean rebuild: **PASS**, no dirty files.
 

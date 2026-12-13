@@ -1,0 +1,13 @@
+{
+  "mapping": {
+    "Candidate A": {
+      "source": "Candidate A",
+      "sha256": "2941998158e298148dbf56c17741908c2bd96cf084df159e860fffb2a930dd6c"
+    },
+    "Candidate B": {
+      "source": "Candidate B",
+      "sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b"
+    }
+  },
+  "note": "do not read before scoring"
+}

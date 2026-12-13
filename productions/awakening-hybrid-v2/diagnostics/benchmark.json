@@ -1,0 +1,220 @@
+{
+  "schema_version": "vs-08-benchmark/0.1",
+  "fixtures": [
+    {
+      "id": "D-01",
+      "split": "dev",
+      "detector": "ground",
+      "expected": null,
+      "data": {
+        "actor_foot_y": 562,
+        "ground_y": 562
+      },
+      "description": "clean ground"
+    },
+    {
+      "id": "D-02",
+      "split": "dev",
+      "detector": "ground",
+      "expected": "ground",
+      "data": {
+        "actor_foot_y": 522,
+        "ground_y": 562
+      },
+      "description": "actor raised 40 px"
+    },
+    {
+      "id": "D-03",
+      "split": "dev",
+      "detector": "shadow",
+      "expected": null,
+      "data": {
+        "shadow_center_x": 930,
+        "foot_center_x": 930
+      },
+      "description": "clean shadow"
+    },
+    {
+      "id": "D-04",
+      "split": "dev",
+      "detector": "shadow",
+      "expected": "compositing",
+      "data": {
+        "shadow_center_x": 900,
+        "foot_center_x": 930
+      },
+      "description": "shadow shifted 30 px"
+    },
+    {
+      "id": "D-05",
+      "split": "dev",
+      "detector": "emblem",
+      "expected": null,
+      "data": {
+        "has_emblem": true
+      },
+      "description": "emblem present"
+    },
+    {
+      "id": "D-06",
+      "split": "dev",
+      "detector": "emblem",
+      "expected": "artwork",
+      "data": {
+        "has_emblem": false
+      },
+      "description": "emblem missing"
+    },
+    {
+      "id": "D-07",
+      "split": "dev",
+      "detector": "terminal_text",
+      "expected": null,
+      "data": {
+        "screen_text": "PATTERN B",
+        "expected_text": "PATTERN B"
+      },
+      "description": "clean terminal text"
+    },
+    {
+      "id": "D-08",
+      "split": "dev",
+      "detector": "terminal_text",
+      "expected": "production",
+      "data": {
+        "screen_text": "OK",
+        "expected_text": "PATTERN B"
+      },
+      "description": "terminal text changed"
+    },
+    {
+      "id": "H-01",
+      "split": "heldout",
+      "detector": "speaker_mouth",
+      "expected": null,
+      "data": {
+        "mouth_actor": "maya",
+        "speaker": "maya"
+      },
+      "description": "clean speaker"
+    },
+    {
+      "id": "H-02",
+      "split": "heldout",
+      "detector": "speaker_mouth",
+      "expected": "performance",
+      "data": {
+        "mouth_actor": "theo",
+        "speaker": "maya"
+      },
+      "description": "wrong actor mouth"
+    },
+    {
+      "id": "H-03",
+      "split": "heldout",
+      "detector": "layer_order",
+      "expected": null,
+      "data": {
+        "order": [
+          "background",
+          "actors",
+          "door_mask",
+          "terminal"
+        ]
+      },
+      "description": "clean layer order"
+    },
+    {
+      "id": "H-04",
+      "split": "heldout",
+      "detector": "layer_order",
+      "expected": "compositing",
+      "data": {
+        "order": [
+          "background",
+          "door_mask",
+          "actors",
+          "terminal"
+        ]
+      },
+      "description": "door before actors"
+    },
+    {
+      "id": "H-05",
+      "split": "heldout",
+      "detector": "ik_reach",
+      "expected": null,
+      "data": {
+        "target_distance": 120,
+        "max_reach": 130
+      },
+      "description": "reachable target"
+    },
+    {
+      "id": "H-06",
+      "split": "heldout",
+      "detector": "ik_reach",
+      "expected": "interaction",
+      "data": {
+        "target_distance": 155,
+        "max_reach": 130
+      },
+      "description": "target out of reach"
+    },
+    {
+      "id": "H-07",
+      "split": "heldout",
+      "detector": "camera",
+      "expected": null,
+      "data": {
+        "camera": "push_in"
+      },
+      "description": "supported camera"
+    },
+    {
+      "id": "H-08",
+      "split": "heldout",
+      "detector": "camera",
+      "expected": "director",
+      "data": {
+        "camera": "orbit"
+      },
+      "description": "unsupported camera"
+    },
+    {
+      "id": "H-09",
+      "split": "heldout",
+      "detector": "ground",
+      "expected": "motion",
+      "data": {
+        "actor_foot_y": 522,
+        "ground_y": 562,
+        "shadow_center_x": 900,
+        "foot_center_x": 930
+      },
+      "description": "combined ground + shadow defect"
+    }
+  ],
+  "development_ids": [
+    "D-01",
+    "D-02",
+    "D-03",
+    "D-04",
+    "D-05",
+    "D-06",
+    "D-07",
+    "D-08"
+  ],
+  "heldout_ids": [
+    "H-01",
+    "H-02",
+    "H-03",
+    "H-04",
+    "H-05",
+    "H-06",
+    "H-07",
+    "H-08",
+    "H-09"
+  ],
+  "note": "detectors were authored before held-out evaluation; the same agent authored both, so independence is limited"
+}

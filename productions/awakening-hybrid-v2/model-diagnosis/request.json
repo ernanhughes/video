@@ -1,0 +1,9 @@
+{
+  "prompt": "You are a production defect diagnostician. Return ONLY JSON.\nYou see measurements and a component inventory, not the images.\n\nCOMPONENTS: artwork, rig, motion, interaction, camera, world, compositing,\ndialogue, performance, director, synthesis, production.\n\nSYMPTOMS:\nS1: In shot s6 at 22.5 s, the authored ground shadow is centred on the actor\nroot at x=910.9, while the visible foot centre is x=923.7. Offset 12.8 px.\nS2: In a native 2560x1440 close-up, the actor's shoulder/upper-arm join shows a\nhard seam and a flat arm/torso transition.\nS3: The s6 retreat is a 34 px root translation over 1.0 s; the motion spec says\nplanted_foot_constraint=false.\n\nFor each symptom return:\n{\"id\":\"S1\",\"likely_component\":\"...\",\"supporting_evidence\":\"...\",\n \"alternatives\":[\"...\"],\"verification\":\"...\",\"bounded_correction\":\"...\",\n \"uncertainty\":\"low|medium|high\"}\nReturn {\"diagnoses\":[...]} with exactly three entries.\n",
+  "workspace": {
+    "root": "C:\\Users\\ernan\\AppData\\Local\\Temp\\vs08-diagnosis-9s1bpan9"
+  },
+  "execution": {
+    "model": "opencode/mimo-v2.6-flash-free"
+  }
+}

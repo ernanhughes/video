@@ -1,0 +1,274 @@
+{
+  "schema_version": "vp-02-interaction/0.1",
+  "scene": "kitchen",
+  "objects": {
+    "envelope": {
+      "initial": {
+        "holder": null,
+        "surface": "counter",
+        "position": [
+          0.5,
+          0.0,
+          0.9
+        ],
+        "env_ref": "kitchen"
+      },
+      "final": {
+        "holder": null,
+        "surface": "fridge",
+        "position": [
+          0.78,
+          0.0,
+          0.85
+        ],
+        "env_ref": "kitchen"
+      },
+      "visible_evidence": "shots/corrected/s11.mp4, s12.mp4"
+    },
+    "pen": {
+      "initial": {
+        "holder": "sheila",
+        "surface": null,
+        "position": null,
+        "env_ref": "kitchen"
+      },
+      "final": {
+        "holder": "sheila",
+        "surface": null,
+        "position": null,
+        "env_ref": "kitchen"
+      },
+      "visible_evidence": "shots/corrected/s11.mp4"
+    },
+    "paper-bag": {
+      "initial": {
+        "holder": "sheila",
+        "surface": null,
+        "position": null,
+        "env_ref": "kitchen"
+      },
+      "final": {
+        "holder": null,
+        "surface": "counter",
+        "position": [
+          0.66,
+          0.0,
+          0.9
+        ],
+        "env_ref": "kitchen"
+      },
+      "visible_evidence": "shots/corrected/s2.mp4, s5.mp4"
+    }
+  },
+  "transitions": {
+    "a03": {
+      "beat_id": "a03",
+      "kind": "release",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "paper-bag",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop placed on surface in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.5,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    "a04a": {
+      "beat_id": "a04a",
+      "kind": "pickup",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "envelope",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    "a04b": {
+      "beat_id": "a04b",
+      "kind": "transfer",
+      "actor": "sheila",
+      "target_actor": "patrick",
+      "object_id": "pen",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "patrick",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    "a04c": {
+      "beat_id": "a04c",
+      "kind": "release",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "envelope",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop placed on surface in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "patrick",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    "a04d": {
+      "beat_id": "a04d",
+      "kind": "transfer",
+      "actor": "patrick",
+      "target_actor": "sheila",
+      "object_id": "pen",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    }
+  },
+  "visible_insert": {
+    "clip": "shots/corrected/s11.mp4",
+    "frames": [
+      "reports/insert-corrected-3.6.png",
+      "reports/insert-corrected-4.5.png",
+      "reports/insert-corrected-5.2.png",
+      "reports/insert-corrected-6.0.png"
+    ],
+    "shows": [
+      "Sheila writes on envelope",
+      "pen moves to Patrick",
+      "Patrick writes",
+      "pen returns to Sheila"
+    ],
+    "limitation": "stylized close-up hands and pen, not full-body IK or physical contact simulation"
+  },
+  "rear_view_compositions": [
+    "s3 over Sheila's rear shoulder",
+    "s12 over Patrick's rear shoulder"
+  ],
+  "world_state_alone_is_not_evidence": true,
+  "note": "WorldState records ownership; the s11 insert records visible execution. Neither is treated as proof of physical contact."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "vp-02-reproducibility/0.1",
+  "recomposition": {
+    "artifact": "film-corrected.mp4",
+    "classification": "BYTE_IDENTICAL",
+    "sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5"
+  },
+  "selected_clips": [
+    {
+      "shot": "s11",
+      "classification": "CONTENT_IDENTICAL",
+      "ssim_all": 1.0,
+      "byte_identical": false,
+      "source_frames_identical": true
+    },
+    {
+      "shot": "s12",
+      "classification": "CONTENT_IDENTICAL",
+      "ssim_all": 1.0,
+      "byte_identical": false,
+      "source_frames_identical": true
+    }
+  ],
+  "compiler_panel": {
+    "artifact": "compiled/film-panel.mp4",
+    "classification": "BYTE_IDENTICAL",
+    "sha256": "d83c6af6e34606caac8fc2049074eaf1e4ebf42f296a73012f48211889e39572"
+  },
+  "baselines": {
+    "vp01": {
+      "classification": "UNCHANGED",
+      "sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95"
+    },
+    "awakening": {
+      "classification": "UNCHANGED",
+      "sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b"
+    }
+  },
+  "audio": "shot MP4s are video-only; the complete film audio is mixed from retained per-shot WAVs",
+  "note": "Exact and content-identical are separate verdicts."
+}

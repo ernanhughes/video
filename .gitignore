@@ -157,3 +157,12 @@ data/
 !productions/vm-01/review/*.mp4
 !productions/vp-01/compiled/film-panel*.mp4
 
+# VP-02 production media.
+!productions/vp-02/film-*.mp4
+!productions/vp-02/shots/**/*.mp4
+!productions/vp-02/compiled/film-panel*.mp4
+!productions/vp-02/review/*.mp4
+
+# Generated caption text files.
+productions/vp-02/**/.*.text/
+

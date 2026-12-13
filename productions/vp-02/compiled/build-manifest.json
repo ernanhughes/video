@@ -1,0 +1,2763 @@
+{
+  "schema_version": "0.2",
+  "compiler": {
+    "name": "vh09a",
+    "version": "vh09a-0.2"
+  },
+  "production_id": "vp-02-one-good-day",
+  "title": "One Good Day",
+  "narrative_fingerprint": "e7f2a0ece02b44e6e052a68be638d8cf6ecff2b78057bb9a0cb9d2cc7a855cc1",
+  "narrative_schema": "0.2",
+  "options": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "lead_in_s": 0.35,
+    "tail_s": 0.45,
+    "min_dialogue_s": 2.0,
+    "min_action_s": 2.0,
+    "max_shot_s": 12.0,
+    "actions_per_shot": 2,
+    "dialogue_turns_per_shot": 1,
+    "pause_between_turns_s": null,
+    "reaction_hold_s": null,
+    "caption_font_size": 46,
+    "max_caption_chars": 260,
+    "panel_zoom": 1.03,
+    "timing_policy": "natural",
+    "target_duration_s": null,
+    "staging": true
+  },
+  "timing": {
+    "policy": "natural",
+    "target_duration_s": null,
+    "resolved": {
+      "lead_s": 0.35,
+      "tail_s": 0.45,
+      "min_dialogue_s": 2.0,
+      "pause_s": 0.25,
+      "reaction_s": 0.0
+    },
+    "diagnostics": [],
+    "actual_duration_s": 81.647
+  },
+  "speech_provider": "retained-vp02-dialogue",
+  "panel_provider": "template",
+  "voices": {
+    "patrick": {
+      "voice": "Microsoft David Desktop",
+      "rate": 0
+    },
+    "sheila": {
+      "voice": "Microsoft Zira Desktop",
+      "rate": 1
+    }
+  },
+  "shots": [
+    {
+      "id": "kitchen-01",
+      "scene_id": "kitchen",
+      "kind": "action",
+      "start_s": 0.0,
+      "duration_s": 9.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "a01",
+        "a02"
+      ],
+      "actions": [
+        {
+          "beat_id": "a01",
+          "kind": "look",
+          "actor": "patrick",
+          "target_actor": "patrick",
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a02",
+          "kind": "walk",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "dread held under ordinary routine",
+        "the outside world arriving"
+      ]
+    },
+    {
+      "id": "kitchen-02",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 9.0,
+      "duration_s": 2.609,
+      "speech_duration_s": 1.809,
+      "speech_asset": "assets/kitchen-02-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "sheila",
+          "speaker_name": "Sheila Murphy",
+          "text": "You're up early.",
+          "measured_s": 1.809,
+          "asset": "assets/kitchen-02-line1.wav",
+          "caption": "Sheila Murphy: You're up early."
+        }
+      ],
+      "caption": "Sheila Murphy: You're up early.",
+      "speaker": "sheila",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d01"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-03",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 11.609,
+      "duration_s": 2.839,
+      "speech_duration_s": 2.039,
+      "speech_asset": "assets/kitchen-03-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "I didn't sleep.",
+          "measured_s": 2.039,
+          "asset": "assets/kitchen-03-line1.wav",
+          "caption": "Patrick Callaghan: I didn't sleep."
+        }
+      ],
+      "caption": "Patrick Callaghan: I didn't sleep.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d02"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-04",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 14.448,
+      "duration_s": 2.669,
+      "speech_duration_s": 1.869,
+      "speech_asset": "assets/kitchen-04-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "sheila",
+          "speaker_name": "Sheila Murphy",
+          "text": "You never sleep.",
+          "measured_s": 1.869,
+          "asset": "assets/kitchen-04-line1.wav",
+          "caption": "Sheila Murphy: You never sleep."
+        }
+      ],
+      "caption": "Sheila Murphy: You never sleep.",
+      "speaker": "sheila",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d03"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-05",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 17.117,
+      "duration_s": 2.924,
+      "speech_duration_s": 2.124,
+      "speech_asset": "assets/kitchen-05-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "Less than usual.",
+          "measured_s": 2.124,
+          "asset": "assets/kitchen-05-line1.wav",
+          "caption": "Patrick Callaghan: Less than usual."
+        }
+      ],
+      "caption": "Patrick Callaghan: Less than usual.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d04"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-06",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 20.041,
+      "duration_s": 3.924,
+      "speech_duration_s": 3.124,
+      "speech_asset": "assets/kitchen-06-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "sheila",
+          "speaker_name": "Sheila Murphy",
+          "text": "That sentence is trying too hard to be normal.",
+          "measured_s": 3.124,
+          "asset": "assets/kitchen-06-line1.wav",
+          "caption": "Sheila Murphy: That sentence is trying too hard to be normal."
+        }
+      ],
+      "caption": "Sheila Murphy: That sentence is trying too hard to be normal.",
+      "speaker": "sheila",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d05"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-07",
+      "scene_id": "kitchen",
+      "kind": "action",
+      "start_s": 23.965,
+      "duration_s": 3.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "a03"
+      ],
+      "actions": [
+        {
+          "beat_id": "a03",
+          "kind": "release",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "paper-bag",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "settling into the room"
+      ]
+    },
+    {
+      "id": "kitchen-08",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 26.965,
+      "duration_s": 2.614,
+      "speech_duration_s": 1.814,
+      "speech_asset": "assets/kitchen-08-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "sheila",
+          "speaker_name": "Sheila Murphy",
+          "text": "What are you doing?",
+          "measured_s": 1.814,
+          "asset": "assets/kitchen-08-line1.wav",
+          "caption": "Sheila Murphy: What are you doing?"
+        }
+      ],
+      "caption": "Sheila Murphy: What are you doing?",
+      "speaker": "sheila",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d06"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-09",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 29.579,
+      "duration_s": 2.859,
+      "speech_duration_s": 2.059,
+      "speech_asset": "assets/kitchen-09-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "I want one day.",
+          "measured_s": 2.059,
+          "asset": "assets/kitchen-09-line1.wav",
+          "caption": "Patrick Callaghan: I want one day."
+        }
+      ],
+      "caption": "Patrick Callaghan: I want one day.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d07"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-10",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 32.438,
+      "duration_s": 10.024,
+      "speech_duration_s": 9.224,
+      "speech_asset": "assets/kitchen-10-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "You, me, the dogs. Food. Rain. Bad coffee. Something stupid.",
+          "measured_s": 9.224,
+          "asset": "assets/kitchen-10-line1.wav",
+          "caption": "Patrick Callaghan: You, me, the dogs. Food. Rain. Bad coffee. Something stupid."
+        }
+      ],
+      "caption": "Patrick Callaghan: You, me, the dogs. Food. Rain. Bad coffee. Something stupid.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d08"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-11",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 42.462,
+      "duration_s": 3.574,
+      "speech_duration_s": 2.774,
+      "speech_asset": "assets/kitchen-11-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "One day where I stay in the day.",
+          "measured_s": 2.774,
+          "asset": "assets/kitchen-11-line1.wav",
+          "caption": "Patrick Callaghan: One day where I stay in the day."
+        }
+      ],
+      "caption": "Patrick Callaghan: One day where I stay in the day.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d09"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-12",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 46.036,
+      "duration_s": 6.919,
+      "speech_duration_s": 6.119,
+      "speech_asset": "assets/kitchen-12-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "I'm not promising tomorrow. I can't. I'm asking for today.",
+          "measured_s": 6.119,
+          "asset": "assets/kitchen-12-line1.wav",
+          "caption": "Patrick Callaghan: I'm not promising tomorrow. I can't. I'm asking for today."
+        }
+      ],
+      "caption": "Patrick Callaghan: I'm not promising tomorrow. I can't. I'm asking for today.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d10"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-13",
+      "scene_id": "kitchen",
+      "kind": "action",
+      "start_s": 52.955,
+      "duration_s": 5.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "a04a",
+        "a04b"
+      ],
+      "actions": [
+        {
+          "beat_id": "a04a",
+          "kind": "pickup",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "envelope",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a04b",
+          "kind": "transfer",
+          "actor": "sheila",
+          "target_actor": "patrick",
+          "object_id": "pen",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "patrick",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "taking charge of the ordinary object",
+        "inviting him into the ritual"
+      ]
+    },
+    {
+      "id": "kitchen-14",
+      "scene_id": "kitchen",
+      "kind": "action",
+      "start_s": 57.955,
+      "duration_s": 5.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "a04c",
+        "a04d"
+      ],
+      "actions": [
+        {
+          "beat_id": "a04c",
+          "kind": "release",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "envelope",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "patrick",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a04d",
+          "kind": "transfer",
+          "actor": "patrick",
+          "target_actor": "sheila",
+          "object_id": "pen",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "a fence against the sea",
+        "the ritual is shared"
+      ]
+    },
+    {
+      "id": "kitchen-15",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 62.955,
+      "duration_s": 3.059,
+      "speech_duration_s": 2.259,
+      "speech_asset": "assets/kitchen-15-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "patrick",
+          "speaker_name": "Patrick Callaghan",
+          "text": "That seems unfair.",
+          "measured_s": 2.259,
+          "asset": "assets/kitchen-15-line1.wav",
+          "caption": "Patrick Callaghan: That seems unfair."
+        }
+      ],
+      "caption": "Patrick Callaghan: That seems unfair.",
+      "speaker": "patrick",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d11"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-16",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 66.014,
+      "duration_s": 2.764,
+      "speech_duration_s": 1.964,
+      "speech_asset": "assets/kitchen-16-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "sheila",
+          "speaker_name": "Sheila Murphy",
+          "text": "It's my envelope.",
+          "measured_s": 1.964,
+          "asset": "assets/kitchen-16-line1.wav",
+          "caption": "Sheila Murphy: It's my envelope."
+        }
+      ],
+      "caption": "Sheila Murphy: It's my envelope.",
+      "speaker": "sheila",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d12"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-17",
+      "scene_id": "kitchen",
+      "kind": "dialogue",
+      "start_s": 68.778,
+      "duration_s": 5.869,
+      "speech_duration_s": 5.069,
+      "speech_asset": "assets/kitchen-17-line1.wav",
+      "dialogue_lines": [
+        {
+          "speaker": "sheila",
+          "speaker_name": "Sheila Murphy",
+          "text": "Wash. You're not having your one good day smelling like a haunted router.",
+          "measured_s": 5.069,
+          "asset": "assets/kitchen-17-line1.wav",
+          "caption": "Sheila Murphy: Wash. You're not having your one good day smelling like a haunted router."
+        }
+      ],
+      "caption": "Sheila Murphy: Wash. You're not having your one good day smelling like a haunted router.",
+      "speaker": "sheila",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "d13"
+      ],
+      "actions": [],
+      "emotional_intent": [
+        "source-grounded kitchen exchange"
+      ]
+    },
+    {
+      "id": "kitchen-18",
+      "scene_id": "kitchen",
+      "kind": "action",
+      "start_s": 74.647,
+      "duration_s": 7.0,
+      "speech_duration_s": null,
+      "speech_asset": "",
+      "dialogue_lines": [],
+      "caption": "",
+      "speaker": "",
+      "extra_hold_s": 0.0,
+      "beats": [
+        "a05",
+        "a06"
+      ],
+      "actions": [
+        {
+          "beat_id": "a05",
+          "kind": "reaction",
+          "actor": "patrick",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a06",
+          "kind": "look",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "envelope",
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "emotional_intent": [
+        "relief that must not be frightened off",
+        "one ordinary day made visible"
+      ]
+    }
+  ],
+  "staging": [
+    {
+      "scene_id": "kitchen",
+      "enabled": true,
+      "characters": [
+        "patrick",
+        "sheila"
+      ],
+      "props": [
+        "envelope",
+        "pen",
+        "paper-bag"
+      ],
+      "initial_state": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.5,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          }
+        }
+      },
+      "final_state": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      },
+      "transitions": [
+        {
+          "shot_id": "kitchen-01",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-02",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-03",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-04",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-05",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-06",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-07",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-08",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-09",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-10",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-11",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-12",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-13",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "patrick",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-14",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "patrick",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-15",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-16",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-17",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "shot_id": "kitchen-18",
+          "before": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          },
+          "after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "beat_id": "a01",
+          "kind": "look",
+          "actor": "patrick",
+          "target_actor": "patrick",
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a02",
+          "kind": "walk",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": null,
+          "status": "visible_2d_translation",
+          "detail": "2D stage translation; no articulated rig",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a03",
+          "kind": "release",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "paper-bag",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.5,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a04a",
+          "kind": "pickup",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "envelope",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a04b",
+          "kind": "transfer",
+          "actor": "sheila",
+          "target_actor": "patrick",
+          "object_id": "pen",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "patrick",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a04c",
+          "kind": "release",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "envelope",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop placed on surface in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "patrick",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a04d",
+          "kind": "transfer",
+          "actor": "patrick",
+          "target_actor": "sheila",
+          "object_id": "pen",
+          "status": "visible_2d_attachment",
+          "detail": "ownership via WorldState; prop attached in 2D",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a05",
+          "kind": "reaction",
+          "actor": "patrick",
+          "target_actor": null,
+          "object_id": null,
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        },
+        {
+          "beat_id": "a06",
+          "kind": "look",
+          "actor": "sheila",
+          "target_actor": null,
+          "object_id": "envelope",
+          "status": "approximated_static",
+          "detail": "no articulated pose/facial performance; intent recorded",
+          "state_after": {
+            "objects": {
+              "envelope": {
+                "holder": null,
+                "surface": "fridge",
+                "position": [
+                  0.78,
+                  0.0,
+                  0.85
+                ],
+                "env_ref": "kitchen"
+              },
+              "pen": {
+                "holder": "sheila",
+                "surface": null,
+                "position": null,
+                "env_ref": "kitchen"
+              },
+              "paper-bag": {
+                "holder": null,
+                "surface": "counter",
+                "position": [
+                  0.66,
+                  0.0,
+                  0.9
+                ],
+                "env_ref": "kitchen"
+              }
+            }
+          }
+        }
+      ],
+      "prop_screen_x": {
+        "envelope": 998.4,
+        "pen": 1126.4,
+        "paper-bag": 844.8
+      }
+    }
+  ],
+  "action_coverage": [
+    {
+      "beat_id": "a01",
+      "kind": "look",
+      "actor": "patrick",
+      "target_actor": "patrick",
+      "object_id": null,
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.5,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a02",
+      "kind": "walk",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": null,
+      "status": "visible_2d_translation",
+      "detail": "2D stage translation; no articulated rig",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.5,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a03",
+      "kind": "release",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "paper-bag",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop placed on surface in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.5,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a04a",
+      "kind": "pickup",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "envelope",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a04b",
+      "kind": "transfer",
+      "actor": "sheila",
+      "target_actor": "patrick",
+      "object_id": "pen",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "patrick",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a04c",
+      "kind": "release",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "envelope",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop placed on surface in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "patrick",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a04d",
+      "kind": "transfer",
+      "actor": "patrick",
+      "target_actor": "sheila",
+      "object_id": "pen",
+      "status": "visible_2d_attachment",
+      "detail": "ownership via WorldState; prop attached in 2D",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a05",
+      "kind": "reaction",
+      "actor": "patrick",
+      "target_actor": null,
+      "object_id": null,
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    },
+    {
+      "beat_id": "a06",
+      "kind": "look",
+      "actor": "sheila",
+      "target_actor": null,
+      "object_id": "envelope",
+      "status": "approximated_static",
+      "detail": "no articulated pose/facial performance; intent recorded",
+      "state_after": {
+        "objects": {
+          "envelope": {
+            "holder": null,
+            "surface": "fridge",
+            "position": [
+              0.78,
+              0.0,
+              0.85
+            ],
+            "env_ref": "kitchen"
+          },
+          "pen": {
+            "holder": "sheila",
+            "surface": null,
+            "position": null,
+            "env_ref": "kitchen"
+          },
+          "paper-bag": {
+            "holder": null,
+            "surface": "counter",
+            "position": [
+              0.66,
+              0.0,
+              0.9
+            ],
+            "env_ref": "kitchen"
+          }
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "walk": "visible_2d_translation",
+    "reach": "approximated_2d_offset",
+    "turn/look/reaction": "approximated_static",
+    "pickup/release/transfer": "world_state_plus_visible_2d_attachment",
+    "articulated_rig": "existing Blender puppet (single character); not integrated in this compiler",
+    "facial_performance": "unsupported",
+    "director_model": "not_evaluated"
+  },
+  "total_duration_s": 81.647,
+  "project_sha256": "1cb3a4925bf7aeefe9636c1523a4518490da20c98f06446a09e31fa87219b169",
+  "assets": {
+    "char-patrick.png": "e1c348a623e6bbe33d4f29094c8c53d5085f9af81a391894a29e4f492a82020e",
+    "char-sheila.png": "3db38f7c46fe5d183f3be1dba7f1ae8a6f24acdb3209e06b6f4815d63f4c5a37",
+    "kitchen-01-panel.png": "b6289dc7c742aa64611dbebe1327ea3806bca31e6247d26d1a0cc1c148f13713",
+    "kitchen-02-line1.wav": "a61279d17b651b138103795ef8bb238cf5f6cc6e2b46193fa96f11f9935c2159",
+    "kitchen-02-panel.png": "aefba9d94a7bd0e1d257676af086cb170f50e6ec4313cd2d47efab7e23f01ae3",
+    "kitchen-03-line1.wav": "573567b9062a8956074e942e43f5dd2d3569271841c506bdd1719f85acdad79d",
+    "kitchen-03-panel.png": "861e4589d09bdfc4fdc1ec1ba8221e14ceb9017c343b927d05520ebfc2c42e24",
+    "kitchen-04-line1.wav": "0ef91602d1ec7e49b1ed0fed487e58f6e47e7bda8850f114414284b0af98b308",
+    "kitchen-04-panel.png": "e3b5096562cf9b2528fea5d72042a887932f9035e0070c70ed14b73b40975ab2",
+    "kitchen-05-line1.wav": "0fbe1d5c807dc6691f00427eac898fdd0d6454634685825da3ec5760dbd13cf6",
+    "kitchen-05-panel.png": "84459d8adfab26fcc24af0974b80ee724eb51e63e7ed1b41230d55f763a7e16d",
+    "kitchen-06-line1.wav": "78fda05645d2424599812d48658e705b67197b42906f7d30cc5671b7189f95bd",
+    "kitchen-06-panel.png": "3ada4ef444494d1832da0f6e678d54515b21f7f1df31ee5dd51d55f1da093d3b",
+    "kitchen-07-panel.png": "9415d6f502e4b9d9cd56e913d16ddc854c33d9cb19c81233ce2f4d705943ba80",
+    "kitchen-08-line1.wav": "01f9172d9e2b3c4aff51c5d05354aa81c40f7c3e836f5c8004d696b3aed5033e",
+    "kitchen-08-panel.png": "645c9b95781ca198378027553a032aee9457df8046229e2ee912e4a3b570f90c",
+    "kitchen-09-line1.wav": "885d750453c9cb2ddd4ab1829ec35fe0909c6a577d11eaf5ce535d09c248d84d",
+    "kitchen-09-panel.png": "61ddefe6f085c04de3e85a20b65660ffc9681732b16e1588c2b0adff82546bdd",
+    "kitchen-10-line1.wav": "692f9bf05ae1cef0162a2f7faf717c12ba08b39f86e17a3412004cb7dff5a195",
+    "kitchen-10-panel.png": "534e3136efe1c069313f87c57e3c3dec50833273cb12ca19536ed93ead9336cf",
+    "kitchen-11-line1.wav": "193fb18c59382215042dd3fab4e9c36061feee22ec0482c89438fe1f24b64c37",
+    "kitchen-11-panel.png": "809358a38bcc0338f7ca8c0e40a75f52fb29977a8436e0293c1757c9b9e192b7",
+    "kitchen-12-line1.wav": "81356e5e2c4289d145c35d27d144f89ff4fb0d738045e11f3bd2ba5181e4599b",
+    "kitchen-12-panel.png": "e4fe7346bcc700410744690cfe31e9d56c5e23984a20e5fbcc505ef97adf87ef",
+    "kitchen-13-panel.png": "59aa616fca22f65ee1e2692c958845e342932ace497abc9d69c867bc4fcc8feb",
+    "kitchen-14-panel.png": "2da3d2c78c211040151be59c9ff0b97400cfd16c96e63314bf4309898d4bd562",
+    "kitchen-15-line1.wav": "9cddbebe933c3b408de64fe586dc6b230b9556de2e8a986270bc4347e29dd5b4",
+    "kitchen-15-panel.png": "b1a19215b2b5c6f63298544827090390550d2769a7da1864f317a140f558b2fa",
+    "kitchen-16-line1.wav": "41b1a2e5e6284ae74e4930324e0180485e44742b0c60034bc237581d0859dd7d",
+    "kitchen-16-panel.png": "e74655a67d8af7213a52c09f4e48b2ad2c81858d38f8f4b5d68501c7f4758a4d",
+    "kitchen-17-line1.wav": "11557e2d3f64fcaf029b0d258f4e797e7e1a180ee03340276df3318cc1e27918",
+    "kitchen-17-panel.png": "75cdfce469063d7032d96986fdd13af05369633ad5ef546bf8a9e84852d7f181",
+    "kitchen-18-panel.png": "98eaeca3104ad9f3dd6693003b69590193d6f546c88e2a61999848289d775ed7",
+    "prop-envelope.png": "670050937af7c9b9837a12006deeeb9832f73cec77cafe784bdc44cd3ada58b1",
+    "prop-paper-bag.png": "7dc6276e3671f3840a22fac76389371e569a259b952f0edb0b0ee0d3f0caae25",
+    "prop-pen.png": "981461f856c8f5ea370e32226c75f24b699a727c315abda6420884f1afcdd915"
+  },
+  "reproducibility": {
+    "replay": true,
+    "rebuild": true,
+    "regenerate": false
+  }
+}

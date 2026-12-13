@@ -1,0 +1,26 @@
+{
+  "schema_version": "vp-02-reports/0.1",
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "7e3dce186d90e7852b476f90ba8811a3dfd3a3aaf9da7bafdac74245624a2a9b"
+  },
+  "contact_sheet": {
+    "path": "reports/contact-sheet.png",
+    "sha256": "0f86b947c58139bae202b796569145e925f60db30a022e916371fd3fd897146b",
+    "stills": 12
+  },
+  "comparison": {
+    "path": "reports/initial-vs-corrected.png",
+    "sha256": "2599791c46831bb6b748c1566453320fc8a073b8828d075e45c321e90783019f"
+  },
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "32a9f2a814827663be462ba23714a9b6a2efcedc57108cb53e67788bcfbc576c",
+    "status": "NOT_EVALUATED",
+    "map": "reports/blind-map.json"
+  },
+  "selected_film": "film-corrected.mp4",
+  "selected_sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5",
+  "artistic_quality": "NOT_QUALIFIED",
+  "human_preference": "NOT_EVALUATED"
+}

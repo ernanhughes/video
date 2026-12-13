@@ -1,0 +1,111 @@
+{
+  "schema_version": "ffmpeg-batches/0.1",
+  "reason": "command line exceeded platform limit",
+  "scenes": [
+    {
+      "scene": "kitchen-01",
+      "command_length": 2830,
+      "path": "scene-0001.mp4"
+    },
+    {
+      "scene": "kitchen-02",
+      "command_length": 2925,
+      "path": "scene-0002.mp4"
+    },
+    {
+      "scene": "kitchen-03",
+      "command_length": 2925,
+      "path": "scene-0003.mp4"
+    },
+    {
+      "scene": "kitchen-04",
+      "command_length": 2925,
+      "path": "scene-0004.mp4"
+    },
+    {
+      "scene": "kitchen-05",
+      "command_length": 2925,
+      "path": "scene-0005.mp4"
+    },
+    {
+      "scene": "kitchen-06",
+      "command_length": 2925,
+      "path": "scene-0006.mp4"
+    },
+    {
+      "scene": "kitchen-07",
+      "command_length": 2680,
+      "path": "scene-0007.mp4"
+    },
+    {
+      "scene": "kitchen-08",
+      "command_length": 2924,
+      "path": "scene-0008.mp4"
+    },
+    {
+      "scene": "kitchen-09",
+      "command_length": 2924,
+      "path": "scene-0009.mp4"
+    },
+    {
+      "scene": "kitchen-10",
+      "command_length": 2943,
+      "path": "scene-0010.mp4"
+    },
+    {
+      "scene": "kitchen-11",
+      "command_length": 2924,
+      "path": "scene-0011.mp4"
+    },
+    {
+      "scene": "kitchen-12",
+      "command_length": 2924,
+      "path": "scene-0012.mp4"
+    },
+    {
+      "scene": "kitchen-13",
+      "command_length": 2758,
+      "path": "scene-0013.mp4"
+    },
+    {
+      "scene": "kitchen-14",
+      "command_length": 2758,
+      "path": "scene-0014.mp4"
+    },
+    {
+      "scene": "kitchen-15",
+      "command_length": 2926,
+      "path": "scene-0015.mp4"
+    },
+    {
+      "scene": "kitchen-16",
+      "command_length": 2926,
+      "path": "scene-0016.mp4"
+    },
+    {
+      "scene": "kitchen-17",
+      "command_length": 2926,
+      "path": "scene-0017.mp4"
+    },
+    {
+      "scene": "kitchen-18",
+      "command_length": 2597,
+      "path": "scene-0018.mp4"
+    }
+  ],
+  "concat": [
+    "C:\\Users\\ernan\\AppData\\Local\\Microsoft\\WinGet\\Links\\ffmpeg.EXE",
+    "-y",
+    "-f",
+    "concat",
+    "-safe",
+    "0",
+    "-i",
+    "C:/Projects/video/productions/vp-02/compiled/.film-panel.batches/concat.txt",
+    "-c",
+    "copy",
+    "-movflags",
+    "+faststart",
+    "C:/Projects/video/productions/vp-02/compiled/film-panel.mp4"
+  ]
+}

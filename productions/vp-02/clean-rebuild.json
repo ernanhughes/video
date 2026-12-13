@@ -1,0 +1,34 @@
+{
+  "schema_version": "vp-02-clean-rebuild/0.2",
+  "status": "PARTIAL",
+  "wall_s": 98.13,
+  "recomposition": "film-recomposition.mp4",
+  "recomposition_sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5",
+  "corrected_sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5",
+  "recomposition_identical": true,
+  "selected_clips": [
+    {
+      "shot": "s11",
+      "rebuild_sha256": "99abe7206407d9c81684a84b2fcb8fe76db1962cee0b4adbd1184f222a45359c",
+      "corrected_sha256": "a2cb3ab3281d4f72f11cd81582986b0ee59af0025f33c85d13dd6924760677e7",
+      "byte_identical": false,
+      "ssim_all": 1.0,
+      "classification": "CONTENT_IDENTICAL",
+      "source_frames_identical": true
+    },
+    {
+      "shot": "s12",
+      "rebuild_sha256": "7737c32e4731017447bdafec0cf77b83962ebf0c665d483295ba4de510a106bd",
+      "corrected_sha256": "ab8f4ea77fc67c917c041a49ff6345713f20f8c26468c3721693b8afa4ca1338",
+      "byte_identical": false,
+      "ssim_all": 1.0,
+      "classification": "CONTENT_IDENTICAL",
+      "source_frames_identical": true
+    }
+  ],
+  "scope": "recomposition from retained shots plus vector rerender of s11 insert and s12 rear-view composition; no model regeneration",
+  "recomposition_byte_identical": true,
+  "selected_clips_content_identical": true,
+  "selected_clips_byte_identical": false,
+  "qualification": "The corrected film recomposes byte-identically from retained shots. The selected s11/s12 vector rerenders are decoded-frame identical (SSIM 1.0) and source-PNG identical, but not byte-identical because of video encoding/container output."
+}

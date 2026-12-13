@@ -1,0 +1,224 @@
+{
+  "schema_version": "vp-02-director/0.1",
+  "model_requested": "opencode/mimo-v2.6-flash-free",
+  "worker_exit": 0,
+  "elapsed_s": 114.94,
+  "status": "ACCEPTED",
+  "work_request_id": "wrq_1836551639a69ef0efa85bc36296659c",
+  "model_execution": {
+    "backend": "opencode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "engine": "acpx"
+  },
+  "raw_output": "{\"title\":\"One Good Day\",\"shots\":[{\"id\":\"s1\",\"duration_s\":5.0,\"camera\":\"wide\",\"focus\":\"environment\",\"actors\":[\"patrick\"],\"dialogue_ids\":[],\"action\":\"none\",\"composition\":\"Rear view: Patrick a dark silhouette at the kitchen table, shoulders squared to the window; rain streaks the glass, kettle and counter barely lit by pre-dawn blue.\",\"performance_note\":\"Patrick sits perfectly still, head slightly bowed, one hand flat on the table; he does not turn when the room's ambience shifts.\"},{\"id\":\"s2\",\"duration_s\":5.0,\"camera\":\"medium\",\"focus\":\"sheila\",\"actors\":[\"sheila\",\"patrick\"],\"dialogue_ids\":[\"d01\"],\"action\":\"walk\",\"composition\":\"Sheila enters from the hall frame-right, two dog leads looped in one hand and a paper bag in the other; Patrick's shoulder visible soft-focus foreground left.\",\"performance_note\":\"She stops mid-stride on the line, glances at Patrick's back, and delivers 'You're up early.' with practical, unbothered breath, still holding the weight of the walk.\"},{\"id\":\"s3\",\"duration_s\":5.0,\"camera\":\"over_shoulder\",\"focus\":\"patrick\",\"actors\":[\"sheila\",\"patrick\"],\"dialogue_ids\":[\"d02\",\"d03\"],\"action\":\"reaction\",\"composition\":\"Over Sheila's wet-coated rear shoulder: Patrick at the table in three-quarter shadow, face only half caught by window light.\",\"performance_note\":\"Patrick answers without lifting his eyes; Sheila counters dryly, shifting the leads to her other hand as she holds his gaze a beat too long.\"},{\"id\":\"s4\",\"duration_s\":6.0,\"camera\":\"two-shot\",\"focus\":\"both\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d04\",\"d05\"],\"action\":\"reaction\",\"composition\":\"Profile two-shot across the table edge, steam-free mug between them, rain-lit window filling the back wall.\",\"performance_note\":\"Patrick's reply is clipped and guarded; Sheila tilts her head, mouth tightening into a half-amused frown as she names the forced normality of his sentence.\"},{\"id\":\"s5\",\"duration_s\":4.5,\"camera\":\"medium\",\"focus\":\"both\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d06\"],\"action\":\"object\",\"composition\":\"Sheila sets the paper bag on the chair back and lets the leads hang, turning fully toward Patrick at the table.\",\"performance_note\":\"Her question lands casual but attentive; eyes drop briefly to his hands on the table, then back up, expectant.\"},{\"id\":\"s6\",\"duration_s\":5.0,\"camera\":\"close\",\"focus\":\"patrick\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d07\"],\"action\":\"look\",\"composition\":\"Close on Patrick, window light carving one cheekbone, kitchen darkness behind him.\",\"performance_note\":\"'I want one day.' He looks up directly for the first time, voice low and steady, chin set, no blink during the line.\"},{\"id\":\"s7\",\"duration_s\":11.0,\"camera\":\"close\",\"focus\":\"patrick\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d08\"],\"action\":\"none\",\"composition\":\"Tight close-up holding on Patrick's face as the long plea unspools; Sheila's blurred silhouette motionless at frame edge.\",\"performance_note\":\"Small, unglamorous listing rhythm: a breath between each item, eyes drifting to the window at 'Rain', a faint almost-smile at 'Something stupid', then stillness.\"},{\"id\":\"s8\",\"duration_s\":5.5,\"camera\":\"close\",\"focus\":\"patrick\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d09\"],\"action\":\"reaction\",\"composition\":\"Close, slightly lower angle; the table line cuts the bottom of frame, Patrick framed against the dark window.\",\"performance_note\":\"'One day where I stay in the day.' He swallows after, jaw tightening, gaze fixed on Sheila, waiting without moving.\"},{\"id\":\"s9\",\"duration_s\":8.0,\"camera\":\"medium\",\"focus\":\"patrick\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d10\"],\"action\":\"look\",\"composition\":\"Medium on Patrick leaning one forearm on the table, the room's cold light widening to include his tired posture.\",\"performance_note\":\"He delivers the hardest line flat and unadorned, then exhales and lets his shoulders drop, hands opening on the table as an offering.\"},{\"id\":\"s10\",\"duration_s\":5.0,\"camera\":\"two-shot\",\"focus\":\"both\",\"actors\":[\"patrick\",\"sheila\"],\"dialogue_ids\":[\"d11\"],\"action\":\"restage_cut\",\"composition\":\"Two-shot: Patrick half-rises from the chair saying the line; Sheila, cut-restaged toward the counter, already turning away with the envelope in hand.\",\"performance_note\":\"Patrick's 'That seems unfair' is quiet, wounded-not-angry; Sheila's back is mostly to him, a small shake of the head as she moves off.\"},{\"id\":\"s11\",\"duration_s\":6.5,\"camera\":\"insert\",\"focus\":\"object\",\"actors\":[\"sheila\",\"patrick\"],\"dialogue_ids\":[\"d12\"],\"action\":\"object\",\"composition\":\"Insert on hands at the table: Sheila writing the list on an old envelope, then the pen handed to Patrick, a single mark made, and the pen returned to her.\",\"performance_note\":\"She claims the envelope with a flat, practical 'It's my envelope.' Patrick takes the pen carefully, writes one short item, and gives it back without a word.\"},{\"id\":\"s12\",\"duration_s\":7.5,\"camera\":\"medium\",\"focus\":\"sheila\",\"actors\":[\"sheila\",\"patrick\"],\"dialogue_ids\":[\"d13\"],\"action\":\"object\",\"composition\":\"Medium: Sheila at the fridge pinning the envelope under the sheep magnet, Patrick a soft presence behind her at table.\",\"performance_note\":\"'Wash. You're not having your one good day smelling like a haunted router.' She presses the magnet firm, then lets out a single quiet laugh and deliberately looks away toward the window.\"}],\"performance_notes\":[\"Pre-dawn light stays constant: cool blue window key from frame-left, practical kettle glow as the only warm note; no lighting changes between shots.\",\"Patrick's performance arc is contained: stillness and downward gaze early, first direct eye contact at d07, hands opening at d10, then quiet deflation after Sheila's joke.\",\"Sheila stays practical throughout: leads and bag are handled realistically in every shot she owns; she never stands idle with props in hand.\",\"The pen handoff in s11 must be fully visible in-frame: take, one mark, return \u2014 no off-screen exchange.\",\"The single laugh at the end is a brief exhale through the nose, not a chuckle; her look-away is immediate and held for the final two seconds.\",\"Rain continues at the window in every shot that includes it; continuity of the envelope list length is fixed after s11.\",\"Use restage_cut only at the s10/s11 boundary; all other movement is contact-constrained walking or standing turns.\"],\"unsupported_requests\":[]}",
+  "proposal": {
+    "title": "One Good Day",
+    "shots": [
+      {
+        "id": "s1",
+        "duration_s": 5.0,
+        "camera": "wide",
+        "focus": "environment",
+        "actors": [
+          "patrick"
+        ],
+        "dialogue_ids": [],
+        "action": "none",
+        "composition": "Rear view: Patrick a dark silhouette at the kitchen table, shoulders squared to the window; rain streaks the glass, kettle and counter barely lit by pre-dawn blue.",
+        "performance_note": "Patrick sits perfectly still, head slightly bowed, one hand flat on the table; he does not turn when the room's ambience shifts."
+      },
+      {
+        "id": "s2",
+        "duration_s": 5.0,
+        "camera": "medium",
+        "focus": "sheila",
+        "actors": [
+          "sheila",
+          "patrick"
+        ],
+        "dialogue_ids": [
+          "d01"
+        ],
+        "action": "walk",
+        "composition": "Sheila enters from the hall frame-right, two dog leads looped in one hand and a paper bag in the other; Patrick's shoulder visible soft-focus foreground left.",
+        "performance_note": "She stops mid-stride on the line, glances at Patrick's back, and delivers 'You're up early.' with practical, unbothered breath, still holding the weight of the walk."
+      },
+      {
+        "id": "s3",
+        "duration_s": 5.0,
+        "camera": "over_shoulder",
+        "focus": "patrick",
+        "actors": [
+          "sheila",
+          "patrick"
+        ],
+        "dialogue_ids": [
+          "d02",
+          "d03"
+        ],
+        "action": "reaction",
+        "composition": "Over Sheila's wet-coated rear shoulder: Patrick at the table in three-quarter shadow, face only half caught by window light.",
+        "performance_note": "Patrick answers without lifting his eyes; Sheila counters dryly, shifting the leads to her other hand as she holds his gaze a beat too long."
+      },
+      {
+        "id": "s4",
+        "duration_s": 6.0,
+        "camera": "two-shot",
+        "focus": "both",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d04",
+          "d05"
+        ],
+        "action": "reaction",
+        "composition": "Profile two-shot across the table edge, steam-free mug between them, rain-lit window filling the back wall.",
+        "performance_note": "Patrick's reply is clipped and guarded; Sheila tilts her head, mouth tightening into a half-amused frown as she names the forced normality of his sentence."
+      },
+      {
+        "id": "s5",
+        "duration_s": 4.5,
+        "camera": "medium",
+        "focus": "both",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d06"
+        ],
+        "action": "object",
+        "composition": "Sheila sets the paper bag on the chair back and lets the leads hang, turning fully toward Patrick at the table.",
+        "performance_note": "Her question lands casual but attentive; eyes drop briefly to his hands on the table, then back up, expectant."
+      },
+      {
+        "id": "s6",
+        "duration_s": 5.0,
+        "camera": "close",
+        "focus": "patrick",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d07"
+        ],
+        "action": "look",
+        "composition": "Close on Patrick, window light carving one cheekbone, kitchen darkness behind him.",
+        "performance_note": "'I want one day.' He looks up directly for the first time, voice low and steady, chin set, no blink during the line."
+      },
+      {
+        "id": "s7",
+        "duration_s": 11.0,
+        "camera": "close",
+        "focus": "patrick",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d08"
+        ],
+        "action": "none",
+        "composition": "Tight close-up holding on Patrick's face as the long plea unspools; Sheila's blurred silhouette motionless at frame edge.",
+        "performance_note": "Small, unglamorous listing rhythm: a breath between each item, eyes drifting to the window at 'Rain', a faint almost-smile at 'Something stupid', then stillness."
+      },
+      {
+        "id": "s8",
+        "duration_s": 5.5,
+        "camera": "close",
+        "focus": "patrick",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d09"
+        ],
+        "action": "reaction",
+        "composition": "Close, slightly lower angle; the table line cuts the bottom of frame, Patrick framed against the dark window.",
+        "performance_note": "'One day where I stay in the day.' He swallows after, jaw tightening, gaze fixed on Sheila, waiting without moving."
+      },
+      {
+        "id": "s9",
+        "duration_s": 8.0,
+        "camera": "medium",
+        "focus": "patrick",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d10"
+        ],
+        "action": "look",
+        "composition": "Medium on Patrick leaning one forearm on the table, the room's cold light widening to include his tired posture.",
+        "performance_note": "He delivers the hardest line flat and unadorned, then exhales and lets his shoulders drop, hands opening on the table as an offering."
+      },
+      {
+        "id": "s10",
+        "duration_s": 5.0,
+        "camera": "two-shot",
+        "focus": "both",
+        "actors": [
+          "patrick",
+          "sheila"
+        ],
+        "dialogue_ids": [
+          "d11"
+        ],
+        "action": "restage_cut",
+        "composition": "Two-shot: Patrick half-rises from the chair saying the line; Sheila, cut-restaged toward the counter, already turning away with the envelope in hand.",
+        "performance_note": "Patrick's 'That seems unfair' is quiet, wounded-not-angry; Sheila's back is mostly to him, a small shake of the head as she moves off."
+      },
+      {
+        "id": "s11",
+        "duration_s": 6.5,
+        "camera": "insert",
+        "focus": "object",
+        "actors": [
+          "sheila",
+          "patrick"
+        ],
+        "dialogue_ids": [
+          "d12"
+        ],
+        "action": "object",
+        "composition": "Insert on hands at the table: Sheila writing the list on an old envelope, then the pen handed to Patrick, a single mark made, and the pen returned to her.",
+        "performance_note": "She claims the envelope with a flat, practical 'It's my envelope.' Patrick takes the pen carefully, writes one short item, and gives it back without a word."
+      },
+      {
+        "id": "s12",
+        "duration_s": 7.5,
+        "camera": "medium",
+        "focus": "sheila",
+        "actors": [
+          "sheila",
+          "patrick"
+        ],
+        "dialogue_ids": [
+          "d13"
+        ],
+        "action": "object",
+        "composition": "Medium: Sheila at the fridge pinning the envelope under the sheep magnet, Patrick a soft presence behind her at table.",
+        "performance_note": "'Wash. You're not having your one good day smelling like a haunted router.' She presses the magnet firm, then lets out a single quiet laugh and deliberately looks away toward the window."
+      }
+    ],
+    "performance_notes": [
+      "Pre-dawn light stays constant: cool blue window key from frame-left, practical kettle glow as the only warm note; no lighting changes between shots.",
+      "Patrick's performance arc is contained: stillness and downward gaze early, first direct eye contact at d07, hands opening at d10, then quiet deflation after Sheila's joke.",
+      "Sheila stays practical throughout: leads and bag are handled realistically in every shot she owns; she never stands idle with props in hand.",
+      "The pen handoff in s11 must be fully visible in-frame: take, one mark, return \u2014 no off-screen exchange.",
+      "The single laugh at the end is a brief exhale through the nose, not a chuckle; her look-away is immediate and held for the final two seconds.",
+      "Rain continues at the window in every shot that includes it; continuity of the envelope list length is fixed after s11.",
+      "Use restage_cut only at the s10/s11 boundary; all other movement is contact-constrained walking or standing turns."
+    ],
+    "unsupported_requests": []
+  },
+  "raw_valid_json": true,
+  "shot_count": 12,
+  "proposed_total_s": 74.0,
+  "unsupported_actions": []
+}

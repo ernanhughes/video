@@ -1,0 +1,79 @@
+{
+  "global": "audio/kitchen-mix.wav",
+  "global_sha256": "83d37abe295796ec91d6f0c5773c3e0a7fc15290332de14f4f9372283e7f2f91",
+  "per_shot": [
+    {
+      "shot": "s1",
+      "wav": "audio/s1-mix.wav",
+      "duration_s": 5.0,
+      "sha256": "3c97c00db7ef92e7a4cdbab738c75abc1348a0189b887938b0b0649c67a46b5b"
+    },
+    {
+      "shot": "s2",
+      "wav": "audio/s2-mix.wav",
+      "duration_s": 5.0,
+      "sha256": "117c2ddc5324a9c0192bc171dfa74fed6fa830b86e04614fe8f1b9fc387d9d41"
+    },
+    {
+      "shot": "s3",
+      "wav": "audio/s3-mix.wav",
+      "duration_s": 5.0,
+      "sha256": "6311132f3485322e83662c09d978efff1957ca262651e8d9560798fe87b460fe"
+    },
+    {
+      "shot": "s4",
+      "wav": "audio/s4-mix.wav",
+      "duration_s": 6.0,
+      "sha256": "e41b93ef0af956c77fe138e4e0c3443e26f2e69a022718e6c80c7da966dc4457"
+    },
+    {
+      "shot": "s5",
+      "wav": "audio/s5-mix.wav",
+      "duration_s": 4.5,
+      "sha256": "0e3d8e3c9784e33b51d28b95ccc61b861f6b43b518a8406a5f4b496eb94d833b"
+    },
+    {
+      "shot": "s6",
+      "wav": "audio/s6-mix.wav",
+      "duration_s": 5.0,
+      "sha256": "afc5aa8bc52ed02146cbbef52b23528411de242bc0cceac6b5487e9f34bf2e36"
+    },
+    {
+      "shot": "s7",
+      "wav": "audio/s7-mix.wav",
+      "duration_s": 11.0,
+      "sha256": "a531d694c461acef03b0a08da19090dbf14b4271bff2ea30d08afb9c756e2c80"
+    },
+    {
+      "shot": "s8",
+      "wav": "audio/s8-mix.wav",
+      "duration_s": 5.5,
+      "sha256": "fc959c3cd964ab1f13a720eb454031b141e082adc25d3d97f3fa06c9b91e8f30"
+    },
+    {
+      "shot": "s9",
+      "wav": "audio/s9-mix.wav",
+      "duration_s": 8.0,
+      "sha256": "34ea9415a86f9fbf5604c2c219371b9eb17c6141398e318a288e417410e2f536"
+    },
+    {
+      "shot": "s10",
+      "wav": "audio/s10-mix.wav",
+      "duration_s": 5.0,
+      "sha256": "a62d7b31a24b15b77dde9de44ee9248feb686c36f4adce6dbee7bfc837766ee9"
+    },
+    {
+      "shot": "s11",
+      "wav": "audio/s11-mix.wav",
+      "duration_s": 6.5,
+      "sha256": "489f9c4e09138fc3f33ba2bb0bb845fa32983e2ece2037fe2fb476b33140f721"
+    },
+    {
+      "shot": "s12",
+      "wav": "audio/s12-mix.wav",
+      "duration_s": 7.5,
+      "sha256": "334f49e231d93c223dad9003db6298672a13f53a1a333e8a7ccb1e33125dab7a"
+    }
+  ],
+  "peak": 0.8811
+}

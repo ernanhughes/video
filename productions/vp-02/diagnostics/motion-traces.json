@@ -1,0 +1,22 @@
+{
+  "schema_version": "vp-02-motion/0.1",
+  "sheila_entry": {
+    "start_x": 980.0,
+    "final_x": 1214.691,
+    "slide_max_px": 2.2737367544323206e-13,
+    "vertical_error_max_px": 0.0,
+    "swing_lift_max_px": 10.869883143916638,
+    "penetration_max_px": 0.0,
+    "root_speed_mean_px_s": 117.34550000000002
+  },
+  "patrick_backward_step": {
+    "start_x": 650.0,
+    "final_x": 629.715,
+    "slide_max_px": 0.0,
+    "vertical_error_max_px": 0.0,
+    "swing_lift_max_px": 3.765575951344431,
+    "penetration_max_px": 0.0,
+    "root_speed_mean_px_s": -33.80833333333328
+  },
+  "note": "contact-constrained forward and backward steps; no lateral physical step"
+}

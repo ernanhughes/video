@@ -1,0 +1,160 @@
+{
+  "schema_version": "vp-02-acceptance/0.1",
+  "branch": "vp-02-third-production",
+  "commit": "8380176",
+  "base": "7b997fd",
+  "acceptance_owner": "production owner (self-acceptance)",
+  "independent_review": "NOT_EVALUATED",
+  "artistic_quality": "NOT_QUALIFIED",
+  "selected_film": "film-corrected.mp4",
+  "selected_film_sha256": "4a7853003c07e629fed4702bc7a28fa93d97deec595532bbbcc64b5200088ae5",
+  "checks": [
+    {
+      "id": "branch_commit",
+      "pass": true,
+      "detail": "vp-02-third-production at 8380176, based on main 7b997fd"
+    },
+    {
+      "id": "source_commit",
+      "pass": true,
+      "detail": "aadc5ff59d3d7f28f671a98e4f936c39536a6a6d"
+    },
+    {
+      "id": "source_excerpt_digest",
+      "pass": true,
+      "detail": "f642e773a67414c61c76a78043cd47c2c0c8138bace78e919d9b0905734c9736"
+    },
+    {
+      "id": "dialogue_verbatim_ordered",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "id": "runtime_60_90",
+      "pass": true,
+      "detail": 74.0
+    },
+    {
+      "id": "video_1280x720_24fps",
+      "pass": true,
+      "detail": [
+        1280,
+        720,
+        "24/1"
+      ]
+    },
+    {
+      "id": "audio_present",
+      "pass": true,
+      "detail": [
+        "video",
+        "audio"
+      ]
+    },
+    {
+      "id": "six_views_two_actors",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "id": "new_environment_2560x1440",
+      "pass": true,
+      "detail": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "id": "compiler_18_shots",
+      "pass": true,
+      "detail": 18
+    },
+    {
+      "id": "director_valid_json_12_shots",
+      "pass": true,
+      "detail": "opencode/mimo-v2.6-flash-free"
+    },
+    {
+      "id": "director_actions_resolved",
+      "pass": true,
+      "detail": [
+        12,
+        4
+      ]
+    },
+    {
+      "id": "interaction_five_transitions",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "id": "initial_and_corrected_retained",
+      "pass": true,
+      "detail": [
+        "8d13ca2df9ba",
+        "4a7853003c07"
+      ]
+    },
+    {
+      "id": "protected_information_pass",
+      "pass": true,
+      "detail": "PASS"
+    },
+    {
+      "id": "recomposition_byte_identical",
+      "pass": true,
+      "detail": "PARTIAL"
+    },
+    {
+      "id": "selected_clips_content_identical",
+      "pass": true,
+      "detail": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "compiler_rebuild_byte_identical",
+      "pass": true,
+      "detail": "d83c6af6e346"
+    },
+    {
+      "id": "two_findings_corrected",
+      "pass": true,
+      "detail": [
+        "F-01",
+        "F-02"
+      ]
+    },
+    {
+      "id": "correction_scope_bounded",
+      "pass": true,
+      "detail": [
+        "F-01",
+        "F-02"
+      ]
+    },
+    {
+      "id": "regression_515",
+      "pass": true,
+      "detail": "canonical suite passed after final artifact changes"
+    },
+    {
+      "id": "permanent_baselines_unchanged",
+      "pass": true,
+      "detail": [
+        "7ce83c0ce7b1",
+        "424654a470f5"
+      ]
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "status": "ACCEPTED_WITH_QUALIFICATIONS",
+  "qualifications": [
+    "Artistic quality is NOT_QUALIFIED and human preference is NOT_EVALUATED.",
+    "The s11 pen insert uses stylised hands, not full-body hand IK.",
+    "Selected s11/s12 vector rerenders are content-identical at SSIM 1.0, not byte-identical.",
+    "No independent reviewer or access-isolated held-out evaluation was used."
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "schema_version": "vp-02-assets/0.1",
+  "views": {
+    "views": [
+      {
+        "schema_version": "vp-02-actor-view/0.1",
+        "actor_id": "CHAR-VP02-PATRICK",
+        "view_id": "patrick-front",
+        "orientation": "front",
+        "orientation_deg": 0,
+        "svg": "characters/patrick-front.svg",
+        "rig": "characters/patrick-front-rig.json",
+        "source_digest": "abe8a40e5a69eb49429774e2717b5140bf0899b869ab925eb54c98e6f3417da1",
+        "joint_count": 14,
+        "ground_anchor": [
+          256,
+          470
+        ],
+        "hand_anchors": {
+          "left": [
+            164,
+            322
+          ],
+          "right": [
+            348,
+            322
+          ]
+        },
+        "supported_expressions": [
+          "neutral",
+          "concerned",
+          "surprised",
+          "speaking",
+          "tense"
+        ],
+        "supported_motions": [
+          "idle",
+          "walk",
+          "step_back",
+          "turn"
+        ]
+      },
+      {
+        "schema_version": "vp-02-actor-view/0.1",
+        "actor_id": "CHAR-VP02-PATRICK",
+        "view_id": "patrick-rear-three-quarter",
+        "orientation": "rear-three-quarter",
+        "orientation_deg": 145,
+        "svg": "characters/patrick-rear-three-quarter.svg",
+        "rig": "characters/patrick-rear-three-quarter-rig.json",
+        "source_digest": "4bb22cb8454bcbb7b0e482904354770be30bc778049aaf440f7f52d94f92d0a1",
+        "joint_count": 14,
+        "ground_anchor": [
+          256,
+          470
+        ],
+        "hand_anchors": {
+          "left": [
+            164,
+            322
+          ],
+          "right": [
+            348,
+            322
+          ]
+        },
+        "supported_expressions": [
+          "none"
+        ],
+        "supported_motions": [
+          "idle",
+          "walk",
+          "step_back",
+          "turn"
+        ]
+      },
+      {
+        "schema_version": "vp-02-actor-view/0.1",
+        "actor_id": "CHAR-VP02-PATRICK",
+        "view_id": "patrick-rear",
+        "orientation": "rear",
+        "orientation_deg": 180,
+        "svg": "characters/patrick-rear.svg",
+        "rig": "characters/patrick-rear-rig.json",
+        "source_digest": "36e79ba4518b61a97a675b16d7145ee34f64976a3a56cb26c0bbe1d48086ce09",
+        "joint_count": 14,
+        "ground_anchor": [
+          256,
+          470
+        ],
+        "hand_anchors": {
+          "left": [
+            164,
+            322
+          ],
+          "right": [
+            348,
+            322
+          ]
+        },
+        "supported_expressions": [
+          "none"
+        ],
+        "supported_motions": [
+          "idle",
+          "walk",
+          "step_back",
+          "turn"
+        ]
+      },
+      {
+        "schema_version": "vp-02-actor-view/0.1",
+        "actor_id": "CHAR-VP02-SHEILA",
+        "view_id": "sheila-front",
+        "orientation": "front",
+        "orientation_deg": 0,
+        "svg": "characters/sheila-front.svg",
+        "rig": "characters/sheila-front-rig.json",
+        "source_digest": "02dc91e616087a4d0dbe7828d7276e4c4ef650804e355094e490419802f99c48",
+        "joint_count": 14,
+        "ground_anchor": [
+          256,
+          470
+        ],
+        "hand_anchors": {
+          "left": [
+            164,
+            322
+          ],
+          "right": [
+            348,
+            322
+          ]
+        },
+        "supported_expressions": [
+          "neutral",
+          "concerned",
+          "surprised",
+          "speaking",
+          "tense"
+        ],
+        "supported_motions": [
+          "idle",
+          "walk",
+          "step_back",
+          "turn"
+        ]
+      },
+      {
+        "schema_version": "vp-02-actor-view/0.1",
+        "actor_id": "CHAR-VP02-SHEILA",
+        "view_id": "sheila-rear-three-quarter",
+        "orientation": "rear-three-quarter",
+        "orientation_deg": 145,
+        "svg": "characters/sheila-rear-three-quarter.svg",
+        "rig": "characters/sheila-rear-three-quarter-rig.json",
+        "source_digest": "a777bf3d8ac7f3d057b12734bfeb042e20eed865d60c33dfd04db68479289bd3",
+        "joint_count": 14,
+        "ground_anchor": [
+          256,
+          470
+        ],
+        "hand_anchors": {
+          "left": [
+            164,
+            322
+          ],
+          "right": [
+            348,
+            322
+          ]
+        },
+        "supported_expressions": [
+          "none"
+        ],
+        "supported_motions": [
+          "idle",
+          "walk",
+          "step_back",
+          "turn"
+        ]
+      },
+      {
+        "schema_version": "vp-02-actor-view/0.1",
+        "actor_id": "CHAR-VP02-SHEILA",
+        "view_id": "sheila-rear",
+        "orientation": "rear",
+        "orientation_deg": 180,
+        "svg": "characters/sheila-rear.svg",
+        "rig": "characters/sheila-rear-rig.json",
+        "source_digest": "cedbf6fc392e72849b10f56ad5993451f9441597f94ee4efed27fc4217b94059",
+        "joint_count": 14,
+        "ground_anchor": [
+          256,
+          470
+        ],
+        "hand_anchors": {
+          "left": [
+            164,
+            322
+          ],
+          "right": [
+            348,
+            322
+          ]
+        },
+        "supported_expressions": [
+          "none"
+        ],
+        "supported_motions": [
+          "idle",
+          "walk",
+          "step_back",
+          "turn"
+        ]
+      }
+    ],
+    "contact_sheet": "characters/view-contact.png",
+    "contact_sha256": "4e5004c76c54d014499978f4b4d9a4334066dc3b1362917514b6c0e1830d8825"
+  },
+  "environment": {
+    "svg": "assets/kitchen.svg",
+    "png": "assets/kitchen.png",
+    "foreground_svg": "assets/kitchen-foreground.svg",
+    "foreground_png": "assets/kitchen-foreground.png",
+    "sha256": "f14254537e52b444dbb75c3723f9b06b59e97044fb9375a0cf7b9031ed781bce",
+    "png_sha256": "9f4afeb95b39064ae31ba7b69d1a0d6dabf17db12bb207ce602525afd3fb797d",
+    "foreground_sha256": "1eea1673a5dc805236b1391f15bb989bcc38b68be39ea3d2ddd1333931eb20cc",
+    "resolution": [
+      2560,
+      1440
+    ],
+    "ground_y": 1124.0
+  },
+  "props": {
+    "envelope_blank": {
+      "path": "assets/envelope-blank.png",
+      "sha256": "12f11c764ac0acb93ebd18f8c4a319ecab9eb6877549ba1fd1d59ac126c25f16"
+    },
+    "envelope_written": {
+      "path": "assets/envelope-written.png",
+      "sha256": "f9f91a49713ed74f4a6d1702c7635606429c93080c9399c69ac8793248fa5090"
+    },
+    "pen": {
+      "path": "assets/pen.png",
+      "sha256": "dd2a31ed8ceb6a228ffa212eb39de87962a94870034c3cdd73e191fa0b099542"
+    }
+  },
+  "audio": {
+    "lines": [
+      {
+        "id": "d01",
+        "speaker": "sheila",
+        "text": "You're up early.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.809,
+        "wav": "audio/d01.wav",
+        "sha256": "a61279d17b651b138103795ef8bb238cf5f6cc6e2b46193fa96f11f9935c2159"
+      },
+      {
+        "id": "d02",
+        "speaker": "patrick",
+        "text": "I didn't sleep.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.039,
+        "wav": "audio/d02.wav",
+        "sha256": "573567b9062a8956074e942e43f5dd2d3569271841c506bdd1719f85acdad79d"
+      },
+      {
+        "id": "d03",
+        "speaker": "sheila",
+        "text": "You never sleep.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.869,
+        "wav": "audio/d03.wav",
+        "sha256": "0ef91602d1ec7e49b1ed0fed487e58f6e47e7bda8850f114414284b0af98b308"
+      },
+      {
+        "id": "d04",
+        "speaker": "patrick",
+        "text": "Less than usual.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.124,
+        "wav": "audio/d04.wav",
+        "sha256": "0fbe1d5c807dc6691f00427eac898fdd0d6454634685825da3ec5760dbd13cf6"
+      },
+      {
+        "id": "d05",
+        "speaker": "sheila",
+        "text": "That sentence is trying too hard to be normal.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 3.124,
+        "wav": "audio/d05.wav",
+        "sha256": "78fda05645d2424599812d48658e705b67197b42906f7d30cc5671b7189f95bd"
+      },
+      {
+        "id": "d06",
+        "speaker": "sheila",
+        "text": "What are you doing?",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.814,
+        "wav": "audio/d06.wav",
+        "sha256": "01f9172d9e2b3c4aff51c5d05354aa81c40f7c3e836f5c8004d696b3aed5033e"
+      },
+      {
+        "id": "d07",
+        "speaker": "patrick",
+        "text": "I want one day.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.059,
+        "wav": "audio/d07.wav",
+        "sha256": "885d750453c9cb2ddd4ab1829ec35fe0909c6a577d11eaf5ce535d09c248d84d"
+      },
+      {
+        "id": "d08",
+        "speaker": "patrick",
+        "text": "You, me, the dogs. Food. Rain. Bad coffee. Something stupid.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 9.224,
+        "wav": "audio/d08.wav",
+        "sha256": "692f9bf05ae1cef0162a2f7faf717c12ba08b39f86e17a3412004cb7dff5a195"
+      },
+      {
+        "id": "d09",
+        "speaker": "patrick",
+        "text": "One day where I stay in the day.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.774,
+        "wav": "audio/d09.wav",
+        "sha256": "193fb18c59382215042dd3fab4e9c36061feee22ec0482c89438fe1f24b64c37"
+      },
+      {
+        "id": "d10",
+        "speaker": "patrick",
+        "text": "I'm not promising tomorrow. I can't. I'm asking for today.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 6.119,
+        "wav": "audio/d10.wav",
+        "sha256": "81356e5e2c4289d145c35d27d144f89ff4fb0d738045e11f3bd2ba5181e4599b"
+      },
+      {
+        "id": "d11",
+        "speaker": "patrick",
+        "text": "That seems unfair.",
+        "voice": "Microsoft David Desktop",
+        "rate": 0,
+        "duration_s": 2.259,
+        "wav": "audio/d11.wav",
+        "sha256": "9cddbebe933c3b408de64fe586dc6b230b9556de2e8a986270bc4347e29dd5b4"
+      },
+      {
+        "id": "d12",
+        "speaker": "sheila",
+        "text": "It's my envelope.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 1.964,
+        "wav": "audio/d12.wav",
+        "sha256": "41b1a2e5e6284ae74e4930324e0180485e44742b0c60034bc237581d0859dd7d"
+      },
+      {
+        "id": "d13",
+        "speaker": "sheila",
+        "text": "Wash. You're not having your one good day smelling like a haunted router.",
+        "voice": "Microsoft Zira Desktop",
+        "rate": 1,
+        "duration_s": 5.069,
+        "wav": "audio/d13.wav",
+        "sha256": "11557e2d3f64fcaf029b0d258f4e797e7e1a180ee03340276df3318cc1e27918"
+      }
+    ],
+    "total_speech_s": 42.247
+  },
+  "actors": {
+    "patrick": {
+      "scale": 0.92,
+      "voice": "Microsoft David Desktop"
+    },
+    "sheila": {
+      "scale": 0.84,
+      "voice": "Microsoft Zira Desktop"
+    }
+  }
+}

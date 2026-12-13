@@ -1,0 +1,9 @@
+{
+  "schema_version": "vp-02-diagnostics/0.1",
+  "findings": 2,
+  "corrected": 2,
+  "speaker_mouth_checks": 13,
+  "speaker_mouth_correct": 13,
+  "interaction_transitions": 5,
+  "runtime_s": 74.0
+}

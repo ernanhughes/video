@@ -1,0 +1,117 @@
+{
+  "schema_version": "vp-02-performance/0.1",
+  "intended_emotion_is_authored": true,
+  "perceived_emotion": "NOT_EVALUATED",
+  "speaker_mouth_checks": [
+    {
+      "id": "d01",
+      "speaker": "sheila",
+      "active": "d01",
+      "wrong": null,
+      "mouth_open": 0.507,
+      "correct": true
+    },
+    {
+      "id": "d02",
+      "speaker": "patrick",
+      "active": "d02",
+      "wrong": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d03",
+      "speaker": "sheila",
+      "active": "d03",
+      "wrong": null,
+      "mouth_open": 0.321,
+      "correct": true
+    },
+    {
+      "id": "d04",
+      "speaker": "patrick",
+      "active": "d04",
+      "wrong": null,
+      "mouth_open": 0.54,
+      "correct": true
+    },
+    {
+      "id": "d05",
+      "speaker": "sheila",
+      "active": "d05",
+      "wrong": null,
+      "mouth_open": 0.74,
+      "correct": true
+    },
+    {
+      "id": "d06",
+      "speaker": "sheila",
+      "active": "d06",
+      "wrong": null,
+      "mouth_open": 0.453,
+      "correct": true
+    },
+    {
+      "id": "d07",
+      "speaker": "patrick",
+      "active": "d07",
+      "wrong": null,
+      "mouth_open": 0.475,
+      "correct": true
+    },
+    {
+      "id": "d08",
+      "speaker": "patrick",
+      "active": "d08",
+      "wrong": null,
+      "mouth_open": 0.51,
+      "correct": true
+    },
+    {
+      "id": "d09",
+      "speaker": "patrick",
+      "active": "d09",
+      "wrong": null,
+      "mouth_open": 0.477,
+      "correct": true
+    },
+    {
+      "id": "d10",
+      "speaker": "patrick",
+      "active": "d10",
+      "wrong": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d11",
+      "speaker": "patrick",
+      "active": "d11",
+      "wrong": null,
+      "mouth_open": 0.897,
+      "correct": true
+    },
+    {
+      "id": "d12",
+      "speaker": "sheila",
+      "active": "d12",
+      "wrong": null,
+      "mouth_open": 0.567,
+      "correct": true
+    },
+    {
+      "id": "d13",
+      "speaker": "sheila",
+      "active": "d13",
+      "wrong": null,
+      "mouth_open": 0.368,
+      "correct": true
+    }
+  ],
+  "speaker_mouth_correct": 13,
+  "limitations": [
+    "amplitude mouth, not lip-sync",
+    "stylized insert hands, not full-body hand IK",
+    "no deformable face"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "vp-02-compiler/0.1",
+  "narrative": "narrative.json",
+  "project": "compiled/project.json",
+  "film": "compiled/film-panel.mp4",
+  "film_sha256": "d83c6af6e34606caac8fc2049074eaf1e4ebf42f296a73012f48211889e39572",
+  "film_bytes": 2600046,
+  "shots": 18,
+  "duration_s": 81.647,
+  "media_probe": {
+    "path": "C:\\Projects\\video\\productions\\vp-02\\compiled\\film-panel.mp4",
+    "duration": 81.689887,
+    "width": 1280,
+    "height": 720,
+    "has_video": true,
+    "has_audio": true
+  },
+  "speech_provider": "retained-vp02-dialogue",
+  "batch_manifest": "compiled/film-panel.batches.json",
+  "batch_manifest_sha256": "08cd8f596e80a88edac80fd95dc2023ff2dffafc586ae68b5f46961839f07644",
+  "note": "compiler panel animatic, not the selected vector production",
+  "rebuild_film": "compiled/film-panel-rebuild.mp4",
+  "rebuild_sha256": "d83c6af6e34606caac8fc2049074eaf1e4ebf42f296a73012f48211889e39572",
+  "rebuild_identical": true,
+  "rebuild_wall_s": 19.11
+}

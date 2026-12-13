@@ -4,6 +4,7 @@ import json
 import os
 import shutil
 import subprocess
+import tempfile
 import wave
 from pathlib import Path
 
@@ -29,6 +30,10 @@ class FFmpegRenderer:
     """
 
     name = "ffmpeg"
+
+    def __init__(self) -> None:
+        self._text_dir = Path(tempfile.gettempdir()) / "video-harness-text"
+
     supported_kinds = {
         LayerKind.TEXT,
         LayerKind.SHAPE,
@@ -114,6 +119,8 @@ class FFmpegRenderer:
             raise RenderError(f"ffmpeg renderer does not support animation for layer: {details}")
 
         output_path.parent.mkdir(parents=True, exist_ok=True)
+        self._text_dir = output_path.parent / f".{output_path.stem}.text"
+        self._text_dir.mkdir(parents=True, exist_ok=True)
         command = self.build_command(
             project,
             output_path,
@@ -525,7 +532,11 @@ class FFmpegRenderer:
 
     def _text_filter(self, layer: Layer, start: float, end: float) -> str:
         props = layer.properties
-        text = self._escape_filter_text(layer.text or "")
+        text = layer.text or ""
+        text_path = self._text_dir / f"{layer.id}.txt"
+        text_path.parent.mkdir(parents=True, exist_ok=True)
+        text_path.write_text(text, encoding="utf-8")
+        textfile = self._escape_font_path(text_path)
         fontsize = int(props.get("font_size", 64))
         color = str(props.get("color", "white"))
         align = str(props.get("align", "left"))
@@ -549,7 +560,8 @@ class FFmpegRenderer:
         fontfile = self._escape_font_path(self._default_font())
         return (
             "drawtext="
-            f"fontfile='{fontfile}':text='{text}':x='{x_expr}':y='{y_expr}':"
+            f"fontfile='{fontfile}':textfile='{textfile}':"
+            f"x='{x_expr}':y='{y_expr}':"
             f"fontsize={fontsize}:fontcolor={color}:enable='between(t,{start:g},{end:g})'"
         )
 

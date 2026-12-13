@@ -43,7 +43,27 @@ def test_text_filter_includes_explicit_fontfile(monkeypatch) -> None:
     rendered = renderer._text_filter(layer, 0.0, 1.0)
 
     assert "fontfile='C\\:/Windows/Fonts/segoeui.ttf'" in rendered
-    assert "text='Hello'" in rendered
+    assert "textfile='" in rendered
+    textfile = rendered.split("textfile='")[1].split("'")[0].replace("\\:", ":")
+    assert Path(textfile).read_text(encoding="utf-8") == "Hello"
+
+
+def test_textfile_handles_apostrophes_and_colons(monkeypatch) -> None:
+    renderer = PortableFFmpegRenderer()
+    monkeypatch.setattr(
+        PortableFFmpegRenderer,
+        "_default_font",
+        classmethod(lambda cls: Path("C:/Windows/Fonts/segoeui.ttf")),
+    )
+    layer = Layer(
+        id="quote",
+        kind=LayerKind.TEXT,
+        text="You're up early: stay in the day.",
+        duration=1.0,
+    )
+    rendered = renderer._text_filter(layer, 0.0, 1.0)
+    textfile = rendered.split("textfile='")[1].split("'")[0].replace("\\:", ":")
+    assert Path(textfile).read_text(encoding="utf-8") == layer.text
 
 
 def test_scene_fade_uses_portable_blend_instead_of_xfade(monkeypatch) -> None:

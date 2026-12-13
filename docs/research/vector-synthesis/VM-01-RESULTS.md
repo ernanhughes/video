@@ -70,7 +70,16 @@ preference: NOT_EVALUATED.**
   communication.
 - VP-02, VS-09, VS-10 and VH-10 were not started.
 
-## 4. Recommendation
+## 4. VI-01A preparation
+
+VI-01A was authored in a separate worktree/branch (`vi-01a-evaluation`, commit
+`15c5fdb`) against VP-01 at `749e1ac`. It contains 14 development cases and 12
+held-out cases, separate held-out labels, scoring rules and an independence
+record. No model comparison was executed. The VI-01A review gate is still open:
+human reviewer pending, access control for held-out labels required, and the
+scoring harness has not been run.
+
+## 5. Recommendation
 
 Use the rear-view and direction-aware capabilities in the next production, but
 do not claim 3D actor orientation or natural gait. The next specialist work

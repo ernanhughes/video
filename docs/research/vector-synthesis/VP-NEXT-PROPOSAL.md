@@ -41,8 +41,9 @@ Original VP-01 and Awakening films remain unchanged.
 1. **Human review.** Execute the VM-01 blind package before another production.
    The main evidence gap is now perceived quality, not missing infrastructure.
 2. **VI-01B — independent qualification.** Review the separately authored
-   VI-01A manifest and scoring rules, then run the held-out comparison. Do not
-   let the implementation agent tune against held-out labels.
+   VI-01A manifest and scoring rules on branch `vi-01a-evaluation` at
+   `15c5fdb`, then run the held-out comparison. Do not let the implementation
+   agent tune against held-out labels.
 3. **VM-02 — lateral/orientation extension.** Add a real hip-abduction or
    side-step channel, or explicitly retain the cut-based restaging limit.
 4. **VP-02 — next independent production.** Use the qualified rear-view and

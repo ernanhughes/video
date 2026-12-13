@@ -1,0 +1,27 @@
+{
+  "schema_version": "vs-06a-clean-rebuild/0.1",
+  "workspace": "fresh clone of the committed VS-06A revision",
+  "commit": "ba79c7f96a998c387c7818a5eb65ac3387056d84",
+  "clean_before_build": true,
+  "dirty_after_build": [],
+  "wall_s": 326.26,
+  "checks": {
+    "v3_performance": {
+      "expected": "a0a8ab3c5168d89269759ef7e38fa10d886e2a284eca18b7cb2ec4dbb333d936",
+      "produced": "a0a8ab3c5168d89269759ef7e38fa10d886e2a284eca18b7cb2ec4dbb333d936",
+      "ok": true
+    },
+    "v5_combined": {
+      "expected": "81e626167f40a6bd39cf573da87f117125b70987d9b9ddd0f770e4c1cd1fb1dd",
+      "produced": "81e626167f40a6bd39cf573da87f117125b70987d9b9ddd0f770e4c1cd1fb1dd",
+      "ok": true
+    },
+    "v1_accepted": {
+      "expected": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+      "produced": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+      "ok": true
+    }
+  },
+  "verdict": "PASS",
+  "note": "selected combined candidate rebuilt from retained VS-06 assets and code; the model was not rerun"
+}

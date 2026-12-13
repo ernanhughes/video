@@ -1,0 +1,48 @@
+{
+  "schema_version": "vs-06a-candidates/0.1",
+  "v1": {
+    "path": "candidates/v1-accepted.mp4",
+    "sha256": "d8c3c40afe2490d05e24f295d9f0b4488ce2d3d82cf26e504306bb32d956216a",
+    "bytes": 1524895
+  },
+  "v2_direction": {
+    "name": "v2-direction",
+    "film": "candidates\\v2-direction\\film.mp4",
+    "sha256": "a327a8b726e5bc3e05625a4106a24478c3865e2bc08b704e853056e94f8c763c",
+    "bytes": 2613072,
+    "wall_s": 80.24,
+    "grade": false
+  },
+  "v3_performance": {
+    "name": "v3-performance",
+    "film": "candidates/v3-performance/film.mp4",
+    "sha256": "a0a8ab3c5168d89269759ef7e38fa10d886e2a284eca18b7cb2ec4dbb333d936",
+    "bytes": 1727664,
+    "wall_s": 238.42,
+    "model_directed": false
+  },
+  "v4_art": {
+    "name": "v4-art",
+    "film": "candidates\\v4-art\\film.mp4",
+    "sha256": "335f42fa2064cc2672bd954fec14c36b536bf2467edd6765611fcc58e357449f",
+    "bytes": 2287889,
+    "wall_s": 131.58,
+    "grade": true
+  },
+  "v5_combined": {
+    "name": "v5-combined",
+    "film": "candidates\\v5-combined\\film.mp4",
+    "sha256": "81e626167f40a6bd39cf573da87f117125b70987d9b9ddd0f770e4c1cd1fb1dd",
+    "bytes": 2965400,
+    "wall_s": 179.76,
+    "grade": true
+  },
+  "v6_model": {
+    "name": "v6-model-directed",
+    "film": "candidates/v6-model-directed/film.mp4",
+    "sha256": "51129050d743633f922bfce318a99f302f836af5b31c4b741ace1d6fadb85ae4",
+    "bytes": 1709201,
+    "wall_s": 178.24,
+    "model_directed": true
+  }
+}

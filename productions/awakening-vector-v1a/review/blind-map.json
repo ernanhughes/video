@@ -1,0 +1,23 @@
+{
+  "note": "mapping retained separately from the review page",
+  "mapping": {
+    "Candidate A": {
+      "candidate": "v5-combined"
+    },
+    "Candidate B": {
+      "candidate": "v4-art"
+    },
+    "Candidate C": {
+      "candidate": "v1-accepted"
+    },
+    "Candidate D": {
+      "candidate": "v2-direction"
+    },
+    "Candidate E": {
+      "candidate": "v3-performance"
+    },
+    "Candidate F": {
+      "candidate": "v6-model-directed"
+    }
+  }
+}

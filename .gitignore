@@ -95,6 +95,12 @@ examples/harness/vector-actor/v2/**/.compiler/
 !productions/awakening-vector-v1/film.mp4
 !productions/awakening-vector-v1/shots/*.mp4
 !productions/awakening-vector-v1/reports/*.mp4
+# VS-06A candidate films, playable review copies and retained shot sources.
+!productions/awakening-vector-v1a/candidates/v1-accepted.mp4
+!productions/awakening-vector-v1a/candidates/*/film.mp4
+!productions/awakening-vector-v1a/candidates/*/shots/*.mp4
+!productions/awakening-vector-v1a/review/*.mp4
+!productions/awakening-vector-v1a/reports/*.mp4
 
 # ANIME-02: local-only tooling, renders and third-party raws (never commit)
 .tools/

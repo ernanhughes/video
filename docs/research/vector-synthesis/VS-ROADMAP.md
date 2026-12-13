@@ -13,7 +13,8 @@ does not start the next one automatically.
 | **VS-04** | Articulated vector actor, poses, 12 s performance | **EXECUTED** - 2D cutout rig; functional, not polished |
 | **VS-05** | Performance refinement: segmented rig, IK contact, contact-constrained walk, gaze/emotion/speech channels | **EXECUTED** - 418 tests; 12 s film + 3 emotional clips; clean-clone rebuild; physical contact/lip-sync/natural gait not granted |
 | **VS-06** | Complete SVG-based Awakening production and comparison | **EXECUTED** - 30 s, two actors, four retained dialogue lines, autonomous terminal states, free-model proposal; 437 tests; clean rebuild. Cinematic quality / physical contact / full model cut not granted |
-| **VS-07** | Hybrid raster/vector production and matched coverage | **PROPOSED** - `VS-07-PROPOSAL.md`; not started |
+| **VS-06A** | Isolated direction/performance/art candidates and full model-directed film | **EXECUTED** - six 30 s candidates, V6 model-directed, 0 director warnings, clean V5 rebuild, 445 tests; human preference/artistic quality NOT_EVALUATED |
+| **VS-07** | Hybrid raster/vector production and matched coverage | **PROPOSED** - updated `VS-07-PROPOSAL.md`; not started |
 | VS-08 | Vector Arena and targeted correction | Later |
 | VS-09 | Qwen-SVG native model integration | Release dependent — do not treat as executable |
 | VS-10 | Learned vector construction/compression | Research |

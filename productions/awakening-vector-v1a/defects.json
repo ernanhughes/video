@@ -1,0 +1,116 @@
+{
+  "schema_version": "vs-06a-defects/0.1",
+  "baseline": "productions/awakening-vector-v1/film.mp4",
+  "defects": [
+    {
+      "id": "D-01",
+      "shot": "s4",
+      "frames": "11.0–19.0 s",
+      "deficiency": "The three-line exchange stays in one static medium two-shot; speaker/listener emphasis is weak.",
+      "intended": "Use coverage to focus on the speaker, the listener reaction and the terminal.",
+      "responsible_component": "cinematic direction",
+      "cause": "confirmed: one camera setup for the whole dialogue shot",
+      "correction": "V2 direction candidate: speaker close-ups, listener reactions, two-shot returns",
+      "evaluation": "same dialogue/audio; inspect cut timing and attribution"
+    },
+    {
+      "id": "D-02",
+      "shot": "s6",
+      "frames": "22.1–23.0 s",
+      "deficiency": "Theo/Maya retreat is a root translation with braced legs; feet can read as sliding.",
+      "intended": "A credible step-back with planted-foot intervals.",
+      "responsible_component": "motion / performance",
+      "cause": "confirmed: no reverse contact gait in the VS-06 pipeline",
+      "correction": "V3 performance candidate: alternating braced back-step with root retreat; still bounded, not foot-IK",
+      "evaluation": "measure root motion; inspect foot contact; disclose limitation"
+    },
+    {
+      "id": "D-03",
+      "shot": "all",
+      "frames": "full film",
+      "deficiency": "Rigid cutout limbs and seams; no fingers, cloth or true body orientation.",
+      "intended": "More believable silhouette and articulation.",
+      "responsible_component": "artwork / rig",
+      "cause": "representation limit",
+      "correction": "not claimed; retained as remaining defect",
+      "evaluation": "visual inspection; no new rig in VS-06A"
+    },
+    {
+      "id": "D-04",
+      "shot": "s5",
+      "frames": "19.0–22.0 s",
+      "deficiency": "The terminal insert is a separate 2D composition and can feel discontinuous.",
+      "intended": "A motivated detail insert with clearer spatial context.",
+      "responsible_component": "direction / art",
+      "cause": "confirmed: insert plate is not a 3D camera position",
+      "correction": "V4 art candidate: graded insert treatment and stronger ambience; still a 2D insert",
+      "evaluation": "inspect transition and report limitation"
+    },
+    {
+      "id": "D-05",
+      "shot": "s1/s6/s7",
+      "frames": "0–3 s, 22–30 s",
+      "deficiency": "Flat/dark environment, weak depth separation and no lighting on actors.",
+      "intended": "More visual hierarchy and atmosphere without losing identity.",
+      "responsible_component": "art direction / compositing",
+      "cause": "confirmed: flat vector plate with simple compositing",
+      "correction": "V4/V5 grade, bloom, vignette, glow and shadow overlay",
+      "evaluation": "before/after stills; no claim of new geometry"
+    },
+    {
+      "id": "D-06",
+      "shot": "s1",
+      "frames": "0–3 s",
+      "deficiency": "Maya's hand contact is visible but the terminal changes autonomously; a viewer may infer a press.",
+      "intended": "Preserve autonomous causality while keeping a physical interaction.",
+      "responsible_component": "narrative direction / interaction",
+      "cause": "confirmed: source says terminal updates itself",
+      "correction": "retained explicit non-causal contact note and terminal trace",
+      "evaluation": "contact frames 29–38 vs change frame 66"
+    },
+    {
+      "id": "D-07",
+      "shot": "s4/s6",
+      "frames": "dialogue",
+      "deficiency": "Captions carry speaker attribution; listener reaction is subtle.",
+      "intended": "Clear speaker/listener reading without depending only on captions.",
+      "responsible_component": "performance / direction",
+      "cause": "confirmed: static coverage + limited facial channels",
+      "correction": "V2 cuts + V3 listening/gaze/gesture improvements",
+      "evaluation": "compare stills and speaker-exclusive mouth traces"
+    },
+    {
+      "id": "D-08",
+      "shot": "model cut",
+      "frames": "full film",
+      "deficiency": "Retained model proposal had five motion-without-typed-action warnings.",
+      "intended": "Resolve the model's motion directions into executable actions or blockers.",
+      "responsible_component": "director contract / compiler",
+      "cause": "confirmed: proposal motion fields were not translated to ActionDirective",
+      "correction": "typed-action closure maps walk/turn/look/reaction to ActionDirective; 5/5 resolved",
+      "evaluation": "revalidate proposal; expect zero warnings"
+    },
+    {
+      "id": "D-09",
+      "shot": "evidence",
+      "frames": "historical",
+      "deficiency": "The uncorrected VS-06 full candidate film was not retained.",
+      "intended": "Every rejected candidate should be retained.",
+      "responsible_component": "production process",
+      "cause": "confirmed historical gap",
+      "correction": "VS-06A retains V1–V6 complete films, proposals, plans and traces; exact reconstruction of the missing VS-06 film is not claimed",
+      "evaluation": "inspect candidates directory and hashes"
+    },
+    {
+      "id": "D-10",
+      "shot": "all dialogue",
+      "frames": "dialogue",
+      "deficiency": "Mouth motion is amplitude-driven, not lip-sync.",
+      "intended": "Acceptable speech activity without false lip-sync.",
+      "responsible_component": "performance / audio",
+      "cause": "confirmed: envelope mapping only",
+      "correction": "retained and explicitly disclosed; no visemes added",
+      "evaluation": "audio/mouth correlation and exclusion tests"
+    }
+  ]
+}

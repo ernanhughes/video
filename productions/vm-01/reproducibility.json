@@ -1,0 +1,65 @@
+{
+  "schema_version": "vm-01-reproducibility/0.1",
+  "selected_clips": [
+    {
+      "artifact": "corridor-ots.mp4",
+      "classification": "BYTE_IDENTICAL",
+      "before_sha256": "1cb7efd6c88c2298b74e23f5629ca91f4cacbc256d653e3fef6a876f40e7435d",
+      "after_sha256": "1cb7efd6c88c2298b74e23f5629ca91f4cacbc256d653e3fef6a876f40e7435d",
+      "same_bytes": true
+    },
+    {
+      "artifact": "corridor-restaged-s8.mp4",
+      "classification": "BYTE_IDENTICAL",
+      "before_sha256": "667a29b5de7c8a2ba6fa4342b5fe9c05788db849b1cf57a63e10a49a0b8e6311",
+      "after_sha256": "667a29b5de7c8a2ba6fa4342b5fe9c05788db849b1cf57a63e10a49a0b8e6311",
+      "same_bytes": true
+    },
+    {
+      "artifact": "corridor-facial-growing_unease.mp4",
+      "classification": "BYTE_IDENTICAL",
+      "before_sha256": "d99ea169707a9308e9f1c7b5d0ad71aa745a30b93eeb48e8b641ab61d2393b27",
+      "after_sha256": "d99ea169707a9308e9f1c7b5d0ad71aa745a30b93eeb48e8b641ab61d2393b27",
+      "same_bytes": true
+    },
+    {
+      "artifact": "film-revised.mp4",
+      "classification": "BYTE_IDENTICAL",
+      "before_sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+      "after_sha256": "94a5805db5d77ba1f4210b3dab043383bff60f38ced5db990ebd5e94530eeb96",
+      "same_bytes": true
+    }
+  ],
+  "retreat": {
+    "artifact": "clips/awakening-retreat-revised.mp4",
+    "classification": "CONTENT_EQUIVALENT",
+    "byte_identical": false,
+    "ssim_all": 0.998401,
+    "audio_pcm_identical": true,
+    "source_frames_identical": true,
+    "conclusion": "encoder/container difference",
+    "pass1": "candidates/retreat-pass1/revised.mp4",
+    "pass1_sha256": "28334b5854b53ec8646360d7c2c170d88fe130070019bcd84c1f696aea138e86",
+    "current_sha256": "effe5f0c783d5dd33001e71befde3aa375031b8705521d800b1dd2a7a2ea1a5b"
+  },
+  "compiler_panel": {
+    "artifact": "productions/vp-01/compiled/film-panel.mp4",
+    "classification": "BYTE_IDENTICAL",
+    "sha256": "bd379810f79424fe9dd45fcd9e24c58f67a600bff6e4b1202b1b2685d54efbe4",
+    "rebuild_sha256": "bd379810f79424fe9dd45fcd9e24c58f67a600bff6e4b1202b1b2685d54efbe4",
+    "rebuild_wall_s": 15.51
+  },
+  "permanent_baselines": {
+    "vp-01": {
+      "path": "productions/vp-01/film-corrected.mp4",
+      "sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+      "classification": "UNCHANGED"
+    },
+    "awakening": {
+      "path": "productions/awakening-hybrid-v2/film-corrected.mp4",
+      "sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+      "classification": "UNCHANGED"
+    }
+  },
+  "note": "Byte-identical and content-equivalent are separate verdicts. The retreat source PNGs are identical; the clip difference is encoder/container, not pose or timing."
+}

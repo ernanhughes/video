@@ -1,0 +1,38 @@
+{
+  "schema_version": "vm-01-retreat-diff/0.1",
+  "source_frames": [
+    {
+      "t": 0.2,
+      "a_sha256": "0be9d8f927acb305cff757d177e26efd0e42e957bfb6714162e84c018b55cb0e",
+      "b_sha256": "0be9d8f927acb305cff757d177e26efd0e42e957bfb6714162e84c018b55cb0e",
+      "identical": true
+    },
+    {
+      "t": 0.5,
+      "a_sha256": "6b3589b32e208e4ede1e142ae02547d679fdebfc72c7d3165ba9327a17517dac",
+      "b_sha256": "6b3589b32e208e4ede1e142ae02547d679fdebfc72c7d3165ba9327a17517dac",
+      "identical": true
+    },
+    {
+      "t": 0.9,
+      "a_sha256": "65e279b81b35d20de95da779601e82cdfca8f98c852311fdcf55ec56503a297f",
+      "b_sha256": "65e279b81b35d20de95da779601e82cdfca8f98c852311fdcf55ec56503a297f",
+      "identical": true
+    },
+    {
+      "t": 2.0,
+      "a_sha256": "ab0fb211aa5cc43bb700cc5119917a2937ce54e6b27a4ab1807e5bc992f4e9b3",
+      "b_sha256": "ab0fb211aa5cc43bb700cc5119917a2937ce54e6b27a4ab1807e5bc992f4e9b3",
+      "identical": true
+    }
+  ],
+  "all_source_frames_identical": true,
+  "conclusion": "encoder/container difference",
+  "clip_comparison": {
+    "pass1": "candidates/retreat-pass1/revised.mp4",
+    "current": "clips/awakening-retreat-revised.mp4",
+    "ssim_all": 0.998401,
+    "audio_pcm_identical": true,
+    "byte_identical": false
+  }
+}

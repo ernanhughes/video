@@ -77,8 +77,11 @@
     "transfer",
     "reaction",
     "step_back",
-    "step_lateral",
+    "restage_cut",
     "set_view"
+  ],
+  "unsupported_action_kinds": [
+    "step_lateral"
   ],
   "views_supported": [
     "front",
@@ -102,7 +105,8 @@
   },
   "unsupported": [
     "continuous 3D rotation",
-    "true lateral hip abduction",
+    "true lateral stepping / hip abduction",
+    "step_lateral as physical movement",
     "profile view (not qualified)",
     "face expression on rear views",
     "physical collision"
@@ -130,9 +134,13 @@
       "execution": "retreat clip"
     },
     {
-      "kind": "step_lateral",
+      "kind": "restage_cut",
       "actor": "julia",
-      "distance": 0.04,
+      "position": [
+        0.566,
+        0.0,
+        0.9
+      ],
       "resolved": "cut-based restaging",
       "execution": "restaged s8"
     }
@@ -154,8 +162,7 @@
       "kind": "step_lateral",
       "actor": "julia",
       "distance": 0.04,
-      "true_side_step": true,
-      "reason": "hip abduction is unavailable; use cut-based restaging"
+      "reason": "true lateral stepping is unsupported; use restage_cut"
     },
     {
       "kind": "reverse_walk",
@@ -199,9 +206,13 @@
     },
     {
       "instruction": {
-        "kind": "step_lateral",
+        "kind": "restage_cut",
         "actor": "julia",
-        "distance": 0.04,
+        "position": [
+          0.566,
+          0.0,
+          0.9
+        ],
         "resolved": "cut-based restaging",
         "execution": "restaged s8"
       },
@@ -233,11 +244,10 @@
         "kind": "step_lateral",
         "actor": "julia",
         "distance": 0.04,
-        "true_side_step": true,
-        "reason": "hip abduction is unavailable; use cut-based restaging"
+        "reason": "true lateral stepping is unsupported; use restage_cut"
       },
       "accepted": false,
-      "reason": "hip abduction / true side-step unavailable"
+      "reason": "true lateral stepping unsupported; use restage_cut"
     },
     {
       "instruction": {
@@ -246,7 +256,7 @@
         "reason": "unsupported action kind; use step_back"
       },
       "accepted": false,
-      "reason": "schema: Input should be 'walk', 'turn', 'look', 'reach', 'pickup', 'release', 'transfer', 'reaction', 'step_back', 'step_lateral' or 'set_view'"
+      "reason": "schema: Input should be 'walk', 'turn', 'look', 'reach', 'pickup', 'release', 'transfer', 'reaction', 'step_back', 'step_lateral', 'restage_cut' or 'set_view'"
     }
   ],
   "director_proposal": {

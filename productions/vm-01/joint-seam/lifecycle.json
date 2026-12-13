@@ -1,0 +1,20 @@
+{
+  "schema_version": "vm-01-joint-seam-lifecycle/0.1",
+  "finding_id": "Awakening F-01",
+  "region": "Maya shoulder / upper arm",
+  "status": "OPEN",
+  "baseline_modified": false,
+  "local_patch_attempts": {
+    "original_vs08_shoulder_cap": "REJECTED",
+    "vm01_candidate_a": "REJECTED",
+    "vm01_candidate_b": "REJECTED",
+    "total": 3
+  },
+  "reason": "Local caps and gussets fill the gap but introduce a visible rounded shoulder bulge or change the silhouette. The underlying rigid-cutout joint construction remains the limitation.",
+  "next_step": "Do not add another local shoulder patch. Revisit only with a different joint construction or representation, such as deformable vector or mesh-assisted artwork.",
+  "evidence": [
+    "joint-seam/awakening-shoulder-comparison.png",
+    "joint-seam/result.json",
+    "diagnostics/F-01-shoulder.png"
+  ]
+}

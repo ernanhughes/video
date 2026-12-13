@@ -28,6 +28,8 @@ def main() -> int:
     correspondence = load(VM / "view-correspondence.json")
     director = load(VM / "director-capabilities.json")
     joint = load(VM / "joint-seam" / "result.json")
+    seam_lifecycle = load(VM / "joint-seam" / "lifecycle.json")
+    closure = load(VM / "retreat-closure.json")
     timeline = load(VP / "timeline.json")
     revised = corridor["revised_film"]
     view_rigs = []
@@ -66,11 +68,17 @@ def main() -> int:
         "retreat_px": retreat["retreat_px"],
         "retreat_slide_max_px": retreat["slide_max_px"],
         "retreat_penetration_max_px": retreat["penetration_max_px"],
+        "retreat_closure_status": closure["lifecycle"],
+        "retreat_endpoint_error_px": closure["absolute_endpoint_error_px"],
+        "retreat_endpoint_tolerance_px": closure["endpoint_tolerance_px"],
         "shadow_julia_original_max_jump_px": shadow["julia"]["original_max_jump_px"],
         "shadow_julia_dual_max_jump_px": shadow["julia"]["dual_max_jump_px"],
         "shadow_volker_original_max_jump_px": shadow["volker"]["original_max_jump_px"],
         "shadow_volker_dual_max_jump_px": shadow["volker"]["dual_max_jump_px"],
         "joint_seam_status": joint["status"],
+        "shoulder_seam_lifecycle": seam_lifecycle["status"],
+        "shoulder_local_patch_attempts":
+            seam_lifecycle["local_patch_attempts"]["total"],
         "generative_model_used": False,
         "jeveration_used": False,
         "new_dialogue": False,
@@ -86,12 +94,17 @@ def main() -> int:
         record["director_capabilities_status"] == "PASS",
         record["compiler_panel_rebuild_identical"] is True,
         abs(record["retreat_px"]) >= 30,
+        record["retreat_closure_status"] == "CLOSED_WITHIN_GEOMETRIC_SCOPE",
+        record["retreat_endpoint_error_px"] <=
+        record["retreat_endpoint_tolerance_px"],
         record["retreat_slide_max_px"] < 1.0,
         record["shadow_julia_dual_max_jump_px"] <
         record["shadow_julia_original_max_jump_px"],
         record["shadow_volker_dual_max_jump_px"] <
         record["shadow_volker_original_max_jump_px"],
         record["joint_seam_status"] == "REJECTED",
+        record["shoulder_seam_lifecycle"] == "OPEN",
+        record["shoulder_local_patch_attempts"] >= 3,
         not record["generative_model_used"],
     ]
     if not all(checks):

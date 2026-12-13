@@ -52,13 +52,15 @@ def main() -> int:
             },
         },
         "action_kinds": ["walk", "turn", "look", "reach", "pickup", "release",
-                         "transfer", "reaction", "step_back", "step_lateral",
+                         "transfer", "reaction", "step_back", "restage_cut",
                          "set_view"],
+        "unsupported_action_kinds": ["step_lateral"],
         "views_supported": sorted(SUPPORTED_VIEWS),
         "available_views": available,
         "unsupported": [
             "continuous 3D rotation",
-            "true lateral hip abduction",
+            "true lateral stepping / hip abduction",
+            "step_lateral as physical movement",
             "profile view (not qualified)",
             "face expression on rear views",
             "physical collision",
@@ -72,7 +74,8 @@ def main() -> int:
          "resolved": "volker-front", "execution": "corridor-ots background"},
         {"kind": "step_back", "actor": "maya", "distance": 0.05,
          "resolved": "simulate_walk(direction=-1)", "execution": "retreat clip"},
-        {"kind": "step_lateral", "actor": "julia", "distance": 0.04,
+        {"kind": "restage_cut", "actor": "julia",
+         "position": [0.566, 0.0, 0.9],
          "resolved": "cut-based restaging", "execution": "restaged s8"},
     ]
     invalid = [
@@ -81,8 +84,7 @@ def main() -> int:
         {"kind": "set_view", "actor": "maya", "view": "rear",
          "reason": "actor has no rear view"},
         {"kind": "step_lateral", "actor": "julia", "distance": 0.04,
-         "true_side_step": True,
-         "reason": "hip abduction is unavailable; use cut-based restaging"},
+         "reason": "true lateral stepping is unsupported; use restage_cut"},
         {"kind": "reverse_walk", "actor": "julia",
          "reason": "unsupported action kind; use step_back"},
     ]
@@ -102,8 +104,8 @@ def main() -> int:
             view_id = f"{actor}-{directive.view}"
             if view_id not in allowed:
                 return False, f"view {directive.view!r} unavailable for {actor}"
-        if directive.kind == "step_lateral" and item.get("true_side_step"):
-            return False, "hip abduction / true side-step unavailable"
+        if directive.kind == "step_lateral":
+            return False, "true lateral stepping unsupported; use restage_cut"
         return True, "resolved"
 
     validations = []

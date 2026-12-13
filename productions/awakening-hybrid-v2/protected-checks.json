@@ -1,0 +1,23 @@
+{
+  "schema_version": "vs-08-protected/0.1",
+  "actor_assets_unchanged": true,
+  "actor_rig_joints": 14,
+  "maya_emblem_present": true,
+  "dialogue_audio_identical": true,
+  "terminal_text_preserved": true,
+  "autonomous_terminal_causality": true,
+  "captions_preserved": true,
+  "correction_scope": "compositing only (B shadows, C desk-front mask)",
+  "hand_contact_region_safe": {
+    "hand_target_y": 382,
+    "desk_mask_min_y": 1039,
+    "clearance_px": 137.5
+  },
+  "mask_bbox_2x": [
+    145,
+    399,
+    2410,
+    1140
+  ],
+  "rejected_correction": "shoulder caps not applied"
+}

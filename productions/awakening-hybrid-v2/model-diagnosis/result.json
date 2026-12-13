@@ -1,0 +1,62 @@
+{
+  "schema_version": "vs-08-model-diagnosis/0.1",
+  "model_requested": "opencode/mimo-v2.6-flash-free",
+  "worker_exit": 0,
+  "elapsed_s": 94.88,
+  "status": "PARTIAL",
+  "model_execution": {
+    "backend": "opencode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "engine": "acpx"
+  },
+  "work_request_id": "wrq_376d518fd148594fd534c40f8e8b287f",
+  "raw_output": "{\"diagnoses\":[{\"id\":\"S1\",\"likely_component\":\"rig\",\"supporting_evidence\":\"The shadow centre x=910.9 coincides exactly with the actor root, not the contact point x=923.7; the 12.8 px gap means the shadow is bound to the root transform instead of the foot/ground contact node, so it never follows the planted foot's lateral offset in s6.\",\"alternatives\":[\"compositing\",\"artwork\",\"world\"],\"verification\":\"Inspect the shadow node's parent/constraint graph in s6 at 22.5 s and confirm its x tracks the root channel; render one frame with the root shifted 10 px and check whether the shadow moves rigidly with it, and one frame with the foot IK/contact marker overridden to confirm the shadow stays put.\",\"bounded_correction\":\"Re-anchor the shadow to the foot-contact joint, or, if re-parenting is out of scope, add a static +12.8 px local-x offset to the shadow only within s6 (clip-scoped, no change to other shots or to root motion).\",\"uncertainty\":\"medium\"},{\"id\":\"S2\",\"likely_component\":\"artwork\",\"supporting_evidence\":\"The defect appears only at native 2560x1440 in a close-up as a hard seam plus a flat arm/torso transition at the shoulder/upper-arm join, which is the signature of a texture/UV island boundary with insufficient padding or a normal-map discontinuity between separately authored arm and torso pieces rather than a motion- or frame-rate-dependent artifact.\",\"alternatives\":[\"rig\",\"compositing\",\"camera\"],\"verification\":\"Render s6's close-up with UV/island overlays and with albedo-only vs normal-only channels: a seam visible in albedo or normals but absent in geometry silhouettes confirms artwork; then rotate the key light and check whether the seam persists (texture) or shifts with shading (rig skin-weight falloff).\",\"bounded_correction\":\"Extend UV padding/bleed and blend the albedo+normal across the existing shoulder island boundary only; if the flatness is weight-driven, widen the shoulder/upper-arm skin-weight blend band locally \u2014 no topology, rig, or shot-wide changes.\",\"uncertainty\":\"medium\"},{\"id\":\"S3\",\"likely_component\":\"motion\",\"supporting_evidence\":\"The authored retreat is a pure 34 px root translation over 1.0 s while planted_foot_constraint=false, so no contact foot is pinned to the ground during the move; root displacement is therefore not counteracted at the feet, producing ~34 px of ground-relative slide for any foot that visually reads as planted.\",\"alternatives\":[\"rig\",\"world\",\"interaction\"],\"verification\":\"Overlay per-frame foot contact positions against the ground plane across the 1.0 s and measure whether a visually planted foot translates up to 34 px; then re-render s6 with planted_foot_constraint=true and compare foot-lock and root path (root should be unchanged or only minimally adjusted).\",\"bounded_correction\":\"Enable planted_foot_constraint for s6 only (or subtract the 34 px root delta from the planted foot's ground contact over the 1.0 s), leaving root translation magnitude and all other shots untouched.\",\"uncertainty\":\"medium\"}]}",
+  "diagnoses": [
+    {
+      "id": "S1",
+      "likely_component": "rig",
+      "supporting_evidence": "The shadow centre x=910.9 coincides exactly with the actor root, not the contact point x=923.7; the 12.8 px gap means the shadow is bound to the root transform instead of the foot/ground contact node, so it never follows the planted foot's lateral offset in s6.",
+      "alternatives": [
+        "compositing",
+        "artwork",
+        "world"
+      ],
+      "verification": "Inspect the shadow node's parent/constraint graph in s6 at 22.5 s and confirm its x tracks the root channel; render one frame with the root shifted 10 px and check whether the shadow moves rigidly with it, and one frame with the foot IK/contact marker overridden to confirm the shadow stays put.",
+      "bounded_correction": "Re-anchor the shadow to the foot-contact joint, or, if re-parenting is out of scope, add a static +12.8 px local-x offset to the shadow only within s6 (clip-scoped, no change to other shots or to root motion).",
+      "uncertainty": "medium",
+      "expected_component": "compositing",
+      "correct": false
+    },
+    {
+      "id": "S2",
+      "likely_component": "artwork",
+      "supporting_evidence": "The defect appears only at native 2560x1440 in a close-up as a hard seam plus a flat arm/torso transition at the shoulder/upper-arm join, which is the signature of a texture/UV island boundary with insufficient padding or a normal-map discontinuity between separately authored arm and torso pieces rather than a motion- or frame-rate-dependent artifact.",
+      "alternatives": [
+        "rig",
+        "compositing",
+        "camera"
+      ],
+      "verification": "Render s6's close-up with UV/island overlays and with albedo-only vs normal-only channels: a seam visible in albedo or normals but absent in geometry silhouettes confirms artwork; then rotate the key light and check whether the seam persists (texture) or shifts with shading (rig skin-weight falloff).",
+      "bounded_correction": "Extend UV padding/bleed and blend the albedo+normal across the existing shoulder island boundary only; if the flatness is weight-driven, widen the shoulder/upper-arm skin-weight blend band locally \u2014 no topology, rig, or shot-wide changes.",
+      "uncertainty": "medium",
+      "expected_component": "rig",
+      "correct": false
+    },
+    {
+      "id": "S3",
+      "likely_component": "motion",
+      "supporting_evidence": "The authored retreat is a pure 34 px root translation over 1.0 s while planted_foot_constraint=false, so no contact foot is pinned to the ground during the move; root displacement is therefore not counteracted at the feet, producing ~34 px of ground-relative slide for any foot that visually reads as planted.",
+      "alternatives": [
+        "rig",
+        "world",
+        "interaction"
+      ],
+      "verification": "Overlay per-frame foot contact positions against the ground plane across the 1.0 s and measure whether a visually planted foot translates up to 34 px; then re-render s6 with planted_foot_constraint=true and compare foot-lock and root path (root should be unchanged or only minimally adjusted).",
+      "bounded_correction": "Enable planted_foot_constraint for s6 only (or subtract the 34 px root delta from the planted foot's ground contact over the 1.0 s), leaving root translation magnitude and all other shots untouched.",
+      "uncertainty": "medium",
+      "expected_component": "motion",
+      "correct": true
+    }
+  ],
+  "component_accuracy": "1/3"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "vs-08-reports/0.1",
+  "before_after": {
+    "path": "reports/before-after.png",
+    "sha256": "15b0511d2d8eec675c17b8f68ea0549a05a42dded62c649ac5ee104d3d5f508f"
+  },
+  "comparison": {
+    "path": "reports/comparison-h4-vs-corrected.mp4",
+    "sha256": "e748e2cfba776721aba96129744483596092e53d35a4cfbe20a1d18b30e00536"
+  },
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "e0ec3006b99fbd36345a51c447dd90b6cd6a59e582f08a0b3ca7df0c6c945d10",
+    "status": "NOT_EVALUATED"
+  },
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "2834920c31cf3a07005272fbdd59444fde88b47955253ba640f31c4daed6b2fd"
+  }
+}

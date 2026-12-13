@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>VS-08 diagnosis and correction</title><style>
+body{margin:0;background:#0c1118;color:#dce6ef;font:16px/1.55 Segoe UI,Arial}
+main{max-width:1180px;margin:auto;padding:32px}h1,h2{font-weight:600}
+video,img{width:100%;background:#000;border:1px solid #263748}
+a{color:#7dd3c7}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #1b2836;vertical-align:top}
+th{color:#8fa6b8}.meta{color:#8fa6b8}code{color:#f2c14e}
+</style></head><body><main>
+<h1>The Awakening — VS-08 diagnosis and bounded correction</h1>
+<p class="meta">Original H4 retained; corrected candidate selected from
+corrections B/C. Correction A and a shoulder-cap attempt were rejected. No
+human preference is fabricated.</p>
+<h2>Original vs corrected</h2>
+<video controls src="comparison-h4-vs-corrected.mp4"></video>
+<p><a href="../film-corrected.mp4">corrected film</a> ·
+<a href="../../awakening-hybrid-v1/film.mp4">original H4</a></p>
+<img src="before-after.png" alt="before after">
+<h2>Findings</h2>
+<table><tr><th>ID</th><th>Shot</th><th>Symptom</th><th>Component</th>
+<th>Lifecycle</th></tr><tr><td>F-01</td><td>s4</td><td>Native close-up exposes a hard shoulder seam and flat arm/torso join.</td><td>rig/artwork</td><td>rejected</td></tr><tr><td>F-02</td><td>s6</td><td>Shadow is centred on the actor root while the braced feet have shifted; the contact cue is displaced.</td><td>compositing</td><td>diagnosed</td></tr><tr><td>F-04</td><td>s6</td><td>The desk-front foreground object was deliberately excluded from the H4 mask; Maya's lower body does not occlude behind it.</td><td>compositing</td><td>diagnosed</td></tr><tr><td>F-03</td><td>s6</td><td>Retreat is a 34 px root translation with braced legs; feet are not contact-constrained.</td><td>motion</td><td>diagnosed</td></tr></table>
+<h2>Corrections</h2>
+<table><tr><th>ID</th><th>Finding</th><th>Status</th><th>Operation</th></tr>
+<tr><td>A</td><td>F-03</td><td>REJECTED</td><td>no reverse contact stepping; original braced root translation retained</td></tr><tr><td>B</td><td>F-02</td><td>APPLIED</td><td>foot-relative contact shadows</td></tr><tr><td>C</td><td>F-04</td><td>APPLIED</td><td>Blender desk-front foreground occlusion</td></tr></table>
+<p><a href="../corrections.json">corrections.json</a> ·
+<a href="../protected-checks.json">protected checks</a></p>
+<h2>Diagnostic benchmark</h2>
+<p>Held-out synthetic: precision <strong>1.0</strong>,
+recall <strong>1.0</strong>,
+confusion <code>{'tp': 5, 'fp': 0, 'fn': 0, 'tn': 4}</code>.
+Clean controls included; small authored sample.</p>
+<p><a href="../diagnostics/results.json">results</a> ·
+<a href="../diagnostics/benchmark.json">benchmark</a> ·
+negative correction:
+<code>REJECTED</code></p>
+<h2>Model-assisted diagnosis</h2>
+<p>Model: <code>opencode/mimo-v2.6-flash-free</code>.
+Status: <strong>PARTIAL</strong>; primary component accuracy
+<strong>1/3</strong>.
+Strict primary attribution is reported; alternatives are not counted as
+success.</p>
+<table><tr><th>ID</th><th>Model component</th><th>Expected</th>
+<th>Correct</th><th>Uncertainty</th></tr><tr><td>S1</td><td>rig</td><td>compositing</td><td>False</td><td>medium</td></tr><tr><td>S2</td><td>artwork</td><td>rig</td><td>False</td><td>medium</td></tr><tr><td>S3</td><td>motion</td><td>motion</td><td>True</td><td>medium</td></tr></table>
+<p><a href="../model-diagnosis/result.json">model result</a> ·
+<a href="../model-diagnosis/worker-stdout.txt">raw response</a></p>
+<h2>Blind package</h2>
+<p>Status: <strong>NOT_EVALUATED</strong>.
+<a href="../review/review.html">review</a></p>
+<h2>Known limits</h2>
+<ul>
+<li>Findings are authored from actual inspection; the benchmark is synthetic
+and small.</li>
+<li>Correction A remains a precise limitation: no reverse contact stepping.</li>
+<li>Shoulder-cap correction was rejected as a new artifact.</li>
+<li>Model diagnosis was partial (1/3 strict primary; S1/S2 named plausible
+alternatives but wrong primary).</li>
+<li>No human observer.</li>
+<li>Clean rebuild starts from retained Blender plates, not a Blender rerender.</li>
+</ul>
+<p class="meta">VS-09, VS-10 and VH-10 were not started.</p>
+</main></body></html>

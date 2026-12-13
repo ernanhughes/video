@@ -61,7 +61,7 @@ request a press. This is a direction difference, not a hidden authored action.
 | **A. Evidence retention corrected** | **PARTIAL** | V1–V6 complete films, proposals, specs and hashes retained; the missing pre-correction VS-06 film cannot be reconstructed and is documented |
 | **B. Director warnings diagnosed** | **PASS** | five warnings traced to missing typed-action translation; 5/5 resolved; 0 warnings |
 | **C. Full model-directed production** | **PASS** | V6 complete 30 s audiovisual film; 7/7 cameras, 7/7 recipes, 5/5 actions, 4/4 pauses executed |
-| **D. Direction candidate** | **PASS (technical)** | V2, same audio, 12 sub-shots in s4/s6 instead of one each |
+| **D. Direction candidate** | **PASS (technical)** | V2, same audio, 10 sub-shots (6 s4 + 4 s6) instead of one each |
 | **E. Performance candidate** | **PASS (technical)** | V3, trace: 178 expression frames and 720 gaze frames changed; braced retreat |
 | **F. Art-direction candidate** | **PASS (compositing only)** | V4 grade/bloom/vignette/glow; no new drawn artwork |
 | **G. Combined film** | **PASS** | V5, 30 s, rebuilt byte-identically |
@@ -77,7 +77,7 @@ NOT CLAIMED.**
 
 | Candidate | Mean absolute pixel delta vs V1 (10 samples) | Non-visual evidence |
 |---|---|---|
-| V2 direction | 9.498 | 12 sub-shots in s4/s6; same audio |
+| V2 direction | 9.498 | 10 sub-shots (6 s4 + 4 s6); same audio |
 | V3 performance | 1.207 | 178 expression frames, 720 gaze frames, 9 mouth frames changed |
 | V4 art | 5.911 | same framing; grade/overlay only |
 | V5 combined | 13.724 | V3 + direction + art |

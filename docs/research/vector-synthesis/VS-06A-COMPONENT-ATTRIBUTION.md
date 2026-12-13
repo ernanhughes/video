@@ -7,7 +7,7 @@ Technical evidence: `attribution.json`. Perceptual preference:
 
 | Candidate | Modification | Technical outcome | Cost | Regressions / uncertainty |
 |---|---|---|---|---|
-| V2 direction | 12 sub-shots in s4/s6 instead of one each | mean pixel delta 9.498; clear speaker/listener reframing | 80 s | 2D crop softness; closer framing may feel over-cut |
+| V2 direction | 10 sub-shots (6 s4 + 4 s6) instead of one each | mean pixel delta 9.498; clear speaker/listener reframing | 80 s | 2D crop softness; closer framing may feel over-cut |
 | V3 performance | acting/gaze/gestures + braced retreat | 178 expression, 720 gaze, 9 mouth frames changed; pixel delta 1.207 | 238 s | changes are subtle at wide scale; retreat still root translation |
 | V4 art | grade/bloom/vignette/glow | pixel delta 5.911; same geometry | 132 s | grade cannot add depth; possible haze |
 | V5 combined | V3 footage + V2 cut plan + V4 grade | pixel delta 13.724 | 180 s | combined risks compounding over-cut/over-grade |

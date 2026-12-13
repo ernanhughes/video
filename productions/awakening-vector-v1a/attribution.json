@@ -2,7 +2,7 @@
   "schema_version": "vs-06a-attribution/0.1",
   "technical_metrics": {
     "v2_direction": {
-      "composition": "12 sub-shots inside s4/s6; original had 1 each",
+      "composition": "10 sub-shots (6 s4 + 4 s6); original had 1 each",
       "same_audio": true,
       "mean_abs_pixel_delta": 9.498,
       "samples": 10

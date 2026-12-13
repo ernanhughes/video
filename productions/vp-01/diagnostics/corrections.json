@@ -1,0 +1,70 @@
+{
+  "schema_version": "vp-01-corrections/0.1",
+  "selected": [
+    "F-01",
+    "F-02",
+    "F-03"
+  ],
+  "corrections": [
+    {
+      "id": "F-01",
+      "scope": "s4, s10 camera crop",
+      "initial": {
+        "s4": [
+          3.0,
+          2000
+        ],
+        "s10": [
+          3.0,
+          2000
+        ]
+      },
+      "corrected": {
+        "s4": [
+          3.0,
+          2030
+        ],
+        "s10": [
+          3.0,
+          2030
+        ]
+      },
+      "rerendered": [
+        "s4",
+        "s10"
+      ],
+      "reused": true
+    },
+    {
+      "id": "F-02",
+      "scope": "s1, s11 shadow centre",
+      "initial": "average of both ankles",
+      "corrected": "stance-foot ankle",
+      "rerendered": [
+        "s1",
+        "s11"
+      ]
+    },
+    {
+      "id": "F-03",
+      "scope": "s11 walk and cut",
+      "initial": {
+        "cycle_s": 1.5,
+        "cut_s": 3.0
+      },
+      "corrected": {
+        "cycle_s": 0.8,
+        "cut_s": 3.2
+      },
+      "rerendered": [
+        "s11"
+      ]
+    }
+  ],
+  "retained_candidates": [
+    "film-initial.mp4",
+    "candidates/corrected-pass1/film.mp4",
+    "film-corrected.mp4"
+  ],
+  "protected_information": "dialogue, speaker attribution, source order, actor identities and environment unchanged"
+}

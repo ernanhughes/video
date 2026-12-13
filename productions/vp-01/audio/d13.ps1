@@ -1,0 +1,7 @@
+Add-Type -AssemblyName System.Speech
+$s = New-Object System.Speech.Synthesis.SpeechSynthesizer
+$s.SelectVoice('Microsoft Zira Desktop')
+$s.Rate = 1
+$s.SetOutputToWaveFile('C:\Projects\video\productions\vp-01\audio\d13.raw.wav')
+$s.Speak('His students?')
+$s.Dispose()

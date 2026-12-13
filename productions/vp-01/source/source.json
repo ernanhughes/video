@@ -1,0 +1,175 @@
+{
+  "schema_version": "vp-01-source/0.1",
+  "book": "Techno Prophet",
+  "author": "Ernan Hughes",
+  "chapter": "08-the-lecture",
+  "chapter_title": "The Lecture",
+  "repository": "https://github.com/ernanhughes/techno-prophet.git",
+  "commit": "517673a56fb956bf7c1ae5b29aee999c30c026dd",
+  "chapter_sha256": "ca5c9812598c279fc93c5fe296aa7b151d1da34411030ee4c68a1fa7a74c722c",
+  "corridor_sha256": "f0db3ff12efebb5e55dcd3af156cc1762b836b2e4b4664620f10930cfe7f0260",
+  "selected_lines": [
+    {
+      "id": "d01",
+      "speaker": "volker",
+      "text": "If he is right, what is the limiting factor?",
+      "source_line": 171,
+      "source_lines": [
+        171
+      ],
+      "combined": false
+    },
+    {
+      "id": "d02",
+      "speaker": "julia",
+      "text": "To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.",
+      "source_line": 181,
+      "source_lines": [
+        181
+      ],
+      "combined": false
+    },
+    {
+      "id": "d03",
+      "speaker": "volker",
+      "text": "To make it matter?",
+      "source_line": 183,
+      "source_lines": [
+        183
+      ],
+      "combined": false
+    },
+    {
+      "id": "d04",
+      "speaker": "julia",
+      "text": "Compute helps. But compute is not the dangerous part.",
+      "source_line": 187,
+      "source_lines": [
+        187
+      ],
+      "combined": false
+    },
+    {
+      "id": "d05",
+      "speaker": "volker",
+      "text": "What is?",
+      "source_line": 191,
+      "source_lines": [
+        191
+      ],
+      "combined": false
+    },
+    {
+      "id": "d06",
+      "speaker": "julia",
+      "text": "Contact.",
+      "source_line": 193,
+      "source_lines": [
+        193
+      ],
+      "combined": false
+    },
+    {
+      "id": "d07",
+      "speaker": "julia",
+      "text": "Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.",
+      "source_line": 197,
+      "source_lines": [
+        197
+      ],
+      "combined": false
+    },
+    {
+      "id": "d08",
+      "speaker": "julia",
+      "text": "It has to touch the world.",
+      "source_line": 203,
+      "source_lines": [
+        203
+      ],
+      "combined": false
+    },
+    {
+      "id": "d09",
+      "speaker": "volker",
+      "text": "Sultan is not the threat. He is a transmission point.",
+      "source_line": 263,
+      "source_lines": [
+        263,
+        271
+      ],
+      "combined": true
+    },
+    {
+      "id": "d10",
+      "speaker": "volker",
+      "text": "We deny contact.",
+      "source_line": 289,
+      "source_lines": [
+        289
+      ],
+      "combined": false
+    },
+    {
+      "id": "d11",
+      "speaker": "julia",
+      "text": "What about Sultan?",
+      "source_line": 307,
+      "source_lines": [
+        307
+      ],
+      "combined": false
+    },
+    {
+      "id": "d12",
+      "speaker": "volker",
+      "text": "Do not touch the man directly. Make the work unsafe to stand beside.",
+      "source_line": 313,
+      "source_lines": [
+        313,
+        319
+      ],
+      "combined": true
+    },
+    {
+      "id": "d13",
+      "speaker": "julia",
+      "text": "His students?",
+      "source_line": 333,
+      "source_lines": [
+        333
+      ],
+      "combined": false
+    },
+    {
+      "id": "d14",
+      "speaker": "volker",
+      "text": "They will learn what serious institutions reward.",
+      "source_line": 337,
+      "source_lines": [
+        337
+      ],
+      "combined": false
+    },
+    {
+      "id": "d15",
+      "speaker": "volker",
+      "text": "Your role is not advocacy. It is interpretation.",
+      "source_line": 351,
+      "source_lines": [
+        351
+      ],
+      "combined": false
+    }
+  ],
+  "omitted": [
+    "hardware-scale exchange (lines 213-241)",
+    "update-path exchange (lines 251-255)",
+    "academic-containment exchange (lines 277-287)",
+    "Julia's interior policy catalogue (lines 291-305)",
+    "Julia's interpretation of the cage (lines 321-347)",
+    "carriage scene (lines 355-359)"
+  ],
+  "provenance_note": "canonical local Writer project path was absent; the public repository at the pinned commit is the authoritative available source",
+  "adaptation": "selected dialogue retained verbatim; intervening technical exchange omitted; no new dialogue invented"
+}

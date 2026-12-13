@@ -1,0 +1,525 @@
+{
+  "schema_version": "0.3",
+  "title": "The Corridor — VP-01",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "duration": 5.5,
+      "layers": [
+        {
+          "id": "s1-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 5.5,
+          "source": "shots/corrected/s1.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s1-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 5.5,
+          "source": "audio/s1-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "wide",
+        "focus": "volker",
+        "composition": "wide corridor; both enter and stop"
+      }
+    },
+    {
+      "id": "s2",
+      "duration": 9.5,
+      "layers": [
+        {
+          "id": "s2-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 9.5,
+          "source": "shots/corrected/s2.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s2-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 9.5,
+          "source": "audio/s2-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "medium",
+        "focus": "julia",
+        "composition": "medium Julia, Volker edge"
+      }
+    },
+    {
+      "id": "s3",
+      "duration": 8.0,
+      "layers": [
+        {
+          "id": "s3-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "shots/corrected/s3.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s3-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 8.0,
+          "source": "audio/s3-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "two-shot",
+        "focus": "both",
+        "composition": "balanced two-shot at window"
+      }
+    },
+    {
+      "id": "s4",
+      "duration": 5.0,
+      "layers": [
+        {
+          "id": "s4-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "shots/corrected/s4.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s4-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 5.0,
+          "source": "audio/s4-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "close",
+        "focus": "volker",
+        "composition": "Volker close, micro-cut to Julia"
+      }
+    },
+    {
+      "id": "s5",
+      "duration": 12.5,
+      "layers": [
+        {
+          "id": "s5-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 12.5,
+          "source": "shots/corrected/s5.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s5-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 12.5,
+          "source": "audio/s5-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "medium",
+        "focus": "julia",
+        "composition": "slow push-in on Julia"
+      }
+    },
+    {
+      "id": "s6",
+      "duration": 4.0,
+      "layers": [
+        {
+          "id": "s6-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "shots/corrected/s6.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s6-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 4.0,
+          "source": "audio/s6-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "close",
+        "focus": "julia",
+        "composition": "tight Julia close"
+      }
+    },
+    {
+      "id": "s7",
+      "duration": 9.0,
+      "layers": [
+        {
+          "id": "s7-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "shots/corrected/s7.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s7-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 9.0,
+          "source": "audio/s7-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "medium",
+        "focus": "volker",
+        "composition": "Volker turns from window"
+      }
+    },
+    {
+      "id": "s8",
+      "duration": 9.5,
+      "layers": [
+        {
+          "id": "s8-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 9.5,
+          "source": "shots/corrected/s8.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s8-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 9.5,
+          "source": "audio/s8-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "two-shot",
+        "focus": "both",
+        "composition": "two-shot, wider distance"
+      }
+    },
+    {
+      "id": "s9",
+      "duration": 7.0,
+      "layers": [
+        {
+          "id": "s9-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "shots/corrected/s9.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s9-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 7.0,
+          "source": "audio/s9-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "medium",
+        "focus": "volker",
+        "composition": "medium Volker with Julia edge"
+      }
+    },
+    {
+      "id": "s10",
+      "duration": 6.5,
+      "layers": [
+        {
+          "id": "s10-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 6.5,
+          "source": "shots/corrected/s10.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s10-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 6.5,
+          "source": "audio/s10-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "close",
+        "focus": "volker",
+        "composition": "close Volker, final instruction"
+      }
+    },
+    {
+      "id": "s11",
+      "duration": 5.5,
+      "layers": [
+        {
+          "id": "s11-video",
+          "kind": "video",
+          "start": 0.0,
+          "duration": 5.5,
+          "source": "shots/corrected/s11.mp4",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "cover",
+          "volume": 1.0,
+          "text": null,
+          "properties": {
+            "width": 1280,
+            "height": 720
+          },
+          "animations": []
+        },
+        {
+          "id": "s11-audio",
+          "kind": "audio",
+          "start": 0.0,
+          "duration": 5.5,
+          "source": "audio/s11-mix.wav",
+          "source_start": 0.0,
+          "loop": false,
+          "fit": "contain",
+          "volume": 1.0,
+          "text": null,
+          "properties": {},
+          "animations": []
+        }
+      ],
+      "transition_out": {
+        "kind": "cut",
+        "duration": 0.0
+      },
+      "metadata": {
+        "camera": "wide",
+        "focus": "both",
+        "composition": "Volker exits; Julia remains"
+      }
+    }
+  ],
+  "metadata": {
+    "production_id": "vp-01-corridor",
+    "source": "Techno Prophet ch.08 corridor",
+    "variant": "corrected",
+    "renderer": "vector-svg + Pillow + FFmpeg",
+    "director": "opencode/mimo-v2.6-flash-free (11-shot plan)",
+    "no_generative_video": true
+  }
+}

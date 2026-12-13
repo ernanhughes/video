@@ -1,0 +1,252 @@
+{
+  "schema_version": "vp-01-performance/0.1",
+  "intended_emotion_is_authored": true,
+  "perceived_emotion": "NOT_EVALUATED",
+  "shots": [
+    {
+      "id": "s1",
+      "camera": "wide",
+      "focus": "volker",
+      "action": "stop",
+      "dialogue": [
+        "d01"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s2",
+      "camera": "medium",
+      "focus": "julia",
+      "action": "look",
+      "dialogue": [
+        "d02"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s3",
+      "camera": "two-shot",
+      "focus": "both",
+      "action": "look",
+      "dialogue": [
+        "d03",
+        "d04"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s4",
+      "camera": "close",
+      "focus": "volker",
+      "action": "reaction",
+      "dialogue": [
+        "d05",
+        "d06"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s5",
+      "camera": "medium",
+      "focus": "julia",
+      "action": "none",
+      "dialogue": [
+        "d07"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s6",
+      "camera": "close",
+      "focus": "julia",
+      "action": "look",
+      "dialogue": [
+        "d08"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s7",
+      "camera": "medium",
+      "focus": "volker",
+      "action": "turn",
+      "dialogue": [
+        "d09",
+        "d10"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s8",
+      "camera": "two-shot",
+      "focus": "both",
+      "action": "reaction",
+      "dialogue": [
+        "d11",
+        "d12"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s9",
+      "camera": "medium",
+      "focus": "volker",
+      "action": "look",
+      "dialogue": [
+        "d13",
+        "d14"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s10",
+      "camera": "close",
+      "focus": "volker",
+      "action": "look",
+      "dialogue": [
+        "d15"
+      ],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    },
+    {
+      "id": "s11",
+      "camera": "wide",
+      "focus": "both",
+      "action": "walk",
+      "dialogue": [],
+      "observable": "gaze/head/torso/arm channels and amplitude mouth"
+    }
+  ],
+  "speaker_mouth_checks": [
+    {
+      "id": "d01",
+      "speaker": "volker",
+      "active_speaker_line": "d01",
+      "wrong_actor_line": null,
+      "mouth_open": 0.696,
+      "correct": true
+    },
+    {
+      "id": "d02",
+      "speaker": "julia",
+      "active_speaker_line": "d02",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d03",
+      "speaker": "volker",
+      "active_speaker_line": "d03",
+      "wrong_actor_line": null,
+      "mouth_open": 0.447,
+      "correct": true
+    },
+    {
+      "id": "d04",
+      "speaker": "julia",
+      "active_speaker_line": "d04",
+      "wrong_actor_line": null,
+      "mouth_open": 0.375,
+      "correct": true
+    },
+    {
+      "id": "d05",
+      "speaker": "volker",
+      "active_speaker_line": "d05",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d06",
+      "speaker": "julia",
+      "active_speaker_line": "d06",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d07",
+      "speaker": "julia",
+      "active_speaker_line": "d07",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d08",
+      "speaker": "julia",
+      "active_speaker_line": "d08",
+      "wrong_actor_line": null,
+      "mouth_open": 0.774,
+      "correct": true
+    },
+    {
+      "id": "d09",
+      "speaker": "volker",
+      "active_speaker_line": "d09",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d10",
+      "speaker": "volker",
+      "active_speaker_line": "d10",
+      "wrong_actor_line": null,
+      "mouth_open": 0.475,
+      "correct": true
+    },
+    {
+      "id": "d11",
+      "speaker": "julia",
+      "active_speaker_line": "d11",
+      "wrong_actor_line": null,
+      "mouth_open": 0.558,
+      "correct": true
+    },
+    {
+      "id": "d12",
+      "speaker": "volker",
+      "active_speaker_line": "d12",
+      "wrong_actor_line": null,
+      "mouth_open": 0.44,
+      "correct": true
+    },
+    {
+      "id": "d13",
+      "speaker": "julia",
+      "active_speaker_line": "d13",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    },
+    {
+      "id": "d14",
+      "speaker": "volker",
+      "active_speaker_line": "d14",
+      "wrong_actor_line": null,
+      "mouth_open": 0.408,
+      "correct": true
+    },
+    {
+      "id": "d15",
+      "speaker": "volker",
+      "active_speaker_line": "d15",
+      "wrong_actor_line": null,
+      "mouth_open": 0.05,
+      "correct": true
+    }
+  ],
+  "speaker_mouth_evidence": [
+    "diagnostics/evidence/mouth-d01.png",
+    "diagnostics/evidence/mouth-d02.png",
+    "diagnostics/evidence/mouth-d07.png"
+  ],
+  "limitations": [
+    "amplitude mouth, not lip-sync",
+    "no deformable face",
+    "gaze is pupil offset, not full eye rig"
+  ]
+}

@@ -1,0 +1,59 @@
+1
+00:00:00,900 --> 00:00:04,614
+VOLKER: If he is right, what is the limiting factor?
+
+2
+00:00:06,100 --> 00:00:14,418
+JULIA: To demonstrate the loop? Almost nothing. A laptop. A small model. A toy environment.
+
+3
+00:00:15,500 --> 00:00:17,529
+VOLKER: To make it matter?
+
+4
+00:00:17,980 --> 00:00:22,309
+JULIA: Compute helps. But compute is not the dangerous part.
+
+5
+00:00:23,400 --> 00:00:25,119
+VOLKER: What is?
+
+6
+00:00:25,470 --> 00:00:27,124
+JULIA: Contact.
+
+7
+00:00:28,300 --> 00:00:40,173
+JULIA: Feedback from real systems. Real failures. Real consequences. Without that, it remains a loop on a board. With it, the system can adapt to the world.
+
+8
+00:00:41,300 --> 00:00:43,514
+JULIA: It has to touch the world.
+
+9
+00:00:45,000 --> 00:00:49,889
+VOLKER: Sultan is not the threat. He is a transmission point.
+
+10
+00:00:50,390 --> 00:00:52,674
+VOLKER: We deny contact.
+
+11
+00:00:54,100 --> 00:00:56,034
+JULIA: What about Sultan?
+
+12
+00:00:56,430 --> 00:01:02,159
+VOLKER: Do not touch the man directly. Make the work unsafe to stand beside.
+
+13
+00:01:03,500 --> 00:01:05,229
+JULIA: His students?
+
+14
+00:01:05,630 --> 00:01:09,314
+VOLKER: They will learn what serious institutions reward.
+
+15
+00:01:10,700 --> 00:01:15,494
+VOLKER: Your role is not advocacy. It is interpretation.

@@ -1,0 +1,152 @@
+{
+  "schema_version": "vp-01-requirements/0.1",
+  "source": "source/source.json",
+  "requirements": [
+    {
+      "id": "R-01",
+      "requirement": "Source identity and provenance",
+      "classification": "supported",
+      "evidence": "source/source.json",
+      "note": "book, chapter, commit and digest retained"
+    },
+    {
+      "id": "R-02",
+      "requirement": "Julia Chen present and identifiable",
+      "classification": "supported",
+      "evidence": "characters/julia-rig.svg",
+      "note": "new persistent cutout actor"
+    },
+    {
+      "id": "R-03",
+      "requirement": "Victor Volker present and identifiable",
+      "classification": "supported",
+      "evidence": "characters/volker-rig.svg",
+      "note": "new persistent cutout actor"
+    },
+    {
+      "id": "R-04",
+      "requirement": "Corridor outside lecture hall",
+      "classification": "supported",
+      "evidence": "assets/corridor.svg",
+      "note": "new persistent vector environment"
+    },
+    {
+      "id": "R-05",
+      "requirement": "Window overlooking eucalyptus and lawn",
+      "classification": "supported",
+      "evidence": "assets/corridor.svg",
+      "note": "visible window and landscape"
+    },
+    {
+      "id": "R-06",
+      "requirement": "Fifteen retained dialogue lines",
+      "classification": "supported",
+      "evidence": "audio/dialogue.json",
+      "note": "verbatim selected source lines"
+    },
+    {
+      "id": "R-07",
+      "requirement": "Speaker attribution",
+      "classification": "supported",
+      "evidence": "audio/dialogue.json",
+      "note": "each line has one speaker and one voice"
+    },
+    {
+      "id": "R-08",
+      "requirement": "Volker controls the exchange; Julia recognises complicity",
+      "classification": "requires_adaptation",
+      "evidence": "narrative.json",
+      "note": "authored gaze, posture and timing; perceived emotion NOT_EVALUATED"
+    },
+    {
+      "id": "R-09",
+      "requirement": "Walk, stop at window, turn, final exit",
+      "classification": "supported",
+      "evidence": "film",
+      "note": "contact-constrained walk and idle/turn overlays"
+    },
+    {
+      "id": "R-10",
+      "requirement": "Julia carries a notebook",
+      "classification": "supported",
+      "evidence": "characters/julia-rig.svg",
+      "note": "rigid accessory attached to the left forearm"
+    },
+    {
+      "id": "R-11",
+      "requirement": "Eyeline and reaction timing",
+      "classification": "requires_adaptation",
+      "evidence": "film",
+      "note": "gaze/head channels; no true eye rig"
+    },
+    {
+      "id": "R-12",
+      "requirement": "Narrative order of retained lines",
+      "classification": "supported",
+      "evidence": "narrative.json",
+      "note": "source order preserved"
+    },
+    {
+      "id": "R-13",
+      "requirement": "Final consequence: Julia remains, Volker walks away",
+      "classification": "supported",
+      "evidence": "film",
+      "note": "visible blocking"
+    },
+    {
+      "id": "R-14",
+      "requirement": "No physical contact or object transfer",
+      "classification": "supported",
+      "evidence": "narrative.json",
+      "note": "not required by selected excerpt"
+    },
+    {
+      "id": "R-15",
+      "requirement": "60-90 second runtime",
+      "classification": "supported",
+      "evidence": "film",
+      "note": "measured after encode"
+    },
+    {
+      "id": "R-16",
+      "requirement": "Reverse stepping",
+      "classification": "unsupported",
+      "evidence": "n/a",
+      "note": "not required by selected excerpt; F-03 remains open"
+    },
+    {
+      "id": "R-17",
+      "requirement": "True lip-sync",
+      "classification": "unsupported",
+      "evidence": "n/a",
+      "note": "amplitude mouth only; declared"
+    },
+    {
+      "id": "R-18",
+      "requirement": "Photoreal facial performance",
+      "classification": "unsupported",
+      "evidence": "n/a",
+      "note": "cutout expression channels only"
+    },
+    {
+      "id": "R-19",
+      "requirement": "Physical collision / full 3D orientation",
+      "classification": "unsupported",
+      "evidence": "n/a",
+      "note": "2D layer ordering only"
+    },
+    {
+      "id": "R-20",
+      "requirement": "Complete-frame generative synthesis",
+      "classification": "unsupported",
+      "evidence": "n/a",
+      "note": "suspended after VS-08S; not used"
+    }
+  ],
+  "counts": {
+    "supported": 13,
+    "requires_adaptation": 2,
+    "unsupported": 5
+  },
+  "note": "a caption describing an action is not evidence that the action occurred; rendered evidence is recorded separately"
+}

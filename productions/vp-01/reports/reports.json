@@ -1,0 +1,175 @@
+{
+  "schema_version": "vp-01-reports/0.1",
+  "html": {
+    "path": "reports/report.html",
+    "sha256": "88d9f289afa9a9429a4b13ff4d55c1c262bf2c01cbf8570a66aa9e75afc2c0cc"
+  },
+  "comparison": {
+    "path": "reports/initial-vs-corrected.png",
+    "sha256": "8b16d089c0d1727724d5bc9c10cd2729c2eedcd6446409d71f71ce3ec0e80f44"
+  },
+  "blind": {
+    "path": "review/review.html",
+    "sha256": "187d2e0e87793a31192891e32cb3af2e010b46b7cad8ae7cabff67f67d229489",
+    "status": "NOT_EVALUATED",
+    "map": "reports/blind-map.json"
+  },
+  "transfer_ledger": {
+    "schema_version": "vp-01-transfer-ledger/0.1",
+    "requirements": [
+      {
+        "id": "R-01",
+        "requirement": "Source identity and provenance",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "source/source.json"
+      },
+      {
+        "id": "R-02",
+        "requirement": "Julia Chen present and identifiable",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "characters/julia-rig.svg"
+      },
+      {
+        "id": "R-03",
+        "requirement": "Victor Volker present and identifiable",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "characters/volker-rig.svg"
+      },
+      {
+        "id": "R-04",
+        "requirement": "Corridor outside lecture hall",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "assets/corridor.svg"
+      },
+      {
+        "id": "R-05",
+        "requirement": "Window overlooking eucalyptus and lawn",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "assets/corridor.svg"
+      },
+      {
+        "id": "R-06",
+        "requirement": "Fifteen retained dialogue lines",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "audio/dialogue.json"
+      },
+      {
+        "id": "R-07",
+        "requirement": "Speaker attribution",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "audio/dialogue.json"
+      },
+      {
+        "id": "R-08",
+        "requirement": "Volker controls the exchange; Julia recognises complicity",
+        "classification": "requires_adaptation",
+        "pathway": "B new configuration of existing channel",
+        "evidence": "narrative.json"
+      },
+      {
+        "id": "R-09",
+        "requirement": "Walk, stop at window, turn, final exit",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "film"
+      },
+      {
+        "id": "R-10",
+        "requirement": "Julia carries a notebook",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "characters/julia-rig.svg"
+      },
+      {
+        "id": "R-11",
+        "requirement": "Eyeline and reaction timing",
+        "classification": "requires_adaptation",
+        "pathway": "B new configuration of existing channel",
+        "evidence": "film"
+      },
+      {
+        "id": "R-12",
+        "requirement": "Narrative order of retained lines",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "narrative.json"
+      },
+      {
+        "id": "R-13",
+        "requirement": "Final consequence: Julia remains, Volker walks away",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "film"
+      },
+      {
+        "id": "R-14",
+        "requirement": "No physical contact or object transfer",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "narrative.json"
+      },
+      {
+        "id": "R-15",
+        "requirement": "60-90 second runtime",
+        "classification": "supported",
+        "pathway": "A/B direct reuse or new configuration",
+        "evidence": "film"
+      },
+      {
+        "id": "R-16",
+        "requirement": "Reverse stepping",
+        "classification": "unsupported",
+        "pathway": "F unsupported",
+        "evidence": "n/a"
+      },
+      {
+        "id": "R-17",
+        "requirement": "True lip-sync",
+        "classification": "unsupported",
+        "pathway": "F unsupported",
+        "evidence": "n/a"
+      },
+      {
+        "id": "R-18",
+        "requirement": "Photoreal facial performance",
+        "classification": "unsupported",
+        "pathway": "F unsupported",
+        "evidence": "n/a"
+      },
+      {
+        "id": "R-19",
+        "requirement": "Physical collision / full 3D orientation",
+        "classification": "unsupported",
+        "pathway": "F unsupported",
+        "evidence": "n/a"
+      },
+      {
+        "id": "R-20",
+        "requirement": "Complete-frame generative synthesis",
+        "classification": "unsupported",
+        "pathway": "F unsupported",
+        "evidence": "n/a"
+      }
+    ],
+    "counts": {
+      "supported": 13,
+      "requires_adaptation": 2,
+      "unsupported": 5
+    },
+    "new_general_capabilities": 0,
+    "scene_specific_implementations": 2,
+    "scene_specific_note": "corridor blocking coordinates and Julia's rigid notebook accessory; no new renderer, motion system or asset framework",
+    "measurement": "counts classify requirements, not files or trivial repeated operations"
+  },
+  "selected_film": "film-corrected.mp4",
+  "selected_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "artistic_quality": "NOT_QUALIFIED",
+  "human_preference": "NOT_EVALUATED"
+}

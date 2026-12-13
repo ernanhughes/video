@@ -1,0 +1,26 @@
+{
+  "schema_version": "vp-01-clean-rebuild/0.1",
+  "scope": "full vector rerender from retained source assets; no model regeneration, no new inference",
+  "selected_film": "film-corrected.mp4",
+  "selected_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "rebuild_film": "film-rebuild.mp4",
+  "rebuild_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "rebuild_bytes": 3640941,
+  "rebuild_wall_s": 1380.7,
+  "same_sha256": true,
+  "same_bytes": true,
+  "same_duration": true,
+  "shot_count_corrected": 11,
+  "shot_count_rebuild": 11,
+  "shots_identical": true,
+  "shot_hash_differences": [],
+  "assets": {
+    "environment": true,
+    "actors": [
+      true,
+      true
+    ]
+  },
+  "status": "PASS",
+  "note": "PASS means the full vector rebuild reproduced the selected film byte-for-byte. PARTIAL means the recomposition is valid but encoder or render order introduced a byte difference."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "vp-01-protected/0.1",
+  "source_digest_preserved": true,
+  "dialogue_text_and_speaker_preserved": true,
+  "dialogue_lines": 15,
+  "narrative_order_preserved": true,
+  "runtime_s": 82.0,
+  "runtime_in_range": true,
+  "actor_identities": [
+    {
+      "id": "julia",
+      "sha256": "047bf24e32b0382969cba3d6ced7583428308e807bd1ad7efa1a4629c857612f",
+      "scale": 0.8
+    },
+    {
+      "id": "volker",
+      "sha256": "3bb539a619dbd7eed77593b7c50ab86bdcd29a8dd982d12a74835eb722dd181a",
+      "scale": 0.9
+    }
+  ],
+  "environment_sha256": "d9bb441009d3a326219679e2d9de2184d80f1d5c322d45ae2a50ea04e78e944f",
+  "film_initial_sha256": "f7efd1ada1528de985e24c36c5abb45fd329788ab86e0243f483f6b23c9f2e80",
+  "film_corrected_sha256": "7ce83c0ce7b174ec2dae8cdf95c0d07f8520f8d5cf9bfa37fa61a91a86b67b95",
+  "awakening_regression_sha256": "424654a470f5bc9a993f3299f685a3921dff55dcd1e97a2b2a5c3ecca3b0285b",
+  "generative_model_used": false,
+  "jeveration_used": false,
+  "omissions_recorded": [
+    "hardware-scale exchange (lines 213-241)",
+    "update-path exchange (lines 251-255)",
+    "academic-containment exchange (lines 277-287)",
+    "Julia's interior policy catalogue (lines 291-305)",
+    "Julia's interpretation of the cage (lines 321-347)",
+    "carriage scene (lines 355-359)"
+  ],
+  "no_new_dialogue": true,
+  "speaker_mouth_all_correct": true
+}

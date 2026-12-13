@@ -1,0 +1,224 @@
+{
+  "schema_version": "vp-01-diagnostic-transfer-parsed/0.1",
+  "raw_valid_json": true,
+  "model_execution": {
+    "backend": "opencode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "engine": "acpx"
+  },
+  "work_request_id": "wrq_93377fabdfea9abeb18972b2ad551198",
+  "elapsed_s": 67.52,
+  "diagnoses": [
+    {
+      "id": "V-01",
+      "defect": false,
+      "component": "none",
+      "acceptable_components": [
+        "none"
+      ],
+      "supported_correction": "none",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": null,
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-02",
+      "defect": true,
+      "component": "motion",
+      "acceptable_components": [
+        "motion"
+      ],
+      "supported_correction": "component transform to plant the actor's foot on ground_y (1124) under contact-constrained forward walk; no foot lift beyond contact",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": "motion",
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-03",
+      "defect": false,
+      "component": "none",
+      "acceptable_components": [
+        "none"
+      ],
+      "supported_correction": "none",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": null,
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-04",
+      "defect": true,
+      "component": "compositing",
+      "acceptable_components": [
+        "compositing"
+      ],
+      "supported_correction": "re-anchor the shadow with foot-relative shadow compositing so shadow_center_x aligns with support_foot_x (1500), or apply component transform to the shadow group",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": "compositing",
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-05",
+      "defect": false,
+      "component": "none",
+      "acceptable_components": [
+        "none"
+      ],
+      "supported_correction": "none",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": null,
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-06",
+      "defect": true,
+      "component": "performance",
+      "acceptable_components": [
+        "performance"
+      ],
+      "supported_correction": "route the amplitude mouth activation to the line's speaker (julia) via visibility/parameter assignment; amplitudes on volker are disabled",
+      "missing_capability": "none (amplitude mouth suffices; lip-sync not required)",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": "performance",
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [
+        "lip-sync"
+      ],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-07",
+      "defect": false,
+      "component": "none",
+      "acceptable_components": [
+        "none"
+      ],
+      "supported_correction": "none",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": null,
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-08",
+      "defect": true,
+      "component": "compositing",
+      "acceptable_components": [
+        "compositing"
+      ],
+      "supported_correction": "layer reorder restoring environment < shadows < actors < foreground so shadows composite under the actors",
+      "missing_capability": "none",
+      "uncertainty": "low",
+      "abstain": false,
+      "expected": "compositing",
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-09",
+      "defect": true,
+      "component": "staging",
+      "acceptable_components": [
+        "staging",
+        "camera",
+        "composition"
+      ],
+      "supported_correction": "component transform to separate the overlapping actors, or camera crop/zoom to reframe the s8 two-shot; gaze offset may absorb residual spacing pressure",
+      "missing_capability": "none (physical collision resolution unavailable; overlap must be staged, not simulated)",
+      "uncertainty": "high",
+      "abstain": false,
+      "expected": [
+        "staging",
+        "camera",
+        "composition"
+      ],
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [
+        "collision"
+      ],
+      "actionable": true,
+      "v10_handled": true
+    },
+    {
+      "id": "V-10",
+      "defect": true,
+      "component": "compositing",
+      "acceptable_components": [
+        "compositing"
+      ],
+      "supported_correction": "fix the walk-time shadow drift with foot-relative shadow compositing; reposition the actor with component transform or camera crop instead of the rejected correction",
+      "missing_capability": "reverse stepping (backward locomotion) to reposition the actor",
+      "uncertainty": "medium",
+      "abstain": false,
+      "expected": "compositing",
+      "defect_ok": true,
+      "component_ok": true,
+      "proposed_unsupported_terms": [],
+      "missing_capability_terms": [
+        "reverse"
+      ],
+      "actionable": true,
+      "v10_handled": true
+    }
+  ],
+  "defect_accuracy": "10/10",
+  "strict_component_accuracy": "10/10",
+  "actionable_count": 10,
+  "actionable_defect_cases": "6/6",
+  "proposed_unsupported_terms_total": 0,
+  "missing_capability_mentions_total": 3,
+  "v10_unsupported_correction_rejected": true,
+  "abstentions": 0,
+  "note": "missing-capability mentions are required; only unsupported operations proposed as corrections count against actionability"
+}

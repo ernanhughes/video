@@ -1,0 +1,33 @@
+{
+  "protocol": "retained VS-02R previews only; no new rendering or inference",
+  "results": [
+    {
+      "reference": "simple-soldier.png",
+      "preview": "simple-bf16/preview.png",
+      "reference_sha256": "9c4dce34d36fc03d84043223f7b180e328e03766bb904dbd76825fd4829031c8",
+      "rendered_sha256": "4fe1bb495a7ed482875751d5ec423e6467916c8609a42433c9f2b3d422360ccd",
+      "metrics": {
+        "protocol": "white-pad-rgb-lanczos/v1",
+        "size": 512,
+        "mae_0_255": 3.430323282877604,
+        "mse_0_65025": 255.02657063802084,
+        "psnr_db": 24.06494929922912,
+        "perfect_match": false
+      }
+    },
+    {
+      "reference": "editorial-soldier.png",
+      "preview": "editorial-bf16/preview.png",
+      "reference_sha256": "ff483a011c90409618a9ec60c21e10edc316da87e5d2d113b1c46a30388ccfed",
+      "rendered_sha256": "5360f3ac68f5bbfefa1d62d0bb6d496e2b7c9d95406624cc87b568054d344afe",
+      "metrics": {
+        "protocol": "white-pad-rgb-lanczos/v1",
+        "size": 512,
+        "mae_0_255": 4.128560384114583,
+        "mse_0_65025": 443.96968332926434,
+        "psnr_db": 21.657270457360283,
+        "perfect_match": false
+      }
+    }
+  ]
+}
